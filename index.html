@@ -14,6 +14,15 @@
   <meta name="HandheldFriendly" content="True">
   <meta name="MobileOptimized" content="320">
   <title>Quizzy 🥴</title>
+  <script>
+    // Apply the saved colour scheme before first paint so the page never
+    // flashes the default (issue #23). The key literal is kept in sync with
+    // SCHEME_KEY in src/theme.ts, asserted by theme.test.ts.
+    try {
+      var scheme = localStorage.getItem('quizzy.color-scheme')
+      if (scheme) document.documentElement.dataset.scheme = scheme
+    } catch (e) { /* storage unavailable: the default scheme renders */ }
+  </script>
 </head>
 
 <body>
