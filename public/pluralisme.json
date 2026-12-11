@@ -48,7 +48,7 @@
     "id": "pluralisme-0004",
     "lang": "fr",
     "difficulty": 1,
-    "question": "À Montréal, Santropol Roulant nourrit chaque jour des personnes en perte d’autonomie et fait aussi payer un service traiteur. Qu’est-ce que cela révèle sur la nature de cette organisation ?",
+    "question": "À New York, Hot Bread Kitchen emploie surtout des femmes immigrées à faible revenu : elles y apprennent des compétences professionnelles tout en cuisant des pains inspirés de leurs pays d’origine. Qu’est-ce que cela révèle sur la nature de cette organisation ?",
     "correct_answer": "Une organisation hybride : mission sociale et revenus commerciaux",
     "incorrect_answers": [
       "Une organisation qui embauche à la fois du personnel syndiqué et non syndiqué",
@@ -108,16 +108,16 @@
     "id": "pluralisme-0008",
     "lang": "fr",
     "difficulty": 1,
-    "question": "En juin 2026, l’arrondissement de Rivière-des-Prairies–Pointe-aux-Trembles soutient le Festival PointÔ, monté par le collectif d’arts du cirque La compagnie des autres. Quel affrontement de logiques menace le sens de l’action collective ?",
-    "correct_answer": "La logique managériale contre la logique artistique",
+    "question": "Dans l’étude de cas d’Arezki et al. (2016), la situation festivalière met en tension la collectivité territoriale et le collectif d’artistes. Quelle dualité pointée comme frein à l’action collective ?",
+    "correct_answer": "La dualité entre l’art et le management",
     "incorrect_answers": [
-      "La logique militaire contre la logique familiale",
-      "La logique religieuse contre la logique commerciale",
-      "La logique publique contre la logique scolaire",
+      "La dualité entre le militaire et le familial",
+      "La dualité entre le religieux et le commercial",
+      "La dualité entre le public et le scolaire",
       "Clowns contre trapézistes"
     ],
-    "explanation": "L’étude de cas d’Arezki et al. (2016) suit un jeune festival public d’arts numériques du sud de la France où la collectivité territoriale (la municipalité) et le collectif d’artistes se sont affrontés au point de vider l’action de son sens et de frôler l’annulation. Benghozi résume cette friction des industries culturelles : l’art et la culture d’un côté, le management et le marché de l’autre.",
-    "source_url": "https://montreal.ca/communiques-de-presse/la-ville-de-montreal-investit-14-million-de-dollars-pour-soutenir-la-creation-dun-nouveau-pole"
+    "explanation": "L’étude de cas d’Arezki et al. (2016) met en scène une organisation festivalière où s’affrontent la collectivité territoriale et le collectif d’artistes ; le deck pointe « Dualité entre art et management (Chiapello, 1998 ; Evrard & Colbert, 2000) » parmi les freins à l’action collective, et Benghozi résume cette friction des industries culturelles : l’art et la culture d’un côté, le management et le marché de l’autre. Écho montréalais : en septembre 2025, la Ville a annoncé 1,4 M$ pour un nouveau pôle culturel dont La compagnie des autres assurera notamment la réalisation du Festival PointÔ.",
+    "source_url": "https://www.fondation.univ-bordeaux.fr/wp-content/uploads/2016/07/2016-06-CAPITAL-HUMAIN-Arezki-Keramidas-Soldo.pdf"
   },
   {
     "id": "pluralisme-0009",
@@ -221,8 +221,8 @@
       "Parce que des règles contraignantes y forcent l’accord de tous",
       "De jolies photos de groupe"
     ],
-    "explanation": "Brès, Raufflet et Boghossian (2018) ouvrent leur revue sur la genèse d’ISO 26000 : six catégories d’acteurs autour d’une même table, la plus vaste concertation multipartite de l’histoire de l’ISO. Publiée le 1er novembre 2010, la norme a été confirmée sans modification lors de son réexamen de 2025.",
-    "source_url": "https://www.iso.org/standard/42546.html"
+    "explanation": "Brès, Raufflet et Boghossian (2018) ouvrent leur revue sur la genèse d’ISO 26000 : six catégories d’acteurs autour d’une même table, la plus vaste concertation multipartite de l’histoire de l’ISO. Côté ISO : cinq années de négociations entre gouvernements, ONG, industrie, consommateurs et syndicats, un groupe de travail d’environ 500 experts, et une norme lancée en 2010 qui donne des recommandations sans être certifiable.",
+    "source_url": "https://www.iso.org/iso-26000-social-responsibility.html"
   },
   {
     "id": "pluralisme-0016",
