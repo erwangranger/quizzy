@@ -68,6 +68,10 @@ interface State {
   setup: GameSetup
   poolReset: boolean
   wakeLockSentinel: WakeLockSentinel | null
+  // Bumped when a custom bank loads at runtime (Starter paste/upload): the
+  // bank lives outside pinia's reactivity, so derived getters that read it
+  // (categories) need a reactive nudge to recompute.
+  bankEpoch: number
 }
 
 export const MAX_PLAYERS = 4
@@ -234,6 +238,7 @@ export const useGameStore = defineStore('game', {
     },
     poolReset: false, // seen-question pool was exhausted on the last draw
     wakeLockSentinel: null,
+    bankEpoch: 0,
   }),
   getters: {
     // Solo when exactly one player is on the roster; the mode follows the
@@ -270,9 +275,19 @@ export const useGameStore = defineStore('game', {
       if (state.players.length === 0) return state.questions.length
       return Math.max(...state.players.map((p) => p.score.history.length))
     },
-    categories: (state) => getCategories(state.setup.lang),
+    // Reads the bank-derived category list. bankEpoch is touched only to
+    // register the reactive dep: getCategories() also reads the custom bank,
+    // which changes at runtime (Starter paste/upload) without pinia knowing.
+    categories: (state) => {
+      void state.bankEpoch
+      return getCategories(state.setup.lang)
+    },
   },
   actions: {
+    // Call after setCustomBank() at runtime: recomputes bank-derived getters.
+    noteBankChanged() {
+      this.bankEpoch += 1
+    },
     aboutToggle() {
       this.aboutShow = !this.aboutShow
     },
