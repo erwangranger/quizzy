@@ -2,25 +2,6 @@
   {
     "lang": "fr",
     "category": "recent-news",
-    "difficulty": 1,
-    "question": "En mai 2026, la Bulgarie a remporté pour la première fois de son histoire le concours Eurovision de la chanson grâce au titre Bangaranga chanté par Dara. Dans quelle ville s'est déroulée la finale ?",
-    "correct_answer": "Vienne",
-    "incorrect_answers": [
-      "Bâle",
-      "Malmö",
-      "Turin",
-      "La boutique de souvenirs du concours"
-    ],
-    "explanation": "Dara, de son vrai nom Darina Yotova, a amassé 516 points lors de la 70e édition du concours. C'est la première fois en presque dix ans, depuis Kiev 2017, que les jurys et le public choisissent le même vainqueur, Israël terminant deuxième avec 343 points.",
-    "source_url": "https://ici.radio-canada.ca/nouvelle/2254648/eurovision-victoire-bulgarie-vienne-autriche",
-    "as_of": "2026-05-17",
-    "origin": "claude",
-    "reviewed": false,
-    "id": "news-20261106-46"
-  },
-  {
-    "lang": "fr",
-    "category": "recent-news",
     "difficulty": 2,
     "question": "En mai 2026, la sonde Smile, fruit d'une collaboration entre l'ESA et l'Académie chinoise des sciences, a décollé à bord d'une fusée Vega-C pour étudier le bouclier magnétique de la Terre face au vent solaire. Le port spatial de l'Europe se situe sur quel territoire d'Amérique du Sud ?",
     "correct_answer": "La Guyane française",
@@ -34,7 +15,7 @@
     "source_url": "https://cnes.fr/communiques/lancement-reussi-de-7e-mission-de-vega-c-smile-mis-orbite-succes",
     "as_of": "2026-05-19",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-47"
   },
   {
@@ -53,27 +34,8 @@
     "source_url": "https://www.nature.com/articles/s41586-026-10374-1",
     "as_of": "2026-05-14",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-48"
-  },
-  {
-    "lang": "fr",
-    "category": "recent-news",
-    "difficulty": 2,
-    "question": "En juin 2026, selon des données de la firme Sensor Tower, l'application ChatGPT est devenue l'application la plus rapide à franchir quel cap en à peine trois ans d'existence ?",
-    "correct_answer": "1 milliard d'utilisateurs actifs mensuels",
-    "incorrect_answers": [
-      "500 millions d'utilisateurs actifs mensuels",
-      "2 milliards d'utilisateurs actifs mensuels",
-      "100 millions d'utilisateurs actifs mensuels",
-      "Toute la Terre, deux fois"
-    ],
-    "explanation": "Lancée fin 2022, l'application a atteint ce seuil plus vite que Google Maps, TikTok, Instagram ou YouTube. C'était aussi la première application d'intelligence artificielle à y parvenir.",
-    "source_url": "https://www.reuters.com/technology/chatgpt-app-hits-1-billion-monthly-active-users-record-time-data-shows-2026-06-02",
-    "as_of": "2026-06-02",
-    "origin": "claude",
-    "reviewed": false,
-    "id": "news-20261106-49"
   },
   {
     "lang": "fr",
@@ -91,7 +53,7 @@
     "source_url": "https://www.npr.org/2026/06/08/nx-s1-5843063/schmigadoon-wins-best-musical-at-79th-annual-tony-awards",
     "as_of": "2026-06-07",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-50"
   },
   {
@@ -110,7 +72,7 @@
     "source_url": "https://www.apple.com/newsroom/2026/06/apple-unveils-next-generation-of-apple-intelligence-siri-ai-and-more/",
     "as_of": "2026-06-08",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-51"
   },
   {
@@ -129,7 +91,7 @@
     "source_url": "https://esawebb.org/news/weic2613/",
     "as_of": "2026-06-22",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-52"
   },
   {
@@ -148,7 +110,7 @@
     "source_url": "https://noirlab.edu/public/news/noirlab2616/",
     "as_of": "2026-06-30",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-53"
   },
   {
@@ -167,7 +129,7 @@
     "source_url": "https://cnes.fr/actualites/euclid-revele-quasars-plus-anciens-de-lunivers",
     "as_of": "2026-07-06",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-54"
   },
   {
@@ -186,7 +148,7 @@
     "source_url": "https://www.franceinfo.fr/sciences/espace/la-premiere-fusee-privee-indienne-reussit-son-lancement-dans-un-pays-aux-grandes-ambitions-spatiales_8112743.html",
     "as_of": "2026-07-18",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-55"
   },
   {
@@ -205,7 +167,7 @@
     "source_url": "https://www.unesco.org/en/articles/ancient-buddhist-site-sarnath-inscribed-unesco-world-heritage-list",
     "as_of": "2026-07-25",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-56"
   },
   {
@@ -224,27 +186,8 @@
     "source_url": "https://www.theguardian.com/world/2026/jul/04/archaeologists-uncover-ancient-byzantine-city-in-egypts-western-desert",
     "as_of": "2026-07-04",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-57"
-  },
-  {
-    "lang": "fr",
-    "category": "recent-news",
-    "difficulty": 3,
-    "question": "En juillet 2026, les actions du fabricant chinois de mémoire CXMT ont bondi d'environ 466 pour cent lors de ses débuts à la Bourse de Shanghai, ce qui en a fait la société cotée la plus valorisée de Chine continentale. Dans quelle ville chinoise son siège est-il situé ?",
-    "correct_answer": "Hefei",
-    "incorrect_answers": [
-      "Shenzhen",
-      "Chengdu",
-      "Wuhan",
-      "À un jet de pierre de la Bourse"
-    ],
-    "explanation": "Fondée en 2016, ChangXin Memory Technologies fabrique des puces DRAM qui équipent les centres de données d'IA, les téléphones et les ordinateurs. Sa valorisation a atteint environ 3 300 milliards de yuans, soit près de 487 milliards de dollars.",
-    "source_url": "https://www.bbc.co.uk/news/articles/c9q9w3x9qn2o",
-    "as_of": "2026-07-27",
-    "origin": "claude",
-    "reviewed": false,
-    "id": "news-20261106-58"
   },
   {
     "lang": "fr",
@@ -262,7 +205,7 @@
     "source_url": "https://www.esa.int/Enabling_Support/Operations/Watch_live_BepiColombo_begins_its_arrival_at_Mercury",
     "as_of": "2026-08-27",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-59"
   },
   {
@@ -281,7 +224,7 @@
     "source_url": "https://www.nasa.gov/news-release/nasas-dark-universe-seeking-nancy-grace-roman-space-telescope-launches/",
     "as_of": "2026-08-30",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-60"
   },
   {
@@ -300,7 +243,7 @@
     "source_url": "https://www.mmx.jaxa.jp/en/",
     "as_of": "2026-08-20",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-61"
   },
   {
@@ -319,7 +262,7 @@
     "source_url": "https://snm.dk/en/news/scientists-discover-seven-new-frog-species-madagascar",
     "as_of": "2026-08-30",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-62"
   },
   {
@@ -338,7 +281,7 @@
     "source_url": "https://fr.euronews.com/2026/09/06/lallemagne-a-une-fusee-pour-mettre-des-satellites-en-orbite-premier-succes-en-europe-conti",
     "as_of": "2026-09-05",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-63"
   },
   {
@@ -357,7 +300,7 @@
     "source_url": "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/",
     "as_of": "2026-09-09",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-64"
   },
   {
@@ -376,7 +319,7 @@
     "source_url": "https://www.rts.ch/info/sciences-tech/2026/article/matiere-noire-une-trace-potentielle-decelee-aux-etats-unis-29350088.html",
     "as_of": "2026-09-01",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-65"
   },
   {
@@ -395,7 +338,7 @@
     "source_url": "https://www.cieletespace.fr/article/le-decagone-de-saturne-confirme-grace-a-hubble",
     "as_of": "2026-09-02",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-66"
   },
   {
@@ -414,7 +357,7 @@
     "source_url": "https://www.rfi.fr/fr/france/20261008-l-astronaute-fran%C3%A7aise-sophie-adenot-est-de-retour-sur-terre-apr%C3%A8s-huit-mois-dans-l-espace",
     "as_of": "2026-10-08",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-67"
   },
   {
@@ -433,7 +376,7 @@
     "source_url": "https://newatlas.com/architecture/jec-jeddah-tower-15-tallest-saudi-october-update/",
     "as_of": "2026-10-08",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-68"
   },
   {
@@ -452,7 +395,7 @@
     "source_url": "https://www.lefigaro.fr/secteur/high-tech/anthropic-donne-le-coup-d-envoi-d-une-introduction-en-bourse-record-20261026",
     "as_of": "2026-10-26",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-69"
   },
   {
@@ -471,7 +414,7 @@
     "source_url": "https://www.numerama.com/sciences/2362319-au-dela-de-pluton-on-a-peut-etre-trouve-une-nouvelle-planete-naine-dans-notre-systeme-solaire.html",
     "as_of": "2026-10-27",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-70"
   }
 ]

@@ -16,7 +16,7 @@
     "source_url": "https://science.nasa.gov/mission/voyager/voyager-1/shine-bright-for-voyagers-light-day/",
     "as_of": "2026-11-04",
     "origin": "claude",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "news-20261106-05",
@@ -32,10 +32,10 @@
       "The first AI response from a very patient group chat"
     ],
     "explanation": "Google uplinked a prompt to the onboard Gemma model, which produced a haiku about being in space, downlinked during a pass over Svalbard. The company calls it a step toward running AI compute in space.",
-    "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-satellite-response",
+    "source_url": "https://theverge.com/tech/1023528/google-project-suncatcher-ai-satellite-transmission",
     "as_of": "2026-10-30",
     "origin": "claude",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "news-20261106-06",
@@ -54,7 +54,7 @@
     "source_url": "https://www.birmingham.ac.uk/news/2026/physicists-uncover-evidence-of-one-of-natures-rarest-particle-decays",
     "as_of": "2026-11-03",
     "origin": "claude",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "news-20261106-07",
@@ -70,10 +70,10 @@
       "Fridge-magnet-ism"
     ],
     "explanation": "Chiral X-ray scattering on manganese telluride revealed the handedness that sets altermagnets apart. The class combines an antiferromagnet's stability with a ferromagnet's ability to carry information, promising for spintronics.",
-    "source_url": "https://www.sciencedaily.com/releases/2026/11/261104012256.htm",
+    "source_url": "https://phys.org/news/2026-10-altermagnetism-geometric-experimental-proof.html",
     "as_of": "2026-11-04",
     "origin": "claude",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "news-20261106-08",
@@ -92,7 +92,7 @@
     "source_url": "https://www.sciencedaily.com/releases/2026/11/261102202836.htm",
     "as_of": "2026-11-05",
     "origin": "claude",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "news-20261106-09",
@@ -111,7 +111,7 @@
     "source_url": "https://www.starnewskorea.com/en/music/2026/11/04/2026110408081982063",
     "as_of": "2026-11-04",
     "origin": "claude",
-    "reviewed": false
+    "reviewed": true
   },
   {
     "id": "news-20261106-10",
@@ -130,6 +130,6 @@
     "source_url": "https://fortune.com/2026/11/03/freshworks-1-billion-arr-dennis-woodside-ai-what-companies-stop-doing/",
     "as_of": "2026-11-03",
     "origin": "claude",
-    "reviewed": false
+    "reviewed": true
   }
 ]
