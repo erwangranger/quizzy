@@ -43,6 +43,7 @@ Let `DATE` be today's date (`YYYY-MM-DD`).
   - One table: `id | question | answer | difficulty`, plus the passage each question is grounded in (short quote or slide reference).
   - A "Dropped" list: each dropped question's id, text and the validator error.
   - The review steps: edit questions in the PR, set `reviewed: true` on the ones to keep, run `npm run promote:pending` (moves reviewed course-materials questions into `questions/course-materials_<lang>.json`), commit, merge.
+  - Shelf life: pending files unmerged after 4 weeks are dropped, not promoted.
 
 ## 7. Clean up
 - `git switch -` to return to the branch you started on. Final message: the PR URL, the surviving count, the dropped count and the material used.
