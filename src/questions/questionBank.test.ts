@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it } from 'vitest'
-import { drawQuestions, getCategories, isStale, resetSeenQuestions, loadAllQuestions } from './questionBank'
+import { drawQuestions, getCategories, isStale, resetSeenQuestions, loadAllQuestions, SEEN_LIMIT } from './questionBank'
 import type { Lang, Question } from './schema'
 
 // jsdom localStorage needs --localstorage-file; provide an in-memory mock so
@@ -23,12 +23,12 @@ describe('questionBank', () => {
     resetSeenQuestions()
   })
 
-  it('loads 984 reviewed questions from questions/*.json', () => {
+  it('loads 1048 reviewed questions from questions/*.json', () => {
     const all = loadAllQuestions()
-    expect(all).toHaveLength(984)
+    expect(all).toHaveLength(1048)
     expect(all.every((q) => q.reviewed)).toBe(true)
-    expect(all.filter((q) => q.lang === 'en')).toHaveLength(489)
-    expect(all.filter((q) => q.lang === 'fr')).toHaveLength(495)
+    expect(all.filter((q) => q.lang === 'en')).toHaveLength(521)
+    expect(all.filter((q) => q.lang === 'fr')).toHaveLength(527)
   })
 
   it('derives categories from the data for the given language', () => {
@@ -86,14 +86,17 @@ describe('questionBank', () => {
   })
 
   it('prefers unseen questions and resets the pool when exhausted', () => {
-    // Draw all but one en question: no reset. The next draw leaves fewer
-    // unseen than requested, so the bank resets the pool before drawing.
+    // Fill the seen window exactly: no reset. The next draw leaves fewer
+    // unseen than requested (the window may have forgotten the oldest ids
+    // once the pool outgrew SEEN_LIMIT), so the bank resets before drawing.
     const enPool = loadAllQuestions().filter((q) => q.lang === 'en').length
-    const first = drawQuestions({ lang: 'en', categories: [], count: enPool - 1 })
+    const window = Math.min(SEEN_LIMIT, enPool - 1)
+    const first = drawQuestions({ lang: 'en', categories: [], count: window })
     expect(first.poolReset).toBe(false)
-    const second = drawQuestions({ lang: 'en', categories: [], count: 10 })
+    const secondCount = enPool - window + 1
+    const second = drawQuestions({ lang: 'en', categories: [], count: secondCount })
     expect(second.poolReset).toBe(true)
-    expect(second.questions).toHaveLength(10)
+    expect(second.questions).toHaveLength(secondCount)
   })
 
   it('caps draws at the available pool size per language', () => {
