@@ -23,12 +23,12 @@ describe('questionBank', () => {
     resetSeenQuestions()
   })
 
-  it('loads 978 reviewed questions from questions/*.json', () => {
+  it('loads 984 reviewed questions from questions/*.json', () => {
     const all = loadAllQuestions()
-    expect(all).toHaveLength(978)
+    expect(all).toHaveLength(984)
     expect(all.every((q) => q.reviewed)).toBe(true)
     expect(all.filter((q) => q.lang === 'en')).toHaveLength(489)
-    expect(all.filter((q) => q.lang === 'fr')).toHaveLength(489)
+    expect(all.filter((q) => q.lang === 'fr')).toHaveLength(495)
   })
 
   it('derives categories from the data for the given language', () => {
@@ -44,7 +44,7 @@ describe('questionBank', () => {
       'technology',
       'recent-news',
     ])
-    // fr banks mirror the en categories
+    // fr banks mirror the en categories, plus the fr-only course bank
     expect(getCategories('fr')).toEqual([
       'geography',
       'history',
@@ -56,6 +56,7 @@ describe('questionBank', () => {
       'food-drink',
       'technology',
       'recent-news',
+      'course-materials',
     ])
   })
 
