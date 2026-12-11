@@ -46,7 +46,7 @@ The modal bug (render line dropped from `App.vue` in 0762018, no test caught it)
 ### P3 — nice-to-have
 - Static PWA shell invariants: icon paths in `index.html`/manifest, workbox `globPatterns` must keep `json` (banks are precached offline).
 - `index.html:2` hardcodes `lang="en"`; never updates on `setLocale` (accessibility nit).
-- `scoreMessage` ratio thresholds; customQuizzes filenames in `About.vue` vs files in `public/`; `peekSavedGame` shape hardening.
+- `scoreMessage` ratio thresholds; `peekSavedGame` shape hardening. (The customQuizzes-vs-`public/` check shipped as the launcher gate in `validate:questions`.)
 
 **Highest-leverage fix**: one parametrized App-level test — fresh pinia → Intro renders; `startGame` → GameBoard/Questions; 2 players pass-and-play → interstitial; `revealAnswer` → Next; last round → modal (both solo and multiplayer branches); mocked `onNeedRefresh` → UpdatePrompt. Catches most P1s in one file.
 
@@ -64,5 +64,5 @@ The modal bug (render line dropped from `App.vue` in 0762018, no test caught it)
 - The GA Measurement ID is public and committed in `.env.production`; a Measurement Protocol API secret, if ever needed, must never be committed.
 - `Questions.vue` has a scoped bare-`div` card rule that leaks onto any new block `div` inside the card. Reset margin/padding/min-width/border-radius/background explicitly, as `.foot`, `.foot-actions` and `.tally` do.
 - Out of scope unless the owner asks: accounts, theming, sound, timers, haptics, landscape (SPEC §4 mandates portrait).
-- The pre-loaded demo banks (`public/*.json`: sample, demo, logic en/fr) are intentionally outside `questions/` and uncovered by `validate:questions` — they follow the lenient custom-bank rules (normalization on load), not the shipped-bank schema. Don't move them under the validator without a reason.
+- The About launcher (`src/components/About.vue`, `customQuizzes`) is the content promise: every bank it lists is content and must pass the shipped-bank gate in `validate:questions` (exactly 4 incorrect answers, no newlines in options, difficulty 1-3, absolute `source_url`). Exemptions are named per file with a one-line reason, never a glob: `demo-bank.json` and `sample-bank.json` (they demo the `?bank=` mechanics, not content), and the logic banks on `source_url` only (self-contained reasoning puzzles, nothing to cite; shape and difficulty gates still apply). A bank dropped into `public/` without a launcher entry fails validation until it declares itself. At runtime, launcher banks still follow the lenient custom-bank rules (normalization on load), not the full `questions/` schema. Don't move them under the `questions/` validator without a reason.
 - `public/demo-bank.json` content is deliberately trivial (capital of France, 2+2) — it demos the `?bank=` mechanics, not question quality.
