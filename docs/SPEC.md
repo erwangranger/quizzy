@@ -42,7 +42,7 @@ Facts about the upstream repo (verify them before relying on them):
 ## 4. Constraints and conventions
 
 - **Stack target:** Vue 3 (Composition API, `<script setup>`), Vite, Pinia, TypeScript, Vitest, `sass` (Dart Sass). Node current LTS. Package manager: npm.
-- **Keep the upstream look and feel** (layout, colors, star-power animation, score dots) unless a requirement forces a change. Restyling is a later, separate task.
+- **Keep the upstream look and feel** (layout, colors, star-power animation, score dots) unless a requirement forces a change. Restyling is a later, separate task. Theming is the one shipped exception: a curated color-scheme picker (default / dark / high-contrast / ocean / sunset / grape) shipped by owner request (#23, 2026-12), built on CSS custom properties keyed by a root `data-scheme` attribute, with WCAG contrast asserted per scheme in `theme.test.ts`. The default scheme stays the upstream look; a custom-color editor remains out of scope.
 - **Attribution:** keep the upstream `LICENSE`, and credit Christopher Murphy in `README.md`.
 - **Dependencies:** ask before adding any runtime dependency beyond those listed above (plus `vite-plugin-pwa` in Phase 4).
 - **Relative asset paths and hash-free routing** (or no router at all), so the build works under a GitHub Pages subpath and inside a Capacitor WebView.
