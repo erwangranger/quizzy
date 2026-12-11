@@ -22,6 +22,17 @@
         <button type="button" class="link-light reset-seen" @click="resetSeen">{{ t('about.resetSeen') }}</button>
       </li>
     </ul>
+    <div class="schemes">
+      <p class="schemes-lead">{{ t('about.schemeLead') }}</p>
+      <select
+        class="scheme-select"
+        :value="currentScheme"
+        :aria-label="t('about.schemeLead')"
+        @change="onSchemeChange"
+      >
+        <option v-for="s in SCHEMES" :key="s.id" :value="s.id">{{ t(s.labelKey) }}</option>
+      </select>
+    </div>
     <div class="quizzes" v-if="customQuizzes.length > 0">
       <p class="quizzes-lead">{{ t('about.customQuizzes') }}</p>
       <ul class="quizzes-list">
@@ -57,10 +68,19 @@ declare const __CONTENT_DATE__: string
 
 import { t } from '../locales'
 import { useGameStore } from '../store/store'
+import { SCHEMES, applyScheme, loadScheme } from '../theme'
 
 const store = useGameStore()
 const version = __APP_VERSION__
 const contentDate = __CONTENT_DATE__
+
+// Color scheme picker (issue #23): the value comes from the data-attribute
+// the pre-paint script set, so the select always shows the active scheme.
+const currentScheme = loadScheme()
+
+function onSchemeChange(e: Event) {
+  applyScheme((e.target as HTMLSelectElement).value)
+}
 
 // Clear the recency pool so every question counts as unseen again. The
 // current game keeps its drawn questions; the next draw starts fresh.
@@ -90,13 +110,13 @@ function quizHref(file: string): string {
 @use '../styles/variables' as *;
 
 .about-panel {
-  background-color: $color-darkest;
+  background-color: var(--c-panel);
   margin-bottom: 2em;
   width: 100%;
 }
 
 .version {
-  color: $color-med;
+  color: var(--c-accent);
   font-size: 0.85em;
   margin-bottom: 1.5em;
 }
@@ -119,7 +139,31 @@ function quizHref(file: string): string {
   cursor: pointer;
 
   &:hover {
-    color: $color-med;
+    color: var(--c-accent);
+  }
+}
+
+// Colour scheme picker: label in the house style, native select for free
+// keyboard/screen-reader behaviour
+.schemes {
+  margin-bottom: 1.5em;
+
+  .schemes-lead {
+    color: var(--c-accent);
+    font-size: 0.85em;
+    margin-bottom: 0.75em;
+  }
+
+  .scheme-select {
+    background: var(--c-surface);
+    border: 2px solid var(--c-surface);
+    border-radius: 9px;
+    color: var(--c-on-surface);
+    font-family: 'Quicksand', sans-serif;
+    font-size: 1em;
+    max-width: 280px;
+    padding: 0.5em 0.75em;
+    width: 80%;
   }
 }
 
@@ -128,7 +172,7 @@ function quizHref(file: string): string {
   margin-bottom: 1.5em;
 
   .quizzes-lead {
-    color: $color-med;
+    color: var(--c-accent);
     font-size: 0.85em;
     margin-bottom: 0.75em;
   }
@@ -142,7 +186,7 @@ function quizHref(file: string): string {
   margin-bottom: 1.5em;
 
   p {
-    color: $color-med;
+    color: var(--c-accent);
     font-size: 0.85em;
   }
 
@@ -160,7 +204,7 @@ function quizHref(file: string): string {
 }
 
 .credit {
-  color: $color-med;
+  color: var(--c-accent);
   font-size: 0.85em;
   margin-bottom: 2em;
 }
