@@ -15,10 +15,8 @@ Open work only. Finished work lives in `CHANGELOG.md` and git history; the roadm
 - Wake Lock is not re-acquired when the tab is hidden and shown again (affects normal quizmaster games too, not just resumed ones).
 - Not yet verified on a device: resume after a real phone call / iOS tab kill, French resume UI.
 
-## Special categories from course materials (idea)
-- Feed in `.pdf` files or raw text; an AI generates quiz questions from them so students can check they understood course materials.
-- Fits the existing data model: generated questions are `questions/*.json` entries loaded through `questionBank`.
-- Same constraint as Phase 5: no AI calls from the client; generation runs offline and is reviewed before merging. Can reuse the Phase 5 recipe pattern (a `.claude/commands/` file + pending/ + promote).
+## Special categories from course materials (shipped 2026-12-11)
+- Shipped: the offline generation pipeline, no AI calls from the client (SPEC non-goal unchanged). The [`.claude/commands/course-questions.md`](../.claude/commands/course-questions.md) recipe turns a course PDF/text into a pending batch (`category: "course-materials"`), `promote:pending` routes reviewed questions into `questions/course-materials_<lang>.json`, and the Starter's **Course materials** chip drills them. Worked example: 6 fr questions from the IAE Bordeaux "capital humain" deck (Arezki, Keramidas & Soldo, 2016).
 
 ## Custom deck paste/upload (shipped 2026-12-11)
 - Both halves shipped: `?bank=` URLs (remote, relative, inline base64) + the About quick-launch list, and the Starter paste/upload loader (file picker + paste box, readable error lines, category chips refresh). See CHANGELOG "Custom question banks" and issue #11.

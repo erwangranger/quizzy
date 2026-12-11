@@ -167,6 +167,15 @@ Amended 2026-10-21 (owner decision): generation runs as a **weekly Claude Code D
 4. Staleness: recent-news questions with `as_of` older than 18 months are left out of play (`isStale` in `questionBank`, evaluated on the device so an installed offline app ages them out too). Override with `VITE_NEWS_MAX_AGE_MONTHS`.
 5. Acceptance: a manual "Run now" of the scheduled task produces a valid PR; with `gh` unauthenticated the run stops with a clear message; the deployed app never includes `reviewed: false` questions (only top-level `questions/*.json` is bundled, and only `reviewed: true` items are kept).
 
+### Phase 5b: Course-material questions (added 2026-12-11)
+
+Same pipeline shape as Phase 5, same non-goal: **the client app never calls an AI API**; generation runs offline (attended Claude session) and a human reviews before merge.
+
+1. Recipe [`.claude/commands/course-questions.md`](../.claude/commands/course-questions.md). Inputs: `source` (a course PDF/text path or URL), `count` (default 10), `lang` (default `en`), `slug` (short course label). Unlike Phase 5 there is no web search: every question must be grounded in the material itself, `source_url` points at the material (or is `null` for a local file, noted in the PR body).
+2. Batches land in `questions/pending/` (`course-<slug>-<date>.json` / `fr-course-<slug>-<date>.json`) with `category: "course-materials"`, `origin: "claude"`, `reviewed: false`. Ids are `course-<slug>-<4 digits>`.
+3. `npm run promote:pending` routes reviewed questions by category: `recent-news` into the news banks (unchanged), `course-materials` into `questions/course-materials_en.json` / `questions/course-materials_fr.json`. A reviewed question whose category has no shipped bank is dropped with a warning.
+4. The bank loads through the standard `questionBank` glob (no app change beyond the category label); students drill it via the **Course materials** / **Supports de cours** chip.
+
 ---
 
 ## 7. Definition of done (every phase)
