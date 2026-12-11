@@ -15,7 +15,7 @@
     "source_url": "https://www.rfi.fr/en/culture/20260517-bulgaria-wins-eurovision-song-contest-israel-comes-second-again",
     "as_of": "2026-05-17",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-21"
   },
   {
@@ -34,7 +34,7 @@
     "source_url": "https://www.esa.int/articles/about-us/directorates/science/smile/smile-lifts-off-on-quest-to-reveal-earth-s-invisible-shield-against-the-solar-wind",
     "as_of": "2026-05-19",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-22"
   },
   {
@@ -53,46 +53,8 @@
     "source_url": "https://www.nao.ac.jp/en/news/science/2026/20260514-dos.html",
     "as_of": "2026-05-14",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-23"
-  },
-  {
-    "lang": "en",
-    "category": "recent-news",
-    "difficulty": 2,
-    "question": "In June 2026, data from the market intelligence firm Sensor Tower showed the ChatGPT app had become the fastest ever to reach which user milestone?",
-    "correct_answer": "1 billion monthly active users",
-    "incorrect_answers": [
-      "500 million monthly active users",
-      "2 billion monthly active users",
-      "100 million monthly active users",
-      "Everyone, twice"
-    ],
-    "explanation": "ChatGPT passed the benchmark roughly three years after its late-2022 launch, faster than Google Maps, TikTok, Instagram or YouTube. It was the first AI app to reach the mark.",
-    "source_url": "https://www.reuters.com/technology/chatgpt-app-hits-1-billion-monthly-active-users-record-time-data-shows-2026-06-02",
-    "as_of": "2026-06-02",
-    "origin": "claude",
-    "reviewed": false,
-    "id": "news-20261106-24"
-  },
-  {
-    "lang": "en",
-    "category": "recent-news",
-    "difficulty": 1,
-    "question": "In June 2026, which musical, a gentle parody of Golden Age Broadway shows like The Music Man, won best musical at the 79th Tony Awards?",
-    "correct_answer": "Schmigadoon!",
-    "incorrect_answers": [
-      "The Lost Boys",
-      "Ragtime",
-      "Cats: The Jellicle Ball",
-      "A musical about doing taxes"
-    ],
-    "explanation": "Schmigadoon! won four Tonys in total, matching The Lost Boys, while the revival of Death of a Salesman led the night with six. Pop star Pink hosted the ceremony at Radio City Music Hall.",
-    "source_url": "https://www.npr.org/2026/06/08/nx-s1-5843063/schmigadoon-wins-best-musical-at-79th-annual-tony-awards",
-    "as_of": "2026-06-07",
-    "origin": "claude",
-    "reviewed": false,
-    "id": "news-20261106-25"
   },
   {
     "lang": "en",
@@ -110,14 +72,14 @@
     "source_url": "https://www.apple.com/newsroom/2026/06/apple-unveils-next-generation-of-apple-intelligence-siri-ai-and-more/",
     "as_of": "2026-06-08",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-26"
   },
   {
     "lang": "en",
     "category": "recent-news",
     "difficulty": 3,
-    "question": "In June 2026, NASA announced that the James Webb Space Telescope had found about 30 times more of which substance in the interstellar comet 3I/ATLAS than in any comet from our own solar system?",
+    "question": "In June 2026, NASA announced that the James Webb Space Telescope had found the water of interstellar comet 3I/ATLAS enriched in which hydrogen isotope, at a ratio about 30 times higher than in any comet from our own solar system?",
     "correct_answer": "Deuterium",
     "incorrect_answers": [
       "Tritium",
@@ -129,7 +91,7 @@
     "source_url": "https://science.nasa.gov/missions/webb/nasas-webb-finds-clues-to-ancient-distant-origin-of-comet-3i-atlas/",
     "as_of": "2026-06-22",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-27"
   },
   {
@@ -148,7 +110,7 @@
     "source_url": "https://noirlab.edu/public/news/noirlab2616/",
     "as_of": "2026-06-30",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-28"
   },
   {
@@ -167,7 +129,7 @@
     "source_url": "https://science.nasa.gov/blogs/science-news/2026/07/06/esas-euclid-space-telescope-finds-universes-most-ancient-quasars/",
     "as_of": "2026-07-06",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-29"
   },
   {
@@ -186,7 +148,7 @@
     "source_url": "https://www.bbc.com/news/articles/clyekv7rld3o",
     "as_of": "2026-07-18",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-30"
   },
   {
@@ -205,7 +167,7 @@
     "source_url": "https://www.unesco.org/en/articles/ancient-buddhist-site-sarnath-inscribed-unesco-world-heritage-list",
     "as_of": "2026-07-25",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-31"
   },
   {
@@ -224,7 +186,7 @@
     "source_url": "https://www.theguardian.com/world/2026/jul/04/archaeologists-uncover-ancient-byzantine-city-in-egypts-western-desert",
     "as_of": "2026-07-04",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-32"
   },
   {
@@ -243,7 +205,7 @@
     "source_url": "https://www.bbc.co.uk/news/articles/c9q9w3x9qn2o",
     "as_of": "2026-07-27",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-33"
   },
   {
@@ -259,10 +221,10 @@
       "The planet closest to the vending machine"
     ],
     "explanation": "BepiColombo launched in 2018 and is Europe and Japan's first mission to Mercury. In August 2026 ESA confirmed that the transfer module would separate on 3 September, with both orbiters due to enter orbit around Mercury in late 2026.",
-    "source_url": "https://www.esa.int/Enabling_Support/Operations/Watch_live_BepiColombo_begins_its_arrival_at_Mercury",
+    "source_url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
     "as_of": "2026-08-27",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-34"
   },
   {
@@ -281,7 +243,7 @@
     "source_url": "https://www.nasa.gov/news-release/nasas-dark-universe-seeking-nancy-grace-roman-space-telescope-launches/",
     "as_of": "2026-08-30",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-35"
   },
   {
@@ -300,7 +262,7 @@
     "source_url": "https://www.mmx.jaxa.jp/en/",
     "as_of": "2026-08-20",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-36"
   },
   {
@@ -319,7 +281,7 @@
     "source_url": "https://snm.dk/en/news/scientists-discover-seven-new-frog-species-madagascar",
     "as_of": "2026-08-30",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-37"
   },
   {
@@ -338,7 +300,7 @@
     "source_url": "https://www.esa.int/Enabling_Support/Space_Transportation/Boost/Isar_Aerospace_achieves_first_launch_to_orbit_from_continental_Europe",
     "as_of": "2026-09-05",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-38"
   },
   {
@@ -357,7 +319,7 @@
     "source_url": "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/",
     "as_of": "2026-09-09",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-39"
   },
   {
@@ -376,7 +338,7 @@
     "source_url": "https://www.brown.edu/news/2026-09-01/lz-dark-matter-results",
     "as_of": "2026-09-01",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-40"
   },
   {
@@ -395,7 +357,7 @@
     "source_url": "https://esahubble.org/news/heic2612/",
     "as_of": "2026-09-02",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-41"
   },
   {
@@ -414,7 +376,7 @@
     "source_url": "https://www.rfi.fr/en/science-and-technology/20261010-french-astronaut-recounts-astonishing-emotions-after-return-to-earth",
     "as_of": "2026-10-08",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-42"
   },
   {
@@ -433,7 +395,7 @@
     "source_url": "https://newatlas.com/architecture/jec-jeddah-tower-15-tallest-saudi-october-update/",
     "as_of": "2026-10-08",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-43"
   },
   {
@@ -452,7 +414,7 @@
     "source_url": "https://www.theguardian.com/technology/2026/oct/26/anthropic-files-listing-stock-market",
     "as_of": "2026-10-26",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-44"
   },
   {
@@ -471,7 +433,7 @@
     "source_url": "https://www6.slac.stanford.edu/news/2026-10-27-nsf-doe-vera-c-rubin-observatory-reveals-its-first-dwarf-planet-candidate-our-solar",
     "as_of": "2026-10-27",
     "origin": "claude",
-    "reviewed": false,
+    "reviewed": true,
     "id": "news-20261106-45"
   }
 ]
