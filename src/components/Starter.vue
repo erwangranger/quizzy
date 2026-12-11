@@ -294,7 +294,7 @@ function closeAbout() {
         background: transparent;
         border: 2px solid transparent;
         border-radius: 9px;
-        color: $color-white;
+        color: var(--c-ink);
         flex: 1;
         font-size: 1em;
         margin: 0;
@@ -305,8 +305,8 @@ function closeAbout() {
         width: auto;
 
         &.on {
-            background: $color-green;
-            color: $color-darkest;
+            background: var(--c-correct);
+            color: var(--c-on-signal);
             font-weight: bold;
         }
     }
@@ -333,9 +333,9 @@ function closeAbout() {
 
     button {
         background: transparent;
-        border: 2px solid $color-white;
+        border: 2px solid var(--c-ink);
         border-radius: 999px;
-        color: $color-white;
+        color: var(--c-ink);
         font-size: 1em;
         margin: 0;
         max-width: none;
@@ -345,9 +345,9 @@ function closeAbout() {
         width: auto;
 
         &.on {
-            background: $color-green;
-            border-color: $color-green;
-            color: $color-darkest;
+            background: var(--c-correct);
+            border-color: var(--c-correct);
+            color: var(--c-on-signal);
             font-weight: bold;
         }
     }
@@ -355,34 +355,34 @@ function closeAbout() {
 
 @media (hover:hover) {
     .seg button:hover {
-        background: rgba(255, 255, 255, 0.16);
+        background: var(--c-glass);
         border-color: transparent;
-        color: $color-white;
+        color: var(--c-ink);
     }
 
     .chips button:hover {
-        background: rgba(255, 255, 255, 0.16);
-        border-color: $color-white;
-        color: $color-white;
+        background: var(--c-glass);
+        border-color: var(--c-ink);
+        color: var(--c-ink);
     }
 
     .seg button.on:hover {
-        background: $color-green;
+        background: var(--c-correct);
         border-color: transparent;
-        color: $color-darkest;
+        color: var(--c-on-signal);
     }
 
     .chips button.on:hover {
-        background: $color-green;
-        border-color: $color-green;
-        color: $color-darkest;
+        background: var(--c-correct);
+        border-color: var(--c-correct);
+        color: var(--c-on-signal);
     }
 }
 // Launch button: differentiated primary action
 .start {
-    background-color: $color-green;
-    border: 2px solid $color-green;
-    color: $color-darkest;
+    background-color: var(--c-correct);
+    border: 2px solid var(--c-correct);
+    color: var(--c-on-signal);
     font-size: 1.5em;
     font-weight: bold;
     max-width: none;
@@ -391,9 +391,9 @@ function closeAbout() {
 @media (hover:hover) {
     .start:hover,
     .start:active {
-        background-color: $color-green;
-        border: 2px solid $color-green;
-        color: $color-darkest;
+        background-color: var(--c-correct);
+        border: 2px solid var(--c-correct);
+        color: var(--c-on-signal);
     }
 }
 
@@ -416,9 +416,10 @@ function closeAbout() {
     max-width: 400px;
 
     input {
-        border: 2px solid $color-white;
+        border: 2px solid var(--c-ink);
         border-radius: 12px;
-        color: $color-darkest;
+        background: var(--c-surface);
+        color: var(--c-on-surface);
         font-family: 'Quicksand', sans-serif;
         font-size: 1em;
         margin: 0.25em 0;
@@ -447,10 +448,11 @@ function closeAbout() {
 // by its styled label span (the label wraps the input, so taps still work).
 .custom-deck {
     textarea {
-        border: 2px solid $color-white;
+        border: 2px solid var(--c-ink);
         border-radius: 12px;
         box-sizing: border-box;
-        color: $color-darkest;
+        background: var(--c-surface);
+        color: var(--c-on-surface);
         font-family: 'Quicksand', sans-serif;
         font-size: 0.9em;
         margin: 0.25em 0;
@@ -458,7 +460,7 @@ function closeAbout() {
         width: 100%;
 
         &::placeholder {
-            color: $color-dark;
+            color: var(--c-accent-strong);
         }
     }
 
@@ -477,7 +479,7 @@ function closeAbout() {
             background: rgba(0, 0, 0, 0.2);
             border: 2px solid transparent;
             border-radius: 9px;
-            color: $color-white;
+            color: var(--c-ink);
             display: inline-block;
             font-size: 1em;
             min-height: 44px;
@@ -490,7 +492,7 @@ function closeAbout() {
         background: rgba(0, 0, 0, 0.2);
         border: 2px solid transparent;
         border-radius: 9px;
-        color: $color-white;
+        color: var(--c-ink);
         font-size: 1em;
         margin: 0;
         max-width: none;
@@ -508,16 +510,16 @@ function closeAbout() {
         font-weight: bold;
 
         &.ok {
-            color: $color-green;
+            color: var(--c-ink);
         }
 
         &.bad {
-            color: $color-red;
+            color: var(--c-ink);
         }
     }
 
     .custom-errors {
-        color: $color-red;
+        color: var(--c-ink);
         font-size: 0.85em;
         margin: 0.25em 0 0;
         padding-left: 1.2em;
@@ -528,8 +530,8 @@ function closeAbout() {
 @media (hover:hover) {
     .custom-deck .custom-file span:hover,
     .custom-deck .custom-load:not(:disabled):hover {
-        background: rgba(255, 255, 255, 0.16);
-        color: $color-white;
+        background: var(--c-glass);
+        color: var(--c-ink);
     }
 }
 </style>

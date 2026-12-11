@@ -4,10 +4,10 @@
 @import url( 'https://fonts.googleapis.com/icon?family=Material+Icons');
 
 body {
-  background-color: #4481eb;
-  background-image: $back-gradient;
+  background-color: var(--c-bg-start);
+  background-image: var(--c-gradient);
   background-repeat: no-repeat;
-  color: $color-white;
+  color: var(--c-ink);
   display: flex;
   font-family: 'Quicksand', sans-serif;
   height: 100vh;
@@ -51,28 +51,28 @@ a, a.link-light, a.link-dark {
 
 a.link-light {
   &:hover {
-    color: $color-med;
+    color: var(--c-ink);
   }
   &::before {
-    background-color: $color-white;
+    background-color: var(--c-ink);
   }
 }
 
 a.link-dark {
   &:hover {
-    color: $color-white;
+    color: var(--c-ink);
   }
   &::before {
-    background-color: $color-med;
+    background-color: var(--c-btn-accent);
   }
 }
 
 button {
   align-self: center;
-  background-color: $color-white;
-  border: 2px solid $color-white;
+  background-color: var(--c-surface);
+  border: 2px solid var(--c-surface);
   border-radius: 190px;
-  color: $color-darkest;
+  color: var(--c-on-surface);
   cursor: pointer;
   font-family: 'Quicksand', sans-serif;
   font-size: 1.25em;
@@ -98,9 +98,9 @@ ul {
 
 @media (hover:hover) {
   button:hover, button:active {
-    background-color: $color-med;
-    border: 2px solid $color-med;
-    color: $color-white;
+    background-color: var(--c-btn-accent);
+    border: 2px solid var(--c-btn-accent);
+    color: var(--c-on-accent);
   }
 }
 
@@ -129,11 +129,11 @@ ul {
 
 // Styling for score displays
 .score-high {
-  color: $color-green;
+  color: var(--c-correct);
 }
 
 .score-low {
-  color: $color-red;
+  color: var(--c-incorrect);
 }
 
 @keyframes fade-in {

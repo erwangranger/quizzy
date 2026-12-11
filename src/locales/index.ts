@@ -2,6 +2,7 @@ import { ref } from 'vue'
 import { customBankName } from '../customBank'
 
 export type Locale = 'en' | 'fr'
+export type LocaleKey = keyof typeof en
 
 const en = {
     'app.title': 'Quizzy 🥴',
@@ -11,6 +12,13 @@ const en = {
     'about.creditLead': 'Quizzy started life as a fork of',
     'about.issues': 'Report an issue',
     'about.resetSeen': 'Reset question history',
+    'about.schemeLead': 'Colour scheme',
+    'scheme.default': 'Quizzy classic',
+    'scheme.dark': 'Dark',
+    'scheme.contrast': 'High contrast',
+    'scheme.ocean': 'Ocean',
+    'scheme.sunset': 'Sunset',
+    'scheme.grape': 'Grape',
     'about.creditName': "Christopher Murphy's open-source quiz app",
     'about.installLead': 'Quizzy is a progressive web app: add it to your home screen or desktop for full-screen play, even offline. How to install it:',
     'about.installChrome': 'Chrome/Edge (Android/Desktop): a banner appears when you visit the site — tap "Add to Quizzy".',
@@ -104,6 +112,13 @@ const fr: Record<keyof typeof en, string> = {
     'about.customQuizzes': 'Quiz personnalisés',
     'about.issues': 'Signaler un problème',
     'about.resetSeen': "Réinitialiser l'historique des questions",
+    'about.schemeLead': 'Thème de couleurs',
+    'scheme.default': 'Quizzy classique',
+    'scheme.dark': 'Sombre',
+    'scheme.contrast': 'Contraste élevé',
+    'scheme.ocean': 'Océan',
+    'scheme.sunset': 'Coucher de soleil',
+    'scheme.grape': 'Raisin',
     'about.creditLead': 'Quizzy a commencé comme un fork de',
     'about.creditName': "l'app quiz open source de Christopher Murphy",
     'about.installLead': "Quizzy est une application web progressive (PWA) : ajoutez-la à votre écran d'accueil ou à votre bureau pour jouer en plein écran, même hors ligne. Voici comment l'installer :",

@@ -59,9 +59,9 @@ h2 {
 }
 
 .turnDisplay {
-  background-color: $color-white;
+  background-color: var(--c-surface);
   border-radius: 25px;
-  color: $color-darkest;
+  color: var(--c-on-surface);
   margin-bottom: 2em;
   padding: 0.15em;
 }
@@ -79,20 +79,20 @@ h2 {
 }
 
 .interstitial-card {
-  background-color: $color-white;
+  background-color: var(--c-surface);
   border-radius: 25px;
-  color: $color-darkest;
+  color: var(--c-on-surface);
   padding: 2em;
   width: 85%;
 
   h1 {
-    color: $color-darkest;
+    color: var(--c-on-surface);
   }
 
   button {
-    background-color: $color-med;
-    border: 2px solid $color-med;
-    color: $color-white;
+    background-color: var(--c-btn-accent);
+    border: 2px solid var(--c-btn-accent);
+    color: var(--c-on-accent);
     width: 90%;
   }
 }
