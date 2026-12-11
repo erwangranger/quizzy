@@ -15,6 +15,9 @@ export type Category =
   | 'food-drink'
   | 'technology'
   | 'recent-news'
+  // shipped banks generated offline from course material (PDFs, handouts);
+  // see .claude/commands/course-questions.md and scripts/promote-pending.mjs
+  | 'course-materials'
   | 'custom'
 export type Difficulty = 1 | 2 | 3
 export type Origin = 'human' | 'claude'
@@ -45,6 +48,7 @@ export const CATEGORIES: readonly Category[] = [
   'food-drink',
   'technology',
   'recent-news',
+  'course-materials',
   'custom',
 ]
 

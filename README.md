@@ -71,7 +71,7 @@ npm install
 npm run dev                       # dev server
 npm test                          # unit tests
 npm run validate:questions        # validate question files (incl. questions/pending/)
-npm run promote:pending           # move reviewed pending questions into the news banks
+npm run promote:pending           # move reviewed pending questions into their shipped banks (news, course materials)
 npm run build && npm run preview  # production build + local preview
 ```
 The site deploys to GitHub Pages automatically on every push to `main`.
@@ -114,8 +114,10 @@ Runs only fire while the app is open and the Mac is awake. A run missed in the l
 **Reviewing a PR**
 
 1. Check each question against its source link. Edit wording in the pending files, and set `reviewed: true` on the ones to keep.
-2. `npm run promote:pending`: reviewed questions move into `questions/recent-news.json` / `questions/fr-recent-news.json`, the rest are dropped, and the pending files are deleted.
+2. `npm run promote:pending`: reviewed questions move into their shipped bank (`questions/recent-news.json` / `questions/fr-recent-news.json` for news, `questions/course-materials_en.json` / `questions/course-materials_fr.json` for course material), the rest are dropped, and the pending files are deleted.
 3. Commit and merge. Unreviewed questions never ship. News questions older than 18 months drop out of play automatically.
+
+**Course-material batches** (a deck or handout turned into a study quiz) follow the same review flow with the [`.claude/commands/course-questions.md`](.claude/commands/course-questions.md) recipe: give it a `source` (PDF path or URL), a `lang` and a `slug`, and it opens a PR of pending questions grounded strictly in that material, shipped under the **Course materials** category. No web search, no outside facts: the material is the only source.
 
 ## Releases
 
