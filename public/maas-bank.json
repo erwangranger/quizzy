@@ -1,0 +1,67 @@
+[
+  {
+    "question": "What is Models as a Service on OpenShift AI?",
+    "correct_answer": "A layer of keys, auth, and rate limits in front of model serving",
+    "incorrect_answers": [
+      "A fine-tuning pipeline that trains LLMs on cluster GPUs",
+      "A chat console where developers talk to hosted models",
+      "A load balancer spreading inference traffic across clusters",
+      "A sentient Envoy filter that approves requests on vibes"
+    ],
+    "explanation": "MaaS fronts model serving with a single gateway: Authorino validates sk-oai-* API keys and Limitador enforces subscription rate limits before requests reach KServe/vLLM models or proxied external APIs. It trains nothing and it is not a chat UI.",
+    "source_url": "https://rh-aiservices-bu.github.io/CAI-Field-Manual-MaaS/maas/reference/architecture/",
+    "difficulty": 2
+  },
+  {
+    "question": "How does a user first get credentials to call a MaaS model?",
+    "correct_answer": "Mint an API key with an identity token; it is shown once",
+    "incorrect_answers": [
+      "Reuse the OpenShift OAuth token as the Bearer token on every call",
+      "Log in to the gateway with a password and get a session cookie",
+      "Ask an admin to create a Kubernetes Secret holding the key",
+      "Whisper your cluster-admin password to the PostgreSQL pod"
+    ],
+    "explanation": "An identity token (OpenShift or external OIDC) only mints keys. The returned sk-oai-* key is displayed exactly once and is then the Bearer token for inference; only its salted SHA-256 hash is stored.",
+    "source_url": "https://rh-aiservices-bu.github.io/CAI-Field-Manual-MaaS/maas/reference/api-key-security/",
+    "difficulty": 2
+  },
+  {
+    "question": "A new MaaSModelRef stays Pending with \"No active subscription and auth policy pairing found\". What does it need?",
+    "correct_answer": "A subscription and an auth policy pointing at it",
+    "incorrect_answers": [
+      "Redeploy the backing LLMInferenceService",
+      "Just a subscription; the auth policy is optional",
+      "A dashboard label on the model's namespace",
+      "A few friendly hellos until it feels welcome"
+    ],
+    "explanation": "A MaaSModelRef reaches Ready only when both a MaaSSubscription and a MaaSAuthPolicy reference it, the governance pairing. The two CRDs are separate on purpose: who can access versus how much they can consume.",
+    "source_url": "https://rh-aiservices-bu.github.io/CAI-Field-Manual-MaaS/maas/model-deployment/maas-models/",
+    "difficulty": 3
+  },
+  {
+    "question": "You lose your MaaS API key. What is stored, and what can you do?",
+    "correct_answer": "A salted hash only; nothing to recover, mint a new key",
+    "incorrect_answers": [
+      "Encrypted plaintext in PostgreSQL; an admin can look it up",
+      "A Kubernetes Secret; recreate it to restore the key",
+      "A hash plus a 30-day grace window to revive the key",
+      "A tattoo of the pod's name, readable with oc describe"
+    ],
+    "explanation": "Only a salted SHA-256 hash of the key is stored in PostgreSQL. Plaintext is shown once at creation, there is no retrieval, and revoked or expired keys can never be reactivated.",
+    "source_url": "https://rh-aiservices-bu.github.io/CAI-Field-Manual-MaaS/maas/reference/api-key-security/",
+    "difficulty": 3
+  },
+  {
+    "question": "Why can the backend behind a MaaS model be replaced without breaking client code?",
+    "correct_answer": "Clients reference the model, not the backend; a pointer moves",
+    "incorrect_answers": [
+      "The gateway balances traffic across old and new backends",
+      "Keys are re-bound to the new backend automatically",
+      "New keys are emailed; old ones expire at renewal",
+      "The old pod lingers as a ghost, never mentioned again"
+    ],
+    "explanation": "Auth policies, subscriptions and keys reference the MaaSModelRef, so swapping the backing LLMInferenceService is a one-field spec.modelRef patch. Clients must use the body-based routing endpoint /v1/chat/completions.",
+    "source_url": "https://rh-aiservices-bu.github.io/CAI-Field-Manual-MaaS/maas/reference/model-swap/",
+    "difficulty": 3
+  }
+]
