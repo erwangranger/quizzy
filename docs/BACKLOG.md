@@ -20,9 +20,8 @@ Open work only. Finished work lives in `CHANGELOG.md` and git history; the roadm
 - Fits the existing data model: generated questions are `questions/*.json` entries loaded through `questionBank`.
 - Same constraint as Phase 5: no AI calls from the client; generation runs offline and is reviewed before merging. Can reuse the Phase 5 recipe pattern (a `.claude/commands/` file + pending/ + promote).
 
-## Custom deck paste/upload (idea — URL half shipped)
-- Shipped: `?bank=` URLs (remote, relative, inline base64) + the About quick-launch list — see CHANGELOG "Custom question banks". A deck that can't live at a URL still has no path in.
-- Remaining idea: paste or file-upload a `questions/*.json` on the Starter for teacher-handout JSON files.
+## Custom deck paste/upload (shipped 2026-12-11)
+- Both halves shipped: `?bank=` URLs (remote, relative, inline base64) + the About quick-launch list, and the Starter paste/upload loader (file picker + paste box, readable error lines, category chips refresh). See CHANGELOG "Custom question banks" and issue #11.
 
 ## Test coverage gaps (2026-11-07, from the game-over modal regression)
 The modal bug (render line dropped from `App.vue` in 0762018, no test caught it) exposed a structural gap: the suite has exactly one component-mount test (`app-game-over.test.ts`, solo happy path). Nothing mounts App at intro, in multiplayer, or mid-reveal, so every conditional render branch is dark. Audit from 2026-11-07 (three read-only passes: render wiring, store actions/getters, persistence/locales/analytics flows):

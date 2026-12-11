@@ -38,7 +38,9 @@ export interface CustomBankResult {
   questions: Question[]
   errors: string[]
   source: string
-  name: string
+  // null for pasted decks (no filename): the category chip reads plain
+  // "Custom", matching inline ?bank= decks
+  name: string | null
 }
 
 // Label under the "custom" category: the bank's file or URL basename,
@@ -136,6 +138,28 @@ export function normalizeCustomBank(input: unknown): { questions: Question[]; er
     questions.push(q)
   }
   return { questions, errors }
+}
+
+// Loads a deck from raw JSON text (the Starter's paste box and file picker).
+// Same contract as loadCustomBankParam minus the fetching: JSON parse and
+// normalization failures come back as errors, never thrown — an invalid deck
+// must never blank the Starter. Pasted decks carry no filename, so their
+// category label reads plain "Custom"; uploaded ones are named after the file.
+export function loadCustomBankText(text: string, name: string | null = null): CustomBankResult {
+  const source = name ?? 'pasted deck'
+  let data: unknown
+  try {
+    data = JSON.parse(text)
+  } catch (e) {
+    return {
+      questions: [],
+      errors: [`deck is not valid JSON: ${(e as Error).message}`],
+      source,
+      name: name ? bankLabel(name) : null,
+    }
+  }
+  const normalized = normalizeCustomBank(data)
+  return { ...normalized, source, name: name ? bankLabel(name) : null }
 }
 
 // Loads the bank named by the ?bank= parameter: fetches remote/relative banks,
