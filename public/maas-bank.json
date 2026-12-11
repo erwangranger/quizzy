@@ -53,7 +53,7 @@
   },
   {
     "question": "Why can the backend behind a MaaS model be replaced without breaking client code?",
-    "correct_answer": "Clients reference the model, not the backend; a pointer moves",
+    "correct_answer": "Clients point at the model reference; only the backend moves",
     "incorrect_answers": [
       "The gateway balances traffic across old and new backends",
       "Keys are re-bound to the new backend automatically",
@@ -63,5 +63,44 @@
     "explanation": "Auth policies, subscriptions and keys reference the MaaSModelRef, so swapping the backing LLMInferenceService is a one-field spec.modelRef patch. Clients must use the body-based routing endpoint /v1/chat/completions.",
     "source_url": "https://rh-aiservices-bu.github.io/CAI-Field-Manual-MaaS/maas/reference/model-swap/",
     "difficulty": 3
+  },
+  {
+    "question": "Where can a MaaS model's backend actually live?",
+    "correct_answer": "On-cluster vLLM pods, or proxied to third-party APIs",
+    "incorrect_answers": [
+      "Only on-cluster; external APIs are not supported",
+      "Only in the cloud region hosting the cluster",
+      "In a separate sandbox cluster reserved for inference",
+      "In the break room fridge, next to someone's yogurt"
+    ],
+    "explanation": "Internal models run as vLLM pods on-cluster via KServe (LLMInferenceService); external models proxy to third-party APIs like Anthropic or OpenAI. The gateway and policy layers treat both the same.",
+    "source_url": "https://rh-aiservices-bu.github.io/CAI-Field-Manual-MaaS/maas/reference/architecture/",
+    "difficulty": 2
+  },
+  {
+    "question": "MaaS splits governance into an auth policy and a subscription. Which part decides what?",
+    "correct_answer": "The policy decides who gets in; the subscription sets usage limits",
+    "incorrect_answers": [
+      "The policy sets usage limits; the subscription decides who gets in",
+      "Both are optional; either one alone makes the model Ready",
+      "The subscription owns keys; the policy owns HTTP routes",
+      "The policy picks the music; the subscription checks the guest list"
+    ],
+    "explanation": "The auth policy defines who can access the model (subjects and groups); the subscription carries the tier whose rate limits Limitador enforces. Both must reference the same MaaSModelRef: governance pairing.",
+    "source_url": "https://rh-aiservices-bu.github.io/CAI-Field-Manual-MaaS/maas/model-deployment/maas-models/",
+    "difficulty": 2
+  },
+  {
+    "question": "A key's subscription is checked on every request. What if it is no longer active?",
+    "correct_answer": "The request is rejected; validation fails closed",
+    "incorrect_answers": [
+      "The request passes on a grace quota for the billing month",
+      "The gateway queues the request until the subscription renews",
+      "The key quietly rebinds to any active subscription",
+      "The request is routed to the intern, who says no politely"
+    ],
+    "explanation": "Key validation checks the bound subscription on the hot path and fails closed: no active subscription, no inference. Key state is one-way; revoked or expired keys are never reactivated, so mint a new one.",
+    "source_url": "https://rh-aiservices-bu.github.io/CAI-Field-Manual-MaaS/maas/reference/api-key-security/",
+    "difficulty": 2
   }
 ]
