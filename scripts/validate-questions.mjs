@@ -5,6 +5,10 @@
 // flags near-duplicate question text: a warning between shipped banks, an
 // error when a pending question is involved. Zero-dependency (Node builtins
 // only) so CI needs nothing extra.
+//
+// Also gates the About launcher's custom banks (src/components/About.vue):
+// every launched bank must pass the shipped-bank gate, and every bank in
+// public/ must be launched (see docs/BACKLOG.md, "Decisions to keep").
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 
@@ -169,6 +173,82 @@ for (let i = 0; i < allQuestions.length; i++) {
   }
 }
 
+// Launcher banks: the About panel's customQuizzes list is the content
+// promise. Every bank it lists must pass the shipped-bank gate, and every
+// bank shipped in public/ must be listed. Exemptions are named per file with
+// a one-line reason, never a glob (docs/BACKLOG.md, "Decisions to keep").
+const LAUNCHER_VUE = join('src', 'components', 'About.vue')
+const PUBLIC_DIR = 'public'
+const FULLY_EXEMPT = new Map([
+  ['demo-bank.json', 'demos mechanics, not content'],
+  ['sample-bank.json', 'demos mechanics, not content'],
+])
+const SOURCE_EXEMPT = new Map([
+  ['logic-bank_en.json', 'self-contained reasoning puzzles, nothing to cite'],
+  ['logic-bank_fr.json', 'self-contained reasoning puzzles, nothing to cite'],
+])
+
+let launcherBanks = 0
+let launcherQuestions = 0
+try {
+  const vue = readFileSync(LAUNCHER_VUE, 'utf8')
+  const list = vue.match(/const customQuizzes = \[([\s\S]*?)\n\]/)
+  if (!list) {
+    fail(LAUNCHER_VUE, null, 'customQuizzes list not found; the launcher is the gate input, do not bypass it')
+  } else {
+    const launched = [...list[1].matchAll(/\{\s*name:\s*'([^']+)',\s*file:\s*'([^']+)'\s*\}/g)].map((m) => m[2])
+    if (launched.length === 0) fail(LAUNCHER_VUE, null, 'customQuizzes list parsed but empty')
+    for (const file of launched) {
+      if (FULLY_EXEMPT.has(file)) {
+        console.log(`Launcher bank ${file}: skipped (${FULLY_EXEMPT.get(file)})`)
+        continue
+      }
+      const path = join(PUBLIC_DIR, file)
+      if (!existsSync(path)) {
+        fail(file, null, 'listed in the launcher but missing from public/')
+        continue
+      }
+      let data
+      try {
+        data = JSON.parse(readFileSync(path, 'utf8'))
+      } catch (e) {
+        fail(file, null, `invalid JSON: ${e.message}`)
+        continue
+      }
+      if (!Array.isArray(data)) {
+        fail(file, null, 'file must be an array of question objects')
+        continue
+      }
+      launcherBanks++
+      data.forEach((q, i) => {
+        const id = typeof q.id === 'string' ? q.id : `(index ${i})`
+        launcherQuestions++
+        if (!Array.isArray(q.incorrect_answers) || q.incorrect_answers.length !== 4) {
+          fail(file, id, `incorrect_answers must have exactly 4 items, found ${Array.isArray(q.incorrect_answers) ? q.incorrect_answers.length : typeof q.incorrect_answers}`)
+        } else {
+          for (const wrong of q.incorrect_answers) {
+            if (typeof wrong === 'string' && /\r|\n/.test(wrong)) fail(file, id, 'options must be single-line (no newlines)')
+          }
+        }
+        if (typeof q.correct_answer === 'string' && /\r|\n/.test(q.correct_answer)) fail(file, id, 'options must be single-line (no newlines)')
+        if (![1, 2, 3].includes(q.difficulty)) fail(file, id, `difficulty must be 1, 2 or 3, got ${JSON.stringify(q.difficulty)}`)
+        if (!SOURCE_EXEMPT.has(file) && (typeof q.source_url !== 'string' || !/^https?:\/\//.test(q.source_url))) {
+          fail(file, id, `source_url must be an absolute http(s) URL, got ${JSON.stringify(q.source_url ?? null)}`)
+        }
+      })
+      console.log(`Launcher bank ${file}: gated ${data.length} question(s)${SOURCE_EXEMPT.has(file) ? ' (source_url exempt)' : ''}`)
+    }
+    for (const f of jsonFiles(PUBLIC_DIR)) {
+      const base = f.split('/').pop()
+      if (!launched.includes(base)) {
+        fail(f, null, 'shipped in public/ but not launched in About.vue; add it to customQuizzes or move it out of public/')
+      }
+    }
+  }
+} catch (e) {
+  fail(LAUNCHER_VUE, null, `launcher gate failed: ${e.message}`)
+}
+
 if (warnings.length > 0) {
   console.warn(`\n${warnings.length} warning(s):`)
   for (const w of warnings) console.warn(`  - ${w}`)
@@ -181,4 +261,4 @@ if (errors.length > 0) {
 }
 
 const total = seenIds.size
-console.log(`Validated ${total} question(s) across ${files.length} file(s). All checks passed.`)
+console.log(`Validated ${total} question(s) across ${files.length} file(s) + ${launcherQuestions} launched-bank question(s) across ${launcherBanks} file(s). All checks passed.`)

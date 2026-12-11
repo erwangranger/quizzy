@@ -11,7 +11,8 @@
       "Une gouvernance partagée",
       "Le stagiaire s’en chargera"
     ],
-    "explanation": "Pour Kraatz et Block (2010), l’organisation répond à plusieurs sphères institutionnelles — réglementaire, marchande, citoyenne — comme à autant de jeux aux règles différentes, et les explications classiques de la légitimité y restent nécessaires mais insuffisantes. Dans le dossier R-4307-2025, la Régie a entendu une douzaine de groupes avant de fixer une hausse moyenne de 3,2 %."
+    "explanation": "Pour Kraatz et Block (2010), l’organisation répond à plusieurs sphères institutionnelles — réglementaire, marchande, citoyenne — comme à autant de jeux aux règles différentes, et les explications classiques de la légitimité y restent nécessaires mais insuffisantes. Dans le dossier R-4307-2025, la Régie a entendu plusieurs groupes avant de fixer une hausse moyenne de 3,2 %.",
+    "source_url": "https://www.regie-energie.qc.ca/fr/nouvelles/communiques/la-regie-de-lenergie-estime-la-hausse-tarifaire-moyenne-a-32-pour-lensemble-de-la-clientele-dhydro-quebec-a-compter-du-1er-avril-2026"
   },
   {
     "id": "pluralisme-0002",
@@ -25,7 +26,8 @@
       "Comme un signal à réprimer immédiatement",
       "Un bug au registrariat"
     ],
-    "explanation": "Chez Hardy (1991), l’université n’est pas un corps aux buts unifiés : c’est une coalition de groupes aux intérêts divergents, et les désaccords — surtout quand les ressources se raréfient — font partie de son fonctionnement ordinaire. Dénoncer la résistance comme irrationnelle, c’est plaquer le modèle unitaire sur cette réalité ; le pluralisme n’exclut ni la négociation ni le consensus."
+    "explanation": "Chez Hardy (1991), l’université n’est pas un corps aux buts unifiés : c’est une coalition de groupes aux intérêts divergents, et les désaccords — surtout quand les ressources se raréfient — font partie de son fonctionnement ordinaire. Dénoncer la résistance comme irrationnelle, c’est plaquer le modèle unitaire sur cette réalité ; le pluralisme n’exclut ni la négociation ni le consensus.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1468-0408.1991.tb00346.x"
   },
   {
     "id": "pluralisme-0003",
@@ -39,13 +41,14 @@
       "Le pluralisme résiduel",
       "Le pluralisme à temps partiel"
     ],
-    "explanation": "Ce pluralisme né des intérêts de groupes internes, Jarzabkowski et Fenton (2006) l’appellent internally-motivated ; son jumeau, externally-motivated, vient de demandes extérieures multiples et contradictoires. Les universités figurent parmi leurs cas types, et leur cadre diagnostique croise ces deux sources pour repérer le risque d’association destructrice."
+    "explanation": "Ce pluralisme né des intérêts de groupes internes, Jarzabkowski et Fenton (2006) l’appellent internally-motivated ; son jumeau, externally-motivated, vient de demandes extérieures multiples et contradictoires. Les universités figurent parmi leurs cas types, et leur cadre diagnostique croise ces deux sources pour repérer le risque d’association destructrice.",
+    "source_url": "https://publications.aston.ac.uk/id/eprint/3351/1/Jarzabkowski%26_Fenton%2C_2006%2C_Long_Range_Planning.pdf"
   },
   {
     "id": "pluralisme-0004",
     "lang": "fr",
     "difficulty": 1,
-    "question": "À Montréal, Santropol Roulant nourrit chaque jour des personnes en perte d’autonomie et fait aussi payer un service traiteur. Qu’est-ce que cela révèle sur la nature de cette organisation ?",
+    "question": "À New York, Hot Bread Kitchen emploie surtout des femmes immigrées à faible revenu : elles y apprennent des compétences professionnelles tout en cuisant des pains inspirés de leurs pays d’origine. Qu’est-ce que cela révèle sur la nature de cette organisation ?",
     "correct_answer": "Une organisation hybride : mission sociale et revenus commerciaux",
     "incorrect_answers": [
       "Une organisation qui embauche à la fois du personnel syndiqué et non syndiqué",
@@ -53,7 +56,8 @@
       "Une organisation qui refuse tout financement public pour préserver son indépendance",
       "Mi-castor, mi-banque"
     ],
-    "explanation": "L’organisation hybride (Battilana et al., 2012) combine mission sociale et revenus commerciaux : sur plus de 3 500 candidatures à Echoing Green analysées avec Harvard, près de la moitié des projets de 2010-2011 en étaient. Mais l’équilibre est fragile : la dérive de mission guette quand les profits prennent le dessus sur le bien social."
+    "explanation": "L’organisation hybride (Battilana et al., 2012) combine mission sociale et revenus commerciaux : sur plus de 3 500 candidatures à Echoing Green analysées avec Harvard, près de la moitié des projets de 2010-2011 en étaient. Mais l’équilibre est fragile : la dérive de mission guette quand les profits prennent le dessus sur le bien social.",
+    "source_url": "https://ssir.org/articles/entry/in_search_of_the_hybrid_ideal"
   },
   {
     "id": "pluralisme-0005",
@@ -67,7 +71,8 @@
       "Des réclamations remplies en trois exemplaires",
       "Une assemblée générale annuelle"
     ],
-    "explanation": "Dobusch et Schoeneborn (2015) analysent Anonymous : sans frontières ni membres stables, son organisationnalité repose sur des identity claims (énoncés d’identité) qui se valident mutuellement. Codés sur deux opérations (Westboro, Facebook) parmi les 111 opérations recensées, ces 127 énoncés suffisent à inscrire le collectif dans le débat public."
+    "explanation": "Dobusch et Schoeneborn (2015) analysent Anonymous : sans frontières ni membres stables, son organisationnalité repose sur des identity claims (énoncés d’identité) qui se valident mutuellement. Codés sur deux opérations (Westboro, Facebook) parmi les 111 opérations recensées, ces 127 énoncés suffisent à inscrire le collectif dans le débat public.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/joms.12139"
   },
   {
     "id": "pluralisme-0006",
@@ -81,7 +86,8 @@
       "Les trois stades à la fois",
       "Le tiroir à glaçons"
     ],
-    "explanation": "Schreyögg et Sydow (2010) décrivent le rêve de l’organisation fluide — en dégel permanent, aucun projet jamais consolidé — puis objectent qu’elle perdrait l’essence même de l’organiser : sans regel, plus de frontières, de routines ni d’identité pour réduire la complexité."
+    "explanation": "Schreyögg et Sydow (2010) décrivent le rêve de l’organisation fluide — en dégel permanent, aucun projet jamais consolidé — puis objectent qu’elle perdrait l’essence même de l’organiser : sans regel, plus de frontières, de routines ni d’identité pour réduire la complexité.",
+    "source_url": "https://refubium.fu-berlin.de/bitstream/handle/fub188/21588/OrgSci_Schrey_Sydow_Organizing_for_Fluidity_Post-Print.pdf?sequence=1&isAllowed=y"
   },
   {
     "id": "pluralisme-0007",
@@ -95,21 +101,23 @@
       "Une structure matricielle classique",
       "Une structure en papyrus, très écoresponsable"
     ],
-    "explanation": "Arezki, Keramidas et Soldo (2016) décrivent les festivals comme des adhocraties en management par projet : mobiliser collectivement des statuts très hétérogènes — salariés, intermittents du spectacle (le statut français), bénévoles, agents publics — est leur paradoxe central, entre l’éphémère de l’édition et la récurrence de l’organisation."
+    "explanation": "Arezki, Keramidas et Soldo (2016) décrivent les festivals comme des adhocraties en management par projet : mobiliser collectivement des statuts très hétérogènes — salariés, intermittents du spectacle (le statut français), bénévoles, agents publics — est leur paradoxe central, entre l’éphémère de l’édition et la récurrence de l’organisation.",
+    "source_url": "https://www.fondation.univ-bordeaux.fr/wp-content/uploads/2016/07/2016-06-CAPITAL-HUMAIN-Arezki-Keramidas-Soldo.pdf"
   },
   {
     "id": "pluralisme-0008",
     "lang": "fr",
     "difficulty": 1,
-    "question": "En juin 2026, l’arrondissement de Rivière-des-Prairies–Pointe-aux-Trembles soutient le Festival PointÔ, monté par le collectif d’arts du cirque La compagnie des autres. Quel affrontement de logiques menace le sens de l’action collective ?",
-    "correct_answer": "La logique managériale contre la logique artistique",
+    "question": "Dans l’étude de cas d’Arezki et al. (2016), la situation festivalière met en tension la collectivité territoriale et le collectif d’artistes. Quelle dualité pointée comme frein à l’action collective ?",
+    "correct_answer": "La dualité entre l’art et le management",
     "incorrect_answers": [
-      "La logique militaire contre la logique familiale",
-      "La logique religieuse contre la logique commerciale",
-      "La logique publique contre la logique scolaire",
+      "La dualité entre le militaire et le familial",
+      "La dualité entre le religieux et le commercial",
+      "La dualité entre le public et le scolaire",
       "Clowns contre trapézistes"
     ],
-    "explanation": "L’étude de cas d’Arezki et al. (2016) suit un jeune festival public d’arts numériques du sud de la France où la collectivité territoriale (la municipalité) et le collectif d’artistes se sont affrontés au point de vider l’action de son sens et de frôler l’annulation. Benghozi résume cette friction des industries culturelles : l’art et la culture d’un côté, le management et le marché de l’autre."
+    "explanation": "L’étude de cas d’Arezki et al. (2016) met en scène une organisation festivalière où s’affrontent la collectivité territoriale et le collectif d’artistes ; le deck pointe « Dualité entre art et management (Chiapello, 1998 ; Evrard & Colbert, 2000) » parmi les freins à l’action collective, et Benghozi résume cette friction des industries culturelles : l’art et la culture d’un côté, le management et le marché de l’autre. Écho montréalais : en septembre 2025, la Ville a annoncé 1,4 M$ pour un nouveau pôle culturel dont La compagnie des autres assurera notamment la réalisation du Festival PointÔ.",
+    "source_url": "https://www.fondation.univ-bordeaux.fr/wp-content/uploads/2016/07/2016-06-CAPITAL-HUMAIN-Arezki-Keramidas-Soldo.pdf"
   },
   {
     "id": "pluralisme-0009",
@@ -123,7 +131,8 @@
       "La diversité se compte au recensement ; le pluralisme se décrète à la Gazette officielle",
       "Le déneigement municipal"
     ],
-    "explanation": "King (2017) reprend la définition du Centre mondial du pluralisme, établi à Ottawa : le pluralisme est un ensemble d’intentions et de pratiques qui institutionnalisent la reconnaissance de la différence comme culture civique — un processus, non un produit. Reconnaître la diversité n’en est que le précurseur nécessaire."
+    "explanation": "King (2017) reprend la définition du Centre mondial du pluralisme, établi à Ottawa : le pluralisme est un ensemble d’intentions et de pratiques qui institutionnalisent la reconnaissance de la différence comme culture civique — un processus, non un produit. Reconnaître la diversité n’en est que le précurseur nécessaire.",
+    "source_url": "https://monitor.pluralism.ca/about/what-is-pluralism/"
   },
   {
     "id": "pluralisme-0010",
@@ -137,7 +146,8 @@
       "Marchand général à Lévis",
       "Pigeon voyageur, carrière écourtée par la grève"
     ],
-    "explanation": "Sur sa chaise de sténographe de la Chambre des communes, Desjardins entend en 1897 les révélations sur l’usure, qui déclenchent tout ; il importe le modèle européen par milliers de lettres, sans jamais traverser l’Atlantique. À sa mort en 1920 : 220 caisses fondées et 30 000 membres (Barmeyer et Rodrigue, 2023). En décembre 2025, le Mouvement fêtait les 125 ans de la caisse de Lévis."
+    "explanation": "Sur sa chaise de sténographe de la Chambre des communes, Desjardins entend en 1897 les révélations sur l’usure, qui déclenchent tout ; il importe le modèle européen par milliers de lettres, sans jamais traverser l’Atlantique. À sa mort en 1920 : 220 caisses fondées et 30 000 membres (Barmeyer et Rodrigue, 2024). En décembre 2025, le Mouvement fêtait les 125 ans de la caisse de Lévis.",
+    "source_url": "https://thecanadianencyclopedia.ca/fr/article/alphonse-desjardins"
   },
   {
     "id": "pluralisme-0011",
@@ -151,7 +161,8 @@
       "Une stratégie de contournement",
       "Par télépathie transatlantique"
     ],
-    "explanation": "Dans le cadre push-pull de Martin (1994), la stratégie pull part du récepteur : à partir de 1898, Desjardins a tiré le savoir des experts européens vers lui par des milliers de lettres (Barmeyer et Rodrigue, 2023), sans jamais parler allemand — le transfert s’est fait surtout via la Grande-Bretagne et la France. La stratégie push, elle, part de l’expéditeur."
+    "explanation": "Dans le cadre push-pull de Martin (1994), la stratégie pull part du récepteur : à partir de 1898, Desjardins a tiré le savoir des experts européens vers lui par des milliers de lettres (Barmeyer et Rodrigue, 2024), sans jamais parler allemand — le transfert s’est fait surtout via la Grande-Bretagne et la France. La stratégie push, elle, part de l’expéditeur.",
+    "source_url": "https://doi.org/10.1108/jmh-06-2023-0056"
   },
   {
     "id": "pluralisme-0012",
@@ -165,7 +176,8 @@
       "Dix-sept, comme les ODD",
       "Une, mais interminable"
     ],
-    "explanation": "Ruff et al. (2022) détaillent les quatre normes : le Common Framework agrège des indicateurs semblables sans les uniformiser, le Common Impact Data Standard les rend lisibles par les logiciels, les Common Foundations fixent cinq pratiques essentielles et le Common Form identifie l’organisme. Leur credo : chacun mesure ce qui compte pour lui, et les données restent agrégeables entre partenaires."
+    "explanation": "Ruff et al. (2022) détaillent les quatre normes : le Common Framework agrège des indicateurs semblables sans les uniformiser, le Common Impact Data Standard les rend lisibles par les logiciels, les Common Foundations fixent cinq pratiques essentielles et le Common Form identifie l’organisme. Leur credo : chacun mesure ce qui compte pour lui, et les données restent agrégeables entre partenaires.",
+    "source_url": "https://anserj.ca/index.php/cjnser/fr_CA/article/view/604"
   },
   {
     "id": "pluralisme-0013",
@@ -179,7 +191,8 @@
       "Une norme ne vaut que si un organisme officiel l’impose",
       "Le logo doré du comité"
     ],
-    "explanation": "C’est le titre d’une section de l’article de Ruff et al. (2022), l’équipe canadienne derrière la démarche Common Approach : une norme vit par le raffinement continu qu’entretient sa communauté. L’analogie du téléphone fait le reste — une norme de partage ne sert que si vos partenaires l’adoptent aussi."
+    "explanation": "C’est la thèse d’une section de l’article de Ruff et al. (2022), l’équipe canadienne derrière la démarche Common Approach : une norme vit par le raffinement continu qu’entretient sa communauté. L’analogie du téléphone fait le reste — une norme de partage ne sert que si vos partenaires l’adoptent aussi.",
+    "source_url": "https://anserj.ca/index.php/cjnser/fr_CA/article/view/604"
   },
   {
     "id": "pluralisme-0014",
@@ -193,7 +206,8 @@
       "Le « power without »",
       "Power nap en réunion"
     ],
-    "explanation": "Mary Parker Follett distingue le pouvoir sur (domination) du pouvoir avec (agir de concert) : sans ce « power with », pas de co-gouvernance durable. Kraatz et Block (2010) y voient la clé d’une gouvernance pluraliste, dans l’esprit du « genius of the and » de Collins et Porras contre la « tyranny of the or »."
+    "explanation": "Mary Parker Follett distingue le pouvoir sur (domination) du pouvoir avec (agir de concert) : sans ce « power with », pas de co-gouvernance durable. Kraatz et Block (2010) y voient la clé d’une gouvernance pluraliste, dans l’esprit du « genius of the and » de Collins et Porras contre la « tyranny of the or ».",
+    "source_url": "https://doi.org/10.4135/9781849200387.n10"
   },
   {
     "id": "pluralisme-0015",
@@ -207,7 +221,8 @@
       "Parce que des règles contraignantes y forcent l’accord de tous",
       "De jolies photos de groupe"
     ],
-    "explanation": "Brès, Raufflet et Boghossian (2018) ouvrent leur revue sur la genèse d’ISO 26000 : six catégories d’acteurs autour d’une même table, la plus vaste concertation multipartite de l’histoire de l’ISO. Publiée le 1er novembre 2010, la norme a été confirmée sans modification lors de son réexamen de janvier 2025."
+    "explanation": "Brès, Raufflet et Boghossian (2018) ouvrent leur revue sur la genèse d’ISO 26000 : six catégories d’acteurs autour d’une même table, la plus vaste concertation multipartite de l’histoire de l’ISO. Côté ISO : cinq années de négociations entre gouvernements, ONG, industrie, consommateurs et syndicats, un groupe de travail d’environ 500 experts, et une norme lancée en 2010 qui donne des recommandations sans être certifiable.",
+    "source_url": "https://www.iso.org/iso-26000-social-responsibility.html"
   },
   {
     "id": "pluralisme-0016",
@@ -221,7 +236,8 @@
       "Pour garantir la loyauté politique du personnel",
       "Pour leur collection de cravates"
     ],
-    "explanation": "BancoSol a mélangé vétérans des deux mondes : les habitudes de chaque secteur ont alimenté des conflits si vifs que l’organisation peinait à fonctionner. Los Andes (Battilana et al., 2012) a préféré de jeunes diplômés sans préjugés, avec un salaire lié au nombre ET à la qualité des prêts — croissance plus lente, mais plus durable."
+    "explanation": "BancoSol a mélangé vétérans des deux mondes : les habitudes de chaque secteur ont alimenté des conflits si vifs que l’organisation peinait à fonctionner. Los Andes (Battilana et al., 2012) a préféré de jeunes diplômés sans préjugés, avec un salaire lié au nombre ET à la qualité des prêts — croissance plus lente, mais plus durable.",
+    "source_url": "https://ssir.org/articles/entry/in_search_of_the_hybrid_ideal"
   },
   {
     "id": "pluralisme-0017",
@@ -235,7 +251,8 @@
       "Un accord entre 300 experts de 60 pays, en sept ans",
       "Trois experts et un chat"
     ],
-    "explanation": "Le GT RS, plus vaste groupe de travail de l’histoire d’ISO, réunissait six catégories d’intervenants (industrie, gouvernements, travailleurs, consommateurs, ONG, chercheurs) et 42 organisations internationales, sous coprésidence brésilienne et suédoise. Pour Brès et al. (2018), le pluralisme y devient une méthode de travail : la délibération remplace l’autorité hiérarchique."
+    "explanation": "Le GT RS, plus vaste groupe de travail de l’histoire d’ISO, réunissait six catégories d’intervenants (industrie, gouvernements, travailleurs, consommateurs, ONG, chercheurs) et 42 organisations internationales, sous coprésidence brésilienne et suédoise. Pour Brès et al. (2018), le pluralisme y devient une méthode de travail : la délibération remplace l’autorité hiérarchique.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/ijmr.12136"
   },
   {
     "id": "pluralisme-0018",
@@ -249,7 +266,8 @@
       "Celle des besoins primaires et des besoins secondaires",
       "Celle du gazon"
     ],
-    "explanation": "Pour Frankfurt, un désir de premier ordre vise une chose ; un désir de second ordre vise un autre désir, jusqu’au vouloir vouloir. Kraatz et Block (2010) transposent : les parties prenantes évaluent ce qu’une organisation veut vouloir être, et jugent ses signaux de second ordre, comme la réputation."
+    "explanation": "Pour Frankfurt, un désir de premier ordre vise une chose ; un désir de second ordre vise un autre désir, jusqu’au vouloir vouloir. Kraatz et Block (2010) transposent : les parties prenantes évaluent ce qu’une organisation veut vouloir être, et jugent ses signaux de second ordre, comme la réputation.",
+    "source_url": "https://sortonslegaz.com/deux-enquetes-pour-ecoblanchiment-ouvertes-contre-energir-et-enbridge-gaz-quebec-par-le-bureau-de-la-concurrence-du-canada"
   },
   {
     "id": "pluralisme-0019",
@@ -263,7 +281,8 @@
       "Une menace : elle ne fait qu’annoncer",
       "Un post-it sur le frigo"
     ],
-    "explanation": "Chez Anonymous (Dobusch et Schoeneborn, 2015), des dizaines d’assertifs contradictoires n’avaient rien tranché ; seul ce geste doté de matérialité — le défacement en direct du site de la Westboro Baptist Church durant l’entrevue de David Pakman en 2011 — a authentifié qui parle au nom du collectif, comme un maire marie un couple en énonçant la formule."
+    "explanation": "Chez Anonymous (Dobusch et Schoeneborn, 2015), des dizaines d’assertifs contradictoires n’avaient rien tranché ; seul ce geste doté de matérialité — le défacement en direct du site de la Westboro Baptist Church durant l’entrevue de David Pakman en 2011 — a authentifié qui parle au nom du collectif, comme un maire marie un couple en énonçant la formule.",
+    "source_url": "https://www.cbsnews.com/news/video-anonymous-hacks-westboro-baptist-church-website-during-on-air-confrontation/"
   },
   {
     "id": "pluralisme-0020",
@@ -277,6 +296,7 @@
       "Parce qu’elle double les coûts fixes sans garantie d’innovation",
       "Deux cerveaux requis, stock limité"
     ],
-    "explanation": "Duncan (1976), puis O’Reilly et Tushman, ont fait de l’ambidextrie la réponse classique : des unités distinctes pour explorer et pour exploiter. Schreyögg et Sydow (2010) lui préfèrent un équilibrage réflexif des processus opposés, incluant même le « non-apprentissage » délibéré — un art que les labs d’IA d’aujourd’hui pratiquent à leurs dépens."
+    "explanation": "Duncan (1976), puis O’Reilly et Tushman, ont fait de l’ambidextrie la réponse classique : des unités distinctes pour explorer et pour exploiter. Schreyögg et Sydow (2010) lui préfèrent un équilibrage réflexif des processus opposés, incluant même le « non-apprentissage » délibéré — un art que les labs d’IA d’aujourd’hui pratiquent à leurs dépens.",
+    "source_url": "https://refubium.fu-berlin.de/bitstream/handle/fub188/21588/OrgSci_Schrey_Sydow_Organizing_for_Fluidity_Post-Print.pdf?sequence=1&isAllowed=y"
   }
 ]
