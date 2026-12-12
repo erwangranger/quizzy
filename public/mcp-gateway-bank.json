@@ -1,7 +1,7 @@
 [
   {
     "question": "What is the Model Context Protocol?",
-    "correct_answer": "An open protocol for connecting LLM applications to data sources and tools",
+    "correct_answer": "An open protocol linking LLM apps to data and tools",
     "incorrect_answers": [
       "A proprietary API for calling one vendor's models",
       "A database schema for storing chat history",
@@ -113,7 +113,7 @@
   },
   {
     "question": "Per MCP design principles, how much of the user's conversation should a server see?",
-    "correct_answer": "Only the context it needs, never the whole conversation",
+    "correct_answer": "Only the context it actually needs",
     "incorrect_answers": [
       "The full transcript for better answers",
       "Everything except credentials",
@@ -197,7 +197,7 @@
   },
   {
     "question": "Is the MCP Gateway an inference layer for language models?",
-    "correct_answer": "No; it governs agent-to-server traffic, never model calls",
+    "correct_answer": "No; it governs agent-to-server traffic",
     "incorrect_answers": [
       "Yes, it load-balances model inference",
       "Yes, it falls back to a built-in model",
@@ -211,7 +211,7 @@
   },
   {
     "question": "In the guide's design, who issues the tokens the gateway accepts?",
-    "correct_answer": "An external identity provider, which the gateway does not replace",
+    "correct_answer": "An external identity provider, not the gateway",
     "incorrect_answers": [
       "The gateway itself, signing tokens per session",
       "Each MCP server vouching for its callers",
@@ -309,7 +309,7 @@
   },
   {
     "question": "Is MCP Gateway supported in production under RHCL 1.4?",
-    "correct_answer": "No, it is Technology Preview without a production SLA",
+    "correct_answer": "No, it is Technology Preview",
     "incorrect_answers": [
       "Yes, with full enterprise support",
       "Yes, but only on dedicated clusters",
@@ -323,7 +323,7 @@
   },
   {
     "question": "What does the guide's internal hostname pattern like server.mcp.local actually do?",
-    "correct_answer": "Nothing in DNS; it is a routing label for internal hops",
+    "correct_answer": "Nothing in DNS; just an internal routing label",
     "incorrect_answers": [
       "It resolves through the cluster DNS",
       "It requires a wildcard TLS certificate",
@@ -337,7 +337,7 @@
   },
   {
     "question": "What is the token passthrough anti-pattern?",
-    "correct_answer": "Forwarding client tokens downstream without validating audience",
+    "correct_answer": "Forwarding client tokens to downstream APIs",
     "incorrect_answers": [
       "Storing tokens in browser local storage",
       "Renewing tokens too eagerly",
@@ -379,7 +379,7 @@
   },
   {
     "question": "What is the confused deputy problem in MCP proxy architectures?",
-    "correct_answer": "A proxy's static client ID lets attackers skip user consent",
+    "correct_answer": "Attackers reuse the proxy's static client ID",
     "incorrect_answers": [
       "Two proxies issue conflicting tokens",
       "The user consents twice by accident",
@@ -407,7 +407,7 @@
   },
   {
     "question": "What is the scope minimization principle for MCP tokens?",
-    "correct_answer": "Start minimal and elevate progressively, never wildcard scopes",
+    "correct_answer": "Start minimal and elevate, never wildcards",
     "incorrect_answers": [
       "Request every scope up front to save prompts",
       "Use one wildcard scope for flexibility",
@@ -491,7 +491,7 @@
   },
   {
     "question": "Why must inbound and outbound traffic share one Gateway listener?",
-    "correct_answer": "The internal re-route happens inside that listener; splitting it breaks calls silently",
+    "correct_answer": "The re-route happens inside that same listener",
     "incorrect_answers": [
       "Two listeners would double certificate costs",
       "The protocol allows only one listener per Gateway",
@@ -519,7 +519,7 @@
   },
   {
     "question": "What is the right way to expose a new MCP server's tools to specific users only?",
-    "correct_answer": "Bind roles for its tools to chosen users in the identity provider",
+    "correct_answer": "Bind tool roles per user in the identity provider",
     "incorrect_answers": [
       "Register the server and let discovery decide",
       "Add its tools to a public virtual server",
@@ -533,7 +533,7 @@
   },
   {
     "question": "What does MCP authorization say a client must do after receiving a 401?",
-    "correct_answer": "Follow the discovery metadata to the authorization server",
+    "correct_answer": "Follow the 401's discovery metadata",
     "incorrect_answers": [
       "Retry the same request until it succeeds",
       "Generate a local token and retry once",
@@ -547,7 +547,7 @@
   },
   {
     "question": "What is the composite pattern the guide builds toward across its phases?",
-    "correct_answer": "Governed aggregation: one secured endpoint, curated views, per-tool access",
+    "correct_answer": "Governed aggregation at one secured endpoint",
     "incorrect_answers": [
       "A mesh of agents calling servers directly",
       "Per-team gateways with no shared policy",
