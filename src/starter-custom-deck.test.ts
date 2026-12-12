@@ -1,8 +1,9 @@
 // Starter custom-deck loader (#11): paste or upload a questions JSON without
 // hosting it. Covers the happy paths (paste, file, named bank), the error
 // paths (invalid JSON, non-array deck, all questions dropped, partial drops),
-// the reactivity nudge that refreshes the category chips, and the cleanup
-// when a failed load follows a successful one.
+// the reactivity nudge that refreshes the category chips, the cleanup
+// when a failed load follows a successful one, and the folded-by-default
+// presentation below the Start button (owner request, issue: backlog fold).
 import { afterEach, beforeEach, describe, expect, it } from 'vitest'
 import { enableAutoUnmount, flushPromises, mount } from '@vue/test-utils'
 import { createPinia, setActivePinia } from 'pinia'
@@ -44,6 +45,11 @@ function chipTexts(wrapper: ReturnType<typeof mount<typeof Starter>>): string[] 
   return wrapper.findAll('.chips button').map((b) => b.text())
 }
 
+// The loader is folded by default; every interaction expands it first
+async function expandCustomDeck(wrapper: ReturnType<typeof mount<typeof Starter>>) {
+  await wrapper.find('button.custom-fold').trigger('click')
+}
+
 beforeEach(() => {
   storage.clear()
   setLocale('en')
@@ -52,9 +58,47 @@ beforeEach(() => {
 })
 
 describe('Starter custom deck loader', () => {
+  it('folds the loader by default and reveals it from the toggle below Start', async () => {
+    const wrapper = mount(Starter)
+
+    // Folded: no loader controls in the DOM, toggle collapsed
+    expect(wrapper.find('textarea').exists()).toBe(false)
+    expect(wrapper.find('.custom-file').exists()).toBe(false)
+    const toggle = wrapper.find('button.custom-fold')
+    expect(toggle.attributes('aria-expanded')).toBe('false')
+    expect(toggle.attributes('aria-controls')).toBe('custom-deck-panel')
+    expect(toggle.text()).toBe(t('starter.customDeck'))
+
+    // The toggle sits below the Start button in DOM order
+    const buttons = wrapper.findAll('button')
+    const startIdx = buttons.findIndex((b) => b.classes().includes('start'))
+    const foldIdx = buttons.findIndex((b) => b.classes().includes('custom-fold'))
+    expect(startIdx).toBeGreaterThanOrEqual(0)
+    expect(foldIdx).toBeGreaterThan(startIdx)
+
+    // Expanding reveals the unchanged loader and flips the state
+    await expandCustomDeck(wrapper)
+    expect(toggle.attributes('aria-expanded')).toBe('true')
+    expect(wrapper.find('textarea').exists()).toBe(true)
+    expect(wrapper.find('.custom-file').exists()).toBe(true)
+    expect(wrapper.find('button.custom-load').attributes('disabled')).toBeDefined()
+  })
+
+  it('keeps in-progress paste text across a fold/unfold cycle', async () => {
+    const wrapper = mount(Starter)
+
+    await expandCustomDeck(wrapper)
+    await wrapper.find('textarea').setValue(validDeck)
+    await expandCustomDeck(wrapper) // fold again
+    await expandCustomDeck(wrapper) // expand once more
+
+    expect((wrapper.find('textarea').element as HTMLTextAreaElement).value).toBe(validDeck)
+  })
+
   it('loads a pasted deck, presets the setup, and draws only from it', async () => {
     const store = useGameStore()
     const wrapper = mount(Starter)
+    await expandCustomDeck(wrapper)
 
     await wrapper.find('textarea').setValue(validDeck)
     await wrapper.find('button.custom-load').trigger('click')
@@ -74,6 +118,7 @@ describe('Starter custom deck loader', () => {
   it('loads an uploaded file and names the bank after it', async () => {
     const store = useGameStore()
     const wrapper = mount(Starter)
+    await expandCustomDeck(wrapper)
 
     const input = wrapper.find('input[type="file"]')
     // Minimal File stand-in: jsdom's File lacks Blob.text(), but the handler
@@ -91,6 +136,7 @@ describe('Starter custom deck loader', () => {
 
   it('refreshes the category chips after a paste (custom bank is outside pinia)', async () => {
     const wrapper = mount(Starter)
+    await expandCustomDeck(wrapper)
     expect(chipTexts(wrapper)).not.toContain('Custom')
 
     await wrapper.find('textarea').setValue(validDeck)
@@ -102,6 +148,7 @@ describe('Starter custom deck loader', () => {
   it('rejects invalid JSON with a readable message and loads nothing', async () => {
     const store = useGameStore()
     const wrapper = mount(Starter)
+    await expandCustomDeck(wrapper)
 
     await wrapper.find('textarea').setValue('{not json')
     await wrapper.find('button.custom-load').trigger('click')
@@ -116,6 +163,7 @@ describe('Starter custom deck loader', () => {
 
   it('rejects a JSON object that is not an array', async () => {
     const wrapper = mount(Starter)
+    await expandCustomDeck(wrapper)
 
     await wrapper.find('textarea').setValue('{"question": "lone object"}')
     await wrapper.find('button.custom-load').trigger('click')
@@ -131,6 +179,7 @@ describe('Starter custom deck loader', () => {
       JSON.parse(validDeck)[0],
     ])
     const wrapper = mount(Starter)
+    await expandCustomDeck(wrapper)
 
     await wrapper.find('textarea').setValue(deck)
     await wrapper.find('button.custom-load').trigger('click')
@@ -145,6 +194,7 @@ describe('Starter custom deck loader', () => {
   it('clears a previously loaded deck when a later load fails', async () => {
     const store = useGameStore()
     const wrapper = mount(Starter)
+    await expandCustomDeck(wrapper)
 
     await wrapper.find('textarea').setValue(validDeck)
     await wrapper.find('button.custom-load').trigger('click')
@@ -159,8 +209,9 @@ describe('Starter custom deck loader', () => {
     expect(chipTexts(wrapper)).not.toContain('Custom')
   })
 
-  it('disables the load button while the paste box is empty', () => {
+  it('disables the load button while the paste box is empty', async () => {
     const wrapper = mount(Starter)
+    await expandCustomDeck(wrapper)
     expect(wrapper.find('button.custom-load').attributes('disabled')).toBeDefined()
   })
 })
