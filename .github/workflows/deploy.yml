@@ -46,19 +46,25 @@ jobs:
       - name: Build
         run: npm run build
 
-      # Pages upload only on main pushes: pull_request builds are the
-      # pre-merge gate and must not touch the Pages artifact.
-      - if: github.event_name == 'push'
+      # Pages upload only on main pushes on github.com: the Pages API and the
+      # artifact runtime do not exist on Gitea, where both steps would fail,
+      # so they are gated to the github.com host and skipped (not failed)
+      # there. pull_request builds are the pre-merge gate and must not touch
+      # the Pages artifact.
+      - if: github.event_name == 'push' && contains(github.server_url, 'github.com')
         uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5.0.0
 
-      - if: github.event_name == 'push'
+      - if: github.event_name == 'push' && contains(github.server_url, 'github.com')
         uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3.0.1
         with:
           path: dist
 
   deploy:
     needs: build
-    if: github.event_name == 'push'
+    # GitHub Pages is a github.com-only service (Pages runtime + id-token);
+    # on Gitea this job can never succeed, so it is gated to github.com and
+    # skipped there instead of failing every push-to-main run.
+    if: github.event_name == 'push' && contains(github.server_url, 'github.com')
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -72,9 +78,22 @@ jobs:
   # green for this exact head commit, so merge the PR now. The merge runs
   # with a real user token from a repo secret: the job token merged the git
   # state fine but left the PR row stale (merged flag never persisted).
+  #
+  # Gitea-only job (2026-12-12 ruling: gate it, never remove it). It POSTs
+  # to the Gitea PR-merge REST API ({"Do":"merge"}) with AUTOMERGE_TOKEN, a
+  # secret that exists only on Gitea. On github.com neither the endpoint
+  # shape nor the secret exists, so the job is gated to the Gitea host and
+  # is skipped there, not failed (previously it exited 1 and turned every
+  # GitHub PR that touched this workflow red). The discriminator substring
+  # is 'erwans-agentic-minions' (without the leading 'gitea' part) because
+  # this instance's github.server_url is the cluster-local host
+  # http://gitea.erwans-agentic-minions.svc.cluster.local:3000, which does
+  # not contain the dashed 'gitea-erwans-agentic-minions' form; the chosen
+  # substring matches both the cluster-local and the public gitea hostname
+  # and never matches github.com.
   auto-merge:
     needs: build
-    if: github.event_name == 'pull_request'
+    if: github.event_name == 'pull_request' && contains(github.server_url, 'erwans-agentic-minions')
     permissions:
       contents: read
     runs-on: ubuntu-latest
