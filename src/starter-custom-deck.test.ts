@@ -136,7 +136,7 @@ describe('Starter custom deck loader', () => {
     expect(customBankName()).toBe('handout')
     expect(wrapper.find('.custom-status').classes()).toContain('ok')
     expect(store.setup.categories).toEqual(['custom'])
-    expect(chipTexts(wrapper)).toContain('Custom: handout')
+    expect(chipTexts(wrapper)).toContain('Custom: handout (2)')
   })
 
   it('refreshes the category chips after a paste (custom bank is outside pinia)', async () => {
@@ -147,7 +147,7 @@ describe('Starter custom deck loader', () => {
     await wrapper.find('textarea').setValue(validDeck)
     await wrapper.find('button.custom-load').trigger('click')
 
-    expect(chipTexts(wrapper)).toContain('Custom')
+    expect(chipTexts(wrapper)).toContain('Custom (2)')
   })
 
   it('rejects invalid JSON with a readable message and loads nothing', async () => {
@@ -410,7 +410,7 @@ describe('Starter shipped-bank section', () => {
     expect(status.classes()).toContain('ok')
     expect(status.text()).toBe(customLoadedStatus(2))
     expect(customBankName()).toBe('sample-bank')
-    expect(chipTexts(wrapper)).toContain('Custom: sample-bank')
+    expect(chipTexts(wrapper)).toContain('Custom: sample-bank (2)')
     expect(store.setup.categories).toEqual(['custom'])
     expect(store.setup.lang).toBe('en')
     expect(store.setup.count).toBe(2)
