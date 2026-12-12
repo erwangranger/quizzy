@@ -70,7 +70,7 @@
            while advancing between questions (solo shows one entry) -->
       <div class="tally">
         <p v-for="(player, i) in store.players" :key="i">
-          <strong>{{ player.name }}</strong>: {{ t('gameover.points', { points: player.score.total }) }}
+          <strong>{{ player.name }}</strong>: {{ t('gameover.points', { points: player.score.total + store.pendingPoints(i) }) }}
         </p>
       </div>
       <div class="foot-actions">

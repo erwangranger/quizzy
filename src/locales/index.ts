@@ -185,6 +185,8 @@ export const activeLocale = ref<Locale>('en')
 
 export function setLocale(locale: Locale): void {
   activeLocale.value = locale
+  // Screen readers pick pronunciation from <html lang>
+  if (typeof document !== 'undefined') document.documentElement.lang = locale
 }
 
 export function t(key: keyof typeof en, params?: Record<string, string | number>): string {
