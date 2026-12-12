@@ -6954,6 +6954,443 @@
     "reviewed": true
   },
   {
+    "id": "geo-fr-0084",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 3,
+    "question": "Quel fleuve, qui prend sa source dans les collines de Valdaï et se jette dans la mer Caspienne après 3 690 km, est le plus long d'Europe ?",
+    "correct_answer": "La Volga",
+    "incorrect_answers": [
+      "Le Danube",
+      "Le Rhin",
+      "Le Dniepr",
+      "La Loire, mais en roller"
+    ],
+    "explanation": "Elle coule des collines de Valdaï jusqu'à la mer Caspienne, sur 3 690 km, un axe vital de la Russie européenne.",
+    "source_url": "https://fr.wikipedia.org/wiki/Volga",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "geo-fr-0085",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 3,
+    "question": "Quel fleuve d'Amérique du Sud, avec un débit moyen de 209 000 m³/s à l'estuaire, est le plus puissant du monde ?",
+    "correct_answer": "L'Amazone",
+    "incorrect_answers": [
+      "Le Mississippi",
+      "Le Congo",
+      "Le Yangtsé",
+      "Le canal de mon village"
+    ],
+    "explanation": "À l'estuaire, son débit moyen de 209 000 m³/s (1973-1990) dépasse de loin celui de tous les fleuves de la planète.",
+    "source_url": "https://fr.wikipedia.org/wiki/Amazone_(fleuve)",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "geo-fr-0086",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 3,
+    "question": "Quel lac de Sibérie, dont la colonne d'eau atteint jusqu'à 1 642 mètres, est le plus profond du monde ?",
+    "correct_answer": "Le lac Baïkal",
+    "incorrect_answers": [
+      "La mer Caspienne",
+      "Le lac Tanganyika",
+      "Le lac Supérieur",
+      "La piscine de mon immeuble"
+    ],
+    "explanation": "Sa colonne d'eau descend jusqu'à 1 642 mètres, un record mondial pour un lac.",
+    "source_url": "https://fr.wikipedia.org/wiki/Lac_Baïkal",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "geo-fr-0087",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 3,
+    "question": "Quel plan d'eau salé du Proche-Orient, à −441 mètres d'altitude, est le point émergé le plus bas de la surface du globe ?",
+    "correct_answer": "La mer Morte",
+    "incorrect_answers": [
+      "La mer Caspienne",
+      "La mer d'Aral",
+      "La mer Rouge",
+      "Le bassin des Tuileries"
+    ],
+    "explanation": "Le point émergé le plus bas de la surface du globe se trouve sur ses rives, à 441 mètres sous le niveau de la mer.",
+    "source_url": "https://fr.wikipedia.org/wiki/Mer_Morte",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "geo-fr-0088",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 2,
+    "question": "Quel fleuve d'Europe centrale et orientale coule à travers ou au bord des capitales Vienne, Bratislava, Budapest et Belgrade ?",
+    "correct_answer": "Le Danube",
+    "incorrect_answers": [
+      "Le Rhin",
+      "L'Oder",
+      "La Vistule",
+      "Le métro de Dijon, ligne 4"
+    ],
+    "explanation": "Le fleuve coule à travers ou au bord de quatre capitales : Vienne, Bratislava, Budapest et Belgrade.",
+    "source_url": "https://fr.wikipedia.org/wiki/Danube",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "geo-fr-0089",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 1,
+    "question": "Quelle montagne de l'Himalaya, à la frontière entre le Népal et la Chine, est la plus haute du monde ?",
+    "correct_answer": "L'Everest",
+    "incorrect_answers": [
+      "Le K2",
+      "L'Annapurna",
+      "Le Kangchenjunga",
+      "L'escalier de la tour Montparnasse"
+    ],
+    "explanation": "La mesure officielle annoncée en décembre 2020 par la Chine et le Népal porte son altitude à 8 848,86 mètres.",
+    "source_url": "https://fr.wikipedia.org/wiki/Everest",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "geo-fr-0090",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 3,
+    "question": "Quel volcan tanzanien, dont le pic Uhuru culmine à 5 891,8 mètres, abrite le point culminant de l'Afrique ?",
+    "correct_answer": "Le Kilimandjaro",
+    "incorrect_answers": [
+      "Le mont Kenya",
+      "L'Atlas",
+      "Le mont Cameroun",
+      "La butte Montmartre, en grimpette"
+    ],
+    "explanation": "Le pic Uhuru, sur le volcan Kibo, culmine à 5 891,8 mètres : c'est le point le plus haut du continent africain.",
+    "source_url": "https://fr.wikipedia.org/wiki/Kilimandjaro",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "geo-fr-0091",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 1,
+    "question": "Quel océan, bordé par l'Asie et l'Amérique, est le plus vaste du globe terrestre ?",
+    "correct_answer": "L'océan Pacifique",
+    "incorrect_answers": [
+      "L'océan Atlantique",
+      "L'océan Indien",
+      "L'océan Arctique",
+      "Le grand bassin de la Croix-Rousse"
+    ],
+    "explanation": "C'est le plus vaste des océans du globe terrestre, entre les côtes d'Asie et d'Amérique.",
+    "source_url": "https://fr.wikipedia.org/wiki/Océan_Pacifique",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "geo-fr-0092",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 2,
+    "question": "Quel canal maritime de 80 km de long, en Amérique centrale, relie l'océan Pacifique et l'océan Atlantique ?",
+    "correct_answer": "Le canal de Panama",
+    "incorrect_answers": [
+      "Le canal de Suez",
+      "Le canal de Corinthe",
+      "Le canal du Midi",
+      "Le canal de mon jardin, en sifflant"
+    ],
+    "explanation": "Sur environ 80 km, il traverse l'isthme de Panama et relie le golfe de Panama, sur le Pacifique, à la mer des Caraïbes.",
+    "source_url": "https://fr.wikipedia.org/wiki/Canal_de_Panama",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "geo-fr-0093",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 2,
+    "question": "Quel désert chaud d'Afrique du Nord, plus vaste du monde, couvre plus de 8,5 millions de km² ?",
+    "correct_answer": "Le Sahara",
+    "incorrect_answers": [
+      "Le désert du Gobi",
+      "Le Kalahari",
+      "Le désert d'Atacama",
+      "Mon tapis de salon, en été"
+    ],
+    "explanation": "Plus vaste désert chaud du monde, il couvre plus de 8,5 millions de km² dans la partie nord du continent africain.",
+    "source_url": "https://fr.wikipedia.org/wiki/Sahara",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "geo-fr-0094",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 2,
+    "question": "Quelle capitale, située à 250 km au sud du cercle polaire arctique, est la plus septentrionale d'un État souverain ?",
+    "correct_answer": "Reykjavik",
+    "incorrect_answers": [
+      "Oslo",
+      "Helsinki",
+      "Copenhague",
+      "Le village du Père Noël, en Laponie"
+    ],
+    "explanation": "À 250 km au sud du cercle polaire arctique, la capitale islandaise est la plus septentrionale d'un État souverain.",
+    "source_url": "https://fr.wikipedia.org/wiki/Reykjavik",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "hist-fr-0084",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 2,
+    "question": "Quel empereur des Français remporte la bataille d'Austerlitz, le 2 décembre 1805, face aux armées russes et autrichiennes ?",
+    "correct_answer": "Napoléon Ier",
+    "incorrect_answers": [
+      "Louis-Philippe",
+      "Napoléon III",
+      "Le duc de Wellington",
+      "Napoléon, mais en short"
+    ],
+    "explanation": "Le 2 décembre 1805, la Grande Armée défait les troupes russes et autrichiennes entre Brünn et Austerlitz, en Moravie.",
+    "source_url": "https://fr.wikipedia.org/wiki/Bataille_d'Austerlitz",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "hist-fr-0085",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 1,
+    "question": "En quelle année les forces aéronavales japonaises mènent-elles l'attaque surprise de Pearl Harbor ?",
+    "correct_answer": "1941",
+    "incorrect_answers": [
+      "1939",
+      "1945",
+      "1917",
+      "Lundi, à l'heure du café"
+    ],
+    "explanation": "Le 7 décembre, la base navale d'Oahu, à Hawaï, est frappée sans déclaration préalable par les forces aéronavales japonaises.",
+    "source_url": "https://fr.wikipedia.org/wiki/Attaque_de_Pearl_Harbor",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "hist-fr-0086",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 3,
+    "question": "Quel sultan ottoman prend Constantinople le 29 mai 1453, gagnant ainsi l'épithète de Fatih ?",
+    "correct_answer": "Mehmed II",
+    "incorrect_answers": [
+      "Soliman le Magnifique",
+      "Osman Ier",
+      "Abdülhamid II",
+      "Le sultan du café d'en bas"
+    ],
+    "explanation": "Après un siège commencé en avril, le sultan entre dans la ville le 29 mai 1453 et y gagne le titre de Fatih, le Conquérant.",
+    "source_url": "https://fr.wikipedia.org/wiki/Chute_de_Constantinople",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "hist-fr-0087",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 1,
+    "question": "En quelle année éclate la Première Guerre mondiale ?",
+    "correct_answer": "1914",
+    "incorrect_answers": [
+      "1918",
+      "1939",
+      "1899",
+      "En l'an 2000, bug compris"
+    ],
+    "explanation": "L'attentat de Sarajevo du 28 juin précède de quelques semaines le début des hostilités, qui s'achèvent en 1918.",
+    "source_url": "https://fr.wikipedia.org/wiki/Première_Guerre_mondiale",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "hist-fr-0088",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 3,
+    "question": "Quelle reine d'Égypte antique, compagne de Jules César puis de Marc Antoine, meurt à Alexandrie le 12 août 30 av. J.-C. ?",
+    "correct_answer": "Cléopâtre",
+    "incorrect_answers": [
+      "Néfertiti",
+      "Hatchepsout",
+      "Arsinoé II",
+      "La reine du carnaval, en char"
+    ],
+    "explanation": "Reine lagide, elle règne sur l'Égypte de 51 à 30 av. J.-C., alliée à César puis à Marc Antoine.",
+    "source_url": "https://fr.wikipedia.org/wiki/Cléopâtre_VII",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "hist-fr-0089",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 2,
+    "question": "Quelle reine de France, épouse de Louis XVI, monte à l'échafaud le 16 octobre 1793 ?",
+    "correct_answer": "Marie-Antoinette",
+    "incorrect_answers": [
+      "Marie de Médicis",
+      "Catherine de Médicis",
+      "Joséphine de Beauharnais",
+      "La boulangère du coin"
+    ],
+    "explanation": "Épouse de Louis XVI, elle meurt guillotinée le 16 octobre 1793 sur la place de la Révolution, à Paris.",
+    "source_url": "https://fr.wikipedia.org/wiki/Marie-Antoinette_d'Autriche",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "hist-fr-0090",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 2,
+    "question": "Quelle jeune paysanne affirme en 1429 entendre des voix et contribue à lever le siège d'Orléans ?",
+    "correct_answer": "Jeanne d'Arc",
+    "incorrect_answers": [
+      "Jeanne de Flandre",
+      "Marguerite de Valois",
+      "Catherine de Sienne",
+      "Jeanne, mais en trottinette"
+    ],
+    "explanation": "En 1429, cette paysanne de Domrémy convainc le dauphin Charles et permet de lever le siège d'Orléans.",
+    "source_url": "https://fr.wikipedia.org/wiki/Jeanne_d'Arc",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "hist-fr-0091",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 2,
+    "question": "Qui conduit en 1930 la marche du sel, longue de 400 kilomètres d'Ahmedabad à Dandi, contre la taxe britannique ?",
+    "correct_answer": "Gandhi",
+    "incorrect_answers": [
+      "Jawaharlal Nehru",
+      "Muhammad Ali Jinnah",
+      "Subhas Chandra Bose",
+      "Le facteur de Dandi, à vélo"
+    ],
+    "explanation": "De mars à avril 1930, il marche 400 kilomètres d'Ahmedabad à Dandi pour ramasser du sel, défiant la taxe coloniale.",
+    "source_url": "https://fr.wikipedia.org/wiki/Mohandas_Karamchand_Gandhi",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "hist-fr-0092",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 3,
+    "question": "Sur quelle île, rebaptisée San Salvador, Christophe Colomb débarque-t-il le 12 octobre 1492 ?",
+    "correct_answer": "Guanahani",
+    "incorrect_answers": [
+      "Cuba",
+      "Hispaniola",
+      "Jamaïque",
+      "L'île de la tentation, en direct"
+    ],
+    "explanation": "Baptisée San Salvador par Colomb à son arrivée en octobre 1492, cette île porte le nom noté dans son journal de bord.",
+    "source_url": "https://fr.wikipedia.org/wiki/Christophe_Colomb",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "hist-fr-0093",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 2,
+    "question": "Pour quel souverain de la IVe dynastie la Grande Pyramide de Gizeh est-elle édifiée comme tombeau ?",
+    "correct_answer": "Khéops",
+    "incorrect_answers": [
+      "Khafre",
+      "Djéser",
+      "Toutankhamon",
+      "Ali Baba, en passant"
+    ],
+    "explanation": "Édifiée il y a plus de 4 500 ans sous la IVe dynastie, la grande pyramide de Gizeh est supposée être son tombeau.",
+    "source_url": "https://fr.wikipedia.org/wiki/Pyramide_de_Khéops",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "hist-fr-0094",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 1,
+    "question": "En quelle année Louis XVI est-il exécuté sur la place de la Révolution, à Paris ?",
+    "correct_answer": "1793",
+    "incorrect_answers": [
+      "1789",
+      "1794",
+      "1815",
+      "Après une longue grève du roi"
+    ],
+    "explanation": "Le roi meurt guillotiné le 21 janvier 1793, sur la place de la Révolution (actuelle place de la Concorde).",
+    "source_url": "https://fr.wikipedia.org/wiki/Exécution_de_Louis_XVI",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "hist-fr-0095",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 2,
+    "question": "Quel parti prend le pouvoir en Russie lors de la Révolution d'Octobre 1917 ?",
+    "correct_answer": "Le parti bolchevik",
+    "incorrect_answers": [
+      "Le parti menchevik",
+      "Le parti kadet",
+      "Le parti socialiste-révolutionnaire",
+      "Le parti des lapins blancs"
+    ],
+    "explanation": "Dans la nuit du 25 octobre 1917 (7 novembre grégorien), les bolcheviques renversent le gouvernement provisoire.",
+    "source_url": "https://fr.wikipedia.org/wiki/Révolution_d'Octobre",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
     "id": "hist-fr-0073",
     "lang": "fr",
     "category": "history",
