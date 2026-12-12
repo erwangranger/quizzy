@@ -276,8 +276,11 @@ function closeAbout() {
 }
 
 .seg-label {
+    background: var(--c-shade);
+    border-radius: 12px;
     font-size: 1em;
     min-width: 110px;
+    padding: 0.2em 0.5em;
     text-align: right;
 }
 
