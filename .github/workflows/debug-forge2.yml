@@ -47,3 +47,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: echo "am-clone-perms-only RAN"
+
+  # candidate automerge fix: needs + INVERTED gate (skip on github.com)
+  am-clone-inverted:
+    needs: probe-build
+    if: "github.event_name == 'pull_request' && !contains(github.server_url, 'github.com')"
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "am-clone-inverted RAN (needs + inverted gate works)"
