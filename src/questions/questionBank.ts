@@ -1,5 +1,5 @@
 import type { Category, Difficulty, Lang, Question } from './schema'
-import { CATEGORIES, validateQuestion } from './schema'
+import { CATEGORIES } from './schema'
 
 export interface DrawOptions {
   lang: Lang
@@ -11,38 +11,28 @@ export interface DrawOptions {
 // Custom banks arriving via ?bank= URLs merge into the play pool here: same
 // draw, recency and 5-way shuffle as the bundled banks.
 import { getCustomBank } from '../customBank'
+// The bundled banks live in their own module so the custom-bank loader can
+// check its items against them without an import cycle (#44).
+import { bundledPoolIndex, bundledQuestions, poolCollision } from './bundled'
 
-// Question bank built at compile time from questions/*.json via Vite glob
-// import. Only reviewed questions make it into the build, so unreviewed
-// generated questions can live in the repo without shipping to players.
-const modules = import.meta.glob('/questions/*.json', { eager: true }) as Record<string, { default: unknown[] }>
-
-// Recent news stops being recent: news questions whose as_of is older than
-// this many months are left out of play. Override with VITE_NEWS_MAX_AGE_MONTHS.
-const NEWS_MAX_AGE_MONTHS = Number(import.meta.env.VITE_NEWS_MAX_AGE_MONTHS) || 18
-
-export function isStale(q: Question, now: Date = new Date(), maxAgeMonths = NEWS_MAX_AGE_MONTHS): boolean {
-  if (q.category !== 'recent-news' || !q.as_of) return false
-  const cutoff = new Date(now)
-  cutoff.setMonth(cutoff.getMonth() - maxAgeMonths)
-  return q.as_of < cutoff.toISOString().slice(0, 10)
-}
+export { isStale } from './bundled'
 
 export function loadAllQuestions(): Question[] {
-  const valid: Question[] = []
-  for (const [path, mod] of Object.entries(modules)) {
-    const file = path.split('/').pop() ?? path
-    for (const item of mod.default) {
-      const issues = validateQuestion(item)
-      if (issues.length > 0) {
-        console.warn(`questions/${file}: dropping invalid question [${issues[0].id}]: ${issues[0].message}`)
-        continue
-      }
-      const q = item as Question
-      if (q.reviewed && !isStale(q)) valid.push(q)
-    }
-  }
-  return [...valid, ...getCustomBank()]
+  const bundled = bundledQuestions()
+  // Last gate of the cross-pool uniqueness invariant (#44): even a bank
+  // registered directly through setCustomBank cannot put a second pool entry
+  // (same id or normalized text) next to a bundled question, where
+  // drawQuestions could return both in one draw.
+  const pool = bundledPoolIndex(bundled)
+  const custom = getCustomBank().filter((q) => {
+    const clash = poolCollision(q, pool)
+    if (clash === null) return true
+    console.warn(
+      `custom bank: dropping [${q.id}]: duplicate ${clash === 'id' ? 'id' : 'question text'} (already in the bundled pool)`,
+    )
+    return false
+  })
+  return [...bundled, ...custom]
 }
 
 const SEEN_KEY = 'quizzy.seen-question-ids'
