@@ -135,6 +135,29 @@ function quizHref(file: string): string {
   }
 }
 
+// Tap-target pass (issue #86): the About text-link rows measured 17-30px
+// tall, under the 44px iOS HIG minimum. Each row becomes a 44px strip; the
+// row spacing moves from the li margins into the strip's own padding, and
+// the animated underline stays hugging the text instead of the strip edge.
+.links,
+.quizzes-list {
+  li {
+    margin: 0;
+  }
+
+  a,
+  .reset-seen {
+    box-sizing: border-box;
+    display: inline-block;
+    min-height: 44px;
+    padding: 0.55em 0.4em;
+  }
+
+  a::before {
+    bottom: calc(0.55em - 2px);
+  }
+}
+
 // Colour scheme picker: label in the house style, native select for free
 // keyboard/screen-reader behaviour
 .schemes {
