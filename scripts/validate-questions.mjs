@@ -177,6 +177,11 @@ for (const path of files) {
   }
 }
 
+// Snapshot of the question-file id count, taken before the launcher banks
+// feed the same maps below, so the final summary line keeps reporting the
+// questions/*.json count accurately.
+const questionFileIds = seenIds.size
+
 for (let i = 0; i < allQuestions.length; i++) {
   for (let j = i + 1; j < allQuestions.length; j++) {
     const a = allQuestions[i]
@@ -252,6 +257,20 @@ try {
         if (!SOURCE_EXEMPT.has(file) && (typeof q.source_url !== 'string' || !/^https?:\/\//.test(q.source_url))) {
           fail(file, id, `source_url must be an absolute http(s) URL, got ${JSON.stringify(q.source_url ?? null)}`)
         }
+        // Pool-collision invariant: launcher-bank questions feed the same
+        // seenIds/seenTexts maps the questions/*.json loop used, so id/text
+        // uniqueness holds across pools, not just within questions/.
+        // Source-exempt banks (self-contained logic puzzles) contribute
+        // texts but not ids, mirroring their lenient source gate.
+        if (typeof q.question === 'string') {
+          const norm = q.question.trim().toLowerCase()
+          if (seenTexts.has(norm)) fail(file, id, `duplicate question text (also ${seenTexts.get(norm)})`)
+          else seenTexts.set(norm, q.id)
+        }
+        if (!SOURCE_EXEMPT.has(file) && typeof q.id === 'string' && q.id.length > 0) {
+          if (seenIds.has(q.id)) fail(file, id, `duplicate id (also in ${seenIds.get(q.id)})`)
+          else seenIds.set(q.id, file)
+        }
       })
       console.log(`Launcher bank ${file}: gated ${data.length} question(s)${SOURCE_EXEMPT.has(file) ? ' (source_url exempt)' : ''}`)
     }
@@ -277,5 +296,5 @@ if (errors.length > 0) {
   process.exit(1)
 }
 
-const total = seenIds.size
+const total = questionFileIds
 console.log(`Validated ${total} question(s) across ${files.length} file(s) + ${launcherQuestions} launched-bank question(s) across ${launcherBanks} file(s). All checks passed.`)
