@@ -40,6 +40,7 @@ const en = {
     'starter.customPaste': '…or paste deck JSON here',
     'starter.customLoad': 'Load deck',
     'starter.customLoaded': 'Loaded {n} questions',
+    'starter.customLoadedOne': 'Loaded 1 question',
     'starter.customFailed': 'No questions loaded',
     'starter.chooseCategory': 'Choose Category',
     'starter.allCategories': 'All Categories',
@@ -141,6 +142,7 @@ const fr: Record<keyof typeof en, string> = {
     'starter.customPaste': '… ou collez le JSON du quiz ici',
     'starter.customLoad': 'Charger le quiz',
     'starter.customLoaded': '{n} questions chargées',
+    'starter.customLoadedOne': '1 question chargée',
     'starter.customFailed': 'Aucune question chargée',
     'starter.chooseCategory': 'Choisir une catégorie',
     'starter.allCategories': 'Toutes les catégories',
@@ -224,6 +226,13 @@ export function t(key: keyof typeof en, params?: Record<string, string | number>
     }
   }
   return text
+}
+
+// starter.customLoaded has a singular form ("Loaded 1 question" / "1 question
+// chargée"); t() does plain placeholder substitution with no plural support,
+// so the count check lives here (issue #51).
+export function customLoadedStatus(n: number): string {
+  return n === 1 ? t('starter.customLoadedOne') : t('starter.customLoaded', { n })
 }
 
 // Category display name: localized when a key exists, raw slug otherwise
