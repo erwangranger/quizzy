@@ -66,6 +66,20 @@ export default defineConfig({
               expiration: { maxEntries: 10, maxAgeSeconds: 60 * 60 * 24 * 365 },
               cacheableResponse: { statuses: [0, 200] }
             }
+          },
+          {
+            // The woff2 binaries live on gstatic, not on the CSS origin:
+            // without this entry the stylesheets were cached offline but
+            // every font file request missed, so offline launches fell back
+            // to sans-serif and Material Icons ligatures rendered as literal
+            // text ("menu", "close", "star") (issue #36).
+            urlPattern: /^https:\/\/fonts\.gstatic\.com\/.*/i,
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'google-fonts-webfonts',
+              expiration: { maxEntries: 60, maxAgeSeconds: 60 * 60 * 24 * 365 },
+              cacheableResponse: { statuses: [0, 200] }
+            }
           }
         ]
       },
