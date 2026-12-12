@@ -1,4 +1,4 @@
-import { defineStore } from 'pinia'
+import { defineStore, type Pinia } from 'pinia'
 import type { Category, Difficulty, Lang, Question } from '../questions/schema'
 import { drawQuestions, getCategories, resetSeenQuestions } from '../questions/questionBank'
 import { analytics } from '../analytics'
@@ -74,6 +74,7 @@ export const MAX_PLAYERS = 4
 
 const PLAYERS_KEY = 'quizzy.player-names'
 const SAVED_GAME_KEY = 'quizzy.saved-game'
+const LANG_KEY = 'quizzy.lang'
 // Bump when the saved shape changes: an older save is discarded, not migrated.
 const SAVED_GAME_VERSION = 1
 
@@ -125,6 +126,27 @@ function seededShuffle<T>(items: T[], seedText: string): T[] {
   return arr
 }
 const LETTERS = ['A', 'B', 'C', 'D', 'E'] as const
+
+// The chosen language survives reloads. Storage failures are ignored: the app
+// simply starts in English again.
+function saveLanguage(lang: Lang): void {
+  try {
+    window.localStorage.setItem(LANG_KEY, lang)
+  } catch {
+    // storage unavailable
+  }
+}
+
+// Restore the stored language into the store (and the locale) at startup.
+// A resumed game overrides this with its own language in resumeGame.
+export function restoreLanguage(pinia?: Pinia): void {
+  try {
+    const lang = window.localStorage.getItem(LANG_KEY)
+    if (lang === 'en' || lang === 'fr') useGameStore(pinia).setSetup({ lang })
+  } catch {
+    // storage unavailable
+  }
+}
 
 // Saved player names from localStorage, wrapped so the game still works when
 // storage is unavailable (private mode, quota). Missing names fall back to the
@@ -273,6 +295,16 @@ export const useGameStore = defineStore('game', {
     categories: (state) => getCategories(state.setup.lang),
   },
   actions: {
+    // Points the current round will add for one player, so the reveal screen
+    // can show the score including the answer just given. Scoring itself
+    // still happens in next(), since quizmaster marks stay editable until then.
+    pendingPoints(index: number): number {
+      if (!this.revealed) return 0
+      const question = this.questions[this.round]
+      const points = this.setup.weightByDifficulty && question ? question.difficulty : 1
+      if (this.mode === 'quizmaster') return this.marks[index] ? points : 0
+      return this.playerChoices[index]?.answer ? points : 0
+    },
     aboutToggle() {
       this.aboutShow = !this.aboutShow
     },
@@ -283,7 +315,10 @@ export const useGameStore = defineStore('game', {
     setSetup(payload: Partial<GameSetup>) {
       const playersChanged = payload.players !== undefined && payload.players !== this.setup.players
       Object.assign(this.setup, payload)
-      if (payload.lang) setLocale(payload.lang)
+      if (payload.lang) {
+        setLocale(payload.lang)
+        saveLanguage(payload.lang)
+      }
       if (playersChanged) {
         const count = this.setup.players
         // Mode follows the player count: one player is solo, two or more
