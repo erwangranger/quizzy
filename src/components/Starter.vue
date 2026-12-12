@@ -71,8 +71,8 @@
         v-for="level in difficulties"
         :key="level ?? 'any'"
         type="button"
-        :class="(store.setup.difficulty ?? null) === level ? 'on' : null"
-        :aria-pressed="(store.setup.difficulty ?? null) === level"
+        :class="store.setup.difficulty === level ? 'on' : null"
+        :aria-pressed="store.setup.difficulty === level"
         @click="store.setSetup({ difficulty: level })"
         >{{ t(level ? `difficulty.${level}` : 'difficulty.any') }}</button>
       </div>
