@@ -4,8 +4,13 @@
 // questions/fr-recent-news.json (fr), course-materials →
 // questions/course-materials_en.json / questions/course-materials_fr.json —
 // drops the unreviewed ones, deletes the emptied pending files, then runs the
-// validator. A reviewed question whose category has no shipped bank is dropped
-// with a warning. Run on the review branch before merging.
+// validator. A reviewed question whose category and lang have no shipped bank
+// is dropped with a warning. Run on the review branch before merging.
+//
+// Crash safety: every pending file is parsed and distributed into memory
+// BEFORE anything is written or deleted (flush-then-delete). A malformed JSON
+// file aborts the whole run while questions/pending/ and the bank files are
+// still untouched, so a mid-run crash can never lose promoted questions.
 import { execFileSync } from 'node:child_process'
 import { existsSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
@@ -34,7 +39,10 @@ const bankFor = (path) => {
 let promoted = 0
 let dropped = 0
 
-for (const file of readdirSync(PENDING_DIR).filter((f) => f.endsWith('.json'))) {
+// Pass 1 — parse and distribute every pending file into memory. Nothing on
+// disk changes here: a malformed file aborts the run with all data intact.
+const pendingFiles = readdirSync(PENDING_DIR).filter((f) => f.endsWith('.json'))
+for (const file of pendingFiles) {
   const path = join(PENDING_DIR, file)
   for (const q of JSON.parse(readFileSync(path, 'utf8'))) {
     const dest = q.reviewed === true ? BANKS[q.category]?.[q.lang] : undefined
@@ -43,18 +51,24 @@ for (const file of readdirSync(PENDING_DIR).filter((f) => f.endsWith('.json'))) 
       promoted++
     } else {
       dropped++
-      if (q.reviewed === true && !BANKS[q.category]) {
-        console.log(`warning: no shipped bank for category ${JSON.stringify(q.category)} — dropped ${q.id}`)
+      // Warn for every dropped reviewed question, not just unknown
+      // categories: a valid category with a bad lang also lands here.
+      if (q.reviewed === true) {
+        console.log(`warning: no shipped bank for category ${JSON.stringify(q.category)} lang ${JSON.stringify(q.lang)} — dropped ${q.id}`)
       }
     }
   }
-  rmSync(path)
 }
-if (readdirSync(PENDING_DIR).length === 0) rmSync(PENDING_DIR, { recursive: true })
 
+// Pass 2 — flush the banks to disk first.
 for (const [path, questions] of banks) {
   if (questions.length > 0) writeFileSync(path, JSON.stringify(questions, null, 2) + '\n')
 }
+
+// Pass 3 — only now delete the pending files.
+for (const file of pendingFiles) rmSync(join(PENDING_DIR, file))
+if (readdirSync(PENDING_DIR).length === 0) rmSync(PENDING_DIR, { recursive: true })
+
 console.log(`Promoted ${promoted} reviewed question(s), dropped ${dropped} unreviewed.`)
 
 execFileSync('node', ['scripts/validate-questions.mjs'], { stdio: 'inherit' })
