@@ -13,6 +13,8 @@ import { customBankName, getCustomBank, setCustomBank } from './customBank'
 import { useGameStore } from './store/store'
 import { customLoadedStatus, setLocale, t } from './locales'
 import { customQuizzes } from './shippedBanks'
+import { resetBankCounts } from './bankCounts'
+import { bundledQuestions } from './questions/bundled'
 
 enableAutoUnmount(afterEach)
 
@@ -56,6 +58,7 @@ beforeEach(() => {
   storage.clear()
   setLocale('en')
   setCustomBank([])
+  resetBankCounts()
   setActivePinia(createPinia())
 })
 
@@ -192,6 +195,20 @@ describe('Starter custom deck loader', () => {
     // normalizeCustomBank reports by array index (0-based)
     expect(wrapper.find('.custom-errors').text()).toContain('question 0')
     expect(getCustomBank()).toHaveLength(1)
+  })
+
+  it('reports a valid but empty bank as Loaded 0 questions, not a failure (#93)', async () => {
+    const wrapper = mount(Starter)
+    await expandCustomDeck(wrapper)
+
+    await wrapper.find('textarea').setValue('[]')
+    await wrapper.find('button.custom-load').trigger('click')
+
+    const status = wrapper.find('.custom-status')
+    // The truthful count, not the generic "No questions loaded"
+    expect(status.text()).toBe(customLoadedStatus(0))
+    expect(status.text()).toContain('0 questions')
+    expect(getCustomBank()).toHaveLength(0)
   })
 
   it('clears a previously loaded deck when a later load fails', async () => {
@@ -399,6 +416,36 @@ describe('Starter shipped-bank section', () => {
     expect(store.setup.count).toBe(2)
   })
 
+  it("shows each shipped bank's real count on its chip, computed from the served file (#93)", async () => {
+    const store = useGameStore()
+    const wrapper = mount(Starter)
+
+    // The mock serves the same 2-question bank for every launcher file, so
+    // the fold's count fetch AND the later bank load both read it.
+    const original = installFetch((url) => {
+      void url
+      return Promise.resolve(new Response(shippedBank))
+    })
+    try {
+      // Expanding the fold kicks the count fetch (lazy: no fetch before this)
+      await expandCustomDeck(wrapper)
+      await flushPromises()
+
+      const chip = wrapper.findAll('.shipped-banks button')[0]
+      expect(chip.text()).toBe('Canada sample (2)')
+
+      // The bank still loads through the same plumbing the count computed
+      await chip.trigger('click')
+      await flushPromises()
+    } finally {
+      restoreFetch(original)
+    }
+
+    expect(wrapper.find('.custom-status').text()).toBe(customLoadedStatus(2))
+    expect(customBankName()).toBe('sample-bank')
+    expect(store.setup.categories).toEqual(['custom'])
+  })
+
   it('shows the busy state while the bank fetches and refuses concurrent loads', async () => {
     const wrapper = mount(Starter)
     await expandCustomDeck(wrapper)
@@ -541,5 +588,67 @@ describe('Starter shipped-bank section', () => {
     expect(leads).toEqual(["Quiz prêts à l'emploi", 'Votre propre quiz'])
     expect(wrapper.findAll('.shipped-banks button')).toHaveLength(customQuizzes.length)
     expect(wrapper.find('button.custom-load').text()).toBe('Charger le quiz')
+  })
+})
+
+describe('About bank counts (#93)', () => {
+  // A small valid bank with questions that collide with no bundled question
+  const aboutBank = JSON.stringify([
+    {
+      id: 'about-0001',
+      question: 'Which river flows through the Gaspé Peninsula?',
+      correct_answer: 'Saint Lawrence River',
+      incorrect_answers: ['Ottawa River', 'Hudson River', 'Richelieu River', 'A very wide creek'],
+      explanation: 'Geography.',
+    },
+    {
+      id: 'about-0002',
+      question: 'What is the capital of Quebec?',
+      correct_answer: 'Quebec',
+      incorrect_answers: ['Ontario', 'New Brunswick', 'Nova Scotia', 'A maritime legend'],
+      explanation: 'Geography.',
+    },
+  ])
+
+  it("shows the default bank's true count in the version line and the launcher banks' counts in the list", async () => {
+    const original = window.fetch
+    Object.defineProperty(window, 'fetch', {
+      configurable: true,
+      value: () => Promise.resolve(new Response(aboutBank)),
+    })
+    try {
+      const wrapper = mount(About)
+      await flushPromises()
+
+      // Default bank: computed from the bundled pool at render time, never a
+      // constant (questionBank.test.ts pins the pool's exact size separately)
+      const expected = bundledQuestions().length
+      expect(expected).toBeGreaterThan(0)
+      expect(wrapper.find('.version').text()).toContain(`${expected} questions`)
+
+      // Launcher banks: same counts as the Starter chips, same fetch+normalize
+      const links = wrapper.findAll('.quizzes-list a')
+      expect(links).toHaveLength(customQuizzes.length)
+      expect(links[0].text()).toBe('Canada sample (2)')
+    } finally {
+      Object.defineProperty(window, 'fetch', { configurable: true, value: original })
+    }
+  })
+
+  it('falls back to bare bank names in the list when the count fetch fails', async () => {
+    const original = window.fetch
+    Object.defineProperty(window, 'fetch', {
+      configurable: true,
+      value: () => Promise.resolve(new Response('nope', { status: 404 })),
+    })
+    try {
+      const wrapper = mount(About)
+      await flushPromises()
+
+      const links = wrapper.findAll('.quizzes-list a')
+      expect(links[0].text()).toBe('Canada sample')
+    } finally {
+      Object.defineProperty(window, 'fetch', { configurable: true, value: original })
+    }
   })
 })
