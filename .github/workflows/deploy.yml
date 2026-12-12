@@ -75,6 +75,7 @@ jobs:
     if: github.event_name == 'pull_request'
     permissions:
       pull-requests: write
+      contents: write
     runs-on: ubuntu-latest
     steps:
       - name: Merge the PR now that CI is green
