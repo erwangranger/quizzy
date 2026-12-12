@@ -1,5 +1,5 @@
 <template>
-  <div>
+  <div :inert="overlayUp">
     <p v-if="store.poolReset" class="pool-reset">{{ t('questions.poolReset') }}</p>
     <h3>
       {{ categoryLabel(currentQuestion.category) }}
@@ -143,6 +143,23 @@ function pickedWrong(choice: Choice) {
 // Next appears at the reveal in every mode: quizmaster after marking,
 // pass-and-play and solo after every player has answered.
 const showNext = computed(() => store.revealed)
+
+// While an overlay covers the board (pass-and-play handoff interstitial or
+// the game-over modal), the board must leave the tab order too: inert keeps
+// keyboard and assistive-tech focus away from the hidden Skip / Next / Menu
+// buttons, where Enter re-scored the final round (doubled totals, duplicate
+// history rows and duplicate question_answered events). Condition mirrors
+// GameBoard's showInterstitial; at game over the modal is always up.
+const overlayUp = computed(() => {
+  if (store.isGameOver) return true
+  return (
+    store.isPassAndPlay() &&
+    !store.solo &&
+    !store.revealed &&
+    store.isPaused &&
+    store.answering > 0
+  )
+})
 
 // Flag-this-question: the first tap copies the prefilled report to the
 // clipboard (fallback for players without GitHub) and opens the reason tray;
