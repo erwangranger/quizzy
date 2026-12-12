@@ -46,7 +46,9 @@ export function loadAllQuestions(): Question[] {
 }
 
 const SEEN_KEY = 'quizzy.seen-question-ids'
-const SEEN_LIMIT = 500
+// Size of the recently-seen window kept in localStorage. Drawing more than
+// this many questions forgets the oldest seen ids (quota tradeoff).
+export const SEEN_LIMIT = 500
 
 // Returns the list of recently seen question IDs from localStorage, wrapped
 // so the game still works when storage is unavailable (private mode, quota).

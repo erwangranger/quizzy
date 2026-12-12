@@ -53,7 +53,7 @@
   },
   {
     "question": "Why can the backend behind a MaaS model be replaced without breaking client code?",
-    "correct_answer": "Clients reference the model, not the backend; a pointer moves",
+    "correct_answer": "Clients point at the model reference; only the backend moves",
     "incorrect_answers": [
       "The gateway balances traffic across old and new backends",
       "Keys are re-bound to the new backend automatically",
@@ -63,5 +63,96 @@
     "explanation": "Auth policies, subscriptions and keys reference the MaaSModelRef, so swapping the backing LLMInferenceService is a one-field spec.modelRef patch. Clients must use the body-based routing endpoint /v1/chat/completions.",
     "source_url": "https://rh-aiservices-bu.github.io/CAI-Field-Manual-MaaS/maas/reference/model-swap/",
     "difficulty": 3
+  },
+  {
+    "question": "Where can a MaaS model's backend actually live?",
+    "correct_answer": "On-cluster vLLM pods, or proxied to third-party APIs",
+    "incorrect_answers": [
+      "Only on-cluster; external APIs are not supported",
+      "Only in the cloud region hosting the cluster",
+      "In a separate sandbox cluster reserved for inference",
+      "In the break room fridge, next to someone's yogurt"
+    ],
+    "explanation": "Internal models run as vLLM pods on-cluster via KServe (LLMInferenceService); external models proxy to third-party APIs like Anthropic or OpenAI. The gateway and policy layers treat both the same.",
+    "source_url": "https://rh-aiservices-bu.github.io/CAI-Field-Manual-MaaS/maas/reference/architecture/",
+    "difficulty": 2
+  },
+  {
+    "question": "MaaS splits governance into an auth policy and a subscription. Which part decides what?",
+    "correct_answer": "The policy decides who gets in; the subscription sets usage limits",
+    "incorrect_answers": [
+      "The policy sets usage limits; the subscription decides who gets in",
+      "Both are optional; either one alone makes the model Ready",
+      "The subscription owns keys; the policy owns HTTP routes",
+      "The policy picks the music; the subscription checks the guest list"
+    ],
+    "explanation": "The auth policy defines who can access the model (subjects and groups); the subscription carries the tier whose rate limits Limitador enforces. Both must reference the same MaaSModelRef: governance pairing.",
+    "source_url": "https://rh-aiservices-bu.github.io/CAI-Field-Manual-MaaS/maas/model-deployment/maas-models/",
+    "difficulty": 2
+  },
+  {
+    "question": "A key's subscription is checked on every request. What if it is no longer active?",
+    "correct_answer": "The request is rejected; validation fails closed",
+    "incorrect_answers": [
+      "The request passes on a grace quota for the billing month",
+      "The gateway queues the request until the subscription renews",
+      "The key quietly rebinds to any active subscription",
+      "The request is routed to the intern, who says no politely"
+    ],
+    "explanation": "Key validation checks the bound subscription on the hot path and fails closed: no active subscription, no inference. Key state is one-way; revoked or expired keys are never reactivated, so mint a new one.",
+    "source_url": "https://rh-aiservices-bu.github.io/CAI-Field-Manual-MaaS/maas/reference/api-key-security/",
+    "difficulty": 2
+  },
+  {
+    "question": "You add a new model to an existing MaaSSubscription, but its MaaSModelRef stays Pending with the pairing condition. What did you forget?",
+    "correct_answer": "Add the model to the MaaSAuthPolicy too; the controller does not sync them",
+    "incorrect_answers": [
+      "Nothing; Pending clears on the next reconciliation",
+      "Delete and recreate the MaaSModelRef from scratch",
+      "Scale down the maas-api deployment to force a refresh",
+      "Tell the model it has been added; it will come around"
+    ],
+    "explanation": "Updating one governance resource does not auto-update the other. A model added only to the subscription stays Pending with the pairing condition, in both the CLI and the UI, until the auth policy references it too.",
+    "source_url": "https://rh-aiservices-bu.github.io/CAI-Field-Manual-MaaS/maas/model-deployment/maas-models/",
+    "difficulty": 3
+  },
+  {
+    "question": "A model's MaaSSubscription is scoped to one ServiceAccount, yet any authenticated user can still call the model. Why?",
+    "correct_answer": "The MaaSAuthPolicy was left open to system:authenticated",
+    "incorrect_answers": [
+      "Limitador needs a restart to apply subscription scopes",
+      "ServiceAccounts cannot own API keys, so the scope is ignored",
+      "The subscription scope only applies to batch jobs",
+      "The ServiceAccount has not yet been onboarded by HR"
+    ],
+    "explanation": "Subscription scoping must be mirrored in the auth policy. If the policy still grants system:authenticated, any user can reach the model through other subscriptions.",
+    "source_url": "https://rh-aiservices-bu.github.io/CAI-Field-Manual-MaaS/maas/model-deployment/maas-models/",
+    "difficulty": 3
+  },
+  {
+    "question": "After a MaaS backend swap, which clients need to change anything?",
+    "correct_answer": "Clients using the per-model URL path; it changes with the LLMInferenceService name",
+    "incorrect_answers": [
+      "Clients using the BBR endpoint; it is renamed too",
+      "Clients whose API keys were minted before the swap",
+      "Clients referencing the MaaSModelRef by name",
+      "Clients who liked the old model more"
+    ],
+    "explanation": "Keys, auth policies, subscriptions and the MaaSModelRef name all survive a swap. Only the per-model URL path changes, derived from the LLMInferenceService name, so the manual says to use the BBR endpoint /v1/chat/completions for swap-safe clients.",
+    "source_url": "https://rh-aiservices-bu.github.io/CAI-Field-Manual-MaaS/maas/reference/model-swap/",
+    "difficulty": 3
+  },
+  {
+    "question": "Which component checks your API key on each MaaS inference request?",
+    "correct_answer": "Authorino, via the model's auth policy",
+    "incorrect_answers": [
+      "Limitador, before counting your tokens",
+      "The vLLM pod serving the model",
+      "PostgreSQL, by matching your key hash",
+      "The janitor, on the way out"
+    ],
+    "explanation": "Authorino intercepts each request via the model's MaaSAuthPolicy and calls the maas-api validate endpoint. Limitador only enforces the rate limits after the key checks out.",
+    "source_url": "https://rh-aiservices-bu.github.io/CAI-Field-Manual-MaaS/maas/reference/architecture/",
+    "difficulty": 1
   }
 ]

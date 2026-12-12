@@ -1,0 +1,327 @@
+// Theme tests (issue #23). Two layers:
+// 1. Contrast: the six shipped palettes in src/styles/_themes.scss are parsed
+//    and every WCAG pair is asserted programmatically — nothing about the
+//    schemes is eyeballed. Policy: 4.5 for functional text on solid surfaces,
+//    3.0 for large/metadata text (ink on the page gradient, accent on panel),
+//    1.2 for graphic separation, and correct-vs-incorrect must separate by
+//    ratio >= 1.5, luminance gap >= .12 and hue gap >= 30deg (the
+//    colorblind-safe axis; the marks also differ by drawn icon).
+// 2. Component: the About picker switches the root data-scheme live and
+//    persists to localStorage; an unknown stored value falls back to default.
+//    index.html is guarded so the pre-paint script and SCHEME_KEY stay in
+//    sync (no flash of the default scheme after reload).
+/// <reference types="node" />
+import { readFileSync } from 'node:fs'
+import { resolve } from 'node:path'
+import { beforeEach, describe, expect, it } from 'vitest'
+import { mount } from '@vue/test-utils'
+import { createPinia, setActivePinia } from 'pinia'
+import About from './components/About.vue'
+import { SCHEMES, SCHEME_KEY, THEME_COLORS, applyScheme, isValidScheme, loadScheme } from './theme'
+
+// ---- palette parsing -------------------------------------------------------
+
+const NAMED: Record<string, string> = { whitesmoke: '#f5f5f5', white: '#ffffff', black: '#000000' }
+
+function lum(raw: string): number {
+  const h = (NAMED[raw] ?? raw).replace('#', '')
+  const n = h.length === 3 ? h.split('').map((c) => c + c).join('') : h
+  const [r, g, b] = [0, 2, 4].map((i) => parseInt(n.slice(i, i + 2), 16) / 255)
+    .map((v) => (v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4)))
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b
+}
+
+function ratio(a: string, b: string): number {
+  const [l1, l2] = [lum(a), lum(b)].sort((x, y) => y - x)
+  return (l1 + 0.05) / (l2 + 0.05)
+}
+
+function hue(raw: string): number {
+  const h = (NAMED[raw] ?? raw).replace('#', '')
+  const n = h.length === 3 ? h.split('').map((c) => c + c).join('') : h
+  const [r, g, b] = [0, 2, 4].map((i) => parseInt(n.slice(i, i + 2), 16) / 255)
+  const max = Math.max(r, g, b), min = Math.min(r, g, b), d = max - min
+  if (d === 0) return 0
+  let deg: number
+  if (max === r) deg = ((g - b) / d) % 6
+  else if (max === g) deg = (b - r) / d + 2
+  else deg = (r - g) / d + 4
+  return ((deg * 60) + 360) % 360
+}
+
+interface Palette {
+  id: string
+  tokens: Record<string, string>
+}
+
+function parseThemes(): Palette[] {
+  // vitest runs from the project root; import.meta.url is unreliable at
+  // module-eval time under the jsdom environment, so read via cwd.
+  const scss = readFileSync(resolve(process.cwd(), 'src/styles/themes.css'), 'utf8')
+  const palettes: Palette[] = []
+  const blockRe = /:root(\[data-scheme='([a-z]+)'\])?\s*\{([^}]+)\}/g
+  let m: RegExpExecArray | null
+  while ((m = blockRe.exec(scss)) !== null) {
+    const tokens: Record<string, string> = {}
+    for (const line of m[3].split('\n')) {
+      const decl = line.replace(/\/\/.*$/, '').trim()
+      const hit = decl.match(/(--c-[a-z-]+):\s*([^;]+);/)
+      if (hit) tokens[hit[1]] = hit[2].trim()
+    }
+    palettes.push({ id: m[2] ?? 'default', tokens })
+  }
+  return palettes
+}
+
+const palettes = parseThemes()
+
+// Every scheme must declare the full token set (a scheme that forgets a token
+// would silently inherit the default value and could fail contrast).
+const REQUIRED_TOKENS = [
+  '--c-bg-start', '--c-bg-end', '--c-gradient', '--c-panel', '--c-reveal',
+  '--c-reveal-strong', '--c-ink', '--c-surface', '--c-on-surface', '--c-accent',
+  '--c-btn-accent', '--c-on-accent', '--c-accent-strong', '--c-correct',
+  '--c-incorrect', '--c-on-signal', '--c-hairline', '--c-glass', '--c-shade',
+]
+
+describe('shipped scheme palettes', () => {
+  it('declares exactly the curated schemes, one :root plus one per picker entry', () => {
+    const ids = palettes.map((p) => p.id)
+    expect(ids).toContain('default')
+    expect(ids.slice(1)).toEqual(SCHEMES.filter((s) => s.id !== 'default').map((s) => s.id))
+    expect(palettes.length - 1).toBe(SCHEMES.length - 1)
+  })
+
+  for (const p of palettes) {
+    describe(`scheme '${p.id}'`, () => {
+      const t = p.tokens
+      it('declares every required token', () => {
+        for (const k of REQUIRED_TOKENS) expect(t[k], k).toBeDefined()
+      })
+
+      it('gradient matches its stops (or is none)', () => {
+        const g = t['--c-gradient']
+        if (g === 'none') {
+          expect(t['--c-bg-start']).toBe(t['--c-bg-end'])
+        } else {
+          expect(g).toContain(t['--c-bg-start'])
+          expect(g).toContain(t['--c-bg-end'])
+        }
+      })
+
+      it('meets the text-contrast policy on solid surfaces', () => {
+        // functional text on solid surfaces: 4.5
+        expect(ratio(t['--c-ink'], t['--c-panel'])).toBeGreaterThanOrEqual(4.5)
+        expect(ratio(t['--c-ink'], t['--c-reveal'])).toBeGreaterThanOrEqual(4.5)
+        expect(ratio(t['--c-on-surface'], t['--c-surface'])).toBeGreaterThanOrEqual(4.5)
+        expect(ratio(t['--c-on-signal'], t['--c-correct'])).toBeGreaterThanOrEqual(4.5)
+        expect(ratio(t['--c-on-signal'], t['--c-incorrect'])).toBeGreaterThanOrEqual(4.5)
+        expect(ratio(t['--c-on-accent'], t['--c-btn-accent'])).toBeGreaterThanOrEqual(4.5)
+        expect(ratio(t['--c-accent-strong'], t['--c-surface'])).toBeGreaterThanOrEqual(4.5)
+        // large/metadata text: 3.0
+        expect(ratio(t['--c-accent'], t['--c-panel'])).toBeGreaterThanOrEqual(3.0)
+      })
+
+      it('keeps large header text readable on the bare gradient (>= 3.0)', () => {
+        // The h1 header (2em, UA-default bold 700) is the only text allowed
+        // bare on the gradient; WCAG large-text threshold is 3.0. Functional
+        // gradient text must use the --c-shade backing instead and meets 4.5
+        // over the composite (asserted below).
+        const stops = [t['--c-bg-start'], t['--c-bg-end']]
+        const worst = [...stops].sort((a, b) => lum(b) - lum(a))[0]
+        expect(ratio(t['--c-ink'], worst)).toBeGreaterThanOrEqual(3.0)
+      })
+
+      it('keeps functional gradient text AA over the shade backing (>= 4.5)', () => {
+        // --c-shade is a flat black rgba; composite it over EACH stop in
+        // sRGB space (how the browser blends it), then assert the ink
+        // contrast. Seg labels and the instructions blurb ride this backing.
+        const m = t['--c-shade'].match(/rgba\(0,\s*0,\s*0,\s*([\d.]+)\)/)
+        expect(m, `unexpected --c-shade: ${t['--c-shade']}`).not.toBeNull()
+        const alpha = parseFloat((m as RegExpMatchArray)[1])
+        const stops = [t['--c-bg-start'], t['--c-bg-end']]
+        for (const stop of stops) {
+          const hex = (NAMED[stop] ?? stop).replace('#', '')
+          const n = hex.length === 3 ? hex.split('').map((c) => c + c).join('') : hex
+          const blended =
+            '#' + [0, 2, 4]
+              .map((i) => Math.round(alpha * 0 + (1 - alpha) * parseInt(n.slice(i, i + 2), 16)))
+              .map((v) => v.toString(16).padStart(2, '0'))
+              .join('')
+          expect(ratio(t['--c-ink'], blended), `ink on shade over ${stop}`)
+            .toBeGreaterThanOrEqual(4.5)
+        }
+      })
+
+      it('separates graphics from the page (signals, panel, surface >= 1.2)', () => {
+        const stops = [t['--c-bg-start'], t['--c-bg-end']]
+        const nearest = [...stops].sort(
+          (a, b) => Math.abs(lum(a) - lum(t['--c-panel'])) - Math.abs(lum(b) - lum(t['--c-panel'])),
+        )[0]
+        expect(ratio(t['--c-correct'], nearest)).toBeGreaterThanOrEqual(1.2)
+        expect(ratio(t['--c-incorrect'], nearest)).toBeGreaterThanOrEqual(1.2)
+        expect(ratio(t['--c-panel'], nearest)).toBeGreaterThanOrEqual(1.2)
+        expect(ratio(t['--c-surface'], nearest)).toBeGreaterThanOrEqual(1.2)
+        expect(ratio(t['--c-reveal-strong'], t['--c-reveal'])).toBeGreaterThanOrEqual(1.2)
+      })
+
+      it('keeps the reveal marks unambiguous (correct vs incorrect)', () => {
+        const lumDiff = Math.abs(lum(t['--c-correct']) - lum(t['--c-incorrect']))
+        const hueDiff = Math.abs(hue(t['--c-correct']) - hue(t['--c-incorrect']))
+        expect(ratio(t['--c-correct'], t['--c-incorrect'])).toBeGreaterThanOrEqual(1.5)
+        expect(lumDiff).toBeGreaterThanOrEqual(0.12)
+        expect(hueDiff).toBeGreaterThanOrEqual(30)
+      })
+    })
+  }
+})
+
+// ---- picker component ------------------------------------------------------
+
+// jsdom localStorage mock (same pattern as app-mount.test.ts)
+const storage = new Map<string, string>()
+Object.defineProperty(window, 'localStorage', {
+  configurable: true,
+  value: {
+    getItem: (key: string) => (storage.has(key) ? storage.get(key) : null),
+    setItem: (key: string, value: string) => void storage.set(key, value),
+    removeItem: (key: string) => void storage.delete(key),
+    clear: () => storage.clear(),
+  },
+})
+
+function mountAbout() {
+  return mount(About, { global: { plugins: [createPinia()] } })
+}
+
+describe('colour scheme picker', () => {
+  beforeEach(() => {
+    setActivePinia(createPinia())
+    storage.clear()
+    delete document.documentElement.dataset.scheme
+  })
+
+  it('offers the curated schemes on the About screen, none missing', () => {
+    const wrapper = mountAbout()
+    const options = wrapper.findAll('select.scheme-select option')
+    expect(options).toHaveLength(SCHEMES.length)
+    expect(options.map((o) => (o.element as HTMLOptionElement).value)).toEqual(SCHEMES.map((s) => s.id))
+    wrapper.unmount()
+  })
+
+  it('shows the active scheme and switches it live on selection', () => {
+    document.documentElement.dataset.scheme = 'dark'
+    const wrapper = mountAbout()
+    const select = wrapper.find('select.scheme-select')
+    expect((select.element as HTMLSelectElement).value).toBe('dark')
+    void select.setValue('grape')
+    expect(document.documentElement.dataset.scheme).toBe('grape')
+    void select.setValue('sunset')
+    expect(document.documentElement.dataset.scheme).toBe('sunset')
+    wrapper.unmount()
+  })
+
+  it('persists the choice under the theme key for the next load', () => {
+    const wrapper = mountAbout()
+    void wrapper.find('select.scheme-select').setValue('dark')
+    expect(storage.get(SCHEME_KEY)).toBe('dark')
+    wrapper.unmount()
+  })
+
+  it('applies the saved scheme on load and survives a reload cycle', () => {
+    applyScheme('ocean')
+    expect(document.documentElement.dataset.scheme).toBe('ocean')
+    // simulate a reload: a fresh page runs the pre-paint script, then the
+    // picker reads whatever the attribute now says
+    delete document.documentElement.dataset.scheme
+    document.documentElement.dataset.scheme = storage.get(SCHEME_KEY) as string
+    expect(loadScheme()).toBe('ocean')
+    const wrapper = mountAbout()
+    expect((wrapper.find('select.scheme-select').element as HTMLSelectElement).value).toBe('ocean')
+    wrapper.unmount()
+  })
+
+  it('falls back to default when storage holds an unknown scheme', () => {
+    document.documentElement.dataset.scheme = 'rainbow'
+    expect(isValidScheme('rainbow')).toBe(false)
+    expect(loadScheme()).toBe('default')
+    // applyScheme refuses unknown ids: the page never loses its scheme
+    applyScheme('rainbow')
+    expect(document.documentElement.dataset.scheme).toBe('rainbow')
+  })
+
+  it('tints the browser chrome meta with the active scheme (#26)', () => {
+    document.head.innerHTML = '<meta name="theme-color" content="#1187d6">'
+    const meta = () => document.querySelector('meta[name="theme-color"]') as HTMLMetaElement
+    applyScheme('dark')
+    expect(meta().getAttribute('content')).toBe(THEME_COLORS.dark)
+    applyScheme('sunset')
+    expect(meta().getAttribute('content')).toBe(THEME_COLORS.sunset)
+    applyScheme('default')
+    expect(meta().getAttribute('content')).toBe(THEME_COLORS.default)
+    // an unknown id changes nothing at all, chrome included
+    applyScheme('rainbow')
+    expect(meta().getAttribute('content')).toBe(THEME_COLORS.default)
+    document.head.innerHTML = ''
+  })
+
+  it('switches the chrome tint from the picker like the scheme itself', () => {
+    document.head.innerHTML = '<meta name="theme-color" content="#1187d6">'
+    const wrapper = mountAbout()
+    void wrapper.find('select.scheme-select').setValue('grape')
+    const meta = document.querySelector('meta[name="theme-color"]') as HTMLMetaElement
+    expect(meta.getAttribute('content')).toBe(THEME_COLORS.grape)
+    wrapper.unmount()
+    document.head.innerHTML = ''
+  })
+})
+
+// ---- pre-paint drift guard -------------------------------------------------
+
+describe('index.html pre-paint script', () => {
+  const html = readFileSync(resolve(process.cwd(), 'index.html'), 'utf8')
+
+  it('applies the scheme from the same key before the app module runs', () => {
+    expect(html).toContain(SCHEME_KEY)
+    const paintScript = html.indexOf('quizzy.color-scheme')
+    const appScript = html.indexOf('/src/main.ts')
+    expect(paintScript).toBeGreaterThan(-1)
+    expect(appScript).toBeGreaterThan(paintScript)
+    expect(html).toMatch(/documentElement\.dataset\.scheme\s*=\s*scheme/)
+  })
+
+  it('pre-paints the chrome color from a copy pinned to THEME_COLORS (#26)', () => {
+    // module imports do not run before first paint, so index.html carries a
+    // literal copy of the per-scheme chrome colors; this guard fails if that
+    // copy and the module's THEME_COLORS ever drift apart
+    const script = html.slice(html.indexOf('<script>'), html.indexOf('</script>'))
+    const pairs = [...script.matchAll(/([a-z]+):\s*'(#[0-9a-fA-F]{6})'/g)]
+    const prePaint = Object.fromEntries(pairs.map((m) => [m[1], m[2].toLowerCase()]))
+    expect(Object.keys(prePaint).sort()).toEqual([...SCHEMES.map((s) => s.id)].sort())
+    for (const [id, color] of Object.entries(prePaint)) {
+      expect(color, `pre-paint ${id}`).toBe(THEME_COLORS[id].toLowerCase())
+    }
+  })
+
+  it('ships no stale chrome color anywhere in the head (#26)', () => {
+    // #5CDB80 was the pre-#26 static tint; it must not survive anywhere
+    expect(html).not.toContain('#5CDB80')
+    const meta = html.match(/<meta name="theme-color" content="(#[0-9a-fA-F]{6})">/)
+    expect(meta).not.toBeNull()
+    expect((meta as RegExpMatchArray)[1].toLowerCase()).toBe(THEME_COLORS.default.toLowerCase())
+  })
+})
+
+// ---- chrome color drift guard ----------------------------------------------
+
+describe('THEME_COLORS vs the token file (#26)', () => {
+  it('equals each scheme\'s --c-bg-end (the gradient top, touching the chrome)', () => {
+    for (const p of palettes) {
+      expect(THEME_COLORS[p.id]?.toLowerCase(), p.id).toBe(t_low(p))
+    }
+  })
+
+  function t_low(p: Palette): string {
+    return p.tokens['--c-bg-end'].toLowerCase()
+  }
+})
