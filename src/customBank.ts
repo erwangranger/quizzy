@@ -51,10 +51,17 @@ export interface CustomBankResult {
 }
 
 // Label under the "custom" category: the bank's file or URL basename,
-// extension stripped; inline banks carry no filename.
+// extension stripped; inline banks carry no filename. Query and hash are not
+// part of the name: demo-bank.json?v=2 labels as demo-bank (and must route as
+// a file below, not fall into the inline-base64 branch).
+function stripQueryAndHash(value: string): string {
+  return value.split('#', 1)[0].split('?', 1)[0]
+}
+
 export function bankLabel(source: string): string {
-  if (/^https?:\/\//i.test(source) || source.endsWith('.json')) {
-    const file = source.split('/').pop() ?? source
+  const bare = stripQueryAndHash(source)
+  if (/^https?:\/\//i.test(source) || /\.json$/i.test(bare)) {
+    const file = bare.split('/').pop() ?? bare
     return file.replace(/\.json$/i, '')
   }
   return 'inline'
@@ -237,7 +244,7 @@ export async function loadCustomBankParam(href: string = window.location.href): 
     } catch (e) {
       return fail([`bank fetch failed: ${(e as Error).message}`])
     }
-  } else if (value.endsWith('.json')) {
+  } else if (/\.json$/i.test(stripQueryAndHash(value))) {
     source = value
     try {
       data = await fetchBankJson(value)
@@ -257,9 +264,12 @@ export async function loadCustomBankParam(href: string = window.location.href): 
 }
 
 // Preset setup for a loaded custom bank: the bank's language, the custom
-// category selected, and a default count that fits the bank.
-export const presetSetup = (questions: Question[]): { lang: Lang; categories: ['custom']; count: number } => ({
-  lang: questions[0]?.lang ?? 'en',
-  categories: ['custom'],
-  count: Math.min(10, questions.length),
-})
+// category selected, and a default count that fits what is actually drawable.
+// The count only covers questions matching the preset language: a mixed bank
+// presets the first question's language, and a chip that promises 10 must
+// never draw fewer.
+export const presetSetup = (questions: Question[]): { lang: Lang; categories: ['custom']; count: number } => {
+  const lang = questions[0]?.lang ?? 'en'
+  const drawable = questions.filter((q) => q.lang === lang).length
+  return { lang, categories: ['custom'], count: Math.min(10, drawable) }
+}
