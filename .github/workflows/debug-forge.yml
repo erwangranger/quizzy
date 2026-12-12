@@ -9,7 +9,7 @@ jobs:
   debug:
     runs-on: ubuntu-latest
     steps:
-      - name: Dump forge context
+      - name: Dump forge context (step level)
         run: |
           echo "event_name=${{ github.event_name }}"
           echo "expr github.server_url=[${{ github.server_url }}]"
@@ -21,3 +21,24 @@ jobs:
           echo "expr contains(server_url,'erwans-agentic-minions')=${{ contains(github.server_url, 'erwans-agentic-minions') }}"
           echo "expr contains(server_url,'github.com')=${{ contains(github.server_url, 'github.com') }}"
           echo "expr server_url=='https://github.com' -> ${{ github.server_url == 'https://github.com' }}"
+
+  # Probe 1: positive gitea gate at JOB level (mirrors the auto-merge gate)
+  jobif-gitea-positive:
+    runs-on: ubuntu-latest
+    if: contains(github.server_url, 'erwans-agentic-minions')
+    steps:
+      - run: echo "positive gitea gate at job-if RAN (server_url present in job-if context)"
+
+  # Probe 2: inverted (negative github) gate at JOB level (proposed automerge form)
+  jobif-not-github:
+    runs-on: ubuntu-latest
+    if: "github.event_name == 'pull_request' && !contains(github.server_url, 'github.com')"
+    steps:
+      - run: echo "inverted gate at job-if RAN"
+
+  # Probe 3: positive github gate at JOB level (must stay skipped on gitea)
+  jobif-github-positive:
+    runs-on: ubuntu-latest
+    if: contains(github.server_url, 'github.com')
+    steps:
+      - run: echo "SHOULD NOT RUN on gitea"
