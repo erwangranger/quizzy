@@ -414,6 +414,8 @@ export const useGameStore = defineStore('game', {
     // is recorded — skipped questions are excluded from the game-over total
     // ("7/10" means 7 of the questions actually played) and from the dots.
     skipRound() {
+      // The game-over modal is up: there is no round left to skip.
+      if (this.isGameOver) return
       if (this.round === this.questions.length - 1) {
         this.isGameOver = true
         clearSavedGame()
@@ -425,6 +427,12 @@ export const useGameStore = defineStore('game', {
     // Score the round and move on. The game ends after the last question's
     // reveal, so game-over handling lives here and in skipRound.
     next() {
+      // The game-over modal is up: this round was already scored. next() set
+      // isGameOver without advancing, so marks, revealed and playerChoices
+      // survive on the covered board; a second Enter on the (hidden) Next
+      // button would re-score the final round (doubled totals, duplicate
+      // history rows and duplicate question_answered events).
+      if (this.isGameOver) return
       this.scoreRound()
       if (this.mode === 'quizmaster' && this.marks.some((marked) => marked)) {
         this.starPowerOn()
@@ -514,6 +522,7 @@ export const useGameStore = defineStore('game', {
       this.wakeLockSentinel = null
     },
     newGame() {
+      this.isGameOver = false
       this.currentView = 'app-intro'
       // Keep the play-mode setup (mode, player count) so "Main Menu" / "New
       // Game" returns to the Starter as configured; names persist in storage.
@@ -588,6 +597,9 @@ export const useGameStore = defineStore('game', {
       this.marks = []
       this.hiddenChoices = this.setup.hideChoices && this.mode === 'quizmaster'
       this.isPaused = false
+      // A bare startGame() (rematch from the game-over modal) must not
+      // resurrect the modal over the new game.
+      this.isGameOver = false
       this.requestWakeLock()
       analytics.gameStart(this.mode, this.players.length, this.questions.length)
       this.trackQuestionShown()

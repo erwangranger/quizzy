@@ -1,5 +1,5 @@
 <template>
-  <div class="modal fade-in">
+  <div ref="dialog" class="modal fade-in" role="dialog" aria-modal="true" tabindex="-1">
     <div class="container slide-in">
       <!-- Single player scores -->
       <div v-if="store.solo">
@@ -41,12 +41,20 @@
 </template>
 
 <script setup lang="ts">
-import { computed } from 'vue'
+import { computed, onMounted, ref } from 'vue'
 import { useGameStore, type Player } from '../store/store'
 import { t, categoryLabel } from '../locales'
 import type { Category } from '../questions/schema'
 
 const store = useGameStore()
+
+// Focus lands in the modal when it opens: keyboard and assistive-tech users
+// start inside the dialog instead of on the (inert) board behind it. Tab
+// cycles through the modal's buttons; the board itself is inert.
+const dialog = ref<HTMLElement | null>(null)
+onMounted(() => {
+  dialog.value?.focus()
+})
 
 // Award message for solo mode, by correct-answer ratio (not weighted points)
 const scoreMessage = computed(() => {
