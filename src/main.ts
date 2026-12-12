@@ -11,9 +11,10 @@ import './main.scss'
 import { analytics } from './analytics'
 import App from './App.vue'
 import { loadCustomBankParam, setCustomBank, presetSetup } from './customBank'
-import { useGameStore } from './store/store'
+import { useGameStore, restoreLanguage } from './store/store'
 
 const pinia = createPinia()
+restoreLanguage(pinia)
 const bankResult = await loadCustomBankParam()
 if (bankResult && bankResult.questions.length > 0) {
   setCustomBank(bankResult.questions, bankResult.name)
