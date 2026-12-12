@@ -37,7 +37,7 @@ Let `DATE` be today's date (`YYYY-MM-DD`).
 - Then verify each surviving question against the extracted text: does the material actually carry the fact the question tests? Is the correct answer stated or unambiguously implied there? Drop anything you cannot point to a passage for. This check is mandatory — pending files are prompts for review, not permission to skip it.
 
 ## 6. Commit and open the PR
-- `git add questions/pending && git commit -m "chore(questions): pending course-material questions (SLUG, DATE)"`.
+- `git add questions/pending/ && git commit -m "chore(questions): pending course-material questions (SLUG, DATE)"`.
 - `git push -u origin course/SLUG-DATE`, then open a PR to `main` titled "chore(questions): course-material questions (SLUG, DATE)" with a body that has:
   - The material: title, author/institution if known, URL (or the note that it was a local file).
   - One table: `id | question | answer | difficulty`, plus the passage each question is grounded in (short quote or slide reference).
