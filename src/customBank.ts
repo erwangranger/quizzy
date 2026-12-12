@@ -14,6 +14,13 @@ import { validateQuestion, type ValidationIssue } from './questions/schema'
 export const BANK_PARAM = 'bank'
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/
 const BANK_URL = /^https?:\/\//i
+// The ?bank= value is player-supplied, so any shared link can point at a
+// broken or hostile host: the fetch gives up after a short timeout (a stalled
+// connection must surface through the existing "bank fetch failed" path, not
+// leave a blank page before mount), and the body is streamed with a hard byte
+// cap so a huge payload is rejected instead of buffered in full.
+export const BANK_FETCH_TIMEOUT_MS = 10_000
+export const BANK_MAX_BYTES = 5 * 1024 * 1024 // 5 MB, far above any real bank
 // The loaded custom bank (empty until setCustomBank runs at bootstrap).
 // questionBank merges it into the play pool; an empty bank means a normal game.
 let bank: Question[] = []
@@ -162,6 +169,56 @@ export function loadCustomBankText(text: string, name: string | null = null): Cu
   return { ...normalized, source, name: name ? bankLabel(name) : null }
 }
 
+// Streams the response body as text, bailing out once more than maxBytes have
+// been received. res.json()/res.text() would buffer a hostile payload in full
+// before anyone could look at its size; reading incrementally keeps the cap
+// enforceable during the transfer.
+async function readBodyWithCap(res: Response, maxBytes: number): Promise<string> {
+  const reader = res.body?.getReader()
+  if (!reader) {
+    // No streaming body (older runtimes): one read, checked afterwards.
+    const text = await res.text()
+    if (text.length > maxBytes) throw new Error(`bank body exceeds the ${maxBytes}-byte limit`)
+    return text
+  }
+  const decoder = new TextDecoder()
+  let text = ''
+  let received = 0
+  for (;;) {
+    const { done, value } = await reader.read()
+    if (done) break
+    received += value.byteLength
+    if (received > maxBytes) {
+      reader.cancel().catch(() => {})
+      throw new Error(`bank body exceeds the ${maxBytes}-byte limit`)
+    }
+    text += decoder.decode(value, { stream: true })
+  }
+  return text + decoder.decode()
+}
+
+// Fetches a bank URL with a hard timeout and a byte cap. Throws with a short
+// human-readable message; loadCustomBankParam wraps everything into the
+// existing "bank fetch failed" error path, so the app mounts without the bank.
+async function fetchBankJson(url: string): Promise<unknown> {
+  const controller = new AbortController()
+  const timer = setTimeout(() => controller.abort(), BANK_FETCH_TIMEOUT_MS)
+  try {
+    const res = await fetch(url, { signal: controller.signal })
+    if (!res.ok) throw new Error(`HTTP ${res.status}`)
+    const declared = Number(res.headers.get('content-length') ?? '')
+    if (Number.isFinite(declared) && declared > BANK_MAX_BYTES) {
+      throw new Error(`bank body exceeds the ${BANK_MAX_BYTES}-byte limit (Content-Length ${declared})`)
+    }
+    return JSON.parse(await readBodyWithCap(res, BANK_MAX_BYTES))
+  } catch (e) {
+    if (controller.signal.aborted) throw new Error(`timed out after ${BANK_FETCH_TIMEOUT_MS / 1000}s`)
+    throw e
+  } finally {
+    clearTimeout(timer)
+  }
+}
+
 // Loads the bank named by the ?bank= parameter: fetches remote/relative banks,
 // decodes inline ones, normalizes the result. Returns null when the URL has no
 // ?bank= parameter (a normal game). Fetch and JSON failures come back as
@@ -176,18 +233,14 @@ export async function loadCustomBankParam(href: string = window.location.href): 
   if (BANK_URL.test(value)) {
     source = value
     try {
-      const res = await fetch(value)
-      if (!res.ok) return fail([`bank fetch failed: HTTP ${res.status}`])
-      data = await res.json()
+      data = await fetchBankJson(value)
     } catch (e) {
       return fail([`bank fetch failed: ${(e as Error).message}`])
     }
   } else if (value.endsWith('.json')) {
     source = value
     try {
-      const res = await fetch(value)
-      if (!res.ok) return fail([`bank fetch failed: HTTP ${res.status}`])
-      data = await res.json()
+      data = await fetchBankJson(value)
     } catch (e) {
       return fail([`bank fetch failed: ${(e as Error).message}`])
     }

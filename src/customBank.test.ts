@@ -1,5 +1,7 @@
-import { beforeEach, describe, expect, it } from 'vitest'
+import { beforeEach, describe, expect, it, vi } from 'vitest'
 import {
+  BANK_FETCH_TIMEOUT_MS,
+  BANK_MAX_BYTES,
   BANK_PARAM,
   getCustomBank,
   loadCustomBankParam,
@@ -182,6 +184,75 @@ describe('loadCustomBankParam', () => {
     const result = await loadCustomBankParam(hrefWithBank('demo-bank.json'))
     expect(result!.source).toBe('demo-bank.json')
     expect(result!.name).toBe('demo-bank')
+  })
+})
+
+// Guards on the ?bank= fetch (#37): the value is player-supplied, so a shared
+// link can point at a stalled or hostile host. The fetch must time out and the
+// body must be size-capped, both surfacing through the existing error path.
+describe('guarded ?bank= fetch', () => {
+  // Install a fetch mock that never resolves on its own; rejects on abort.
+  function mockStalledFetch(): void {
+    Object.defineProperty(window, 'fetch', {
+      configurable: true,
+      value: (_url: unknown, init?: { signal?: AbortSignal }) =>
+        new Promise((_resolve, reject) => {
+          init?.signal?.addEventListener('abort', () =>
+            reject(new DOMException('The operation was aborted.', 'AbortError')),
+          )
+        }),
+    })
+  }
+
+  function restoreFetch(original: typeof window.fetch): void {
+    Object.defineProperty(window, 'fetch', { configurable: true, value: original })
+  }
+
+  it('loads a valid bank through the guarded fetch path', async () => {
+    const original = window.fetch
+    Object.defineProperty(window, 'fetch', {
+      configurable: true,
+      value: () => Promise.resolve(new Response(JSON.stringify([bankQuestion()]))),
+    })
+    try {
+      const result = await loadCustomBankParam(hrefWithBank('ok-bank.json'))
+      expect(result!.errors).toEqual([])
+      expect(result!.questions).toHaveLength(1)
+    } finally {
+      restoreFetch(original)
+    }
+  })
+
+  it('gives up on a stalled host after the timeout', async () => {
+    vi.useFakeTimers()
+    const original = window.fetch
+    mockStalledFetch()
+    try {
+      const pending = loadCustomBankParam(hrefWithBank('slow-bank.json'))
+      await vi.advanceTimersByTimeAsync(BANK_FETCH_TIMEOUT_MS)
+      const result = await pending
+      expect(result!.questions).toEqual([])
+      expect(result!.errors[0]).toMatch(`bank fetch failed: timed out after ${BANK_FETCH_TIMEOUT_MS / 1000}s`)
+    } finally {
+      vi.useRealTimers()
+      restoreFetch(original)
+    }
+  })
+
+  it('rejects a body larger than the cap before parsing it', async () => {
+    const original = window.fetch
+    const oversized = new Uint8Array(BANK_MAX_BYTES + 1) // one byte over the cap
+    Object.defineProperty(window, 'fetch', {
+      configurable: true,
+      value: () => Promise.resolve(new Response(oversized)),
+    })
+    try {
+      const result = await loadCustomBankParam(hrefWithBank('big-bank.json'))
+      expect(result!.questions).toEqual([])
+      expect(result!.errors[0]).toMatch(/byte limit/)
+    } finally {
+      restoreFetch(original)
+    }
   })
 })
 
