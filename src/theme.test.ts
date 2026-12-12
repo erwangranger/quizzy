@@ -17,7 +17,7 @@ import { beforeEach, describe, expect, it } from 'vitest'
 import { mount } from '@vue/test-utils'
 import { createPinia, setActivePinia } from 'pinia'
 import About from './components/About.vue'
-import { SCHEMES, SCHEME_KEY, applyScheme, isValidScheme, loadScheme } from './theme'
+import { SCHEMES, SCHEME_KEY, THEME_COLORS, applyScheme, isValidScheme, loadScheme } from './theme'
 
 // ---- palette parsing -------------------------------------------------------
 
@@ -123,10 +123,10 @@ describe('shipped scheme palettes', () => {
       })
 
       it('keeps large header text readable on the bare gradient (>= 3.0)', () => {
-        // The h1 header (2em, weight 900) is the only text allowed bare on
-        // the gradient; WCAG large-text threshold is 3.0. Functional-size
-        // text on the gradient must use the --c-shade backing instead and
-        // meets 4.5 over the composite (asserted below).
+        // The h1 header (2em, UA-default bold 700) is the only text allowed
+        // bare on the gradient; WCAG large-text threshold is 3.0. Functional
+        // gradient text must use the --c-shade backing instead and meets 4.5
+        // over the composite (asserted below).
         const stops = [t['--c-bg-start'], t['--c-bg-end']]
         const worst = [...stops].sort((a, b) => lum(b) - lum(a))[0]
         expect(ratio(t['--c-ink'], worst)).toBeGreaterThanOrEqual(3.0)
@@ -249,6 +249,31 @@ describe('colour scheme picker', () => {
     applyScheme('rainbow')
     expect(document.documentElement.dataset.scheme).toBe('rainbow')
   })
+
+  it('tints the browser chrome meta with the active scheme (#26)', () => {
+    document.head.innerHTML = '<meta name="theme-color" content="#1187d6">'
+    const meta = () => document.querySelector('meta[name="theme-color"]') as HTMLMetaElement
+    applyScheme('dark')
+    expect(meta().getAttribute('content')).toBe(THEME_COLORS.dark)
+    applyScheme('sunset')
+    expect(meta().getAttribute('content')).toBe(THEME_COLORS.sunset)
+    applyScheme('default')
+    expect(meta().getAttribute('content')).toBe(THEME_COLORS.default)
+    // an unknown id changes nothing at all, chrome included
+    applyScheme('rainbow')
+    expect(meta().getAttribute('content')).toBe(THEME_COLORS.default)
+    document.head.innerHTML = ''
+  })
+
+  it('switches the chrome tint from the picker like the scheme itself', () => {
+    document.head.innerHTML = '<meta name="theme-color" content="#1187d6">'
+    const wrapper = mountAbout()
+    void wrapper.find('select.scheme-select').setValue('grape')
+    const meta = document.querySelector('meta[name="theme-color"]') as HTMLMetaElement
+    expect(meta.getAttribute('content')).toBe(THEME_COLORS.grape)
+    wrapper.unmount()
+    document.head.innerHTML = ''
+  })
 })
 
 // ---- pre-paint drift guard -------------------------------------------------
@@ -264,4 +289,39 @@ describe('index.html pre-paint script', () => {
     expect(appScript).toBeGreaterThan(paintScript)
     expect(html).toMatch(/documentElement\.dataset\.scheme\s*=\s*scheme/)
   })
+
+  it('pre-paints the chrome color from a copy pinned to THEME_COLORS (#26)', () => {
+    // module imports do not run before first paint, so index.html carries a
+    // literal copy of the per-scheme chrome colors; this guard fails if that
+    // copy and the module's THEME_COLORS ever drift apart
+    const script = html.slice(html.indexOf('<script>'), html.indexOf('</script>'))
+    const pairs = [...script.matchAll(/([a-z]+):\s*'(#[0-9a-fA-F]{6})'/g)]
+    const prePaint = Object.fromEntries(pairs.map((m) => [m[1], m[2].toLowerCase()]))
+    expect(Object.keys(prePaint).sort()).toEqual([...SCHEMES.map((s) => s.id)].sort())
+    for (const [id, color] of Object.entries(prePaint)) {
+      expect(color, `pre-paint ${id}`).toBe(THEME_COLORS[id].toLowerCase())
+    }
+  })
+
+  it('ships no stale chrome color anywhere in the head (#26)', () => {
+    // #5CDB80 was the pre-#26 static tint; it must not survive anywhere
+    expect(html).not.toContain('#5CDB80')
+    const meta = html.match(/<meta name="theme-color" content="(#[0-9a-fA-F]{6})">/)
+    expect(meta).not.toBeNull()
+    expect((meta as RegExpMatchArray)[1].toLowerCase()).toBe(THEME_COLORS.default.toLowerCase())
+  })
+})
+
+// ---- chrome color drift guard ----------------------------------------------
+
+describe('THEME_COLORS vs the token file (#26)', () => {
+  it('equals each scheme\'s --c-bg-end (the gradient top, touching the chrome)', () => {
+    for (const p of palettes) {
+      expect(THEME_COLORS[p.id]?.toLowerCase(), p.id).toBe(t_low(p))
+    }
+  })
+
+  function t_low(p: Palette): string {
+    return p.tokens['--c-bg-end'].toLowerCase()
+  }
 })
