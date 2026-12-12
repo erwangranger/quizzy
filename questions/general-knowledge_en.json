@@ -9726,5 +9726,347 @@
     "question": "In chess, what is the position called where the player to move has no legal move but is not in check?",
     "reviewed": true,
     "source_url": "https://en.wikipedia.org/wiki/Stalemate"
+  },
+  {
+    "as_of": null,
+    "category": "music",
+    "correct_answer": "4",
+    "difficulty": 1,
+    "explanation": "The violin's four strings are tuned G, D, A and E, a fifth apart from neighbour to neighbour.",
+    "id": "musi-0013",
+    "incorrect_answers": [
+      "5",
+      "6",
+      "3",
+      "One for each day it takes to tune"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "A standard violin has how many strings?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Violin"
+  },
+  {
+    "as_of": null,
+    "category": "music",
+    "correct_answer": "The brass family",
+    "difficulty": 1,
+    "explanation": "Brass players buzz their lips into a mouthpiece to vibrate the instrument's coiled tubing.",
+    "id": "musi-0014",
+    "incorrect_answers": [
+      "The woodwind family",
+      "The string family",
+      "The percussion family",
+      "The loud family at reunions"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "The trumpet belongs to which family of musical instruments?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Brass_instrument"
+  },
+  {
+    "as_of": null,
+    "category": "music",
+    "correct_answer": "Tempo",
+    "difficulty": 1,
+    "explanation": "Tempo is measured in beats per minute; timbre is tone color, and pitch is how high or low a note sits.",
+    "id": "musi-0015",
+    "incorrect_answers": [
+      "Timbre",
+      "Rhythm",
+      "Pitch",
+      "Whatever the drummer feels like"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "What is the musical term for the speed of a piece of music?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Tempo"
+  },
+  {
+    "as_of": null,
+    "category": "music",
+    "correct_answer": "Led Zeppelin",
+    "difficulty": 2,
+    "explanation": "The track closes Led Zeppelin's untitled fourth album and stands among the most celebrated songs in rock history.",
+    "id": "musi-0016",
+    "incorrect_answers": [
+      "Deep Purple",
+      "Black Sabbath",
+      "Pink Floyd",
+      "The hot air balloon shop"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which British band released the eight-minute epic Stairway to Heaven in 1971?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Stairway_to_Heaven"
+  },
+  {
+    "as_of": null,
+    "category": "music",
+    "correct_answer": "Play loudly",
+    "difficulty": 2,
+    "explanation": "Forte means loud and piano means soft; composers grade the range from ppp to fff.",
+    "id": "musi-0017",
+    "incorrect_answers": [
+      "Play softly",
+      "Play quickly",
+      "Play slowly",
+      "Play in a fort"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "In musical dynamics, what does the marking forte instruct the player to do?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Dynamics_(music)"
+  },
+  {
+    "as_of": null,
+    "category": "music",
+    "correct_answer": "Dublin",
+    "difficulty": 3,
+    "explanation": "Handel's Messiah was first performed in Dublin in April 1742, at a charity benefit.",
+    "id": "musi-0018",
+    "incorrect_answers": [
+      "London",
+      "Vienna",
+      "Salzburg",
+      "Messiah-chusetts"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which city hosted the 1742 premiere of Handel's oratorio Messiah?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Messiah_(Handel)"
+  },
+  {
+    "as_of": null,
+    "category": "food-drink",
+    "correct_answer": "Chickpeas",
+    "difficulty": 1,
+    "explanation": "Hummus blends cooked chickpeas with tahini, lemon and garlic; the word means \"chickpea\" in Arabic.",
+    "id": "food-0013",
+    "incorrect_answers": [
+      "Lentils",
+      "White beans",
+      "Peanuts",
+      "The chickpea's ego"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "What is the main ingredient of the Middle Eastern dip hummus?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Hummus"
+  },
+  {
+    "as_of": null,
+    "category": "food-drink",
+    "correct_answer": "Basil",
+    "difficulty": 1,
+    "explanation": "Pesto alla genovese pounds basil with pine nuts, garlic, cheese and olive oil.",
+    "id": "food-0014",
+    "incorrect_answers": [
+      "Parsley",
+      "Cilantro",
+      "Mint",
+      "Slimy green paint"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which herb gives traditional Italian pesto its green colour?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Pesto"
+  },
+  {
+    "as_of": null,
+    "category": "food-drink",
+    "correct_answer": "Fermented grapes",
+    "difficulty": 1,
+    "explanation": "Yeast turns grape sugars into alcohol; mead comes from honey and beer from barley.",
+    "id": "food-0015",
+    "incorrect_answers": [
+      "Distilled grain",
+      "Fermented honey",
+      "Brewed barley",
+      "Grape juice that lied on its resume"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Wine is an alcoholic drink made from what?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Wine"
+  },
+  {
+    "as_of": null,
+    "category": "food-drink",
+    "correct_answer": "Brazil",
+    "difficulty": 2,
+    "explanation": "Brazil has led world coffee production for more than a century; Vietnam ranks second, powered mostly by robusta beans.",
+    "id": "food-0016",
+    "incorrect_answers": [
+      "Colombia",
+      "Vietnam",
+      "Ethiopia",
+      "The land of decaf"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which country grows and exports the most coffee in the world?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/List_of_countries_by_coffee_production"
+  },
+  {
+    "as_of": null,
+    "category": "food-drink",
+    "correct_answer": "Sushi",
+    "difficulty": 2,
+    "explanation": "Real wasabi comes from a plant grown in mountain streams; most wasabi served outside Japan is horseradish dyed green.",
+    "id": "food-0017",
+    "incorrect_answers": [
+      "Ramen",
+      "Tempura",
+      "Miso soup",
+      "The airport toothpaste people dare you to try"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Wasabi, the fiery green paste, is traditionally served alongside which vinegared-rice dish?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Wasabi"
+  },
+  {
+    "as_of": null,
+    "category": "food-drink",
+    "correct_answer": "Tequila",
+    "difficulty": 2,
+    "explanation": "A margarita mixes tequila with orange liqueur and lime juice, served with or without salt on the rim.",
+    "id": "food-0018",
+    "incorrect_answers": [
+      "Vodka",
+      "Rum",
+      "Gin",
+      "Grandma's cough syrup"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which spirit forms the base of a margarita cocktail?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Margarita"
+  },
+  {
+    "as_of": null,
+    "category": "technology",
+    "correct_answer": "Apple",
+    "difficulty": 1,
+    "explanation": "Steve Jobs unveiled the original iPhone in January 2007 as a phone, an iPod and an internet communicator in one device.",
+    "id": "tech-0013",
+    "incorrect_answers": [
+      "Samsung",
+      "Google",
+      "Nokia",
+      "The banana phone company"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which company launched the iPhone in 2007?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/IPhone"
+  },
+  {
+    "as_of": null,
+    "category": "technology",
+    "correct_answer": "An error in the code",
+    "difficulty": 1,
+    "explanation": "Engineers trace the word to early computing: a real moth found in a Harvard relay in 1947 was taped into the logbook as the first actual case of bug being found.",
+    "id": "tech-0014",
+    "incorrect_answers": [
+      "A computer virus",
+      "A power cut",
+      "A hardware crash",
+      "The intern's fault, always"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "In software, what is a \"bug\"?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Software_bug"
+  },
+  {
+    "as_of": null,
+    "category": "technology",
+    "correct_answer": "Paul Allen",
+    "difficulty": 1,
+    "explanation": "Gates and Allen started Microsoft to write software for the Altair 8800; Ballmer joined years later, in 1980.",
+    "id": "tech-0015",
+    "incorrect_answers": [
+      "Steve Ballmer",
+      "Steve Jobs",
+      "Paul McCartney",
+      "Bill's accountant"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Bill Gates co-founded Microsoft in 1975 with which childhood friend?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+  {
+    "as_of": null,
+    "category": "technology",
+    "correct_answer": "HyperText Transfer Protocol",
+    "difficulty": 2,
+    "explanation": "HTTP is the request-and-response protocol browsers use to fetch web pages from servers.",
+    "id": "tech-0016",
+    "incorrect_answers": [
+      "HighText Transfer Protocol",
+      "HyperText Transit Program",
+      "HyperTransfer Text Process",
+      "Help, This Thing Please"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "What does the internet protocol HTTP stand for?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol"
+  },
+  {
+    "as_of": null,
+    "category": "technology",
+    "correct_answer": "Linux",
+    "difficulty": 2,
+    "explanation": "Linus Torvalds released Linux in 1991, and Tux the penguin became its mascot a few years later.",
+    "id": "tech-0017",
+    "incorrect_answers": [
+      "Unix",
+      "Windows",
+      "macOS",
+      "Antarctica OS"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which operating system's mascot is a penguin named Tux?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Linux"
+  },
+  {
+    "as_of": null,
+    "category": "technology",
+    "correct_answer": "Ada Lovelace",
+    "difficulty": 3,
+    "explanation": "Ada Lovelace wrote an algorithm for Babbage's Analytical Engine in 1843 and foresaw machines that could manipulate symbols, not just numbers.",
+    "id": "tech-0018",
+    "incorrect_answers": [
+      "Grace Hopper",
+      "Mary Somerville",
+      "Hedy Lamarr",
+      "The Analytical Engine's HR department"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which 19th-century mathematician, working from Charles Babbage's designs, is often called the first computer programmer?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Ada_Lovelace"
   }
 ]
