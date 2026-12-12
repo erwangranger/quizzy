@@ -21,6 +21,10 @@ Open work only. Finished work lives in `CHANGELOG.md` and git history; the roadm
 ## Custom deck paste/upload (shipped 2026-12-11)
 - Both halves shipped: `?bank=` URLs (remote, relative, inline base64) + the About quick-launch list, and the Starter paste/upload loader (file picker + paste box, readable error lines, category chips refresh). See CHANGELOG "Custom question banks" and issue #11.
 
+## Custom deck fold into a collapsed Starter section (open)
+- The shipped loader currently sits unfolded in a chips row. Fold it into a collapsed "Custom" section on the Starter, below the Start button: contents and behavior unchanged (owner request 2026-12-12, mockup in `docs/design/custom-deck-section-mockup.png`).
+- Loaded decks go through the same `customBank` path as `?bank=` (Custom chip preset, option shuffle, recency handling) and get the same lenient custom-bank normalization/validation on load; a URL-loaded deck and a loaded one must behave identically.
+
 ## Test coverage gaps (2026-11-07, from the game-over modal regression)
 The modal bug (render line dropped from `App.vue` in 0762018, no test caught it) exposed a structural gap: the suite has exactly one component-mount test (`app-game-over.test.ts`, solo happy path). Nothing mounts App at intro, in multiplayer, or mid-reveal, so every conditional render branch is dark. Audit from 2026-11-07 (three read-only passes: render wiring, store actions/getters, persistence/locales/analytics flows):
 
