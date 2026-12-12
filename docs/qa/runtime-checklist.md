@@ -83,3 +83,15 @@ with fixed output schemas; the verdict stays with the named QA agent.
 Verdicts use exactly three words: PASS, PASS-with-notes, FAIL (with the blocking reason).
 Every runtime receipt carries one line `runtime items: <done | N/A + reason | pending>`.
 A merge-ready verdict with pending runtime items is not merge-ready.
+
+## D. Length-tell audit scope (pending batches)
+
+The shipped gate (validate lane) audits `public/` and `questions/` only; discovery is
+non-recursive and path-based, so files sitting in `questions/pending/` stay out of the
+shipped gate while they remain drafts there. Any PR that promotes pending files into the
+shipped scope carries a full gate at both bars, with the audit pointed at the pending
+path explicitly at promotion time:
+
+    python3 scripts/length_tell_audit.py --both questions/pending
+
+No code change is needed; the tool already accepts any path.
