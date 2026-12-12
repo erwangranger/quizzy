@@ -47,7 +47,7 @@ if (files.length === 0) {
 }
 
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/
-const HTML_ENTITY = /&[a-zA-Z]+;|&#\d+;/
+const HTML_ENTITY = /&[a-zA-Z]+;|&#\d+;|&#x[0-9a-fA-F]+;/
 const MONTH_YEAR = /(January|February|March|April|May|June|July|August|September|October|November|December|janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre) 20\d{2}/
 
 // Normalized token set of a question, for near-duplicate detection
@@ -66,7 +66,22 @@ function tokens(text) {
 function jaccard(a, b) {
   let shared = 0
   for (const t of a) if (b.has(t)) shared++
-  return shared / (a.size + b.size - shared)
+  const denom = a.size + b.size - shared
+  // Two empty token sets (e.g. questions of only punctuation) have no
+  // similarity: 0/0 would be NaN, and NaN < NEAR_DUPLICATE is false, which
+  // reported the pair as a near-duplicate with "similarity NaN".
+  return denom === 0 ? 0 : shared / denom
+}
+
+// Same boundary rule as src/questions/schema.ts: a ., ! or ? run followed
+// (after optional whitespace) by a word starting with a letter, with at
+// least three letters before the punctuation so abbreviations like "Dr."
+// ("The Cabinet of Dr. Caligari") stay inside their sentence. Boundaries
+// are counted, so trailing punctuation never adds a phantom sentence.
+const SENTENCE_BOUNDARY = /(?<=\p{L}{3})[.!?]+\s*(?=\p{L})|(?<=\p{L})[.!?]+(?=\p{L})/gu
+
+function countSentences(text) {
+  return (text.match(SENTENCE_BOUNDARY)?.length ?? 0) + 1
 }
 
 const allQuestions = []
@@ -121,7 +136,7 @@ for (const path of files) {
       fail(path, id, 'explanation must be a non-empty string')
     } else {
       if (q.explanation.length > 400) fail(path, id, `explanation exceeds 400 characters (${q.explanation.length})`)
-      const sentences = q.explanation.split(/[.!?]+\s/).filter((s) => s.trim().length > 0).length
+      const sentences = countSentences(q.explanation)
       if (sentences > 3) fail(path, id, `explanation must be 1-3 sentences, found ${sentences}`)
       if (q.correct_answer && q.explanation.includes(q.correct_answer)) {
         // explanation may mention the answer but must add context; a pure restatement is shorter than the answer plus 20 chars
@@ -155,7 +170,9 @@ for (const path of files) {
       const norm = q.question.trim().toLowerCase()
       if (seenTexts.has(norm)) fail(path, q.id, `duplicate question text (also ${seenTexts.get(norm)})`)
       else seenTexts.set(norm, q.id)
-      allQuestions.push({ path, id: q.id, lang: q.lang, pending: path.startsWith(PENDING_DIR), tokens: tokens(q.question) })
+      // The trailing slash anchors the prefix: a top-level
+      // questions/pending-*.json is a shipped file (warnings), not pending.
+      allQuestions.push({ path, id: q.id, lang: q.lang, pending: path.startsWith(PENDING_DIR + '/'), tokens: tokens(q.question) })
     }
   }
 }
