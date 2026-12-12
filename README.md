@@ -95,6 +95,8 @@ npm run bank:encode -- questions/my-bank.json   # prints share URLs (inline + re
 
 When a bank URL loads, the game presets itself: a **Custom** category chip preselected — labelled `Custom: {bank}` from the file or URL name (e.g. `Custom: demo-bank`; inline banks show just `Custom: inline`) — the bank's language, and a fitting default question count. Draw, recency and the 5-way shuffle behave exactly as with the built-in banks.
 
+The language preset applies to the whole interface, not just the questions: loading an English bank while playing in Français switches the UI to English. That is by design, and the Language control on the start screen switches back.
+
 ## Weekly news questions
 
 A Claude Code Desktop scheduled task on the owner's laptop writes about 10 English and 10 French Recent News questions every week and opens a pull request. The recipe it follows is [`.claude/commands/news-questions.md`](.claude/commands/news-questions.md). You can also run it by hand with `/news-questions` (e.g. `/news-questions count=5`).
