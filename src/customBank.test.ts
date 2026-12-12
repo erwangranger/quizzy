@@ -5,6 +5,7 @@ import {
   BANK_PARAM,
   getCustomBank,
   loadCustomBankParam,
+  loadCustomBankText,
   normalizeCustomBank,
   normalizeCustomQuestion,
   presetSetup,
@@ -14,6 +15,7 @@ import {
   customBankName,
 } from './customBank'
 import { drawQuestions, loadAllQuestions, getCategories } from './questions/questionBank'
+import { bundledPoolIndex } from './questions/bundled'
 import type { Question } from './questions/schema'
 
 // jsdom localStorage needs --localstorage-file; provide an in-memory mock so
@@ -33,7 +35,10 @@ Object.defineProperty(window, 'localStorage', {
 
 function bankQuestion(overrides: Record<string, unknown> = {}): Record<string, unknown> {
   return {
-    question: 'Which river flows through Montreal?',
+    // A player-supplied ask, NOT a bundled question: with the cross-pool
+    // uniqueness gate (#44) a fixture sharing a bundled id or text would be
+    // dropped before any assertion runs.
+    question: 'Which river flows through the Gaspé Peninsula?',
     correct_answer: 'Saint Lawrence River',
     incorrect_answers: ['Ottawa River', 'Hudson River', 'Richelieu River', 'A very wide creek'],
     explanation: 'Montreal sits on an island at the confluence of the Saint Lawrence and Ottawa rivers.',
@@ -368,5 +373,54 @@ describe('custom bank integration', () => {
     expect(keys).toEqual(
       ['as_of', 'category', 'correct_answer', 'difficulty', 'explanation', 'id', 'incorrect_answers', 'lang', 'origin', 'question', 'reviewed', 'source_url'].sort(),
     )
+  })
+})
+
+// Cross-pool uniqueness (#44): a bank item sharing an id or normalized text
+// with a bundled question must be dropped with an error line, so the play
+// pool never holds two entries drawQuestions can return in one draw. The
+// within-one-bank dedupe above keeps its own behavior.
+describe('custom-bank collisions with the bundled pool (#44)', () => {
+  it('drops a bank item whose id already exists in the bundled pool', () => {
+    const bundled = loadAllQuestions()[0]
+    const { questions, errors } = normalizeCustomBank(
+      [bankQuestion(), bankQuestion({ id: bundled.id })],
+      bundledPoolIndex(),
+    )
+    expect(questions).toHaveLength(1)
+    expect(questions[0].id).toBe('bank-0001')
+    expect(errors).toEqual([`question 1 [${bundled.id}]: duplicate id (already in the bundled pool)`])
+  })
+
+  it('drops a bank item whose normalized text already exists in the bundled pool', () => {
+    const bundled = loadAllQuestions()[0]
+    // Different id, same ask in another case: the text normalization must
+    // match the bundled side, not compare raw strings.
+    const { questions, errors } = normalizeCustomBank(
+      [bankQuestion({ id: 'bank-0009', question: bundled.question.toUpperCase() })],
+      bundledPoolIndex(),
+    )
+    expect(questions).toHaveLength(0)
+    expect(errors).toEqual(['question 0 [bank-0009]: duplicate question text (already in the bundled pool)'])
+  })
+
+  it('still loads a bank without bundled collisions', () => {
+    const { questions, errors } = normalizeCustomBank(
+      [bankQuestion(), bankQuestion({ id: 'own-0001', question: 'Entirely fresh ask?' })],
+      bundledPoolIndex(),
+    )
+    expect(errors).toEqual([])
+    expect(questions).toHaveLength(2)
+  })
+
+  it('loadCustomBankText feeds the bundled pool in: colliding items are dropped with an error line', () => {
+    const bundled = loadAllQuestions()[0]
+    const result = loadCustomBankText(
+      JSON.stringify([bankQuestion({ id: bundled.id }), bankQuestion({ id: 'own-0001', question: 'Entirely fresh ask?' })]),
+      'collide.json',
+    )
+    expect(result.questions).toHaveLength(1)
+    expect(result.questions[0].id).toBe('own-0001')
+    expect(result.errors).toEqual([`question 0 [${bundled.id}]: duplicate id (already in the bundled pool)`])
   })
 })
