@@ -6954,6 +6954,443 @@
     "reviewed": true
   },
   {
+    "id": "geo-fr-0084",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 3,
+    "question": "Quel fleuve, qui prend sa source dans les collines de Valdaï et se jette dans la mer Caspienne après 3 690 km, est le plus long d'Europe ?",
+    "correct_answer": "La Volga",
+    "incorrect_answers": [
+      "Le Danube",
+      "Le Rhin",
+      "Le Dniepr",
+      "La Loire, mais en roller"
+    ],
+    "explanation": "Elle coule des collines de Valdaï jusqu'à la mer Caspienne, sur 3 690 km, un axe vital de la Russie européenne.",
+    "source_url": "https://fr.wikipedia.org/wiki/Volga",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "geo-fr-0085",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 3,
+    "question": "Quel fleuve d'Amérique du Sud, avec un débit moyen de 209 000 m³/s à l'estuaire, est le plus puissant du monde ?",
+    "correct_answer": "L'Amazone",
+    "incorrect_answers": [
+      "Le Mississippi",
+      "Le Congo",
+      "Le Yangtsé",
+      "Le canal de mon village"
+    ],
+    "explanation": "À l'estuaire, son débit moyen de 209 000 m³/s (1973-1990) dépasse de loin celui de tous les fleuves de la planète.",
+    "source_url": "https://fr.wikipedia.org/wiki/Amazone_(fleuve)",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "geo-fr-0086",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 3,
+    "question": "Quel lac de Sibérie, dont la colonne d'eau atteint jusqu'à 1 642 mètres, est le plus profond du monde ?",
+    "correct_answer": "Le lac Baïkal",
+    "incorrect_answers": [
+      "La mer Caspienne",
+      "Le lac Tanganyika",
+      "Le lac Supérieur",
+      "La piscine de mon immeuble"
+    ],
+    "explanation": "Sa colonne d'eau descend jusqu'à 1 642 mètres, un record mondial pour un lac.",
+    "source_url": "https://fr.wikipedia.org/wiki/Lac_Baïkal",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "geo-fr-0087",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 3,
+    "question": "Quel plan d'eau salé du Proche-Orient, à −441 mètres d'altitude, est le point émergé le plus bas de la surface du globe ?",
+    "correct_answer": "La mer Morte",
+    "incorrect_answers": [
+      "La mer Caspienne",
+      "La mer d'Aral",
+      "La mer Rouge",
+      "Le bassin des Tuileries"
+    ],
+    "explanation": "Le point émergé le plus bas de la surface du globe se trouve sur ses rives, à 441 mètres sous le niveau de la mer.",
+    "source_url": "https://fr.wikipedia.org/wiki/Mer_Morte",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "geo-fr-0088",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 2,
+    "question": "Quel fleuve d'Europe centrale et orientale coule à travers ou au bord des capitales Vienne, Bratislava, Budapest et Belgrade ?",
+    "correct_answer": "Le Danube",
+    "incorrect_answers": [
+      "Le Rhin",
+      "L'Oder",
+      "La Vistule",
+      "Le métro de Dijon, ligne 4"
+    ],
+    "explanation": "Le fleuve coule à travers ou au bord de quatre capitales : Vienne, Bratislava, Budapest et Belgrade.",
+    "source_url": "https://fr.wikipedia.org/wiki/Danube",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "geo-fr-0089",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 1,
+    "question": "Quelle montagne de l'Himalaya, à la frontière entre le Népal et la Chine, est la plus haute du monde ?",
+    "correct_answer": "L'Everest",
+    "incorrect_answers": [
+      "Le K2",
+      "L'Annapurna",
+      "Le Kangchenjunga",
+      "L'escalier de la tour Montparnasse"
+    ],
+    "explanation": "La mesure officielle annoncée en décembre 2020 par la Chine et le Népal porte son altitude à 8 848,86 mètres.",
+    "source_url": "https://fr.wikipedia.org/wiki/Everest",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "geo-fr-0090",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 3,
+    "question": "Quel volcan tanzanien, dont le pic Uhuru culmine à 5 891,8 mètres, abrite le point culminant de l'Afrique ?",
+    "correct_answer": "Le Kilimandjaro",
+    "incorrect_answers": [
+      "Le mont Kenya",
+      "L'Atlas",
+      "Le mont Cameroun",
+      "La butte Montmartre, en grimpette"
+    ],
+    "explanation": "Le pic Uhuru, sur le volcan Kibo, culmine à 5 891,8 mètres : c'est le point le plus haut du continent africain.",
+    "source_url": "https://fr.wikipedia.org/wiki/Kilimandjaro",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "geo-fr-0091",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 1,
+    "question": "Quel océan, bordé par l'Asie et l'Amérique, est le plus vaste du globe terrestre ?",
+    "correct_answer": "L'océan Pacifique",
+    "incorrect_answers": [
+      "L'océan Atlantique",
+      "L'océan Indien",
+      "L'océan Arctique",
+      "Le grand bassin de la Croix-Rousse"
+    ],
+    "explanation": "C'est le plus vaste des océans du globe terrestre, entre les côtes d'Asie et d'Amérique.",
+    "source_url": "https://fr.wikipedia.org/wiki/Océan_Pacifique",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "geo-fr-0092",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 2,
+    "question": "Quel canal maritime de 80 km de long, en Amérique centrale, relie l'océan Pacifique et l'océan Atlantique ?",
+    "correct_answer": "Le canal de Panama",
+    "incorrect_answers": [
+      "Le canal de Suez",
+      "Le canal de Corinthe",
+      "Le canal du Midi",
+      "Le canal de mon jardin, en sifflant"
+    ],
+    "explanation": "Sur environ 80 km, il traverse l'isthme de Panama et relie le golfe de Panama, sur le Pacifique, à la mer des Caraïbes.",
+    "source_url": "https://fr.wikipedia.org/wiki/Canal_de_Panama",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "geo-fr-0093",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 2,
+    "question": "Quel désert chaud d'Afrique du Nord, plus vaste du monde, couvre plus de 8,5 millions de km² ?",
+    "correct_answer": "Le Sahara",
+    "incorrect_answers": [
+      "Le désert du Gobi",
+      "Le Kalahari",
+      "Le désert d'Atacama",
+      "Mon tapis de salon, en été"
+    ],
+    "explanation": "Plus vaste désert chaud du monde, il couvre plus de 8,5 millions de km² dans la partie nord du continent africain.",
+    "source_url": "https://fr.wikipedia.org/wiki/Sahara",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "geo-fr-0094",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 2,
+    "question": "Quelle capitale, située à 250 km au sud du cercle polaire arctique, est la plus septentrionale d'un État souverain ?",
+    "correct_answer": "Reykjavik",
+    "incorrect_answers": [
+      "Oslo",
+      "Helsinki",
+      "Copenhague",
+      "Le village du Père Noël, en Laponie"
+    ],
+    "explanation": "À 250 km au sud du cercle polaire arctique, la capitale islandaise est la plus septentrionale d'un État souverain.",
+    "source_url": "https://fr.wikipedia.org/wiki/Reykjavik",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "hist-fr-0084",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 2,
+    "question": "Quel empereur des Français remporte la bataille d'Austerlitz, le 2 décembre 1805, face aux armées russes et autrichiennes ?",
+    "correct_answer": "Napoléon Ier",
+    "incorrect_answers": [
+      "Louis-Philippe",
+      "Napoléon III",
+      "Le duc de Wellington",
+      "Napoléon, mais en short"
+    ],
+    "explanation": "Le 2 décembre 1805, la Grande Armée défait les troupes russes et autrichiennes entre Brünn et Austerlitz, en Moravie.",
+    "source_url": "https://fr.wikipedia.org/wiki/Bataille_d'Austerlitz",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "hist-fr-0085",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 1,
+    "question": "En quelle année les forces aéronavales japonaises mènent-elles l'attaque surprise de Pearl Harbor ?",
+    "correct_answer": "1941",
+    "incorrect_answers": [
+      "1939",
+      "1945",
+      "1917",
+      "Lundi, à l'heure du café"
+    ],
+    "explanation": "Le 7 décembre, la base navale d'Oahu, à Hawaï, est frappée sans déclaration préalable par les forces aéronavales japonaises.",
+    "source_url": "https://fr.wikipedia.org/wiki/Attaque_de_Pearl_Harbor",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "hist-fr-0086",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 3,
+    "question": "Quel sultan ottoman prend Constantinople le 29 mai 1453, gagnant ainsi l'épithète de Fatih ?",
+    "correct_answer": "Mehmed II",
+    "incorrect_answers": [
+      "Soliman le Magnifique",
+      "Osman Ier",
+      "Abdülhamid II",
+      "Le sultan du café d'en bas"
+    ],
+    "explanation": "Après un siège commencé en avril, le sultan entre dans la ville le 29 mai 1453 et y gagne le titre de Fatih, le Conquérant.",
+    "source_url": "https://fr.wikipedia.org/wiki/Chute_de_Constantinople",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "hist-fr-0087",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 1,
+    "question": "En quelle année éclate la Première Guerre mondiale ?",
+    "correct_answer": "1914",
+    "incorrect_answers": [
+      "1918",
+      "1939",
+      "1899",
+      "En l'an 2000, bug compris"
+    ],
+    "explanation": "L'attentat de Sarajevo du 28 juin précède de quelques semaines le début des hostilités, qui s'achèvent en 1918.",
+    "source_url": "https://fr.wikipedia.org/wiki/Première_Guerre_mondiale",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "hist-fr-0088",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 3,
+    "question": "Quelle reine d'Égypte antique, compagne de Jules César puis de Marc Antoine, meurt à Alexandrie le 12 août 30 av. J.-C. ?",
+    "correct_answer": "Cléopâtre",
+    "incorrect_answers": [
+      "Néfertiti",
+      "Hatchepsout",
+      "Arsinoé II",
+      "La reine du carnaval, en char"
+    ],
+    "explanation": "Reine lagide, elle règne sur l'Égypte de 51 à 30 av. J.-C., alliée à César puis à Marc Antoine.",
+    "source_url": "https://fr.wikipedia.org/wiki/Cléopâtre_VII",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "hist-fr-0089",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 2,
+    "question": "Quelle reine de France, épouse de Louis XVI, monte à l'échafaud le 16 octobre 1793 ?",
+    "correct_answer": "Marie-Antoinette",
+    "incorrect_answers": [
+      "Marie de Médicis",
+      "Catherine de Médicis",
+      "Joséphine de Beauharnais",
+      "La boulangère du coin"
+    ],
+    "explanation": "Épouse de Louis XVI, elle meurt guillotinée le 16 octobre 1793 sur la place de la Révolution, à Paris.",
+    "source_url": "https://fr.wikipedia.org/wiki/Marie-Antoinette_d'Autriche",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "hist-fr-0090",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 2,
+    "question": "Quelle jeune paysanne affirme en 1429 entendre des voix et contribue à lever le siège d'Orléans ?",
+    "correct_answer": "Jeanne d'Arc",
+    "incorrect_answers": [
+      "Jeanne de Flandre",
+      "Marguerite de Valois",
+      "Catherine de Sienne",
+      "Jeanne, mais en trottinette"
+    ],
+    "explanation": "En 1429, cette paysanne de Domrémy convainc le dauphin Charles et permet de lever le siège d'Orléans.",
+    "source_url": "https://fr.wikipedia.org/wiki/Jeanne_d'Arc",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "hist-fr-0091",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 2,
+    "question": "Qui conduit en 1930 la marche du sel, longue de 400 kilomètres d'Ahmedabad à Dandi, contre la taxe britannique ?",
+    "correct_answer": "Gandhi",
+    "incorrect_answers": [
+      "Jawaharlal Nehru",
+      "Muhammad Ali Jinnah",
+      "Subhas Chandra Bose",
+      "Le facteur de Dandi, à vélo"
+    ],
+    "explanation": "De mars à avril 1930, il marche 400 kilomètres d'Ahmedabad à Dandi pour ramasser du sel, défiant la taxe coloniale.",
+    "source_url": "https://fr.wikipedia.org/wiki/Mohandas_Karamchand_Gandhi",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "hist-fr-0092",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 3,
+    "question": "Sur quelle île, rebaptisée San Salvador, Christophe Colomb débarque-t-il le 12 octobre 1492 ?",
+    "correct_answer": "Guanahani",
+    "incorrect_answers": [
+      "Cuba",
+      "Hispaniola",
+      "Jamaïque",
+      "L'île de la tentation, en direct"
+    ],
+    "explanation": "Baptisée San Salvador par Colomb à son arrivée en octobre 1492, cette île porte le nom noté dans son journal de bord.",
+    "source_url": "https://fr.wikipedia.org/wiki/Christophe_Colomb",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "hist-fr-0093",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 2,
+    "question": "Pour quel souverain de la IVe dynastie la Grande Pyramide de Gizeh est-elle édifiée comme tombeau ?",
+    "correct_answer": "Khéops",
+    "incorrect_answers": [
+      "Khafre",
+      "Djéser",
+      "Toutankhamon",
+      "Ali Baba, en passant"
+    ],
+    "explanation": "Édifiée il y a plus de 4 500 ans sous la IVe dynastie, la grande pyramide de Gizeh est supposée être son tombeau.",
+    "source_url": "https://fr.wikipedia.org/wiki/Pyramide_de_Khéops",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "hist-fr-0094",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 1,
+    "question": "En quelle année Louis XVI est-il exécuté sur la place de la Révolution, à Paris ?",
+    "correct_answer": "1793",
+    "incorrect_answers": [
+      "1789",
+      "1794",
+      "1815",
+      "Après une longue grève du roi"
+    ],
+    "explanation": "Le roi meurt guillotiné le 21 janvier 1793, sur la place de la Révolution (actuelle place de la Concorde).",
+    "source_url": "https://fr.wikipedia.org/wiki/Exécution_de_Louis_XVI",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "hist-fr-0095",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 2,
+    "question": "Quel parti prend le pouvoir en Russie lors de la Révolution d'Octobre 1917 ?",
+    "correct_answer": "Le parti bolchevik",
+    "incorrect_answers": [
+      "Le parti menchevik",
+      "Le parti kadet",
+      "Le parti socialiste-révolutionnaire",
+      "Le parti des lapins blancs"
+    ],
+    "explanation": "Dans la nuit du 25 octobre 1917 (7 novembre grégorien), les bolcheviques renversent le gouvernement provisoire.",
+    "source_url": "https://fr.wikipedia.org/wiki/Révolution_d'Octobre",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
     "id": "hist-fr-0073",
     "lang": "fr",
     "category": "history",
@@ -7372,6 +7809,196 @@
     "reviewed": true
   },
   {
+    "id": "scie-fr-0068",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Quel pigment, situé dans les chloroplastes, donne leur couleur verte aux végétaux ?",
+    "correct_answer": "La chlorophylle",
+    "incorrect_answers": [
+      "La mélanine",
+      "L'hémoglobine",
+      "Le carotène",
+      "Le vert de peinture en pot"
+    ],
+    "explanation": "Ces pigments capturent l'énergie lumineuse pour la photosynthèse et donnent leur couleur verte aux feuilles.",
+    "source_url": "https://fr.wikipedia.org/wiki/Chlorophylle",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0069",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Quel organe sécrète l'insuline, la seule hormone hypoglycémiante du corps ?",
+    "correct_answer": "Le pancréas",
+    "incorrect_answers": [
+      "Le foie",
+      "La rate",
+      "Le rein",
+      "Le chou-fleur, organe végétal"
+    ],
+    "explanation": "Sa partie endocrine produit l'insuline, la seule hormone qui fait baisser le taux de sucre dans le sang.",
+    "source_url": "https://fr.wikipedia.org/wiki/Pancréas",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0070",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 1,
+    "question": "Chez l'humain, comme chez tous les mammifères, combien de cavités compte le cœur ?",
+    "correct_answer": "Quatre",
+    "incorrect_answers": [
+      "Trois",
+      "Cinq",
+      "Deux",
+      "Ça dépend du chocolat"
+    ],
+    "explanation": "Chez les mammifères, le cœur se sépare en deux pompes, soit quatre cavités cardiaques en tout.",
+    "source_url": "https://fr.wikipedia.org/wiki/Cœur",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0071",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 1,
+    "question": "Combien de paires de chromosomes compte une cellule humaine normale ?",
+    "correct_answer": "23",
+    "incorrect_answers": [
+      "46",
+      "32",
+      "64",
+      "Ça dépend des voisins"
+    ],
+    "explanation": "Soit 46 chromosomes au total, dont deux sexuels qui déterminent le sexe de la personne.",
+    "source_url": "https://fr.wikipedia.org/wiki/Génome_humain",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0072",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Quel gaz, présent à 78,06 % en volume, est le constituant majoritaire de l'atmosphère terrestre ?",
+    "correct_answer": "L'azote",
+    "incorrect_answers": [
+      "L'oxygène",
+      "Le dioxyde de carbone",
+      "L'hydrogène",
+      "Le bon air de campagne"
+    ],
+    "explanation": "L'air est composé d'environ 78 % de ce gaz en volume, loin devant l'oxygène.",
+    "source_url": "https://fr.wikipedia.org/wiki/Azote",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0073",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Quelle particule élémentaire porte la charge électrique élémentaire, de signe négatif ?",
+    "correct_answer": "L'électron",
+    "incorrect_answers": [
+      "Le proton",
+      "Le neutron",
+      "Le photon",
+      "Le négatiron, en test"
+    ],
+    "explanation": "Cette particule élémentaire porte la plus petite charge électrique observée, de signe négatif.",
+    "source_url": "https://fr.wikipedia.org/wiki/Électron",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0074",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Combien d'os compte le squelette d'un nourrisson, dont beaucoup fusionnent pour n'en laisser que 206 chez l'adulte ?",
+    "correct_answer": "Environ 270",
+    "incorrect_answers": [
+      "Environ 180",
+      "Environ 350",
+      "Environ 220",
+      "Autant que de jouets, presque"
+    ],
+    "explanation": "Beaucoup de ces os fusionnent pendant la croissance, pour en laisser 206 chez l'adulte.",
+    "source_url": "https://fr.wikipedia.org/wiki/Os",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0075",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 1,
+    "question": "Quelle planète du Système solaire doit sa couleur rouge à l'abondance d'hématite, un oxyde de fer, à sa surface ?",
+    "correct_answer": "Mars",
+    "incorrect_answers": [
+      "Vénus",
+      "Jupiter",
+      "Saturne",
+      "La planète des ninjas"
+    ],
+    "explanation": "Sa teinte rouille vient de l'abondance d'hématite amorphe, un oxyde de fer, à sa surface.",
+    "source_url": "https://fr.wikipedia.org/wiki/Mars_(planète)",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0076",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Quel cétacé, long de 25 à 27 mètres, est le plus gros animal vivant à notre époque ?",
+    "correct_answer": "La baleine bleue",
+    "incorrect_answers": [
+      "Le cachalot",
+      "La baleine à bosse",
+      "Le rorqual commun",
+      "Mon oncle au réveillon"
+    ],
+    "explanation": "Longue de 25 à 27 mètres pour environ 130 tonnes, c'est le plus gros animal vivant à notre époque.",
+    "source_url": "https://fr.wikipedia.org/wiki/Baleine_bleue",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0077",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Quelle hormone, produite par le pancréas, fait baisser la glycémie ?",
+    "correct_answer": "L'insuline",
+    "incorrect_answers": [
+      "L'adrénaline",
+      "Le cortisol",
+      "Le glucagon",
+      "L'essence sans plomb"
+    ],
+    "explanation": "Produite par le pancréas, c'est la seule hormone hypoglycémiante de l'organisme.",
+    "source_url": "https://fr.wikipedia.org/wiki/Pancréas",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
     "id": "arts-fr-0057",
     "lang": "fr",
     "category": "arts-literature",
@@ -7388,6 +8015,215 @@
     "source_url": "https://fr.wikipedia.org/wiki/Moby_Dick",
     "as_of": null,
     "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0068",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Quel peintre, installé à Giverny, peint les Nymphéas de son jardin et contribue à fonder l'impressionnisme ?",
+    "correct_answer": "Claude Monet",
+    "incorrect_answers": [
+      "Auguste Renoir",
+      "Édouard Manet",
+      "Vincent van Gogh",
+      "Bob l'éponge, en aquarelle"
+    ],
+    "explanation": "Installé à Giverny, il peint les Nymphéas de son jardin et figure parmi les fondateurs de l'impressionnisme.",
+    "source_url": "https://fr.wikipedia.org/wiki/Claude_Monet",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0069",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "Dans quel établissement Vincent van Gogh peint-il « La Nuit étoilée », en mai 1889 ?",
+    "correct_answer": "Dans l'asile de Saint-Paul-de-Mausole",
+    "incorrect_answers": [
+      "Chez son frère Théo, à Paris",
+      "Dans l'hôtel du Café de nuit, à Arles",
+      "À l'académie royale d'Anvers",
+      "Sur le toit du studio, en hoverboard"
+    ],
+    "explanation": "Peinte en mai 1889, l'œuvre part de la vue depuis la chambre du monastère de Saint-Rémy-de-Provence.",
+    "source_url": "https://fr.wikipedia.org/wiki/La_Nuit_étoilée_(1889)",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0070",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "Quel écrivain publie en 1862 « Les Misérables », roman qui suit le bagnard Jean Valjean ?",
+    "correct_answer": "Victor Hugo",
+    "incorrect_answers": [
+      "Émile Zola",
+      "Alexandre Dumas",
+      "Honoré de Balzac",
+      "Victor, mais en short"
+    ],
+    "explanation": "Publié en 1862, le roman suit le bagnard Jean Valjean et s'impose comme un classique mondial.",
+    "source_url": "https://fr.wikipedia.org/wiki/Les_Misérables",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0071",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Quelle comédie-ballet, créée le 10 février 1673, est la dernière œuvre dramatique écrite par Molière ?",
+    "correct_answer": "Le Malade imaginaire",
+    "incorrect_answers": [
+      "Le Bourgeois gentilhomme",
+      "L'Avare",
+      "Tartuffe",
+      "Le rendez-vous chez le kiné, reporté"
+    ],
+    "explanation": "Créée le 10 février 1673, cette comédie-ballet est la dernière œuvre dramatique écrite par son auteur.",
+    "source_url": "https://fr.wikipedia.org/wiki/Le_Malade_imaginaire",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0072",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Qui a écrit « Don Quichotte », roman publié à Madrid en deux parties, en 1605 puis 1615 ?",
+    "correct_answer": "Miguel de Cervantes",
+    "incorrect_answers": [
+      "Lope de Vega",
+      "Federico García Lorca",
+      "Jorge Luis Borges",
+      "Don Juan, à la place"
+    ],
+    "explanation": "Ce roman espagnol paraît à Madrid en deux parties, la première en 1605 et la seconde en 1615.",
+    "source_url": "https://fr.wikipedia.org/wiki/Don_Quichotte",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0073",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "Dans quel musée madrilène le tableau « Guernica » de Picasso est-il exposé depuis 1992 ?",
+    "correct_answer": "Au musée Reina Sofía",
+    "incorrect_answers": [
+      "Au musée du Prado",
+      "Au musée d'Orsay",
+      "Au MoMA de New York",
+      "Sur le mur de la cantine, en vue"
+    ],
+    "explanation": "Le tableau se trouve au musée national centre d'art Reina Sofía à Madrid depuis 1992.",
+    "source_url": "https://fr.wikipedia.org/wiki/Guernica_(Picasso)",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0074",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Quel architecte conçoit la Sagrada Família, basilique de Barcelone dont la construction commence en 1882 ?",
+    "correct_answer": "Antoni Gaudí",
+    "incorrect_answers": [
+      "Le Corbusier",
+      "Frank Gehry",
+      "Santiago Calatrava",
+      "L'apprenti maçon du quartier"
+    ],
+    "explanation": "Basilique entamée en 1882, la Sagrada Família reste l'œuvre inachevée la plus célèbre de cet architecte.",
+    "source_url": "https://fr.wikipedia.org/wiki/Sagrada_Família",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0075",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Quel sculpteur français conçoit la statue de la Liberté, dont Gustave Eiffel imagine le pylône métallique ?",
+    "correct_answer": "Auguste Bartholdi",
+    "incorrect_answers": [
+      "Auguste Rodin",
+      "Camille Claudel",
+      "Aristide Maillol",
+      "Le beau-frère d'Eiffel"
+    ],
+    "explanation": "La France offre la statue aux États-Unis ; l'ingénieur Gustave Eiffel imagine son pylône métallique interne.",
+    "source_url": "https://fr.wikipedia.org/wiki/Statue_de_la_Liberté",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0076",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "Quel écrivain publie en 1942 « L'Étranger », son premier roman ?",
+    "correct_answer": "Albert Camus",
+    "incorrect_answers": [
+      "Jean-Paul Sartre",
+      "André Malraux",
+      "Antoine de Saint-Exupéry",
+      "Albert, mais sans moustache"
+    ],
+    "explanation": "Paru en 1942, ce premier roman s'ouvre sur la mort de la mère du narrateur.",
+    "source_url": "https://fr.wikipedia.org/wiki/L'Étranger",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0077",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "Quelle auteure britannique écrit la série de low fantasy « Harry Potter » ?",
+    "correct_answer": "J. K. Rowling",
+    "incorrect_answers": [
+      "Philip Pullman",
+      "Stephenie Meyer",
+      "George R. R. Martin",
+      "Tante Klara, la voisine"
+    ],
+    "explanation": "Cette série littéraire britannique de low fantasy met en scène le jeune apprenti sorcier et ses amis.",
+    "source_url": "https://fr.wikipedia.org/wiki/Harry_Potter",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0078",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "Dans quel roman de Saint-Exupéry un prince vit-il sur l'astéroïde B 612 ?",
+    "correct_answer": "Le Petit Prince",
+    "incorrect_answers": [
+      "Vol de nuit",
+      "Terre des hommes",
+      "Courrier sud",
+      "Le prince de la Cité, en jog"
+    ],
+    "explanation": "Le narrateur, aviateur en panne dans le désert, y rencontre un jeune garçon venu de l'astéroïde B 612.",
+    "source_url": "https://fr.wikipedia.org/wiki/Le_Petit_Prince",
+    "as_of": null,
+    "origin": "human",
     "reviewed": true
   },
   {
@@ -7771,6 +8607,386 @@
     "reviewed": true
   },
   {
+    "id": "ente-fr-0064",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Quel film d'animation de 1937 est le premier long-métrage des studios Disney ?",
+    "correct_answer": "Blanche-Neige et les Sept Nains",
+    "incorrect_answers": [
+      "Pinocchio, la marionnette",
+      "Cendrillon, la marraine fée",
+      "Bambi, le faon des bois",
+      "Les Évadés de la forêt, en gris"
+    ],
+    "explanation": "Sorti le 21 décembre 1937, ce conte des frères Grimm ouvre la liste des classiques d'animation Disney.",
+    "source_url": "https://fr.wikipedia.org/wiki/Blanche-Neige_et_les_Sept_Nains",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "ente-fr-0065",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "En quelle année « Blanche-Neige et les Sept Nains », adapté d'un conte des frères Grimm, sort-il aux États-Unis ?",
+    "correct_answer": "1937",
+    "incorrect_answers": [
+      "1941",
+      "1950",
+      "1928",
+      "L'année de ma grand-mère"
+    ],
+    "explanation": "Adapté du conte des frères Grimm paru en 1812, le film sort aux États-Unis le 21 décembre.",
+    "source_url": "https://fr.wikipedia.org/wiki/Blanche-Neige_et_les_Sept_Nains",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "ente-fr-0066",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Quel studio d'animation japonais, fondé en 1985 par Hayao Miyazaki et Isao Takahata, produit « Le Voyage de Chihiro » ?",
+    "correct_answer": "Le Studio Ghibli",
+    "incorrect_answers": [
+      "Toei Animation",
+      "Madhouse",
+      "Sunrise",
+      "Le Studio Gonflé, à ballons"
+    ],
+    "explanation": "Fondé en 1985, le studio a vu ce film de 2001 remporter l'Oscar du meilleur film d'animation en 2003.",
+    "source_url": "https://fr.wikipedia.org/wiki/Studio_Ghibli",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "ente-fr-0067",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Quel maître de l'animation japonaise signe « Le Voyage de Chihiro », Oscar du meilleur film d'animation en 2003 ?",
+    "correct_answer": "Hayao Miyazaki",
+    "incorrect_answers": [
+      "Isao Takahata",
+      "Mamoru Hosoda",
+      "Osamu Tezuka",
+      "Mon oncle d'Osaka, au pinceau"
+    ],
+    "explanation": "Réalisé par Miyazaki, ce film de 2001 remporte l'Oscar du meilleur film d'animation en 2003.",
+    "source_url": "https://fr.wikipedia.org/wiki/Studio_Ghibli",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "ente-fr-0068",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Dans « Le Roi lion », quel lionceau est présenté aux animaux du royaume par le mandrill Rafiki ?",
+    "correct_answer": "Simba",
+    "incorrect_answers": [
+      "Mufasa",
+      "Scar",
+      "Nala",
+      "Simbad, aux marées"
+    ],
+    "explanation": "Le mandrill Rafiki, chaman et conseiller du roi, présente le nouveau-né aux animaux rassemblés du royaume.",
+    "source_url": "https://fr.wikipedia.org/wiki/Le_Roi_lion",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "ente-fr-0069",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 3,
+    "question": "Quel film de Peter Jackson, sorti en 2003, remporte les onze Oscars pour lesquels il était nommé ?",
+    "correct_answer": "Le Seigneur des anneaux : Le Retour du roi",
+    "incorrect_answers": [
+      "Les Deux Tours",
+      "Gladiator",
+      "Le Hobbit : Un voyage inattendu",
+      "Le marquis des bracelets, en retraite"
+    ],
+    "explanation": "Ce troisième volet rafle les onze Oscars pour lesquels il était nommé en 2004, égalant les records de Titanic et de Ben-Hur.",
+    "source_url": "https://fr.wikipedia.org/wiki/Le_Seigneur_des_anneaux_:_Le_Retour_du_roi",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "ente-fr-0070",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Dans « Star Wars », quel personnage se révèle être le père de Luke Skywalker ?",
+    "correct_answer": "Dark Vador",
+    "incorrect_answers": [
+      "Obi-Wan Kenobi",
+      "L'empereur Palpatine",
+      "Han Solo",
+      "Le facteur de Tatouine, en pod"
+    ],
+    "explanation": "Le père des jumeaux Luke Skywalker et Leia Organa est le seigneur noir des Sith de la trilogie originale.",
+    "source_url": "https://fr.wikipedia.org/wiki/Anakin_Skywalker",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "ente-fr-0071",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Qui a réalisé « Titanic », le film dramatique américain sorti en 1997 ?",
+    "correct_answer": "James Cameron",
+    "incorrect_answers": [
+      "Steven Spielberg",
+      "Ridley Scott",
+      "Luc Besson",
+      "Léonardo, en canoë"
+    ],
+    "explanation": "Écrit, produit et réalisé par cet auteur, le film sort en 1997 et domine longtemps le box-office mondial.",
+    "source_url": "https://fr.wikipedia.org/wiki/Titanic_(film,_1997)",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "ente-fr-0072",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Dans quelle ville américaine fictive la famille Simpson vit-elle, sans qu'aucun État ne soit précisé ?",
+    "correct_answer": "Springfield",
+    "incorrect_answers": [
+      "Shelbyville",
+      "Ogdenville",
+      "Capital City",
+      "Springfield, dans l'Orne (France)"
+    ],
+    "explanation": "La série se déroule dans cette ville fictive, sans aucune coordonnée géographique ni référence à un État.",
+    "source_url": "https://fr.wikipedia.org/wiki/Les_Simpson",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "ente-fr-0073",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Quelle série sud-coréenne de survie, créée par Hwang Dong-hyeok, est diffusée sur Netflix ?",
+    "correct_answer": "Squid Game",
+    "incorrect_answers": [
+      "Kingdom",
+      "Sweet Home",
+      "Hellbound",
+      "Le grand jeu du récré"
+    ],
+    "explanation": "Cette série dramatique de survie sud-coréenne est créée par Hwang Dong-hyeok et diffusée sur Netflix.",
+    "source_url": "https://fr.wikipedia.org/wiki/Squid_Game",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "spor-fr-0064",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Qui invente le basket-ball en 1891, au Springfield College, dans le Massachusetts ?",
+    "correct_answer": "James Naismith",
+    "incorrect_answers": [
+      "Walter Camp",
+      "William Webb Ellis",
+      "Abe Saperstein",
+      "Jim, le prof de sieste"
+    ],
+    "explanation": "Ce professeur d'éducation sportive canadien invente le jeu en 1891 pour maintenir la condition physique de ses élèves durant l'hiver.",
+    "source_url": "https://fr.wikipedia.org/wiki/Basket-ball",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "spor-fr-0065",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Quel tournoi de tennis, joué sur gazon dans la banlieue de Londres depuis 1877, est le plus ancien du monde ?",
+    "correct_answer": "Wimbledon",
+    "incorrect_answers": [
+      "Roland-Garros",
+      "L'US Open",
+      "L'Open d'Australie",
+      "Le tournoi de ma résidence, gagné"
+    ],
+    "explanation": "Joué sur gazon depuis le 3 juillet 1877, c'est le plus ancien tournoi de tennis du monde.",
+    "source_url": "https://fr.wikipedia.org/wiki/Tournoi_de_Wimbledon",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "spor-fr-0066",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "Quel sprinter jamaïcain établit à Berlin en 2009 le record du monde du 100 mètres, en 9 s 58 ?",
+    "correct_answer": "Usain Bolt",
+    "incorrect_answers": [
+      "Tyson Gay",
+      "Asafa Powell",
+      "Carl Lewis",
+      "Moi, avant le café"
+    ],
+    "explanation": "Son record du 100 m, 9 s 58, date des Mondiaux de Berlin 2009 ; celui du 200 m, 19 s 19, vient de la même quinzaine.",
+    "source_url": "https://fr.wikipedia.org/wiki/Usain_Bolt",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "spor-fr-0067",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "Qui est le premier coureur à porter le maillot jaune du Tour de France, au départ de la onzième étape en juillet 1919 ?",
+    "correct_answer": "Eugène Christophe",
+    "incorrect_answers": [
+      "Maurice Garin",
+      "Henri Desgrange",
+      "Ottavio Bottecchia",
+      "Mon cousin, en vélo"
+    ],
+    "explanation": "Le premier maillot jaune est remis à Eugène Christophe au départ de la onzième étape du Tour de France 1919.",
+    "source_url": "https://fr.wikipedia.org/wiki/Maillot_jaune",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "spor-fr-0068",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "Quel Brésilien est le seul joueur à avoir remporté trois Coupes du monde de football, en 1958, 1962 et 1970 ?",
+    "correct_answer": "Pelé",
+    "incorrect_answers": [
+      "Garrincha",
+      "Ronaldo",
+      "Zico",
+      "Mon voisin Zizou, au ping-pong"
+    ],
+    "explanation": "Le Brésilien soulève la coupe en Suède (1958), au Chili (1962) et au Mexique (1970), un triplé unique.",
+    "source_url": "https://fr.wikipedia.org/wiki/Pelé",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "spor-fr-0069",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "Dans quel pays se déroulent les premiers Jeux olympiques modernes, en 1896 ?",
+    "correct_answer": "En Grèce",
+    "incorrect_answers": [
+      "En France",
+      "En Suisse",
+      "En Italie",
+      "À Paris, mais en 1896"
+    ],
+    "explanation": "Les premiers Jeux olympiques modernes se déroulent en 1896 à Athènes, dans le berceau de la tradition antique.",
+    "source_url": "https://fr.wikipedia.org/wiki/Jeux_olympiques",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "spor-fr-0070",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "Combien de joueurs composent une équipe de rugby à XV sur le terrain ?",
+    "correct_answer": "Quinze",
+    "incorrect_answers": [
+      "Treize",
+      "Onze",
+      "Seize",
+      "Assez pour un déjeuner"
+    ],
+    "explanation": "Le rugby à XV oppose deux équipes de quinze joueurs sur le terrain, d'où son nom.",
+    "source_url": "https://fr.wikipedia.org/wiki/Rugby_à_XV",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "spor-fr-0071",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Dans quel pays le judo est-il créé en 1882 par Jigorō Kanō ?",
+    "correct_answer": "Au Japon",
+    "incorrect_answers": [
+      "En Chine",
+      "En Corée du Sud",
+      "En Thaïlande",
+      "À Saint-Germain-des-Prés"
+    ],
+    "explanation": "Ce sport de combat est créé en 1882 par Jigorō Kanō, qui en établit les techniques et l'esprit.",
+    "source_url": "https://fr.wikipedia.org/wiki/Judo",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "spor-fr-0072",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Quel pays accueille et remporte la première édition de la Coupe du monde de football, en juillet 1930 ?",
+    "correct_answer": "L'Uruguay",
+    "incorrect_answers": [
+      "Le Brésil",
+      "L'Argentine",
+      "Le Chili",
+      "La Laponie, si l'hiver aide"
+    ],
+    "explanation": "La première édition se tient du 13 au 30 juillet 1930 ; le pays hôte l'emporte en finale face à l'Argentine.",
+    "source_url": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_1930",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "ente-fr-0074",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Qui crée « Les Simpson », diffusées pour la première fois le 17 décembre 1989 sur le réseau Fox ?",
+    "correct_answer": "Matt Groening",
+    "incorrect_answers": [
+      "Seth MacFarlane",
+      "Trey Parker",
+      "John Kricfalusi",
+      "Le frère d'Homer, à la télé"
+    ],
+    "explanation": "La série d'animation américaine est diffusée pour la première fois le 17 décembre 1989 sur le réseau Fox.",
+    "source_url": "https://fr.wikipedia.org/wiki/Les_Simpson",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
     "id": "spor-fr-0054",
     "lang": "fr",
     "category": "sports-leisure",
@@ -7980,6 +9196,63 @@
     "reviewed": true
   },
   {
+    "id": "musi-fr-0013",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Quel album de Michael Jackson, sorti le 30 novembre 1982, est l'album le plus vendu de l'histoire ?",
+    "correct_answer": "Thriller",
+    "incorrect_answers": [
+      "Off the Wall",
+      "Bad",
+      "Dangerous",
+      "Abba Gold, en été"
+    ],
+    "explanation": "Sixième album studio de son auteur, il sort en 1982 et devient l'album le plus vendu de l'histoire.",
+    "source_url": "https://fr.wikipedia.org/wiki/Thriller_(album)",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0014",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Quel groupe britannique, originaire de Liverpool, est considéré comme le plus célèbre et influent de l'histoire de la musique ?",
+    "correct_answer": "The Beatles",
+    "incorrect_answers": [
+      "The Rolling Stones",
+      "Queen",
+      "The Who",
+      "Les Barbapapa, en tournée"
+    ],
+    "explanation": "Ce quatuor pop-rock des années 1960, originaire de Liverpool, reste la référence de la musique populaire.",
+    "source_url": "https://fr.wikipedia.org/wiki/The_Beatles",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0015",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Quel poème de Schiller Beethoven met-il en musique dans le finale de sa Neuvième Symphonie ?",
+    "correct_answer": "L'Ode à la joie",
+    "incorrect_answers": [
+      "La Cloche",
+      "Le Serment de Rütli",
+      "La Coulée du Rhin",
+      "Le Chant des pruneaux"
+    ],
+    "explanation": "Ce poème de Friedrich von Schiller sert de texte chanté au finale, souvent appelé Hymne à la joie pour la musique.",
+    "source_url": "https://fr.wikipedia.org/wiki/Symphonie_no_9_de_Beethoven",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
     "id": "musi-fr-0002",
     "lang": "fr",
     "category": "music",
@@ -8148,6 +9421,82 @@
     "source_url": "https://en.wikipedia.org/wiki/Bossa_nova",
     "as_of": null,
     "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0013",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quel fromage français persillé, élaboré exclusivement avec des laits crus de brebis, vient du sud de la France ?",
+    "correct_answer": "Le Roquefort",
+    "incorrect_answers": [
+      "Le camembert",
+      "Le comté",
+      "Le parmesan",
+      "Le fromage de ma laveuse"
+    ],
+    "explanation": "Ce fromage persillé du sud de la France est élaboré exclusivement avec des laits crus de brebis.",
+    "source_url": "https://fr.wikipedia.org/wiki/Roquefort_(fromage)",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0014",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quel plat traditionnel japonais associe un riz vinaigré, le shari, à un ingrédient appelé neta ?",
+    "correct_answer": "Le sushi",
+    "incorrect_answers": [
+      "Le sashimi",
+      "L'onigiri",
+      "Le ramen",
+      "Le sandwich du dimanche"
+    ],
+    "explanation": "Le riz vinaigré (shari) est combiné avec un autre ingrédient, le neta, souvent du poisson cru.",
+    "source_url": "https://fr.wikipedia.org/wiki/Sushi",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0015",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "De quel arbre, originaire du bassin amazonien, proviennent les fèves de cacao ?",
+    "correct_answer": "Le cacaoyer",
+    "incorrect_answers": [
+      "Le cocotier",
+      "Le caféier",
+      "Le baobab",
+      "Du chocolatier, pardi"
+    ],
+    "explanation": "Originaire du bassin amazonien, cet arbre produit les fèves de cacao utilisées pour la fabrication du chocolat.",
+    "source_url": "https://fr.wikipedia.org/wiki/Chocolat",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0016",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quelle boisson pétillante doit son nom à une région du nord-est de la France ?",
+    "correct_answer": "Le champagne",
+    "incorrect_answers": [
+      "Le bordeaux",
+      "Le pastis",
+      "Le cidre",
+      "Le Perrier, presque d'accord"
+    ],
+    "explanation": "Son nom vient de la région du nord-est de la France où ce vin pétillant est élaboré.",
+    "source_url": "https://fr.wikipedia.org/wiki/Champagne_(AOC)",
+    "as_of": null,
+    "origin": "human",
     "reviewed": true
   },
   {
@@ -8452,6 +9801,82 @@
     "source_url": "https://en.wikipedia.org/wiki/QWERTY",
     "as_of": null,
     "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0013",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Quelle unité, la plus simple d'information, prend deux valeurs souvent notées 0 et 1 ?",
+    "correct_answer": "Le bit",
+    "incorrect_answers": [
+      "L'octet",
+      "Le pixel",
+      "L'octave",
+      "Le zéro de service"
+    ],
+    "explanation": "De l'anglais binary digit, il prend deux valeurs, la base de tout système numérique.",
+    "source_url": "https://fr.wikipedia.org/wiki/Bit",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0014",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Quel informaticien britannique conçoit le World Wide Web au CERN, à la fin des années 1980 ?",
+    "correct_answer": "Tim Berners-Lee",
+    "incorrect_answers": [
+      "Linus Torvalds",
+      "Bill Gates",
+      "Alan Turing",
+      "Le webmaster de la boulangerie"
+    ],
+    "explanation": "Physicien et informaticien au CERN, il conçoit le Web à la fin des années 1980 et l'annonce au monde en 1991.",
+    "source_url": "https://fr.wikipedia.org/wiki/Tim_Berners-Lee",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0015",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Quel système d'exploitation libre s'appuie sur un noyau créé en 1991 par l'étudiant finlandais Linus Torvalds ?",
+    "correct_answer": "Linux",
+    "incorrect_answers": [
+      "Windows",
+      "macOS",
+      "iOS",
+      "Le firmware du grille-pain"
+    ],
+    "explanation": "Le noyau, écrit en 1991 par un étudiant finlandais, a donné naissance à une famille de systèmes libres.",
+    "source_url": "https://fr.wikipedia.org/wiki/Linux",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0016",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Quelle norme de télécommunications sans fil tire son nom du surnom d'un roi danois du Xe siècle ?",
+    "correct_answer": "Le Bluetooth",
+    "incorrect_answers": [
+      "Le Wi-Fi",
+      "L'infrarouge",
+      "Le NFC",
+      "La dent bleue de la souris"
+    ],
+    "explanation": "La norme emprunte son nom au surnom de Harald Ier, roi danois du Xe siècle, dit Harald à la dent bleue.",
+    "source_url": "https://fr.wikipedia.org/wiki/Bluetooth",
+    "as_of": null,
+    "origin": "human",
     "reviewed": true
   },
   {
