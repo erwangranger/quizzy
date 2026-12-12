@@ -121,11 +121,13 @@
     <!-- Launch button: clearly differentiated primary action, always last -->
     <button class="start" @click="startGame">{{ t('starter.start') }}</button>
 
-    <!-- Custom deck loader: a deck that cannot live at a URL gets in without
-         hosting. Folded by default below the launch button (owner request,
-         mockup: docs/design/custom-deck-section-mockup.png) so the Starter
-         stays clean; expanding reveals the unchanged loader, which still
-         rewrites the setup above (language, categories, count). -->
+    <!-- Custom banks: the shipped one-click banks plus the bring-your-own
+         loader, folded by default below the launch button (owner request) so
+         the Starter stays clean. Shipped banks load in place through the same
+         ?bank= plumbing the bootstrap uses (no navigation); the file/paste
+         loader is unchanged. Both paths report through one shared status
+         line and error list, and a load still rewrites the setup above
+         (language, categories, count). -->
     <button
       type="button"
       class="custom-fold"
@@ -134,6 +136,17 @@
       @click="customOpen = !customOpen"
     >{{ t('starter.customDeck') }}</button>
     <div v-if="customOpen" id="custom-deck-panel" class="chips-row custom-deck">
+      <p class="custom-lead">{{ t('starter.customShipped') }}</p>
+      <div class="chips shipped-banks" role="group" :aria-label="t('starter.customShipped')">
+        <button
+          v-for="quiz in customQuizzes"
+          :key="quiz.file"
+          type="button"
+          :disabled="deckBusy"
+          @click="loadShippedBank(quiz.file)"
+        >{{ quiz.name }}</button>
+      </div>
+      <p class="custom-lead">{{ t('starter.customOwn') }}</p>
       <label class="custom-file">
         <input type="file" accept=".json,application/json" @change="onFile" />
         <span>{{ t('starter.customFile') }}</span>
@@ -143,15 +156,15 @@
         rows="3"
         spellcheck="false"
         :placeholder="t('starter.customPaste')"
-        :aria-label="t('starter.customDeck')"
+        :aria-label="t('starter.customOwn')"
       ></textarea>
       <button
         type="button"
         class="custom-load"
-        :disabled="deckText.trim() === ''"
+        :disabled="deckText.trim() === '' || deckBusy"
         @click="loadPasted"
       >{{ t('starter.customLoad') }}</button>
-      <p v-if="deckStatus" class="custom-status" :class="deckOk ? 'ok' : 'bad'" role="status">
+      <p v-if="deckStatus" class="custom-status" :class="deckBusy ? null : deckOk ? 'ok' : 'bad'" role="status">
         {{ deckStatus }}
       </p>
       <ul v-if="deckErrors.length > 0" class="custom-errors">
@@ -165,7 +178,8 @@
 import { ref } from 'vue'
 import { useGameStore, MAX_PLAYERS, peekSavedGame, type GameSetup } from '../store/store'
 import { t, categoryLabel, customLoadedStatus } from '../locales'
-import { BANK_MAX_BYTES, bankLabel, loadCustomBankText, presetSetup, setCustomBank, type CustomBankResult } from '../customBank'
+import { BANK_MAX_BYTES, bankLabel, loadCustomBankParam, loadCustomBankText, presetSetup, setCustomBank, type CustomBankResult } from '../customBank'
+import { customQuizzes } from '../shippedBanks'
 import type { Category, Difficulty, Lang } from '../questions/schema'
 
 const store = useGameStore()
@@ -182,12 +196,15 @@ const saved = ref(peekSavedGame())
 // loader state below survives folding (v-if only unmounts the DOM, not refs)
 const customOpen = ref(false)
 
-// Custom deck loader state (paste box + file picker share one outcome line)
+// Custom deck loader state (paste box + file picker share one outcome line).
+// deckBusy covers the shipped-bank fetch: chips and the load button disable,
+// the status line turns neutral, and concurrent loads are refused.
 const deckText = ref('')
 const deckStatus = ref('')
 const deckOk = ref(false)
 const deckErrors = ref<string[]>([])
 const deckLoaded = ref(false)
+const deckBusy = ref(false)
 // Setup as it was before the first deck load overwrote it, so a later FAILED
 // load can restore the FULL pre-deck state (lang and count included): a half
 // reset left the failed deck's preset in place, e.g. lang 'fr' and count 3
@@ -225,6 +242,30 @@ function applyDeck(result: CustomBankResult) {
   deckStatus.value = customLoadedStatus(result.questions.length)
 }
 
+// Shipped banks load in place: the click synthesizes the same ?bank= href the
+// About panel links to and funnels it through loadCustomBankParam, so fetch,
+// timeout, size cap, bank naming and the setup presets are exactly what the
+// bootstrap runs. No navigation, no reload: the outcome lands in the shared
+// status line, and a failed load after a deck triggers the full restore.
+async function loadShippedBank(file: string) {
+  if (deckBusy.value) return
+  deckBusy.value = true
+  deckOk.value = false
+  deckErrors.value = []
+  deckStatus.value = t('starter.customLoading')
+  const href = new URL(`?bank=${file}`, window.location.href).href
+  const result = await loadCustomBankParam(href)
+  deckBusy.value = false
+  applyDeck(
+    result ?? {
+      questions: [],
+      errors: ['bank fetch failed: no bank parameter'],
+      source: file,
+      name: bankLabel(file),
+    },
+  )
+}
+
 // Uploaded decks are player-supplied: a failed read or a huge file must land
 // in the status line, never as an unhandled rejection, and the input must be
 // reset either way so the same file can be re-chosen. The size cap matches
@@ -232,6 +273,10 @@ function applyDeck(result: CustomBankResult) {
 async function onFile(event: Event) {
   const input = event.target as HTMLInputElement
   const file = input.files?.[0]
+  if (deckBusy.value) {
+    input.value = '' // allow re-choosing the same file once the fetch settles
+    return
+  }
   if (!file) return
   const failed = (message: string) =>
     applyDeck({ questions: [], errors: [message], source: file.name, name: bankLabel(file.name) })
@@ -506,11 +551,25 @@ function closeAbout() {
     }
 }
 
-// Custom deck loader: file button + paste box + load button, outcome line
-// and per-question errors below. File input is native but visually replaced
-// by its styled label span (the label wraps the input, so taps still work).
+// Custom deck loader: shipped-bank chips + file button + paste box + load
+// button, outcome line and per-question errors below. File input is native
+// but visually replaced by its styled label span (the label wraps the input,
+// so taps still work).
 .custom-deck {
     margin-top: 0.4em;
+
+    // Sub-block leads mirror About's small accent lead styling
+    .custom-lead {
+        color: var(--c-accent);
+        font-size: 0.85em;
+        margin: 0.25em 0 0;
+    }
+
+    // Shipped-bank chips reuse the pill styling; a fetch in flight disables
+    // them (and the load button below) so loads never run concurrently
+    .shipped-banks button:disabled {
+        opacity: 0.4;
+    }
 
     textarea {
         border: 2px solid var(--c-ink);

@@ -6,8 +6,9 @@
 // error when a pending question is involved. Zero-dependency (Node builtins
 // only) so CI needs nothing extra.
 //
-// Also gates the About launcher's custom banks (src/components/About.vue):
-// every launched bank must pass the shipped-bank gate, and every bank in
+// Also gates the launcher's shipped banks (src/shippedBanks.ts, the shared
+// customQuizzes list rendered by both About.vue and the Starter): every
+// launched bank must pass the shipped-bank gate, and every bank in
 // public/ must be launched (see docs/BACKLOG.md, "Decisions to keep").
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
@@ -195,11 +196,12 @@ for (let i = 0; i < allQuestions.length; i++) {
   }
 }
 
-// Launcher banks: the About panel's customQuizzes list is the content
-// promise. Every bank it lists must pass the shipped-bank gate, and every
-// bank shipped in public/ must be listed. Exemptions are named per file with
-// a one-line reason, never a glob (docs/BACKLOG.md, "Decisions to keep").
-const LAUNCHER_VUE = join('src', 'components', 'About.vue')
+// Launcher banks: the shared customQuizzes list (src/shippedBanks.ts,
+// rendered by About.vue and the Starter) is the content promise. Every bank
+// it lists must pass the shipped-bank gate, and every bank shipped in
+// public/ must be listed. Exemptions are named per file with a one-line
+// reason, never a glob (docs/BACKLOG.md, "Decisions to keep").
+const LAUNCHER_SOURCE = join('src', 'shippedBanks.ts')
 const PUBLIC_DIR = 'public'
 const FULLY_EXEMPT = new Map([
   ['demo-bank.json', 'demos mechanics, not content'],
@@ -213,13 +215,13 @@ const SOURCE_EXEMPT = new Map([
 let launcherBanks = 0
 let launcherQuestions = 0
 try {
-  const vue = readFileSync(LAUNCHER_VUE, 'utf8')
-  const list = vue.match(/const customQuizzes = \[([\s\S]*?)\n\]/)
+  const source = readFileSync(LAUNCHER_SOURCE, 'utf8')
+  const list = source.match(/const customQuizzes = \[([\s\S]*?)\n\]/)
   if (!list) {
-    fail(LAUNCHER_VUE, null, 'customQuizzes list not found; the launcher is the gate input, do not bypass it')
+    fail(LAUNCHER_SOURCE, null, 'customQuizzes list not found in src/shippedBanks.ts; the launcher is the gate input, do not bypass it')
   } else {
     const launched = [...list[1].matchAll(/\{\s*name:\s*'([^']+)',\s*file:\s*'([^']+)'\s*\}/g)].map((m) => m[2])
-    if (launched.length === 0) fail(LAUNCHER_VUE, null, 'customQuizzes list parsed but empty')
+    if (launched.length === 0) fail(LAUNCHER_SOURCE, null, 'customQuizzes list parsed but empty')
     for (const file of launched) {
       if (FULLY_EXEMPT.has(file)) {
         console.log(`Launcher bank ${file}: skipped (${FULLY_EXEMPT.get(file)})`)
@@ -282,7 +284,7 @@ try {
     }
   }
 } catch (e) {
-  fail(LAUNCHER_VUE, null, `launcher gate failed: ${e.message}`)
+  fail(LAUNCHER_SOURCE, null, `launcher gate failed: ${e.message}`)
 }
 
 if (warnings.length > 0) {

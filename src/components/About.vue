@@ -69,6 +69,7 @@ declare const __CONTENT_DATE__: string
 import { t } from '../locales'
 import { useGameStore } from '../store/store'
 import { SCHEMES, applyScheme, loadScheme } from '../theme'
+import { customQuizzes } from '../shippedBanks'
 
 const store = useGameStore()
 const version = __APP_VERSION__
@@ -88,21 +89,10 @@ function resetSeen() {
   store.clearSeenQuestions()
 }
 
-// Pre-loaded custom quizzes: bank files under public/, served at the app
-// root. A quiz is one entry here + the .json file; the link re-enters the
+// Pre-loaded custom quizzes: the shared shipped-bank list (src/shippedBanks.ts,
+// also rendered as one-click chips on the Starter). The link re-enters the
 // app with a relative ?bank= parameter (works on Pages subpath, in dev and
 // inside a Capacitor WebView alike).
-const customQuizzes = [
-  { name: 'Canada sample', file: 'sample-bank.json' },
-  { name: 'Quick demo', file: 'demo-bank.json' },
-  { name: 'Logic and reasoning (en)', file: 'logic-bank_en.json' },
-  { name: 'MCP Gateway', file: 'mcp-gateway-bank.json' },
-  { name: 'Models as a Service (MaaS)', file: 'maas-bank.json' },
-  { name: 'Pluralisme dans les organisations (fr)', file: 'pluralisme.json' },
-  { name: 'Logique et raisonnement (fr)', file: 'logic-bank_fr.json' },
-  { name: 'Red Hat AI 3.6', file: 'redhat-ai-36-bank_en.json' },
-  { name: 'kserveR (R models on OpenShift AI)', file: 'kserver-bank.json' },
-]
 
 function quizHref(file: string): string {
   return new URL(`?bank=${file}`, window.location.href).href
