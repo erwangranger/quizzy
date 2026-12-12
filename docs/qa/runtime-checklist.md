@@ -66,7 +66,13 @@ with fixed output schemas; the verdict stays with the named QA agent.
 3. About click-through for every launcher bank (never raw `?bank=` URLs as the only
    path), one played round per bank, Source link equals `source_url` for every played
    question.
-4. Use a clean browser profile for the PWA caveat: a stale precache serves the old
+4. The pool (`questions/` at the repo root) has no static URL: `import.meta.glob` inlines
+   it into the app bundle (verified at `a7e6aea3`: no `dist/questions/` in the build
+   output, pool stems and ids greppable inside `dist/assets/index-*.js`). Verify it by
+   playing one DEFAULT-game round (no `?bank=`, no launcher) and confirming the served
+   question's stem and id match the pool files at the verified tip. A stale bundle means
+   the default game plays stale content with no per-file hash check to catch it.
+5. Use a clean browser profile for the PWA caveat: a stale precache serves the old
    bundle with zero visual indication.
 
 ## C. Receipt format
