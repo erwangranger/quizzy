@@ -305,7 +305,7 @@ describe('Starter custom deck loader', () => {
   })
 })
 
-// Shipped banks (Custom section): the 9 pre-made banks render as chips above
+// Shipped banks (Custom section): the pre-made banks render as chips above
 // the bring-your-own loader and load in place through the same ?bank=
 // plumbing the bootstrap uses (loadCustomBankParam on a synthesized href).
 // The fetch mock follows customBank.test.ts's installation pattern.
@@ -361,7 +361,7 @@ describe('Starter shipped-bank section', () => {
 
     const shipped = wrapper.findAll('.shipped-banks button').map((b) => b.text())
     const aboutLinks = about.findAll('.quizzes-list a')
-    expect(shipped).toHaveLength(9)
+    expect(shipped).toHaveLength(customQuizzes.length)
     expect(shipped).toEqual(aboutLinks.map((a) => a.text()))
     // About keeps its plain ?bank= anchors over the same shared array
     aboutLinks.forEach((a, i) => {
@@ -539,7 +539,7 @@ describe('Starter shipped-bank section', () => {
     expect(wrapper.find('button.custom-fold').text()).toBe('Quiz personnalisés')
     const leads = wrapper.findAll('.custom-lead').map((p) => p.text())
     expect(leads).toEqual(["Quiz prêts à l'emploi", 'Votre propre quiz'])
-    expect(wrapper.findAll('.shipped-banks button')).toHaveLength(9)
+    expect(wrapper.findAll('.shipped-banks button')).toHaveLength(customQuizzes.length)
     expect(wrapper.find('button.custom-load').text()).toBe('Charger le quiz')
   })
 })
