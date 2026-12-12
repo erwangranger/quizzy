@@ -8607,6 +8607,386 @@
     "reviewed": true
   },
   {
+    "id": "ente-fr-0064",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Quel film d'animation de 1937 est le premier long-métrage des studios Disney ?",
+    "correct_answer": "Blanche-Neige et les Sept Nains",
+    "incorrect_answers": [
+      "Pinocchio, la marionnette",
+      "Cendrillon, la marraine fée",
+      "Bambi, le faon des bois",
+      "Les Évadés de la forêt, en gris"
+    ],
+    "explanation": "Sorti le 21 décembre 1937, ce conte des frères Grimm ouvre la liste des classiques d'animation Disney.",
+    "source_url": "https://fr.wikipedia.org/wiki/Blanche-Neige_et_les_Sept_Nains",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "ente-fr-0065",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "En quelle année « Blanche-Neige et les Sept Nains », adapté d'un conte des frères Grimm, sort-il aux États-Unis ?",
+    "correct_answer": "1937",
+    "incorrect_answers": [
+      "1941",
+      "1950",
+      "1928",
+      "L'année de ma grand-mère"
+    ],
+    "explanation": "Adapté du conte des frères Grimm paru en 1812, le film sort aux États-Unis le 21 décembre.",
+    "source_url": "https://fr.wikipedia.org/wiki/Blanche-Neige_et_les_Sept_Nains",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "ente-fr-0066",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Quel studio d'animation japonais, fondé en 1985 par Hayao Miyazaki et Isao Takahata, produit « Le Voyage de Chihiro » ?",
+    "correct_answer": "Le Studio Ghibli",
+    "incorrect_answers": [
+      "Toei Animation",
+      "Madhouse",
+      "Sunrise",
+      "Le Studio Gonflé, à ballons"
+    ],
+    "explanation": "Fondé en 1985, le studio a vu ce film de 2001 remporter l'Oscar du meilleur film d'animation en 2003.",
+    "source_url": "https://fr.wikipedia.org/wiki/Studio_Ghibli",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "ente-fr-0067",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Quel maître de l'animation japonaise signe « Le Voyage de Chihiro », Oscar du meilleur film d'animation en 2003 ?",
+    "correct_answer": "Hayao Miyazaki",
+    "incorrect_answers": [
+      "Isao Takahata",
+      "Mamoru Hosoda",
+      "Osamu Tezuka",
+      "Mon oncle d'Osaka, au pinceau"
+    ],
+    "explanation": "Réalisé par Miyazaki, ce film de 2001 remporte l'Oscar du meilleur film d'animation en 2003.",
+    "source_url": "https://fr.wikipedia.org/wiki/Studio_Ghibli",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "ente-fr-0068",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Dans « Le Roi lion », quel lionceau est présenté aux animaux du royaume par le mandrill Rafiki ?",
+    "correct_answer": "Simba",
+    "incorrect_answers": [
+      "Mufasa",
+      "Scar",
+      "Nala",
+      "Simbad, aux marées"
+    ],
+    "explanation": "Le mandrill Rafiki, chaman et conseiller du roi, présente le nouveau-né aux animaux rassemblés du royaume.",
+    "source_url": "https://fr.wikipedia.org/wiki/Le_Roi_lion",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "ente-fr-0069",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 3,
+    "question": "Quel film de Peter Jackson, sorti en 2003, remporte les onze Oscars pour lesquels il était nommé ?",
+    "correct_answer": "Le Seigneur des anneaux : Le Retour du roi",
+    "incorrect_answers": [
+      "Les Deux Tours",
+      "Gladiator",
+      "Le Hobbit : Un voyage inattendu",
+      "Le marquis des bracelets, en retraite"
+    ],
+    "explanation": "Ce troisième volet rafle les onze Oscars pour lesquels il était nommé en 2004, égalant les records de Titanic et de Ben-Hur.",
+    "source_url": "https://fr.wikipedia.org/wiki/Le_Seigneur_des_anneaux_:_Le_Retour_du_roi",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "ente-fr-0070",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Dans « Star Wars », quel personnage se révèle être le père de Luke Skywalker ?",
+    "correct_answer": "Dark Vador",
+    "incorrect_answers": [
+      "Obi-Wan Kenobi",
+      "L'empereur Palpatine",
+      "Han Solo",
+      "Le facteur de Tatouine, en pod"
+    ],
+    "explanation": "Le père des jumeaux Luke Skywalker et Leia Organa est le seigneur noir des Sith de la trilogie originale.",
+    "source_url": "https://fr.wikipedia.org/wiki/Anakin_Skywalker",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "ente-fr-0071",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Qui a réalisé « Titanic », le film dramatique américain sorti en 1997 ?",
+    "correct_answer": "James Cameron",
+    "incorrect_answers": [
+      "Steven Spielberg",
+      "Ridley Scott",
+      "Luc Besson",
+      "Léonardo, en canoë"
+    ],
+    "explanation": "Écrit, produit et réalisé par cet auteur, le film sort en 1997 et domine longtemps le box-office mondial.",
+    "source_url": "https://fr.wikipedia.org/wiki/Titanic_(film,_1997)",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "ente-fr-0072",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Dans quelle ville américaine fictive la famille Simpson vit-elle, sans qu'aucun État ne soit précisé ?",
+    "correct_answer": "Springfield",
+    "incorrect_answers": [
+      "Shelbyville",
+      "Ogdenville",
+      "Capital City",
+      "Springfield, dans l'Orne (France)"
+    ],
+    "explanation": "La série se déroule dans cette ville fictive, sans aucune coordonnée géographique ni référence à un État.",
+    "source_url": "https://fr.wikipedia.org/wiki/Les_Simpson",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "ente-fr-0073",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Quelle série sud-coréenne de survie, créée par Hwang Dong-hyeok, est diffusée sur Netflix ?",
+    "correct_answer": "Squid Game",
+    "incorrect_answers": [
+      "Kingdom",
+      "Sweet Home",
+      "Hellbound",
+      "Le grand jeu du récré"
+    ],
+    "explanation": "Cette série dramatique de survie sud-coréenne est créée par Hwang Dong-hyeok et diffusée sur Netflix.",
+    "source_url": "https://fr.wikipedia.org/wiki/Squid_Game",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "spor-fr-0064",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Qui invente le basket-ball en 1891, au Springfield College, dans le Massachusetts ?",
+    "correct_answer": "James Naismith",
+    "incorrect_answers": [
+      "Walter Camp",
+      "William Webb Ellis",
+      "Abe Saperstein",
+      "Jim, le prof de sieste"
+    ],
+    "explanation": "Ce professeur d'éducation sportive canadien invente le jeu en 1891 pour maintenir la condition physique de ses élèves durant l'hiver.",
+    "source_url": "https://fr.wikipedia.org/wiki/Basket-ball",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "spor-fr-0065",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Quel tournoi de tennis, joué sur gazon dans la banlieue de Londres depuis 1877, est le plus ancien du monde ?",
+    "correct_answer": "Wimbledon",
+    "incorrect_answers": [
+      "Roland-Garros",
+      "L'US Open",
+      "L'Open d'Australie",
+      "Le tournoi de ma résidence, gagné"
+    ],
+    "explanation": "Joué sur gazon depuis le 3 juillet 1877, c'est le plus ancien tournoi de tennis du monde.",
+    "source_url": "https://fr.wikipedia.org/wiki/Tournoi_de_Wimbledon",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "spor-fr-0066",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "Quel sprinter jamaïcain établit à Berlin en 2009 le record du monde du 100 mètres, en 9 s 58 ?",
+    "correct_answer": "Usain Bolt",
+    "incorrect_answers": [
+      "Tyson Gay",
+      "Asafa Powell",
+      "Carl Lewis",
+      "Moi, avant le café"
+    ],
+    "explanation": "Son record du 100 m, 9 s 58, date des Mondiaux de Berlin 2009 ; celui du 200 m, 19 s 19, vient de la même quinzaine.",
+    "source_url": "https://fr.wikipedia.org/wiki/Usain_Bolt",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "spor-fr-0067",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "Qui est le premier coureur à porter le maillot jaune du Tour de France, au départ de la onzième étape en juillet 1919 ?",
+    "correct_answer": "Eugène Christophe",
+    "incorrect_answers": [
+      "Maurice Garin",
+      "Henri Desgrange",
+      "Ottavio Bottecchia",
+      "Mon cousin, en vélo"
+    ],
+    "explanation": "Le premier maillot jaune est remis à Eugène Christophe au départ de la onzième étape du Tour de France 1919.",
+    "source_url": "https://fr.wikipedia.org/wiki/Maillot_jaune",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "spor-fr-0068",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "Quel Brésilien est le seul joueur à avoir remporté trois Coupes du monde de football, en 1958, 1962 et 1970 ?",
+    "correct_answer": "Pelé",
+    "incorrect_answers": [
+      "Garrincha",
+      "Ronaldo",
+      "Zico",
+      "Mon voisin Zizou, au ping-pong"
+    ],
+    "explanation": "Le Brésilien soulève la coupe en Suède (1958), au Chili (1962) et au Mexique (1970), un triplé unique.",
+    "source_url": "https://fr.wikipedia.org/wiki/Pelé",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "spor-fr-0069",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "Dans quel pays se déroulent les premiers Jeux olympiques modernes, en 1896 ?",
+    "correct_answer": "En Grèce",
+    "incorrect_answers": [
+      "En France",
+      "En Suisse",
+      "En Italie",
+      "À Paris, mais en 1896"
+    ],
+    "explanation": "Les premiers Jeux olympiques modernes se déroulent en 1896 à Athènes, dans le berceau de la tradition antique.",
+    "source_url": "https://fr.wikipedia.org/wiki/Jeux_olympiques",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "spor-fr-0070",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "Combien de joueurs composent une équipe de rugby à XV sur le terrain ?",
+    "correct_answer": "Quinze",
+    "incorrect_answers": [
+      "Treize",
+      "Onze",
+      "Seize",
+      "Assez pour un déjeuner"
+    ],
+    "explanation": "Le rugby à XV oppose deux équipes de quinze joueurs sur le terrain, d'où son nom.",
+    "source_url": "https://fr.wikipedia.org/wiki/Rugby_à_XV",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "spor-fr-0071",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Dans quel pays le judo est-il créé en 1882 par Jigorō Kanō ?",
+    "correct_answer": "Au Japon",
+    "incorrect_answers": [
+      "En Chine",
+      "En Corée du Sud",
+      "En Thaïlande",
+      "À Saint-Germain-des-Prés"
+    ],
+    "explanation": "Ce sport de combat est créé en 1882 par Jigorō Kanō, qui en établit les techniques et l'esprit.",
+    "source_url": "https://fr.wikipedia.org/wiki/Judo",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "spor-fr-0072",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Quel pays accueille et remporte la première édition de la Coupe du monde de football, en juillet 1930 ?",
+    "correct_answer": "L'Uruguay",
+    "incorrect_answers": [
+      "Le Brésil",
+      "L'Argentine",
+      "Le Chili",
+      "La Laponie, si l'hiver aide"
+    ],
+    "explanation": "La première édition se tient du 13 au 30 juillet 1930 ; le pays hôte l'emporte en finale face à l'Argentine.",
+    "source_url": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_1930",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "ente-fr-0074",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Qui crée « Les Simpson », diffusées pour la première fois le 17 décembre 1989 sur le réseau Fox ?",
+    "correct_answer": "Matt Groening",
+    "incorrect_answers": [
+      "Seth MacFarlane",
+      "Trey Parker",
+      "John Kricfalusi",
+      "Le frère d'Homer, à la télé"
+    ],
+    "explanation": "La série d'animation américaine est diffusée pour la première fois le 17 décembre 1989 sur le réseau Fox.",
+    "source_url": "https://fr.wikipedia.org/wiki/Les_Simpson",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
     "id": "spor-fr-0054",
     "lang": "fr",
     "category": "sports-leisure",
@@ -8816,6 +9196,63 @@
     "reviewed": true
   },
   {
+    "id": "musi-fr-0013",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Quel album de Michael Jackson, sorti le 30 novembre 1982, est l'album le plus vendu de l'histoire ?",
+    "correct_answer": "Thriller",
+    "incorrect_answers": [
+      "Off the Wall",
+      "Bad",
+      "Dangerous",
+      "Abba Gold, en été"
+    ],
+    "explanation": "Sixième album studio de son auteur, il sort en 1982 et devient l'album le plus vendu de l'histoire.",
+    "source_url": "https://fr.wikipedia.org/wiki/Thriller_(album)",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0014",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Quel groupe britannique, originaire de Liverpool, est considéré comme le plus célèbre et influent de l'histoire de la musique ?",
+    "correct_answer": "The Beatles",
+    "incorrect_answers": [
+      "The Rolling Stones",
+      "Queen",
+      "The Who",
+      "Les Barbapapa, en tournée"
+    ],
+    "explanation": "Ce quatuor pop-rock des années 1960, originaire de Liverpool, reste la référence de la musique populaire.",
+    "source_url": "https://fr.wikipedia.org/wiki/The_Beatles",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0015",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Quel poème de Schiller Beethoven met-il en musique dans le finale de sa Neuvième Symphonie ?",
+    "correct_answer": "L'Ode à la joie",
+    "incorrect_answers": [
+      "La Cloche",
+      "Le Serment de Rütli",
+      "La Coulée du Rhin",
+      "Le Chant des pruneaux"
+    ],
+    "explanation": "Ce poème de Friedrich von Schiller sert de texte chanté au finale, souvent appelé Hymne à la joie pour la musique.",
+    "source_url": "https://fr.wikipedia.org/wiki/Symphonie_no_9_de_Beethoven",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
     "id": "musi-fr-0002",
     "lang": "fr",
     "category": "music",
@@ -8984,6 +9421,82 @@
     "source_url": "https://en.wikipedia.org/wiki/Bossa_nova",
     "as_of": null,
     "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0013",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quel fromage français persillé, élaboré exclusivement avec des laits crus de brebis, vient du sud de la France ?",
+    "correct_answer": "Le Roquefort",
+    "incorrect_answers": [
+      "Le camembert",
+      "Le comté",
+      "Le parmesan",
+      "Le fromage de ma laveuse"
+    ],
+    "explanation": "Ce fromage persillé du sud de la France est élaboré exclusivement avec des laits crus de brebis.",
+    "source_url": "https://fr.wikipedia.org/wiki/Roquefort_(fromage)",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0014",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quel plat traditionnel japonais associe un riz vinaigré, le shari, à un ingrédient appelé neta ?",
+    "correct_answer": "Le sushi",
+    "incorrect_answers": [
+      "Le sashimi",
+      "L'onigiri",
+      "Le ramen",
+      "Le sandwich du dimanche"
+    ],
+    "explanation": "Le riz vinaigré (shari) est combiné avec un autre ingrédient, le neta, souvent du poisson cru.",
+    "source_url": "https://fr.wikipedia.org/wiki/Sushi",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0015",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "De quel arbre, originaire du bassin amazonien, proviennent les fèves de cacao ?",
+    "correct_answer": "Le cacaoyer",
+    "incorrect_answers": [
+      "Le cocotier",
+      "Le caféier",
+      "Le baobab",
+      "Du chocolatier, pardi"
+    ],
+    "explanation": "Originaire du bassin amazonien, cet arbre produit les fèves de cacao utilisées pour la fabrication du chocolat.",
+    "source_url": "https://fr.wikipedia.org/wiki/Chocolat",
+    "as_of": null,
+    "origin": "human",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0016",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quelle boisson pétillante doit son nom à une région du nord-est de la France ?",
+    "correct_answer": "Le champagne",
+    "incorrect_answers": [
+      "Le bordeaux",
+      "Le pastis",
+      "Le cidre",
+      "Le Perrier, presque d'accord"
+    ],
+    "explanation": "Son nom vient de la région du nord-est de la France où ce vin pétillant est élaboré.",
+    "source_url": "https://fr.wikipedia.org/wiki/Champagne_(AOC)",
+    "as_of": null,
+    "origin": "human",
     "reviewed": true
   },
   {
