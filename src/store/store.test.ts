@@ -422,6 +422,70 @@ describe('useGameStore', () => {
     expect(store.isGameOver).toBe(true)
   })
 
+  it('ignores Next after game over: the hidden Next cannot re-score the final round', () => {
+    const store = useGameStore()
+    store.setSetup({ players: 2 })
+    store.setMultiplayerMode('quizmaster')
+    store.setSetup({ players: 2, count: 2 })
+    store.startGame()
+    store.revealAnswer()
+    store.toggleMark(0)
+    store.toggleMark(1)
+    store.next()
+    expect(store.isGameOver).toBe(false)
+    // Final round: reveal, mark, Next. The last round ends the game without
+    // advancing: marks, revealed and playerChoices survive under the modal.
+    store.revealAnswer()
+    store.toggleMark(0)
+    store.next()
+    expect(store.isGameOver).toBe(true)
+    expect(store.round).toBe(1)
+    expect(store.revealed).toBe(true)
+    const totals = store.players.map((p) => p.score.total)
+    const historyLengths = store.players.map((p) => p.score.history.length)
+    expect(totals).not.toEqual([0, 0])
+    // A second Enter on the (hidden, still-rendered) Next button must be a
+    // no-op: no re-scored round, no doubled totals, no duplicate rows.
+    store.next()
+    expect(store.isGameOver).toBe(true)
+    expect(store.round).toBe(1)
+    expect(store.players.map((p) => p.score.total)).toEqual(totals)
+    expect(store.players.map((p) => p.score.history.length)).toEqual(historyLengths)
+  })
+
+  it('ignores Skip after game over', () => {
+    const store = useGameStore()
+    store.setSetup({ count: 2 })
+    store.startGame()
+    store.skipRound()
+    store.skipRound()
+    expect(store.isGameOver).toBe(true)
+    store.skipRound()
+    expect(store.isGameOver).toBe(true)
+    expect(store.round).toBe(1)
+  })
+
+  it('resets isGameOver in startGame and newGame', () => {
+    const store = useGameStore()
+    store.setSetup({ count: 2 })
+    store.startGame()
+    store.next()
+    store.next()
+    expect(store.isGameOver).toBe(true)
+    // Rematch (game-over modal, New Game button): a bare startGame() must
+    // not render the game-over modal over the fresh game.
+    store.startGame()
+    expect(store.isGameOver).toBe(false)
+    expect(store.currentView).toBe('app-game-board')
+    store.next()
+    store.next()
+    expect(store.isGameOver).toBe(true)
+    // Menu / New Game from the modal returns to the Starter, game over off.
+    store.newGame()
+    expect(store.isGameOver).toBe(false)
+    expect(store.currentView).toBe('app-intro')
+  })
+
   it('skips a round in pass-and-play and quizmaster modes', () => {
     const store = useGameStore()
     store.setSetup({ players: 2 })
