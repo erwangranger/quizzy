@@ -56,10 +56,13 @@ with fixed output schemas; the verdict stays with the named QA agent.
 
 1. Fetch the served `index.html` FIRST. Confirm the referenced bundle is not the
    previously stale one (that name advances with each fix; it was `index-Bt9fTi0R.js`
-   when this rule was written), then grep a marker only the new build carries (the
-   launcher string "kserveR (R models on OpenShift AI)") inside the referenced
-   `index-*.js`. Never cross-compare asset hashes across environments: build hashes are
-   environment-dependent; grep the marker in the bundle the served HTML references.
+   when this rule was written), then grep a marker only the new build carries inside
+   the referenced `index-*.js`: the launcher string the latest launcher change
+   touched. A string the change added must be present; a string it removed must be
+   absent (the kserveR bank left the launcher, so a served bundle still listing
+   "kserveR (R models on OpenShift AI)" is stale). Never cross-compare asset hashes
+   across environments: build hashes are environment-dependent; grep the marker in
+   the bundle the served HTML references.
 2. Bust service workers and caches on the live origin, reload, then hash-compare served
    bytes: `curl <site>/<bank>.json | sha256sum` against
    `git show <main-SHA>:public/<bank>.json | sha256sum`.
