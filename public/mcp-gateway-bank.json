@@ -15,7 +15,7 @@
   },
   {
     "question": "In MCP terminology, what is the host?",
-    "correct_answer": "The AI application coordinating connections to servers",
+    "correct_answer": "The AI application coordinating server connections",
     "incorrect_answers": [
       "The machine the protocol is installed on",
       "The server that owns the tools",
@@ -169,7 +169,7 @@
   },
   {
     "question": "What is the MCP Gateway's core role?",
-    "correct_answer": "A governance and security control plane for agent traffic",
+    "correct_answer": "A control plane governing and securing agent traffic",
     "incorrect_answers": [
       "A faster runtime for executing MCP tools",
       "A registry where teams publish MCP servers",
@@ -239,7 +239,7 @@
   },
   {
     "question": "What does a client get when calling the gateway without a token?",
-    "correct_answer": "A 401 that points at OAuth discovery metadata",
+    "correct_answer": "A 401 pointing at OAuth discovery metadata",
     "incorrect_answers": [
       "A 500 with a stack trace",
       "A guest token good for one call",
@@ -253,7 +253,7 @@
   },
   {
     "question": "What is an MCP virtual server?",
-    "correct_answer": "A curated collection of tools from registered servers",
+    "correct_answer": "A curated tool collection from registered servers",
     "incorrect_answers": [
       "A server running on a virtual machine",
       "A backup replica of a registered server",
@@ -281,7 +281,7 @@
   },
   {
     "question": "Does selecting a virtual server bypass the user's tool permissions?",
-    "correct_answer": "No; the user sees only the intersection of both filters",
+    "correct_answer": "No; the user sees the intersection of both filters",
     "incorrect_answers": [
       "Yes, virtual servers override permissions",
       "Yes, but only for read-only tools",
@@ -295,7 +295,7 @@
   },
   {
     "question": "After registering a new MCP server with the gateway, who may call its tools?",
-    "correct_answer": "No one, until the identity provider grants the roles",
+    "correct_answer": "No one, until the identity provider grants roles",
     "incorrect_answers": [
       "Anyone who authenticates successfully",
       "Only cluster administrators",
@@ -351,7 +351,7 @@
   },
   {
     "question": "Why is token passthrough dangerous?",
-    "correct_answer": "It bypasses downstream controls and breaks audit trails",
+    "correct_answer": "It bypasses downstream controls and breaks audits",
     "incorrect_answers": [
       "It makes tokens expire sooner",
       "It doubles the number of tokens in flight",
@@ -435,7 +435,7 @@
   },
   {
     "question": "When the gateway's policy plugin fails to load, what does it do?",
-    "correct_answer": "Fails closed: blocks all traffic rather than flow unprotected",
+    "correct_answer": "Fails closed: blocks traffic instead of flowing unprotected",
     "incorrect_answers": [
       "Fails open: forwards traffic without policies",
       "Retries the plugin while serving cached decisions",
@@ -477,7 +477,7 @@
   },
   {
     "question": "A registration reports Ready and discovery lists its tools, but calls fail. What is the lesson?",
-    "correct_answer": "Readiness is not reachability; verify with a real call",
+    "correct_answer": "Readiness is not reachability; test with a real call",
     "incorrect_answers": [
       "Discovery invents tools that do not exist",
       "Ready status requires a broker restart",
