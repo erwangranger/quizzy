@@ -163,9 +163,9 @@
 
 <script setup lang="ts">
 import { ref } from 'vue'
-import { useGameStore, MAX_PLAYERS, peekSavedGame } from '../store/store'
+import { useGameStore, MAX_PLAYERS, peekSavedGame, type GameSetup } from '../store/store'
 import { t, categoryLabel, customLoadedStatus } from '../locales'
-import { loadCustomBankText, presetSetup, setCustomBank, type CustomBankResult } from '../customBank'
+import { BANK_MAX_BYTES, bankLabel, loadCustomBankText, presetSetup, setCustomBank, type CustomBankResult } from '../customBank'
 import type { Category, Difficulty, Lang } from '../questions/schema'
 
 const store = useGameStore()
@@ -188,6 +188,11 @@ const deckStatus = ref('')
 const deckOk = ref(false)
 const deckErrors = ref<string[]>([])
 const deckLoaded = ref(false)
+// Setup as it was before the first deck load overwrote it, so a later FAILED
+// load can restore the FULL pre-deck state (lang and count included): a half
+// reset left the failed deck's preset in place, e.g. lang 'fr' and count 3
+// with no matching count chip while Start silently drew 3.
+let preDeckSetup: GameSetup | null = null
 
 // Registers a parsed deck: into the bank module, then the store preset (same
 // sequence as the ?bank= bootstrap in main.ts), then the reactive nudge that
@@ -197,10 +202,11 @@ function applyDeck(result: CustomBankResult) {
   deckErrors.value = result.errors
   if (result.questions.length === 0) {
     // A failed load must not leave a previously loaded deck active behind a
-    // "nothing loaded" message: clear it and drop its forced custom preset.
+    // "nothing loaded" message: clear it and restore the full pre-deck setup,
+    // not just the categories.
     if (deckLoaded.value) {
       setCustomBank([])
-      store.setSetup({ categories: [] })
+      store.setSetup(preDeckSetup ?? { categories: [] })
       store.noteBankChanged()
       deckLoaded.value = false
     }
@@ -208,6 +214,9 @@ function applyDeck(result: CustomBankResult) {
     deckStatus.value = t('starter.customFailed')
     return
   }
+  // Snapshot the player's own setup once, before the first deck overwrites
+  // it. Later loads preset on top of a deck, never on top of the snapshot.
+  if (!deckLoaded.value) preDeckSetup = { ...store.setup }
   setCustomBank(result.questions, result.name)
   store.setSetup(presetSetup(result.questions))
   store.noteBankChanged()
@@ -216,13 +225,27 @@ function applyDeck(result: CustomBankResult) {
   deckStatus.value = customLoadedStatus(result.questions.length)
 }
 
+// Uploaded decks are player-supplied: a failed read or a huge file must land
+// in the status line, never as an unhandled rejection, and the input must be
+// reset either way so the same file can be re-chosen. The size cap matches
+// the ?bank= body cap; bigger files are rejected before text() reads them.
 async function onFile(event: Event) {
   const input = event.target as HTMLInputElement
   const file = input.files?.[0]
   if (!file) return
-  const text = await file.text()
-  applyDeck(loadCustomBankText(text, file.name))
-  input.value = '' // allow re-choosing the same file later
+  const failed = (message: string) =>
+    applyDeck({ questions: [], errors: [message], source: file.name, name: bankLabel(file.name) })
+  try {
+    if (file.size > BANK_MAX_BYTES) {
+      failed(`file is too large (${file.size} bytes; limit ${BANK_MAX_BYTES})`)
+    } else {
+      applyDeck(loadCustomBankText(await file.text(), file.name))
+    }
+  } catch (e) {
+    failed((e as Error).message)
+  } finally {
+    input.value = '' // allow re-choosing the same file later
+  }
 }
 
 function loadPasted() {

@@ -210,6 +210,92 @@ describe('Starter custom deck loader', () => {
     expect(chipTexts(wrapper)).not.toContain('Custom')
   })
 
+  it('restores the full pre-deck setup (lang and count included) when a later load fails (#40)', async () => {
+    const store = useGameStore()
+    // The player's own setup before any deck: en, count 20, no categories.
+    store.setSetup({ lang: 'en', count: 20 })
+    const wrapper = mount(Starter)
+    await expandCustomDeck(wrapper)
+
+    const frDeck = JSON.stringify([
+      {
+        id: 'fr-0001',
+        lang: 'fr',
+        question: 'Capitale de la France ?',
+        correct_answer: 'Paris',
+        incorrect_answers: ['Lyon', 'Marseille', 'Rome', 'un croissant'],
+        explanation: 'Géographie bien connue.',
+      },
+      {
+        id: 'fr-0002',
+        lang: 'fr',
+        question: 'Combien font deux et deux ?',
+        correct_answer: '4',
+        incorrect_answers: ['3', '5', '22', 'un poisson'],
+        explanation: 'Arithmétique de base.',
+      },
+    ])
+    await wrapper.find('textarea').setValue(frDeck)
+    await wrapper.find('button.custom-load').trigger('click')
+    expect(store.setup.lang).toBe('fr')
+    expect(store.setup.count).toBe(2) // deck preset applied
+
+    await wrapper.find('textarea').setValue('[not json]')
+    await wrapper.find('button.custom-load').trigger('click')
+
+    // The old cleanup only reset categories, leaving lang 'fr' and count 2
+    // in place; the full pre-deck setup must come back.
+    expect(store.setup.lang).toBe('en')
+    expect(store.setup.count).toBe(20)
+    expect(store.setup.categories).toEqual([])
+    expect(chipTexts(wrapper)).not.toContain('Custom')
+  })
+
+  it('rejects an oversized deck file before reading it (#40)', async () => {
+    const wrapper = mount(Starter)
+    await expandCustomDeck(wrapper)
+    const input = wrapper.find('input[type="file"]')
+    let read = false
+    const file = {
+      name: 'huge.json',
+      size: 5 * 1024 * 1024 + 1, // one byte over BANK_MAX_BYTES
+      text: async () => {
+        read = true
+        return validDeck
+      },
+    } as unknown as File
+    Object.defineProperty(input.element, 'files', { value: [file], configurable: true })
+    await input.trigger('change')
+    await flushPromises()
+
+    expect(read).toBe(false) // size cap short-circuits before text()
+    expect(wrapper.find('.custom-status').classes()).toContain('bad')
+    expect(wrapper.find('.custom-errors').text()).toContain('too large')
+    expect((input.element as HTMLInputElement).value).toBe('')
+  })
+
+  it('reports a failed file read and still resets the input (#40)', async () => {
+    const store = useGameStore()
+    const wrapper = mount(Starter)
+    await expandCustomDeck(wrapper)
+    const input = wrapper.find('input[type="file"]')
+    const file = {
+      name: 'broken.json',
+      size: 10,
+      text: async () => {
+        throw new Error('read failed')
+      },
+    } as unknown as File
+    Object.defineProperty(input.element, 'files', { value: [file], configurable: true })
+    await input.trigger('change')
+    await flushPromises()
+
+    expect(wrapper.find('.custom-status').classes()).toContain('bad')
+    expect(wrapper.find('.custom-errors').text()).toContain('read failed')
+    expect(getCustomBank()).toHaveLength(0)
+    expect((input.element as HTMLInputElement).value).toBe('') // finally reset
+  })
+
   it('disables the load button while the paste box is empty', async () => {
     const wrapper = mount(Starter)
     await expandCustomDeck(wrapper)
