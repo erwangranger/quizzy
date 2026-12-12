@@ -9213,5 +9213,518 @@
     "question": "Which land mammal has the longest pregnancy, at around 22 months?",
     "reviewed": true,
     "source_url": "https://en.wikipedia.org/wiki/Elephant"
+  },
+  {
+    "as_of": null,
+    "category": "arts-literature",
+    "correct_answer": "The Louvre",
+    "difficulty": 1,
+    "explanation": "The Mona Lisa has hung in the Louvre since 1797 and now greets millions of visitors a year behind protective glass.",
+    "id": "arts-0068",
+    "incorrect_answers": [
+      "The Prado",
+      "The Uffizi",
+      "The Hermitage",
+      "The Louvre 2 in Las Vegas"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which Paris museum displays the Mona Lisa?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Louvre"
+  },
+  {
+    "as_of": null,
+    "category": "arts-literature",
+    "correct_answer": "Homer",
+    "difficulty": 1,
+    "explanation": "Homer's two epics anchored Greek education; whether a single poet named Homer actually existed is still debated.",
+    "id": "arts-0069",
+    "incorrect_answers": [
+      "Virgil",
+      "Sophocles",
+      "Hesiod",
+      "Homer Simpson"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Ancient Greek tradition credits which poet with composing both the Iliad and the Odyssey?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Homer"
+  },
+  {
+    "as_of": null,
+    "category": "arts-literature",
+    "correct_answer": "Charlotte Brontë",
+    "difficulty": 1,
+    "explanation": "Charlotte Brontë hid behind Currer Bell; her sisters Emily and Anne published as Ellis and Acton Bell.",
+    "id": "arts-0070",
+    "incorrect_answers": [
+      "Emily Brontë",
+      "Anne Brontë",
+      "Mary Shelley",
+      "Brontë-saurus"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Who wrote the 1847 novel Jane Eyre, published under the pen name Currer Bell?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Jane_Eyre"
+  },
+  {
+    "as_of": null,
+    "category": "arts-literature",
+    "correct_answer": "Leo Tolstoy",
+    "difficulty": 2,
+    "explanation": "Tolstoy wove fictional families into Napoleon's 1812 invasion of Russia across roughly 1,200 pages.",
+    "id": "arts-0071",
+    "incorrect_answers": [
+      "Fyodor Dostoevsky",
+      "Anton Chekhov",
+      "Ivan Turgenev",
+      "War, what is it good for"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Who wrote the sprawling Russian epic War and Peace, published in the 1860s?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/War_and_Peace"
+  },
+  {
+    "as_of": null,
+    "category": "arts-literature",
+    "correct_answer": "Hans Christian Andersen",
+    "difficulty": 2,
+    "explanation": "Andersen's melancholy mermaid appeared in 1837; Grimm and Perrault collected other tales, and Lindgren later created Pippi Longstocking.",
+    "id": "arts-0072",
+    "incorrect_answers": [
+      "The Brothers Grimm",
+      "Charles Perrault",
+      "Astrid Lindgren",
+      "Ariel's ghostwriter"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which Danish author wrote the fairy tale The Little Mermaid, published in 1837?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/The_Little_Mermaid"
+  },
+  {
+    "as_of": null,
+    "category": "arts-literature",
+    "correct_answer": "Sandro Botticelli",
+    "difficulty": 2,
+    "explanation": "Botticelli painted The Birth of Venus around 1485; it now hangs in the Uffizi in Florence.",
+    "id": "arts-0073",
+    "incorrect_answers": [
+      "Raphael",
+      "Titian",
+      "Donatello",
+      "Venus Williams"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Who painted The Birth of Venus, the Renaissance canvas of the goddess arriving ashore on a shell?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/The_Birth_of_Venus"
+  },
+  {
+    "as_of": null,
+    "category": "arts-literature",
+    "correct_answer": "Fyodor Dostoevsky",
+    "difficulty": 2,
+    "explanation": "Dostoevsky serialized Crime and Punishment in 1866, following Raskolnikov's guilt after killing a pawnbroker.",
+    "id": "arts-0074",
+    "incorrect_answers": [
+      "Leo Tolstoy",
+      "Vladimir Nabokov",
+      "Boris Pasternak",
+      "The punishment and crime, reversed"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which Russian author opened Crime and Punishment with the student Raskolnikov plotting a murder?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Crime_and_Punishment"
+  },
+  {
+    "as_of": null,
+    "category": "arts-literature",
+    "correct_answer": "M. C. Escher",
+    "difficulty": 3,
+    "explanation": "Escher's mathematically playful prints, such as Relativity and Ascending and Descending, bend perspective into impossible loops.",
+    "id": "arts-0075",
+    "incorrect_answers": [
+      "Piet Mondrian",
+      "Rembrandt",
+      "Johannes Vermeer",
+      "Escherichia coli"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which Dutch graphic artist became famous for staircases that climb in circles and birds that tessellate into tiles?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/M._C._Escher"
+  },
+  {
+    "as_of": null,
+    "category": "arts-literature",
+    "correct_answer": "Chinua Achebe",
+    "difficulty": 3,
+    "explanation": "Achebe's Things Fall Apart, set in a fictional Igbo village, became the most widely read work of African literature.",
+    "id": "arts-0076",
+    "incorrect_answers": [
+      "Wole Soyinka",
+      "Ngugi wa Thiong'o",
+      "J. M. Coetzee",
+      "Okonkwo himself"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which Nigerian novelist's 1958 debut, Things Fall Apart, follows Okonkwo through the arrival of colonial rule?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Things_Fall_Apart"
+  },
+  {
+    "as_of": null,
+    "category": "entertainment",
+    "correct_answer": "The Matrix",
+    "difficulty": 1,
+    "explanation": "The Matrix, directed by the Wachowskis, made the red pill shorthand for choosing uncomfortable truth over comfortable illusion.",
+    "id": "ente-0064",
+    "incorrect_answers": [
+      "Inception",
+      "Blade Runner",
+      "Total Recall",
+      "The Mattress"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "In which 1999 film does hacker Neo choose between the red pill and the blue pill?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/The_Matrix"
+  },
+  {
+    "as_of": null,
+    "category": "entertainment",
+    "correct_answer": "James Bond",
+    "difficulty": 1,
+    "explanation": "Ian Fleming introduced Commander James Bond in the 1953 novel Casino Royale.",
+    "id": "ente-0065",
+    "incorrect_answers": [
+      "Jason Bourne",
+      "Jack Ryan",
+      "Austin Powers",
+      "Agent 008, the disapproved one"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which fictional British secret agent carries the code number 007?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/James_Bond"
+  },
+  {
+    "as_of": null,
+    "category": "entertainment",
+    "correct_answer": "Finding Nemo",
+    "difficulty": 1,
+    "explanation": "Finding Nemo won the Oscar for Best Animated Feature and sent Marlin and Dory across the ocean in search of one small clownfish.",
+    "id": "ente-0066",
+    "incorrect_answers": [
+      "Shark Tale",
+      "The Little Mermaid",
+      "Moana",
+      "Finding WiFi"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "In which 2003 Pixar film does a clownfish father cross the ocean to find his lost son?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo"
+  },
+  {
+    "as_of": null,
+    "category": "entertainment",
+    "correct_answer": "With thousands of balloons",
+    "difficulty": 2,
+    "explanation": "Carl ties thousands of balloons to the chimney and floats south, with Wilderness Explorer Russell stowed away on the porch.",
+    "id": "ente-0067",
+    "incorrect_answers": [
+      "With a homemade airship",
+      "By hiring a helicopter",
+      "On a giant kite",
+      "He walks, dragging it behind him"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "In the 2009 film Up, how does Carl get his house to Paradise Falls?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Up_(2009_film)"
+  },
+  {
+    "as_of": null,
+    "category": "entertainment",
+    "correct_answer": "Breaking Bad",
+    "difficulty": 2,
+    "explanation": "Breaking Bad ran from 2008 to 2013 and turned the line \"I am the one who knocks\" into a television catchphrase.",
+    "id": "ente-0068",
+    "incorrect_answers": [
+      "Better Call Saul",
+      "The Wire",
+      "Ozark",
+      "Cooking Show Bad"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Walter White, a chemistry teacher who starts cooking methamphetamine, is the antihero of which series?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Breaking_Bad"
+  },
+  {
+    "as_of": null,
+    "category": "entertainment",
+    "correct_answer": "John Williams",
+    "difficulty": 2,
+    "explanation": "Williams's 1977 Star Wars theme and Jaws's two-note shark motif are among the most recognized film music ever written.",
+    "id": "ente-0069",
+    "incorrect_answers": [
+      "Hans Zimmer",
+      "Ennio Morricone",
+      "Danny Elfman",
+      "The London Symphony Orchestra's unpaid intern"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Who composed the iconic film scores for both Star Wars and Jaws?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/John_Williams"
+  },
+  {
+    "as_of": null,
+    "category": "entertainment",
+    "correct_answer": "Lady Gaga",
+    "difficulty": 2,
+    "explanation": "Gaga played singer Ally in Cooper's 2018 remake and won the Best Original Song Oscar for Shallow.",
+    "id": "ente-0070",
+    "incorrect_answers": [
+      "Ariana Grande",
+      "Katy Perry",
+      "Taylor Swift",
+      "Mother Monster's understudy"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which pop star made her acting debut opposite Bradley Cooper in the 2018 film A Star Is Born?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/A_Star_Is_Born_(2018_film)"
+  },
+  {
+    "as_of": null,
+    "category": "entertainment",
+    "correct_answer": "One Piece",
+    "difficulty": 3,
+    "explanation": "Eiichiro Oda's One Piece has run since 1997 and holds the record for the best-selling manga of all time.",
+    "id": "ente-0071",
+    "incorrect_answers": [
+      "Naruto",
+      "Bleach",
+      "Dragon Ball",
+      "A missing sock"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which record-breaking Japanese manga and anime series follows Monkey D. Luffy's quest to become king of the pirates?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/One_Piece"
+  },
+  {
+    "as_of": null,
+    "category": "entertainment",
+    "correct_answer": "The Shining",
+    "difficulty": 3,
+    "explanation": "Stanley Kubrick's The Shining, adapted from Stephen King's novel, gave cinema both the axe through the door and the twin Grady girls.",
+    "id": "ente-0072",
+    "incorrect_answers": [
+      "Psycho",
+      "Hereditary",
+      "Misery",
+      "A bad Airbnb review"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "In which 1980 horror film does writer Jack Torrance slowly lose his mind at the snowbound Overlook Hotel?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/The_Shining_(film)"
+  },
+  {
+    "as_of": null,
+    "category": "sports-leisure",
+    "correct_answer": "Zero",
+    "difficulty": 1,
+    "explanation": "Points run 15, 30, 40, game; a tied 40-40 is called deuce and must be won by two clear points.",
+    "id": "spor-0064",
+    "incorrect_answers": [
+      "One",
+      "Fifteen",
+      "Forty",
+      "Love means never having to serve"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "In tennis scoring, what does the term \"love\" mean?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Tennis_scoring_system"
+  },
+  {
+    "as_of": null,
+    "category": "sports-leisure",
+    "correct_answer": "5",
+    "difficulty": 1,
+    "explanation": "Basketball is played five a side, with substitutions rolling players on and off throughout the game.",
+    "id": "spor-0065",
+    "incorrect_answers": [
+      "6",
+      "4",
+      "7",
+      "All of them, on a good day"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "How many players from one basketball team are on the court at a time?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Basketball"
+  },
+  {
+    "as_of": null,
+    "category": "sports-leisure",
+    "correct_answer": "The checkered flag",
+    "difficulty": 1,
+    "explanation": "The black-and-white checkered flag waves as the winner crosses the line; red stops a race and yellow warns of danger.",
+    "id": "spor-0066",
+    "incorrect_answers": [
+      "The red flag",
+      "The yellow flag",
+      "The blue flag",
+      "A white flag of surrender"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which flag signals the end of a Formula 1 motor race?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Racing_flags"
+  },
+  {
+    "as_of": null,
+    "category": "sports-leisure",
+    "correct_answer": "A hat-trick",
+    "difficulty": 1,
+    "explanation": "The term hat-trick began in cricket in 1858 and crossed over to football; players often keep the match ball as a trophy.",
+    "id": "spor-0067",
+    "incorrect_answers": [
+      "A brace",
+      "A golden goal",
+      "A bicycle kick",
+      "A hat-tip"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "In soccer, what is it called when one player scores three goals in a single match?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Hat-trick"
+  },
+  {
+    "as_of": null,
+    "category": "sports-leisure",
+    "correct_answer": "A birdie",
+    "difficulty": 2,
+    "explanation": "A birdie is one under par, an eagle two under, while a bogey is one stroke over.",
+    "id": "spor-0068",
+    "incorrect_answers": [
+      "An eagle",
+      "A bogey",
+      "A double bogey",
+      "A parrot (worse than a bogey)"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "In golf, what is the term for finishing a hole one stroke under par?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Golf"
+  },
+  {
+    "as_of": null,
+    "category": "sports-leisure",
+    "correct_answer": "50 metres",
+    "difficulty": 2,
+    "explanation": "Olympic pools are 50 metres long with ten lanes; the shorter 25-metre format is called short course.",
+    "id": "spor-0069",
+    "incorrect_answers": [
+      "25 metres",
+      "100 metres",
+      "33 metres",
+      "Long enough to lose your goggles in"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "How long is an Olympic-size swimming pool, the standard for international racing?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool"
+  },
+  {
+    "as_of": null,
+    "category": "sports-leisure",
+    "correct_answer": "6",
+    "difficulty": 2,
+    "explanation": "A touchdown scores six, with an optional conversion kick or two-point try adding more.",
+    "id": "spor-0070",
+    "incorrect_answers": [
+      "7",
+      "3",
+      "2",
+      "Touchdowns are priceless"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "In American football, how many points is a touchdown worth before the extra point?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Touchdown"
+  },
+  {
+    "as_of": null,
+    "category": "sports-leisure",
+    "correct_answer": "9",
+    "difficulty": 2,
+    "explanation": "A regulation baseball game runs nine innings; the visiting team bats in the top half and the home team in the bottom.",
+    "id": "spor-0071",
+    "incorrect_answers": [
+      "7",
+      "12",
+      "6",
+      "Innings end when everyone gets bored"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "How many innings make up a standard game of baseball?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Baseball"
+  },
+  {
+    "as_of": null,
+    "category": "sports-leisure",
+    "correct_answer": "A stalemate",
+    "difficulty": 3,
+    "explanation": "Stalemate immediately ends the game in a draw, a rule that has rescued many losing positions over the centuries.",
+    "id": "spor-0072",
+    "incorrect_answers": [
+      "A checkmate",
+      "A gambit",
+      "A fork",
+      "A chess-powered nap"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "In chess, what is the position called where the player to move has no legal move but is not in check?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Stalemate"
   }
 ]
