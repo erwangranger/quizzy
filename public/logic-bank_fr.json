@@ -16,7 +16,7 @@
   {
     "id": "logic-fr-0002",
     "question": "Dans son village, la règle veut que chaque pluie mouille la grand-rue. Un visiteur voit la grand-rue mouillée. Que peut-on en conclure ?",
-    "correct_answer": "Rien sur la pluie ; la rue peut être mouillée pour d’autres raisons",
+    "correct_answer": "Rien ne permet de conclure qu’il a plu",
     "incorrect_answers": [
       "Il a nécessairement plu",
       "Il a probablement plu dans la nuit",
@@ -44,7 +44,7 @@
   {
     "id": "logic-fr-0004",
     "question": "Trois boîtes scellées sur une table : une rouge, une bleue, une verte. Une seule contient un prix. Indice 1 : le prix n’est pas dans la rouge. Indice 2 : le prix est dans la bleue ou dans la verte. Où est le prix ?",
-    "correct_answer": "Impossible à déterminer à partir des deux indices",
+    "correct_answer": "Impossible à déterminer",
     "incorrect_answers": [
       "Dans la boîte bleue",
       "Dans la boîte verte",
@@ -142,7 +142,7 @@
   {
     "id": "logic-fr-0011",
     "question": "Deux portes gardent une cour : l’une mène au refuge, l’autre non. Deux gardes savent laquelle ; l’un dit toujours la vérité, l’autre ment toujours. Vous pouvez poser une seule question à un seul garde. Laquelle révèle la bonne porte ?",
-    "correct_answer": "Demander à n’importe quel garde quelle porte l’autre désignerait comme sûre",
+    "correct_answer": "Demander à un garde quelle porte l’autre désignerait comme sûre",
     "incorrect_answers": [
       "Demander à un garde s’il dit la vérité",
       "Demander à un garde si la bonne porte est derrière lui",
@@ -170,7 +170,7 @@
   {
     "id": "logic-fr-0013",
     "question": "Une règle de planning dit : Ana et Ben ne sont jamais de service ensemble. Quelles combinaisons la règle autorise-t-elle un jour donné ?",
-    "correct_answer": "Ana seule, Ben seul, ou aucun des deux, mais jamais les deux",
+    "correct_answer": "Ana seule, Ben seul, ou aucun des deux, jamais les deux",
     "incorrect_answers": [
       "Exactement l’un des deux, toujours",
       "Les deux, s’ils restent à distance",
@@ -184,7 +184,7 @@
   {
     "id": "logic-fr-0014",
     "question": "Un village édicte une règle : le barbier rase tous les hommes du village qui ne se rasent pas eux-mêmes, et personne d’autre. Le barbier est un homme du village. Qu’en suit-il ?",
-    "correct_answer": "La règle se contredit, un tel barbier ne peut pas exister",
+    "correct_answer": "Un tel barbier ne peut pas exister",
     "incorrect_answers": [
       "Le barbier se rase lui-même",
       "Le barbier ne se rase pas lui-même",
@@ -240,7 +240,7 @@
   {
     "id": "logic-fr-0018",
     "question": "Un tribunal apprend qu’une empreinte partielle correspond à l’accusé, l’analyste chiffrant à 1 sur 1000000 la chance qu’un innocent quelconque corresponde. La ville compte 1000000 d’habitants, coupable inclus. Que prouve cette seule empreinte ?",
-    "correct_answer": "La correspondance est à peu près aussi probable sur un innocent que sur le coupable",
+    "correct_answer": "L’empreinte incrimine un innocent à peu près autant que le coupable",
     "incorrect_answers": [
       "L’accusé est coupable au-delà de tout doute raisonnable",
       "L’accusé est innocent, les coïncidences existent",
@@ -380,7 +380,7 @@
   {
     "id": "logic-fr-0028",
     "question": "Deux hôpitaux publient leurs taux de réussite. Globalement, l’hôpital A guérit une part plus élevée de ses patients. Mais dans chaque groupe de gravité, cas légers comme cas sévères, l’hôpital B fait mieux. Un patient dont le cas est sévère doit choisir quel hôpital ?",
-    "correct_answer": "L’hôpital B, les taux par groupe étant ceux qui s’appliquent au patient",
+    "correct_answer": "L’hôpital B ; les taux par groupe sont ceux qui s’appliquent",
     "incorrect_answers": [
       "L’hôpital A, son taux global étant plus élevé",
       "L’un ou l’autre, les chiffres s’annulant",
@@ -394,7 +394,7 @@
   {
     "id": "logic-fr-0029",
     "question": "Pendant la Seconde Guerre mondiale, des analystes cartographiaient les impacts de balles sur les bombardiers revenus de mission et proposaient de blinder les zones les plus touchées. Le statisticien Abraham Wald leur conseilla de blinder l’endroit opposé. Pourquoi ?",
-    "correct_answer": "Les avions touchés aux zones propres ne rentraient jamais, ces impacts étaient mortels",
+    "correct_answer": "Un impact sur ces zones abattait l’avion avant son retour",
     "incorrect_answers": [
       "Les impacts des zones denses étaient purement cosmétiques",
       "Les zones propres recevaient plus d’impacts en moyenne",
@@ -409,7 +409,7 @@
   {
     "id": "logic-fr-0030",
     "question": "Vingt ans dans une carrière qu’elle n’apprécie plus, Amara dit qu’elle ne peut pas partir maintenant, après être venue si loin. Que dit le raisonnement solide sur ces vingt années ?",
-    "correct_answer": "Elles sont dépensées quoi qu’il arrive et ne doivent pas guider le choix",
+    "correct_answer": "Perdues d’avance, elles ne doivent pas guider le choix",
     "incorrect_answers": [
       "Elles font du départ un gâchis",
       "Elles obligent à rester encore quelques années",
@@ -437,7 +437,7 @@
   {
     "id": "logic-fr-0032",
     "question": "Après une couverture médiatique saturée d’un crash d’avion, des voyageurs annulent leurs vols et conduisent à la place, alors que la route est bien plus risquée au kilomètre. Qu’est-ce qui a orienté leur choix ?",
-    "correct_answer": "Le crash récent et frappant venait facilement à l’esprit et gonflait le risque perçu",
+    "correct_answer": "La vivacité du crash donnait l’impression d’un vol plus risqué",
     "incorrect_answers": [
       "Ils ont mis à jour correctement sur données nouvelles",
       "Les routes deviennent plus sûres après un crash",
@@ -493,7 +493,7 @@
   {
     "id": "logic-fr-0036",
     "question": "On propose à une personne un gain certain de 500 pièces ou un pile ou face rapportant 1000 sur pile et rien sur face ; la plupart prennent le gain certain. On propose ensuite à une autre une perte certaine de 500 ou un pile ou face perdant 1000 sur pile et rien sur face ; la plupart tentent le pile ou face. Quelle tendance unique explique les deux choix ?",
-    "correct_answer": "Les pertes pèsent plus que les gains égaux, on risque donc la perte pour l’éviter",
+    "correct_answer": "La perte pèse plus que le gain égal, on joue pour l’éviter",
     "incorrect_answers": [
       "On préfère toujours le pari au certain",
       "Les deux choix se contredisent et relèvent du hasard",
@@ -522,7 +522,7 @@
   {
     "id": "logic-fr-0038",
     "question": "Une équipe planifie la rénovation d’une cuisine. La responsable promet sereinement six semaines, ignorant le chantier voisin qui a duré quatre mois. Quelle habitude de planification a produit cette promesse ?",
-    "correct_answer": "Bâtir le plan sur le meilleur des cas plutôt que sur les projets passés réels",
+    "correct_answer": "Bâtir le plan sur le meilleur des cas, pas sur le passé",
     "incorrect_answers": [
       "Surenchérir la durée par prudence",
       "Ignorer les pénalités de retard du client",
@@ -578,7 +578,7 @@
   {
     "id": "logic-fr-0042",
     "question": "Quatre fermiers partagent un pâturage. Chacun calcule qu’une vache de plus ne lui profite qu’à elle seule, tandis que le piétinement se répartit entre les quatre, et chacun ajoute des vaches jusqu’à épuisement de l’herbe. Qu’est-ce que cela illustre ?",
-    "correct_answer": "Des choix individuels rationnels peuvent détruire ensemble une ressource partagée",
+    "correct_answer": "Des choix individuellement rationnels ruinent une ressource partagée",
     "incorrect_answers": [
       "La propriété partagée surpasse toujours les parcelles privées",
       "Les fermiers devraient simplement acheter plus de terre",
@@ -620,7 +620,7 @@
   {
     "id": "logic-fr-0045",
     "question": "Un petit jeu offre trois options à un joueur, avec des gains dépendant de l’adversaire. Quoi que fasse l’adversaire, l’option C rapporte 2 pièces et l’option A en rapporte au moins 3. Que dire d’un joueur rationnel qui choisirait C ?",
-    "correct_answer": "Un joueur rationnel ne choisit jamais C, A étant meilleure quoi qu’il arrive",
+    "correct_answer": "Un joueur rationnel ne prend jamais C, A rapporte toujours plus",
     "incorrect_answers": [
       "C est le choix le plus sûr contre un adversaire malin",
       "C et A font égalité quand l’adversaire joue finement",
@@ -634,7 +634,7 @@
   {
     "id": "logic-fr-0046",
     "question": "Une urne contient exactement 50 boules rouges et 50 noires. Une seconde en contient 100 rouges ou noires dans une proportion inconnue. On paie typiquement plus pour tirer de l’urne connue, quelle que soit la couleur choisie. Que révèle ce comportement ?",
-    "correct_answer": "On tient des probabilités connues pour plus sûres que des inconnues, au-delà de ce que la logique autorise",
+    "correct_answer": "On fuit les cotes inconnues plus que la logique ne l’autorise",
     "incorrect_answers": [
       "On détecte à raison que la seconde urne est truquée",
       "L’urne connue rapporte mathématiquement mieux",
@@ -648,7 +648,7 @@
   {
     "id": "logic-fr-0047",
     "question": "Une ville côtière constate que les ventes de glaces et les noyades montent et descendent ensemble mois après mois. Quelle conclusion est solide ?",
-    "correct_answer": "Un troisième facteur, la chaleur estivale, gonfle les deux séries",
+    "correct_answer": "Un troisième facteur, la chaleur, gonfle les deux séries",
     "incorrect_answers": [
       "Les glaces causent les accidents de baignade",
       "Les noyades donnent envie de glaces",
@@ -676,7 +676,7 @@
   {
     "id": "logic-fr-0049",
     "question": "Une salle de sport affirme que ses membres sont bien plus en forme que les non-membres, donc s’inscrire remet en forme. Quelle lecture alternative la publicité escamote-t-elle ?",
-    "correct_answer": "Ceux qui valorisent déjà la santé sont ceux qui s’inscrivent",
+    "correct_answer": "Ceux qui valorisent déjà la santé s’inscrivent",
     "incorrect_answers": [
       "Les séances fonctionnent instantanément",
       "Les non-membres sont secrètement plus en forme",
@@ -690,7 +690,7 @@
   {
     "id": "logic-fr-0050",
     "question": "Un essai clinique donne le médicament à la moitié des patients et un placebo d’aspect identique à l’autre moitié, ni les patients ni le personnel ne sachant qui a reçu quoi. Que permet de conclure le bras placebo ?",
-    "correct_answer": "De combien l’amélioration dépasse ce que l’attente et le temps produisent seuls",
+    "correct_answer": "L’amélioration au-delà de l’attente et du cours naturel",
     "incorrect_answers": [
       "Que le médicament marche pour tous les participants",
       "Qu’il n’a pas d’effets secondaires",
