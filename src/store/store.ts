@@ -211,6 +211,17 @@ function clearSavedGame(): void {
   }
 }
 
+// Drop setup categories the current pool cannot supply. A save restored on a
+// later visit (resumeGame) or a rematch after a custom-bank game (newGame,
+// startGame) can carry 'custom' — or any category absent from the pool as it
+// exists now — into a session where the bank module is empty: the Starter
+// then shows nothing selected while setup.categories still filters the draw
+// to a zero-question category, and Start silently bounces back to the intro.
+function sanitizeSetupCategories(setup: GameSetup): void {
+  const available = new Set(getCategories(setup.lang))
+  setup.categories = setup.categories.filter((c) => available.has(c))
+}
+
 export const useGameStore = defineStore('game', {
   state: (): State => ({
     aboutShow: false, // Show or hide About menu
@@ -488,6 +499,10 @@ export const useGameStore = defineStore('game', {
       this.mode = saved.mode
       this.setup = { ...this.setup, ...saved.setup }
       setLocale(this.setup.lang)
+      // The save can carry categories the current pool no longer has (a
+      // custom bank that is not loaded in this visit, an older category
+      // list): drop them so the next Start draws real questions.
+      sanitizeSetupCategories(this.setup)
       this.answering = saved.answering
       this.playerChoices = saved.playerChoices.map((c) => c ?? undefined)
       this.revealed = saved.revealed
@@ -527,6 +542,10 @@ export const useGameStore = defineStore('game', {
       // Keep the play-mode setup (mode, player count) so "Main Menu" / "New
       // Game" returns to the Starter as configured; names persist in storage.
       this.players = loadPlayerNames(this.setup.players)
+      // A finished custom-bank game leaves 'custom' in the setup; without
+      // the bank loaded again (installed PWA opens without ?bank=), that
+      // selection filters every draw to zero questions.
+      sanitizeSetupCategories(this.setup)
     },
     pauseGame(payload?: 'pause') {
       if (payload === 'pause') {
@@ -571,6 +590,10 @@ export const useGameStore = defineStore('game', {
     // and applies them to the game state. Replaces the Open Trivia DB fetch.
     startGame() {
       clearSavedGame()
+      // The draw must never see categories the pool cannot supply (stale
+      // 'custom' after a rematch without the bank, an older category list):
+      // a zero-question draw silently lands back on the intro.
+      sanitizeSetupCategories(this.setup)
       const { questions, poolReset } = drawQuestions(this.setup)
       this.poolReset = poolReset
       this.questions = questions.map((q) => {
