@@ -199,7 +199,7 @@
     "lang": "fr",
     "difficulty": 1,
     "question": "Dans une caisse Desjardins, les membres élisent leur conseil d’administration et orientent collectivement l’institution : la seule domination ne suffit pas à gouverner un tel pluralisme. Face au « power over », quel pouvoir complémentaire propose Mary Parker Follett ?",
-    "correct_answer": "Le « power with » — la capacité d’agir de concert",
+    "correct_answer": "Le « power with »",
     "incorrect_answers": [
       "Le « power through »",
       "Le « power despite »",
@@ -214,7 +214,7 @@
     "lang": "fr",
     "difficulty": 1,
     "question": "Des entreprises, des États, des syndicats et des ONG rédigent ensemble la norme ISO 26000, sans autorité centrale pour trancher entre eux. Pourquoi ce cas illustre-t-il une organisation hautement pluraliste ?",
-    "correct_answer": "Parce que des pouvoirs, des préférences et des logiques multiples doivent s’y concilier par la délibération",
+    "correct_answer": "Parce que des pouvoirs et des logiques multiples doivent s’y concilier",
     "incorrect_answers": [
       "Parce que chaque catégorie d’acteurs y défend d’abord son intérêt national",
       "Parce qu’un arbitre neutre y départage les camps opposés",
@@ -229,7 +229,7 @@
     "lang": "fr",
     "difficulty": 2,
     "question": "Deux organisations de microfinance latino-américaines : l’une embauche à parts égales des vétérans du secteur bancaire et du secteur social ; l’autre préfère de jeunes diplômés sans expérience, formés en interne. Pourquoi ce second choix ?",
-    "correct_answer": "Pour éviter que les habitudes d’un secteur prennent le dessus sur la mission",
+    "correct_answer": "Pour éviter que les habitudes d’un secteur dominent la mission",
     "incorrect_answers": [
       "Pour réduire les coûts salariaux à long terme",
       "Pour se conformer à des quotas d’embauche locaux",
@@ -289,7 +289,7 @@
     "lang": "fr",
     "difficulty": 2,
     "question": "Une jeune entreprise d’IA à Montréal crée un « lab » où explorer sans frein, pendant que les unités opérationnelles doivent optimiser chaque cycle. Pourquoi cette ambidextrie organisationnelle, coqueluche de l’ère des labs, est-elle jugée insuffisante face à la fluidité ?",
-    "correct_answer": "Parce que la séparation crée des interfaces rigides et des coûts de coordination croissants",
+    "correct_answer": "Parce que la séparation durcit les interfaces et gonfle la coordination",
     "incorrect_answers": [
       "Parce que les unités opérationnelles finissent par absorber le lab",
       "Parce que les deux logiques entrent en concurrence pour les mêmes talents",
