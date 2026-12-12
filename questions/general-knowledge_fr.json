@@ -3695,7 +3695,7 @@
     "incorrect_answers": [
       "Billie Jean",
       "Thriller",
-      "Sweet Dreams",
+      "Sweet Dreams (Are Made of This)",
       "La tonalité du modem de la chaîne"
     ],
     "explanation": "Les Buggles ont ouvert la première diffusion de la chaîne le 1er août 1981. Écrite en 1979 par Trevor Horn et Geoff Downes avec Bruce Woolley, la chanson était déjà numéro un du classement britannique deux ans plus tôt.",
@@ -3713,7 +3713,7 @@
     "correct_answer": "Dilwale Dulhania Le Jayenge",
     "incorrect_answers": [
       "Mother India",
-      "Sholay",
+      "Lagaan: Once Upon a Time in India",
       "Mughal-e-Azam",
       "Un feuilleton sur la billetterie"
     ],
@@ -4852,8 +4852,8 @@
     "question": "Quel film d'horreur muet de 1920, célèbre pour ses décors peints déformés et un twist final dans un asile, est un monument du cinéma expressionniste allemand ?",
     "correct_answer": "Le Cabinet du docteur Caligari",
     "incorrect_answers": [
-      "Nosferatu",
-      "Le Golem",
+      "Nosferatu, une symphonie de l’épouvante",
+      "Le Golem: comment il vint au monde",
       "Waxworks",
       "Un dessin de ville bancal"
     ],
@@ -4869,7 +4869,7 @@
     "category": "sports-leisure",
     "difficulty": 1,
     "question": "Au hockey sur glace, quelle est la forme du palet que les joueurs frappent avec leur crosse ?",
-    "correct_answer": "Un disque plat et rond",
+    "correct_answer": "Un disque plat",
     "incorrect_answers": [
       "Un ovale",
       "Un cube",
