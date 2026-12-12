@@ -32,7 +32,7 @@ When the quiz is over you get your score and a breakdown by category:
 2. **Weight by Difficulty** *(optional)* — tick this to make harder questions worth more points. Left off, every question scores the same.
 3. **Pick a language** — English (`en`) or French (`fr`).
 4. **Pick a difficulty** *(optional)* — Easy, Medium, or Hard draws only that difficulty; leave it on **Any** for a mix.
-5. **Pick a category** — Geography, History, Science, Arts & Literature, Entertainment, Sports & Leisure, or Recent News.
+5. **Pick a category**: Geography, History, Science, Arts & Literature, Entertainment, Sports & Leisure, Music, Food & Drink, Technology, or Recent News. The chip list is derived from the shipped banks, so it differs a little by language: English shows 10 chips, French adds Course materials (11).
 6. **Pick how many questions** — 5, 10, 15, or 20.
 7. Hit **Start** and answer the questions. Not sure about one? **Skip** it — no penalty, it just moves on.
 8. At the end, check your score and start another round, or head back to the menu.
