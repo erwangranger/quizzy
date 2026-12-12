@@ -133,8 +133,13 @@ describe('normalizeCustomBank', () => {
 })
 
 describe('bankLabel', () => {
-  it('strips the extension from a relative file', () => {
-    expect(bankLabel('demo-bank.json')).toBe('demo-bank')
+  it('strips query and hash before deriving the label (#40)', () => {
+    expect(bankLabel('demo-bank.json?v=2')).toBe('demo-bank')
+    expect(bankLabel('https://host.com/banks/history.json?v=2#top')).toBe('history')
+  })
+
+  it('matches the .json extension case-insensitively (#40)', () => {
+    expect(bankLabel('BANK.JSON')).toBe('BANK')
   })
 
   it('takes the basename of a remote URL', () => {
@@ -184,6 +189,46 @@ describe('loadCustomBankParam', () => {
     const result = await loadCustomBankParam(hrefWithBank('demo-bank.json'))
     expect(result!.source).toBe('demo-bank.json')
     expect(result!.name).toBe('demo-bank')
+  })
+
+  it('routes uppercase .json to the file branch instead of the inline branch (#40)', async () => {
+    const original = window.fetch
+    let fetched: string | null = null
+    Object.defineProperty(window, 'fetch', {
+      configurable: true,
+      value: (url: string) => {
+        fetched = url
+        return Promise.resolve(new Response(JSON.stringify([bankQuestion()])))
+      },
+    })
+    try {
+      const result = await loadCustomBankParam(hrefWithBank('BANK.JSON'))
+      expect(fetched).toBe('BANK.JSON')
+      expect(result!.errors).toEqual([])
+      expect(result!.name).toBe('BANK')
+    } finally {
+      Object.defineProperty(window, 'fetch', { configurable: true, value: original })
+    }
+  })
+
+  it('fetches the original value with its query and labels the bank without it (#40)', async () => {
+    const original = window.fetch
+    let fetched: string | null = null
+    Object.defineProperty(window, 'fetch', {
+      configurable: true,
+      value: (url: string) => {
+        fetched = url
+        return Promise.resolve(new Response(JSON.stringify([bankQuestion()])))
+      },
+    })
+    try {
+      const result = await loadCustomBankParam(hrefWithBank('demo-bank.json?v=2'))
+      expect(fetched).toBe('demo-bank.json?v=2')
+      expect(result!.source).toBe('demo-bank.json?v=2')
+      expect(result!.name).toBe('demo-bank')
+    } finally {
+      Object.defineProperty(window, 'fetch', { configurable: true, value: original })
+    }
   })
 })
 
@@ -263,7 +308,26 @@ describe('custom bank integration', () => {
 
   it('presetSetup picks the bank language, custom category and a fitting count', () => {
     const bank = normalizeCustomBank([bankQuestion(), bankQuestion({ lang: 'fr', question: 'En fr ?' }), bankQuestion({ question: 'Third?' })]).questions
-    expect(presetSetup(bank)).toEqual({ lang: 'en', categories: ['custom'], count: 3 })
+    // Only the 2 en questions are drawable under the en preset; the fr one
+    // must not inflate the count (#40).
+    expect(presetSetup(bank)).toEqual({ lang: 'en', categories: ['custom'], count: 2 })
+  })
+
+  it('presetSetup counts only questions matching the preset language (#40)', () => {
+    // The issue's scenario: 1 en question followed by 19 fr questions. The
+    // preset language is en, so the chip must promise 1, not 10.
+    const fr = { lang: 'fr', question: 'Question francophone ?' }
+    const bank = normalizeCustomBank([
+      bankQuestion(),
+      ...Array.from({ length: 19 }, (_, i) => bankQuestion({ ...fr, question: `Question francophone ${i} ?` })),
+    ]).questions
+    expect(bank).toHaveLength(20)
+    expect(presetSetup(bank)).toEqual({ lang: 'en', categories: ['custom'], count: 1 })
+  })
+
+  it('presetSetup still caps the count at 10 within one language', () => {
+    const bank = normalizeCustomBank(Array.from({ length: 12 }, (_, i) => bankQuestion({ question: `Question ${i}?` }))).questions
+    expect(presetSetup(bank)).toEqual({ lang: 'en', categories: ['custom'], count: 10 })
   })
 
   it('merges the custom bank into the play pool and derived categories', () => {
