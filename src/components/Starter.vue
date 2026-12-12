@@ -66,13 +66,13 @@
     <!-- Difficulty selector (segmented): Any = mixed difficulties (default) -->
     <div class="seg-row">
       <span class="seg-label">{{ t('starter.difficulty') }}</span>
-      <div class="seg" role="group" :aria-label="t('starter.difficulty')">
+      <div class="seg seg-difficulty" role="group" :aria-label="t('starter.difficulty')">
         <button
         v-for="level in difficulties"
         :key="level ?? 'any'"
         type="button"
-        :class="(store.setup.difficulty ?? null) === level ? 'on' : null"
-        :aria-pressed="(store.setup.difficulty ?? null) === level"
+        :class="diffOn(level) ? 'on' : null"
+        :aria-pressed="diffOn(level)"
         @click="store.setSetup({ difficulty: level })"
         >{{ t(level ? `difficulty.${level}` : 'difficulty.any') }}</button>
       </div>
@@ -187,6 +187,15 @@ const store = useGameStore()
 
 const languages: Lang[] = ['en', 'fr']
 const difficulties: (Difficulty | undefined)[] = [undefined, 1, 2, 3]
+
+// 'Any' is the undefined difficulty. The old inline binding compared
+// (difficulty ?? null) against the raw level, so at the default it evaluated
+// null === undefined and the effective selection ('Any') rendered with no
+// visible selected state and aria-pressed=false (issue #86). Normalizing
+// BOTH sides through ?? null makes undefined match undefined.
+function diffOn(level: Difficulty | undefined): boolean {
+  return (store.setup.difficulty ?? null) === (level ?? null)
+}
 
 const questionCounts = [5, 10, 15, 20]
 const maxPlayers = MAX_PLAYERS
@@ -407,6 +416,16 @@ function closeAbout() {
             font-weight: bold;
         }
     }
+}
+
+// Difficulty is the one seg whose option words (Any/Easy/Medium/Hard) cannot
+// share a 4-across flex row with the label at mobile widths: Medium hit its
+// min-content width and pushed Hard onto a stretched, mostly empty second
+// row (issue #86). A fixed 2x2 grid keeps all four options equal-width and
+// the block compact at every viewport.
+.seg-difficulty {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
 }
 
 // Category multi-select chips: tap toggles on/off
