@@ -69,18 +69,19 @@ jobs:
 
   # 2026-12-12 ruling (Erwan): the human consent gate is retired. Reaching
   # this job on a pull_request event means the validate/test/build lane is
-  # green for this exact head commit, so merge the PR now.
+  # green for this exact head commit, so merge the PR now. The merge runs
+  # with a real user token from a repo secret: the job token merged the git
+  # state fine but left the PR row stale (merged flag never persisted).
   auto-merge:
     needs: build
     if: github.event_name == 'pull_request'
     permissions:
-      pull-requests: write
-      contents: write
+      contents: read
     runs-on: ubuntu-latest
     steps:
       - name: Merge the PR now that CI is green
         env:
-          GITEA_TOKEN: ${{ secrets.GITEA_TOKEN }}
+          GITEA_TOKEN: ${{ secrets.AUTOMERGE_TOKEN }}
           PR_NUMBER: ${{ github.event.pull_request.number }}
         run: |
           set -u
