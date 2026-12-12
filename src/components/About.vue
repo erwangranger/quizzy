@@ -79,6 +79,9 @@ const customQuizzes = [
   { name: 'MCP Gateway', file: 'mcp-gateway-bank.json' },
   { name: 'Pluralisme dans les organisations (fr)', file: 'pluralisme.json' },
   { name: 'Logique et raisonnement (fr)', file: 'logic-bank_fr.json' },
+  { name: 'MaaS field manual', file: 'maas-bank.json' },
+  { name: 'Red Hat AI 3.6', file: 'redhat-ai-36-bank_en.json' },
+  { name: 'kserveR (R models on OpenShift AI)', file: 'kserver-bank.json' },
 ]
 
 function quizHref(file: string): string {
