@@ -1,5 +1,6 @@
 import { beforeEach, describe, expect, it } from 'vitest'
 import { drawQuestions, getCategories, isStale, resetSeenQuestions, loadAllQuestions, SEEN_LIMIT } from './questionBank'
+import { setCustomBank } from '../customBank'
 import type { Lang, Question } from './schema'
 
 // jsdom localStorage needs --localstorage-file; provide an in-memory mock so
@@ -207,5 +208,51 @@ describe('questionBank', () => {
     expect(isStale({ ...news, category: 'history' }, now)).toBe(false)
     expect(isStale({ ...news, as_of: null }, now)).toBe(false)
     expect(isStale(news, now, 24)).toBe(false)
+  })
+})
+
+// Cross-pool uniqueness (#44): the play-pool merge is the last gate. Even a
+// bank registered directly via setCustomBank (bypassing the load-time
+// normalization) cannot put a second pool entry next to a bundled question,
+// where drawQuestions could return both in one draw.
+describe('custom-bank merge collisions (#44)', () => {
+  beforeEach(() => {
+    setCustomBank([])
+  })
+
+  it('drops a custom item whose id already exists in the bundled pool', () => {
+    const before = loadAllQuestions().length
+    const bundled = loadAllQuestions()[0]
+    // Same id, different ask: only the id collides.
+    const impostor: Question = { ...bundled, category: 'custom', question: 'A different ask entirely?' }
+    setCustomBank([impostor])
+    const all = loadAllQuestions()
+    expect(all).toHaveLength(before)
+    expect(all.filter((q) => q.id === bundled.id)).toHaveLength(1)
+  })
+
+  it('drops a custom item whose normalized text already exists in the bundled pool', () => {
+    const before = loadAllQuestions().length
+    const bundled = loadAllQuestions()[0]
+    // Different id, same ask in another case: the text normalization must
+    // match the bundled side, not compare raw strings.
+    const echo: Question = { ...bundled, id: 'custom-echo', category: 'custom', question: bundled.question.toUpperCase() }
+    setCustomBank([echo])
+    const all = loadAllQuestions()
+    expect(all).toHaveLength(before)
+    expect(all.some((q) => q.id === 'custom-echo')).toBe(false)
+  })
+
+  it('still merges a clean custom bank into the pool', () => {
+    const before = loadAllQuestions().length
+    const bundled = loadAllQuestions()[0]
+    const clean: Question[] = [
+      { ...bundled, id: 'custom-clean-1', category: 'custom', question: 'Entirely fresh ask one?' },
+      { ...bundled, id: 'custom-clean-2', category: 'custom', question: 'Entirely fresh ask two?' },
+    ]
+    setCustomBank(clean)
+    const all = loadAllQuestions()
+    expect(all).toHaveLength(before + 2)
+    expect(all.slice(-2).map((q) => q.id)).toEqual(['custom-clean-1', 'custom-clean-2'])
   })
 })

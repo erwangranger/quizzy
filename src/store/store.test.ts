@@ -799,7 +799,7 @@ describe('useGameStore', () => {
       lang: 'en',
       category: 'custom',
       difficulty: 1,
-      question: 'Which river flows through Montreal?',
+      question: 'Which river flows through the Gaspé Peninsula?',
       correct_answer: 'Saint Lawrence River',
       incorrect_answers: ['Ottawa River', 'Hudson River', 'Richelieu River', 'A very wide creek'],
       explanation: 'Montreal sits on an island at the confluence of the Saint Lawrence and Ottawa rivers.',

@@ -10,6 +10,9 @@
 // shipped half-broken.
 import type { Lang, Question } from './questions/schema'
 import { validateQuestion, type ValidationIssue } from './questions/schema'
+// The bundled pool's id/text index, for the cross-pool uniqueness gate (#44):
+// a bank item colliding with a bundled question is dropped with an error line.
+import { bundledPoolIndex, poolCollision, type PoolIndex } from './questions/bundled'
 
 export const BANK_PARAM = 'bank'
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/
@@ -115,7 +118,14 @@ export function normalizeCustomQuestion(
 // Normalizes a whole custom bank: lenient per-question metadata, strict
 // playability. Duplicate ids (author-supplied or colliding with allocated
 // bank-NNNN ids) and duplicate question text are dropped with an error each.
-export function normalizeCustomBank(input: unknown): { questions: Question[]; errors: string[] } {
+// When a bundled-pool index is passed, items whose id or normalized text
+// already exists in the bundled pool are dropped with an error line too (#44):
+// a bank question must never yield a second pool entry for one bundled
+// question, where drawQuestions could return both in one draw.
+export function normalizeCustomBank(
+  input: unknown,
+  pool?: PoolIndex,
+): { questions: Question[]; errors: string[] } {
   if (!Array.isArray(input)) {
     return { questions: [], errors: ['bank must be an array of question objects'] }
   }
@@ -138,6 +148,15 @@ export function normalizeCustomBank(input: unknown): { questions: Question[]; er
       continue
     }
     const q = normalized.q
+    const clash = pool ? poolCollision(q, pool) : null
+    if (clash === 'id') {
+      errors.push(`question ${index} [${q.id}]: duplicate id (already in the bundled pool)`)
+      continue
+    }
+    if (clash === 'text') {
+      errors.push(`question ${index} [${q.id}]: duplicate question text (already in the bundled pool)`)
+      continue
+    }
     if (seenIds.has(q.id)) {
       errors.push(`question ${index} [${q.id}]: duplicate id`)
       continue
@@ -172,7 +191,7 @@ export function loadCustomBankText(text: string, name: string | null = null): Cu
       name: name ? bankLabel(name) : null,
     }
   }
-  const normalized = normalizeCustomBank(data)
+  const normalized = normalizeCustomBank(data, bundledPoolIndex())
   return { ...normalized, source, name: name ? bankLabel(name) : null }
 }
 
@@ -259,7 +278,7 @@ export async function loadCustomBankParam(href: string = window.location.href): 
       return fail(['inline bank is not valid base64url JSON'])
     }
   }
-  const normalized = normalizeCustomBank(data)
+  const normalized = normalizeCustomBank(data, bundledPoolIndex())
   return { ...normalized, source, name: bankLabel(source) }
 }
 
