@@ -118,11 +118,22 @@
         >{{ n }}</button>
       </div>
     </div>
+    <!-- Launch button: clearly differentiated primary action, always last -->
+    <button class="start" @click="startGame">{{ t('starter.start') }}</button>
+
     <!-- Custom deck loader: a deck that cannot live at a URL gets in without
-         hosting. Last before the launch button, since it rewrites the setup
-         above (language, categories, count). -->
-    <div class="chips-row custom-deck">
-      <span class="seg-label">{{ t('starter.customDeck') }}</span>
+         hosting. Folded by default below the launch button (owner request,
+         mockup: docs/design/custom-deck-section-mockup.png) so the Starter
+         stays clean; expanding reveals the unchanged loader, which still
+         rewrites the setup above (language, categories, count). -->
+    <button
+      type="button"
+      class="custom-fold"
+      :aria-expanded="customOpen"
+      aria-controls="custom-deck-panel"
+      @click="customOpen = !customOpen"
+    >{{ t('starter.customDeck') }}</button>
+    <div v-if="customOpen" id="custom-deck-panel" class="chips-row custom-deck">
       <label class="custom-file">
         <input type="file" accept=".json,application/json" @change="onFile" />
         <span>{{ t('starter.customFile') }}</span>
@@ -147,9 +158,6 @@
         <li v-for="(error, i) in deckErrors" :key="i">{{ error }}</li>
       </ul>
     </div>
-
-    <!-- Launch button: clearly differentiated primary action, always last -->
-    <button class="start" @click="startGame">{{ t('starter.start') }}</button>
   </section>
 </template>
 
@@ -169,6 +177,10 @@ const questionCounts = [5, 10, 15, 20]
 const maxPlayers = MAX_PLAYERS
 // Read once on mount; starting a new game discards the save
 const saved = ref(peekSavedGame())
+
+// Custom deck fold: collapsed by default so the Starter stays clean; the
+// loader state below survives folding (v-if only unmounts the DOM, not refs)
+const customOpen = ref(false)
 
 // Custom deck loader state (paste box + file picker share one outcome line)
 const deckText = ref('')
@@ -446,10 +458,37 @@ function closeAbout() {
     }
 }
 
+// Fold toggle: secondary control below the Start button, chevron via CSS
+.custom-fold {
+    background: rgba(0, 0, 0, 0.2);
+    border: 2px solid transparent;
+    border-radius: 9px;
+    color: var(--c-ink);
+    font-size: 1em;
+    margin: 0.5em 0 0;
+    max-width: none;
+    min-height: 44px;
+    padding: 0.4em 1.1em;
+    transition: background 0.2s ease;
+
+    &::after {
+        content: '▸';
+        display: inline-block;
+        margin-left: 0.5em;
+        transition: transform 0.2s ease;
+    }
+
+    &[aria-expanded='true']::after {
+        transform: rotate(90deg);
+    }
+}
+
 // Custom deck loader: file button + paste box + load button, outcome line
 // and per-question errors below. File input is native but visually replaced
 // by its styled label span (the label wraps the input, so taps still work).
 .custom-deck {
+    margin-top: 0.4em;
+
     textarea {
         border: 2px solid var(--c-ink);
         border-radius: 12px;
@@ -531,6 +570,7 @@ function closeAbout() {
 }
 
 @media (hover:hover) {
+    .custom-fold:hover,
     .custom-deck .custom-file span:hover,
     .custom-deck .custom-load:not(:disabled):hover {
         background: var(--c-glass);
