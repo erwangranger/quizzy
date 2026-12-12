@@ -1,6 +1,8 @@
 import { beforeEach, describe, expect, it } from 'vitest'
 import { createPinia, setActivePinia } from 'pinia'
 import { loadAllQuestions } from '../questions/questionBank'
+import { setCustomBank } from '../customBank'
+import type { Question } from '../questions/schema'
 import { activeLocale, setLocale } from '../locales'
 import { peekSavedGame, useGameStore } from './store'
 
@@ -23,6 +25,9 @@ Object.defineProperty(window, 'localStorage', {
 describe('useGameStore', () => {
   beforeEach(() => {
     storage.clear()
+    // Custom-bank module state is process-wide: never leak a bank set by one
+    // test into the pool the next test validates against.
+    setCustomBank([])
     setActivePinia(createPinia())
   })
 
@@ -783,6 +788,76 @@ describe('useGameStore', () => {
       // A resumed fr game renders fr, not English
       expect(activeLocale.value).toBe('fr')
       setLocale('en') // leave the shared locale as other tests found it
+    })
+  })
+
+  describe('stale setup categories (#39)', () => {
+    const KEY = 'quizzy.saved-game'
+
+    const customQuestion = (n: number): Question => ({
+      id: `custom-${String(n).padStart(4, '0')}`,
+      lang: 'en',
+      category: 'custom',
+      difficulty: 1,
+      question: 'Which river flows through Montreal?',
+      correct_answer: 'Saint Lawrence River',
+      incorrect_answers: ['Ottawa River', 'Hudson River', 'Richelieu River', 'A very wide creek'],
+      explanation: 'Montreal sits on an island at the confluence of the Saint Lawrence and Ottawa rivers.',
+      source_url: null,
+      as_of: null,
+      origin: 'human',
+      reviewed: true,
+    })
+
+    it('drops categories the current pool cannot supply on resumeGame', () => {
+      // A save from a custom-bank session, reopened without the bank (the
+      // installed PWA launches on start_url './' with no ?bank=): 'custom'
+      // must not survive in the setup, or Start filters to zero questions.
+      const store = useGameStore()
+      store.setSetup({ count: 2 })
+      store.startGame()
+      const raw = JSON.parse(storage.get(KEY)!)
+      raw.setup.categories = ['custom', 'science']
+      storage.set(KEY, JSON.stringify(raw))
+
+      setActivePinia(createPinia())
+      const fresh = useGameStore()
+      expect(fresh.resumeGame()).toBe(true)
+      // The resumed game still plays its saved questions...
+      expect(fresh.currentView).toBe('app-game-board')
+      expect(fresh.questions).toHaveLength(2)
+      // ...but the next draw is no longer filtered to an empty category.
+      expect(fresh.setup.categories).toEqual(['science'])
+    })
+
+    it('keeps custom when the bank is loaded in this visit', () => {
+      setCustomBank([customQuestion(1), customQuestion(2)])
+      const store = useGameStore()
+      store.setSetup({ count: 2 })
+      store.startGame()
+      const raw = JSON.parse(storage.get(KEY)!)
+      raw.setup.categories = ['custom']
+      storage.set(KEY, JSON.stringify(raw))
+
+      setActivePinia(createPinia())
+      const fresh = useGameStore()
+      expect(fresh.resumeGame()).toBe(true)
+      expect(fresh.setup.categories).toEqual(['custom'])
+    })
+
+    it('drops stale custom on newGame and startGame (rematch path)', () => {
+      const store = useGameStore()
+      store.setSetup({ categories: ['custom', 'science'] })
+      store.newGame()
+      expect(store.setup.categories).toEqual(['science'])
+
+      // Rematch from the game-over modal (resetGame + startGame): the draw
+      // must not filter to the empty custom category and die on the intro.
+      store.setSetup({ categories: ['custom'] })
+      store.startGame()
+      expect(store.currentView).toBe('app-game-board')
+      expect(store.questions.length).toBeGreaterThan(0)
+      expect(store.setup.categories).toEqual([])
     })
   })
 
