@@ -101,13 +101,14 @@ A Claude Code Desktop scheduled task on the owner's laptop writes about 10 Engli
 
 **One-time setup**
 
-1. `brew install gh && gh auth login`.
-2. In the Claude desktop app's Code tab, go to **Scheduled** → **New task** → **Set up manually**:
+1. On the Gitea instance, create an access token with the **write:repository** scope (Settings → Applications → Generate New Token) and note the instance base URL (for example `http://gitea.example:3000`).
+2. Make sure the environment the scheduled task inherits exports both values: `GITEA_URL` (the instance base URL) and `GITEA_TOKEN` (the token). The recipe reads the token from the environment only, never from a file in the repo, and never prints it. Git push access to the Gitea remote is the second half of the preflight: `git ls-remote --heads origin` must succeed under the same credentials.
+3. In the Claude desktop app's Code tab, go to **Scheduled** → **New task** → **Set up manually**:
    - Name: `quizzy-news`.
    - Schedule: weekly, Monday 09:00.
    - Advanced settings: **Only on this computer**. Local folder: this repo, with **Worktree** on so runs never touch your working copy.
    - Instructions: *Read `.claude/commands/news-questions.md` and follow it exactly.*
-3. Click **Run now** once. Approve ("always allow") anything the committed `.claude/settings.json` allowlist doesn't cover, so later runs don't stall waiting for you.
+4. Click **Run now** once. Approve ("always allow") anything the committed `.claude/settings.json` allowlist doesn't cover, so later runs don't stall waiting for you.
 
 Runs only fire while the app is open and the Mac is awake. A run missed in the last 7 days catches up once on wake or app start. To avoid missing runs, turn on Settings → This computer → System → **Keep computer awake**.
 

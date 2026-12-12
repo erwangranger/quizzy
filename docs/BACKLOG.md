@@ -8,7 +8,7 @@ Open work only. Finished work lives in `CHANGELOG.md` and git history; the roadm
 - Phase 5: built (laptop scheduled task, see README "Weekly news questions"). Acceptance is pending: the first "Run now" producing a valid PR (below).
 
 ## Phase 5 follow-ups
-- One-time setup on the laptop: `brew install gh && gh auth login`, create the `quizzy-news` scheduled task, then "Run now". Not yet done. That first run is the acceptance check. Web search inside a scheduled run is not documented, so confirm it works there.
+- One-time setup on the laptop: create a Gitea access token with `write:repository`, export `GITEA_URL` and `GITEA_TOKEN` in the environment the scheduled task inherits, create the `quizzy-news` scheduled task, then "Run now". Not yet done. That first run is the acceptance check. Web search inside a scheduled run is not documented, so confirm it works there.
 - GA `question_shown` by category can show whether Recent News earns a weekly batch, or whether a fortnightly cadence is enough.
 
 ## Resume follow-ups
