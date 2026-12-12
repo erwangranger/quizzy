@@ -1,0 +1,49 @@
+name: Debug forge context 2 (deploy.yml-shaped, temporary)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: ${{ github.event_name == 'pull_request' && format('ci-pr2-{0}', github.event.number) || 'pages2' }}
+  cancel-in-progress: true
+
+jobs:
+  probe-build:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "trivial build"
+
+  # clone of auto-merge: needs + permissions + gate
+  am-clone-full:
+    needs: probe-build
+    if: github.event_name == 'pull_request' && contains(github.server_url, 'erwans-agentic-minions')
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "am-clone-full RAN"
+
+  # needs only, no job permissions
+  am-clone-needs-only:
+    needs: probe-build
+    if: github.event_name == 'pull_request' && contains(github.server_url, 'erwans-agentic-minions')
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "am-clone-needs-only RAN"
+
+  # job permissions only, no needs
+  am-clone-perms-only:
+    if: github.event_name == 'pull_request' && contains(github.server_url, 'erwans-agentic-minions')
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "am-clone-perms-only RAN"
