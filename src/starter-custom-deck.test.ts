@@ -9,7 +9,7 @@ import { createPinia, setActivePinia } from 'pinia'
 import Starter from './components/Starter.vue'
 import { customBankName, getCustomBank, setCustomBank } from './customBank'
 import { useGameStore } from './store/store'
-import { setLocale, t } from './locales'
+import { customLoadedStatus, setLocale, t } from './locales'
 
 enableAutoUnmount(afterEach)
 
@@ -61,7 +61,7 @@ describe('Starter custom deck loader', () => {
 
     const status = wrapper.find('.custom-status')
     expect(status.classes()).toContain('ok')
-    expect(status.text()).toBe(t('starter.customLoaded', { n: 2 }))
+    expect(status.text()).toBe(customLoadedStatus(2))
     expect(store.setup.categories).toEqual(['custom'])
     expect(store.setup.count).toBe(2) // preset caps at the deck size
     expect(store.setup.lang).toBe('en')
@@ -136,7 +136,8 @@ describe('Starter custom deck loader', () => {
     await wrapper.find('button.custom-load').trigger('click')
 
     expect(wrapper.find('.custom-status').classes()).toContain('ok')
-    expect(wrapper.find('.custom-status').text()).toBe(t('starter.customLoaded', { n: 1 }))
+    expect(wrapper.find('.custom-status').text()).toBe(customLoadedStatus(1))
+    expect(wrapper.find('.custom-status').text()).toContain('1 question')
     // normalizeCustomBank reports by array index (0-based)
     expect(wrapper.find('.custom-errors').text()).toContain('question 0')
     expect(getCustomBank()).toHaveLength(1)

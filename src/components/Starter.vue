@@ -156,7 +156,7 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 import { useGameStore, MAX_PLAYERS, peekSavedGame } from '../store/store'
-import { t, categoryLabel } from '../locales'
+import { t, categoryLabel, customLoadedStatus } from '../locales'
 import { loadCustomBankText, presetSetup, setCustomBank, type CustomBankResult } from '../customBank'
 import type { Category, Difficulty, Lang } from '../questions/schema'
 
@@ -201,7 +201,7 @@ function applyDeck(result: CustomBankResult) {
   store.noteBankChanged()
   deckLoaded.value = true
   deckOk.value = true
-  deckStatus.value = t('starter.customLoaded', { n: result.questions.length })
+  deckStatus.value = customLoadedStatus(result.questions.length)
 }
 
 async function onFile(event: Event) {

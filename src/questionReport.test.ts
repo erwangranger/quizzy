@@ -87,5 +87,24 @@ describe('buildQuestionReport', () => {
     const report = buildQuestionReport(getCustomBank()[0])
     expect(report.title).toContain('Custom: demo-bank')
   })
+
+  it('caps the body near 7K characters so the issues/new URL stays openable (#51)', () => {
+    // A long custom-deck question (the worst case: a huge explanation)
+    // previously produced an unbounded body param that could exceed the
+    // browser/GitHub URI limit.
+    const huge: Question = {
+      ...fixture,
+      question: 'Q'.repeat(6000),
+      explanation: 'E'.repeat(6000),
+    }
+    const report = buildQuestionReport(huge, 'Wrong answer')
+    expect(report.body.length).toBeLessThanOrEqual(7000)
+    expect(report.body.endsWith(
+      '_(Question text truncated to keep the report URL within browser limits — the clipboard copy has the full text.)_',
+    )).toBe(true)
+    // The URL itself round-trips the capped body unchanged.
+    const parsed = new URL(report.url)
+    expect(parsed.searchParams.get('body')).toBe(report.body)
+  })
 })
 

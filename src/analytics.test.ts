@@ -113,6 +113,30 @@ describe('analytics', () => {
     expect(document.querySelector('script[src*="googletagmanager"]')).toBeNull()
   })
 
+  it('clamps over-long custom-bank question ids to the GA4 100-char value limit (#51)', async () => {
+    const { analytics, PARAMS } = await freshAnalytics({ VITE_GA_MEASUREMENT_ID: 'G-TEST-ID' })
+
+    // Two long ids that share their first 100+ characters: naive GA4
+    // truncation would collapse them onto one bucket.
+    const longA = `custom/${'a'.repeat(120)}-alpha`
+    const longB = `custom/${'a'.repeat(120)}-beta`
+    analytics.questionShown(longA, 'custom')
+    analytics.questionShown(longB, 'custom')
+    analytics.questionShown('geo-0001', 'geography')
+
+    const ids = eventCalls().map(
+      (c) => (c[2] as Record<string, string>)[PARAMS.questionId],
+    )
+    for (const id of ids) expect(id.length, id).toBeLessThanOrEqual(100)
+    expect(ids[2]).toBe('geo-0001') // short ids pass through untouched
+    expect(ids[0]).not.toBe(ids[1]) // distinct long ids stay distinct buckets
+
+    // Deterministic: the same long id clamps to the same value every time,
+    // so per-question counts still accumulate across reloads and devices.
+    analytics.questionShown(longA, 'custom')
+    expect(eventCalls()[3][2]).toMatchObject({ [PARAMS.questionId]: ids[0] })
+  })
+
   it('injects the gtag bootstrap exactly once per page load', async () => {
     const { analytics } = await freshAnalytics({ VITE_GA_MEASUREMENT_ID: 'G-TEST-ID' })
 

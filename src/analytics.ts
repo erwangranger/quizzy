@@ -130,11 +130,30 @@ function pageView(screen: string): void {
   })
 }
 
+// GA4 silently truncates event parameter values at 100 characters. Long
+// custom-bank question ids would therefore all collapse onto their shared
+// 100-character prefix and mis-bucket the per-question counts (issue #51).
+// Clamped at this boundary: keep a recognizable prefix of the id and append
+// a short deterministic hash of the FULL id, so distinct long ids stay
+// distinct buckets and the total stays within the limit.
+const MAX_QUESTION_ID_LENGTH = 100
+
+function clampQuestionId(id: string): string {
+  if (id.length <= MAX_QUESTION_ID_LENGTH) return id
+  // 31-bit djb2-style hash; deterministic across reloads and devices.
+  let hash = 5381
+  for (let i = 0; i < id.length; i++) {
+    hash = (Math.imul(hash, 33) + id.charCodeAt(i)) | 0
+  }
+  const suffix = (hash >>> 0).toString(36)
+  return `${id.slice(0, MAX_QUESTION_ID_LENGTH - suffix.length - 1)}-${suffix}`
+}
+
 // A question was shown to players (question IDs, per the backlog telemetry
 // list). Skipped questions never get this event — they are not played.
 function questionShown(questionId: string, category: string): void {
   event(EVENTS.questionShown, {
-    [PARAMS.questionId]: questionId,
+    [PARAMS.questionId]: clampQuestionId(questionId),
     [PARAMS.category]: category,
   })
 }
@@ -151,7 +170,7 @@ function questionAnswered(
   playerSeat?: number,
 ): void {
   event(EVENTS.questionAnswered, {
-    [PARAMS.questionId]: questionId,
+    [PARAMS.questionId]: clampQuestionId(questionId),
     [PARAMS.correct]: correct,
     [PARAMS.mode]: mode,
     [PARAMS.playerSeat]: playerSeat,
