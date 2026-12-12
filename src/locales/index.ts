@@ -7,6 +7,7 @@ export type LocaleKey = keyof typeof en
 const en = {
     'app.title': 'Quizzy 🥴',
     'about.contentUpdated': 'questions updated {date}',
+    'about.questionCount': '{n} questions',
     'about.source': 'Source on GitHub',
     'about.customQuizzes': 'Custom quizzes',
     'about.creditLead': 'Quizzy started life as a fork of',
@@ -112,6 +113,7 @@ const en = {
 const fr: Record<keyof typeof en, string> = {
     'app.title': 'Quizzy 🥴',
     'about.contentUpdated': 'questions mises à jour le {date}',
+    'about.questionCount': '{n} questions',
     'about.source': 'Source sur GitHub',
     'about.customQuizzes': 'Quiz personnalisés',
     'about.issues': 'Signaler un problème',

@@ -13,7 +13,7 @@
     "dev": "vite --config config/vite.config.ts",
     "build": "vue-tsc -b config && vite build --config config/vite.config.ts",
     "preview": "vite preview --config config/vite.config.ts",
-    "validate:questions": "node scripts/validate-questions.mjs",
+    "validate:questions": "node scripts/validate-questions.mjs && python3 scripts/length_tell_audit.py --both public questions",
     "test": "vitest run --config config/vite.config.ts",
     "promote:pending": "node scripts/promote-pending.mjs",
     "bank:encode": "node scripts/encode-bank.mjs"
