@@ -9,8 +9,11 @@
 //           --c-reveal, --c-on-surface on --c-surface, --c-on-signal on
 //           --c-correct and --c-incorrect, --c-on-accent on --c-btn-accent,
 //           --c-accent-strong on --c-surface
-//  - 3.0:1  large or metadata text: --c-ink on the page gradient (worst
-//           stop), --c-accent on --c-panel
+//  - 4.5:1  functional text on the page gradient must ride the --c-shade
+//           backing (seg labels, the instructions blurb); asserted against
+//           the shade composited over EACH gradient stop
+//  - 3.0:1  large text on the bare page gradient (the h1 header, 2em/900:
+//           WCAG large-text threshold) and metadata --c-accent on --c-panel
 //  - 1.2:1  graphic separation: signals, panel and surface against the page
 //  - correct vs incorrect: ratio >= 1.5, luminance gap >= .12 and hue gap
 //           >= 30 deg (the colorblind-safe axis; the reveal marks also
@@ -36,6 +39,7 @@
     --c-hairline: rgba(255, 255, 255, 0.25);
     --c-glass: rgba(255, 255, 255, 0.16);
     --c-veil: rgba(0, 0, 0, 0.5);
+    --c-shade: rgba(0, 0, 0, 0.2); // backing for functional text on the gradient
     --c-star: #FDD835;
 }
 
@@ -59,6 +63,7 @@
     --c-hairline: rgba(255, 255, 255, 0.28);
     --c-glass: rgba(255, 255, 255, 0.10);
     --c-veil: rgba(0, 0, 0, 0.5);
+    --c-shade: rgba(0, 0, 0, 0.2); // backing for functional text on the gradient
     --c-star: #FDD835;
 }
 
@@ -82,6 +87,7 @@
     --c-hairline: rgba(255, 255, 255, 0.7);
     --c-glass: rgba(255, 255, 255, 0.06);
     --c-veil: rgba(0, 0, 0, 0.5);
+    --c-shade: rgba(0, 0, 0, 0.2); // backing for functional text on the gradient
     --c-star: #FDD835;
 }
 
@@ -105,6 +111,7 @@
     --c-hairline: rgba(255, 255, 255, 0.3);
     --c-glass: rgba(255, 255, 255, 0.14);
     --c-veil: rgba(0, 0, 0, 0.5);
+    --c-shade: rgba(0, 0, 0, 0.2); // backing for functional text on the gradient
     --c-star: #FDD835;
 }
 
@@ -128,6 +135,7 @@
     --c-hairline: rgba(255, 255, 255, 0.3);
     --c-glass: rgba(255, 255, 255, 0.14);
     --c-veil: rgba(0, 0, 0, 0.5);
+    --c-shade: rgba(0, 0, 0, 0.2); // backing for functional text on the gradient
     --c-star: #FDD835;
 }
 
@@ -151,5 +159,6 @@
     --c-hairline: rgba(255, 255, 255, 0.28);
     --c-glass: rgba(255, 255, 255, 0.12);
     --c-veil: rgba(0, 0, 0, 0.5);
+    --c-shade: rgba(0, 0, 0, 0.2); // backing for functional text on the gradient
     --c-star: #FDD835;
 }
