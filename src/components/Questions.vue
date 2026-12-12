@@ -479,6 +479,17 @@ ul.revealed {
     margin-right: 0.2em;
 }
 
+// At the reveal the player-tag stack is absolutely pinned to the pill's
+// right edge while the text reserves no room for it: on the demo bank the
+// "Player 1" tag ran to within 0-2px of the answer text, and longer answers
+// slide straight under it (issue #86). Reserve the tag zone in the text
+// flow and cap the stack to the same width, so text and tags keep a
+// constant gap for any player-name length; longer names ellipsize instead
+// of colliding (full names stay visible in the score tally).
+ul.revealed .choice-text {
+    margin-right: 5em;
+}
+
 @keyframes mark-in {
     from {
         transform: translateY(-50%) translateX(-16px);
@@ -551,6 +562,9 @@ button {
     flex-direction: column;
     align-items: flex-end;
     gap: 4px;
+    // Paired with the ul.revealed .choice-text margin-right above: the tag
+    // column can never grow wider than the zone the text reserves
+    max-width: 5em;
 
     .ptag {
         font-size: 0.7em;
@@ -561,6 +575,9 @@ button {
         border-radius: 190px;
         padding: 0.2em 0.7em;
         white-space: nowrap;
+        max-width: 100%;
+        overflow: hidden;
+        text-overflow: ellipsis;
         opacity: 0;
         animation: tag-in 0.3s ease-out 1.1s forwards;
 
