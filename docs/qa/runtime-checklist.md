@@ -12,7 +12,10 @@ with fixed output schemas; the verdict stays with the named QA agent.
 2. Serve on a FRESH ORIGIN (a port no earlier check used). Cross-origin state cannot leak;
    same-origin state always can.
 3. Bust service workers on arrival: unregister every registration, delete every
-   CacheStorage key (`workbox-precache-v2-*`, `google-fonts-cache`). The PWA re-arms its
+   CacheStorage key (currently `workbox-precache-v2-*`, `google-fonts-cache`,
+   `google-fonts-webfonts`). The names are hints, the rule is delete-every-key; they
+   evolve with the PWA config (the gstatic font-binary cache was added later, and the
+   precache list also carries woff2 binaries now). The PWA re-arms its
    service worker after EVERY rebuild; a skipped bust silently serves the previous bundle.
    This produced two false trim verdicts in one session (played rounds displayed old
    answers while the served bytes were already new).
