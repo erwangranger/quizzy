@@ -133,7 +133,7 @@
       class="custom-fold"
       :aria-expanded="customOpen"
       aria-controls="custom-deck-panel"
-      @click="customOpen = !customOpen"
+      @click="toggleCustomFold"
     >{{ t('starter.customDeck') }}</button>
     <div v-if="customOpen" id="custom-deck-panel" class="chips-row custom-deck">
       <p class="custom-lead">{{ t('starter.customShipped') }}</p>
@@ -144,7 +144,7 @@
           type="button"
           :disabled="deckBusy"
           @click="loadShippedBank(quiz.file)"
-        >{{ quiz.name }}</button>
+        >{{ bankCountLabel(quiz.name, quiz.file) }}</button>
       </div>
       <p class="custom-lead">{{ t('starter.customOwn') }}</p>
       <label class="custom-file">
@@ -179,6 +179,7 @@ import { ref } from 'vue'
 import { useGameStore, MAX_PLAYERS, peekSavedGame, type GameSetup } from '../store/store'
 import { t, categoryLabel, customLoadedStatus } from '../locales'
 import { BANK_MAX_BYTES, bankLabel, loadCustomBankParam, loadCustomBankText, presetSetup, setCustomBank, type CustomBankResult } from '../customBank'
+import { bankCountLabel, loadBankCounts } from '../bankCounts'
 import { customQuizzes } from '../shippedBanks'
 import type { Category, Difficulty, Lang } from '../questions/schema'
 
@@ -195,6 +196,15 @@ const saved = ref(peekSavedGame())
 // Custom deck fold: collapsed by default so the Starter stays clean; the
 // loader state below survives folding (v-if only unmounts the DOM, not refs)
 const customOpen = ref(false)
+
+// Expanding the fold also kicks the shipped-bank count fetch: lazily, so
+// players who never open the fold never pay for the bank fetches, and the
+// chips show their real "(N)" counts as soon as they are known (the cache is
+// shared with the About list, so whichever opens first pays once).
+function toggleCustomFold() {
+  customOpen.value = !customOpen.value
+  if (customOpen.value) void loadBankCounts()
+}
 
 // Custom deck loader state (paste box + file picker share one outcome line).
 // deckBusy covers the shipped-bank fetch: chips and the load button disable,
@@ -228,7 +238,11 @@ function applyDeck(result: CustomBankResult) {
       deckLoaded.value = false
     }
     deckOk.value = false
-    deckStatus.value = t('starter.customFailed')
+    // A valid but empty bank is not a parse failure: report its true count
+    // ("Loaded 0 questions") instead of the generic failure message, so the
+    // status line never misstates how many questions the bank holds.
+    deckStatus.value =
+      result.errors.length === 0 ? customLoadedStatus(0) : t('starter.customFailed')
     return
   }
   // Snapshot the player's own setup once, before the first deck overwrites
