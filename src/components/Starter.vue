@@ -66,13 +66,13 @@
     <!-- Difficulty selector (segmented): Any = mixed difficulties (default) -->
     <div class="seg-row">
       <span class="seg-label">{{ t('starter.difficulty') }}</span>
-      <div class="seg" role="group" :aria-label="t('starter.difficulty')">
+      <div class="seg seg-difficulty" role="group" :aria-label="t('starter.difficulty')">
         <button
         v-for="level in difficulties"
         :key="level ?? 'any'"
         type="button"
-        :class="(store.setup.difficulty ?? null) === level ? 'on' : null"
-        :aria-pressed="(store.setup.difficulty ?? null) === level"
+        :class="diffOn(level) ? 'on' : null"
+        :aria-pressed="diffOn(level)"
         @click="store.setSetup({ difficulty: level })"
         >{{ t(level ? `difficulty.${level}` : 'difficulty.any') }}</button>
       </div>
@@ -101,7 +101,7 @@
         :class="store.setup.categories.includes(category) ? 'on' : null"
         :aria-pressed="store.setup.categories.includes(category)"
         @click="toggleCategory(category)"
-        >{{ categoryLabel(category) }}</button>
+        >{{ categoryCountLabel(category) }}</button>
       </div>
     </div>
 
@@ -133,7 +133,7 @@
       class="custom-fold"
       :aria-expanded="customOpen"
       aria-controls="custom-deck-panel"
-      @click="customOpen = !customOpen"
+      @click="toggleCustomFold"
     >{{ t('starter.customDeck') }}</button>
     <div v-if="customOpen" id="custom-deck-panel" class="chips-row custom-deck">
       <p class="custom-lead">{{ t('starter.customShipped') }}</p>
@@ -144,7 +144,7 @@
           type="button"
           :disabled="deckBusy"
           @click="loadShippedBank(quiz.file)"
-        >{{ quiz.name }}</button>
+        >{{ bankCountLabel(quiz.name, quiz.file) }}</button>
       </div>
       <p class="custom-lead">{{ t('starter.customOwn') }}</p>
       <label class="custom-file">
@@ -175,10 +175,12 @@
 </template>
 
 <script setup lang="ts">
-import { ref } from 'vue'
+import { computed, ref } from 'vue'
 import { useGameStore, MAX_PLAYERS, peekSavedGame, type GameSetup } from '../store/store'
 import { t, categoryLabel, customLoadedStatus } from '../locales'
 import { BANK_MAX_BYTES, bankLabel, loadCustomBankParam, loadCustomBankText, presetSetup, setCustomBank, type CustomBankResult } from '../customBank'
+import { categoryCounts } from '../questions/questionBank'
+import { bankCountLabel, loadBankCounts } from '../bankCounts'
 import { customQuizzes } from '../shippedBanks'
 import type { Category, Difficulty, Lang } from '../questions/schema'
 
@@ -186,6 +188,15 @@ const store = useGameStore()
 
 const languages: Lang[] = ['en', 'fr']
 const difficulties: (Difficulty | undefined)[] = [undefined, 1, 2, 3]
+
+// 'Any' is the undefined difficulty. The old inline binding compared
+// (difficulty ?? null) against the raw level, so at the default it evaluated
+// null === undefined and the effective selection ('Any') rendered with no
+// visible selected state and aria-pressed=false (issue #86). Normalizing
+// BOTH sides through ?? null makes undefined match undefined.
+function diffOn(level: Difficulty | undefined): boolean {
+  return (store.setup.difficulty ?? null) === (level ?? null)
+}
 
 const questionCounts = [5, 10, 15, 20]
 const maxPlayers = MAX_PLAYERS
@@ -195,6 +206,15 @@ const saved = ref(peekSavedGame())
 // Custom deck fold: collapsed by default so the Starter stays clean; the
 // loader state below survives folding (v-if only unmounts the DOM, not refs)
 const customOpen = ref(false)
+
+// Expanding the fold also kicks the shipped-bank count fetch: lazily, so
+// players who never open the fold never pay for the bank fetches, and the
+// chips show their real "(N)" counts as soon as they are known (the cache is
+// shared with the About list, so whichever opens first pays once).
+function toggleCustomFold() {
+  customOpen.value = !customOpen.value
+  if (customOpen.value) void loadBankCounts()
+}
 
 // Custom deck loader state (paste box + file picker share one outcome line).
 // deckBusy covers the shipped-bank fetch: chips and the load button disable,
@@ -228,7 +248,11 @@ function applyDeck(result: CustomBankResult) {
       deckLoaded.value = false
     }
     deckOk.value = false
-    deckStatus.value = t('starter.customFailed')
+    // A valid but empty bank is not a parse failure: report its true count
+    // ("Loaded 0 questions") instead of the generic failure message, so the
+    // status line never misstates how many questions the bank holds.
+    deckStatus.value =
+      result.errors.length === 0 ? customLoadedStatus(0) : t('starter.customFailed')
     return
   }
   // Snapshot the player's own setup once, before the first deck overwrites
@@ -299,6 +323,24 @@ function loadPasted() {
   applyDeck(loadCustomBankText(text))
 }
 
+
+// Category multi-select chips carry their live supply count ("Geography (12)"),
+// the same "name (N)" shape the shipped-bank chips show. The counts mirror the
+// draw filter (lang + selected difficulty) over the active pool, so the number
+// is what the category can actually contribute to the round being set up.
+// bankEpoch is read inside the computed so a custom-bank load recomputes:
+// pinia cannot see loadAllQuestions' custom-bank state (same trick the
+// store's categories getter uses).
+const catCounts = computed(() => {
+  void store.bankEpoch
+  return categoryCounts(store.setup.lang, store.setup.difficulty)
+})
+
+function categoryCountLabel(category: Category): string {
+  const n = catCounts.value[category]
+  const label = categoryLabel(category)
+  return n === undefined ? label : `${label} (${n})`
+}
 
 // Toggle a category in the multi-select (empty list = all categories)
 function toggleCategory(category: Category) {
@@ -393,6 +435,16 @@ function closeAbout() {
             font-weight: bold;
         }
     }
+}
+
+// Difficulty is the one seg whose option words (Any/Easy/Medium/Hard) cannot
+// share a 4-across flex row with the label at mobile widths: Medium hit its
+// min-content width and pushed Hard onto a stretched, mostly empty second
+// row (issue #86). A fixed 2x2 grid keeps all four options equal-width and
+// the block compact at every viewport.
+.seg-difficulty {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
 }
 
 // Category multi-select chips: tap toggles on/off

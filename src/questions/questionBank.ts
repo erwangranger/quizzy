@@ -118,6 +118,26 @@ export function getCategories(lang: Lang): Category[] {
   return CATEGORIES.filter((c) => categories.has(c))
 }
 
+// Playable question count per category for one language, under the same
+// filter drawQuestions applies (lang + optional difficulty), so a Starter
+// chip can state exactly how many questions that category can supply for
+// the round being set up. Counts derive from loadAllQuestions() (bundled
+// pool plus the registered custom bank); reactivity is the caller's job,
+// since the custom bank is invisible to pinia (the Starter recomputes on
+// the store's bankEpoch nudge, the same trick the categories getter uses).
+export function categoryCounts(
+  lang: Lang,
+  difficulty?: Difficulty,
+): Partial<Record<Category, number>> {
+  const counts: Partial<Record<Category, number>> = {}
+  for (const q of loadAllQuestions()) {
+    if (q.lang !== lang) continue
+    if (difficulty !== undefined && q.difficulty !== difficulty) continue
+    counts[q.category] = (counts[q.category] ?? 0) + 1
+  }
+  return counts
+}
+
 export interface DrawResult {
   questions: Question[]
   poolReset: boolean

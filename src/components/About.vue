@@ -1,6 +1,6 @@
 <template>
   <div class="about-panel">
-    <p class="version">v{{ version }} · {{ t('about.contentUpdated', { date: contentDate }) }}</p>
+    <p class="version">v{{ version }} · {{ t('about.contentUpdated', { date: contentDate }) }} · {{ t('about.questionCount', { n: bankSize }) }}</p>
     <ul class="links">
       <li>
         <a
@@ -37,7 +37,7 @@
       <p class="quizzes-lead">{{ t('about.customQuizzes') }}</p>
       <ul class="quizzes-list">
         <li v-for="quiz in customQuizzes" :key="quiz.file">
-          <a :href="quizHref(quiz.file)" class="link-light">{{ quiz.name }}</a>
+          <a :href="quizHref(quiz.file)" class="link-light">{{ bankCountLabel(quiz.name, quiz.file) }}</a>
         </li>
       </ul>
     </div>
@@ -70,10 +70,21 @@ import { t } from '../locales'
 import { useGameStore } from '../store/store'
 import { SCHEMES, applyScheme, loadScheme } from '../theme'
 import { customQuizzes } from '../shippedBanks'
+import { bankCountLabel, loadBankCounts } from '../bankCounts'
+import { bundledQuestions } from '../questions/bundled'
 
 const store = useGameStore()
 const version = __APP_VERSION__
 const contentDate = __CONTENT_DATE__
+
+// The default bank's true size, straight from the bundled pool (the same
+// reviewed, in-date set drawQuestions plays) at render time. Never hardcoded:
+// adding or removing questions changes this number on the next build.
+const bankSize = bundledQuestions().length
+
+// Launcher-bank counts share the Starter's cache; whichever surface mounts
+// first fetches the bank files once and both display the same numbers.
+void loadBankCounts()
 
 // Color scheme picker (issue #23): the value comes from the data-attribute
 // the pre-paint script set, so the select always shows the active scheme.
@@ -132,6 +143,29 @@ function quizHref(file: string): string {
 
   &:hover {
     color: var(--c-accent);
+  }
+}
+
+// Tap-target pass (issue #86): the About text-link rows measured 17-30px
+// tall, under the 44px iOS HIG minimum. Each row becomes a 44px strip; the
+// row spacing moves from the li margins into the strip's own padding, and
+// the animated underline stays hugging the text instead of the strip edge.
+.links,
+.quizzes-list {
+  li {
+    margin: 0;
+  }
+
+  a,
+  .reset-seen {
+    box-sizing: border-box;
+    display: inline-block;
+    min-height: 44px;
+    padding: 0.55em 0.4em;
+  }
+
+  a::before {
+    bottom: calc(0.55em - 2px);
   }
 }
 
