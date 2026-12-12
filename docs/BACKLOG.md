@@ -15,6 +15,12 @@ Open work only. Finished work lives in `CHANGELOG.md` and git history; the roadm
 - Wake Lock is not re-acquired when the tab is hidden and shown again (affects normal quizmaster games too, not just resumed ones).
 - Not yet verified on a device: resume after a real phone call / iOS tab kill, French resume UI.
 
+## Mobile UI review and fresh README screenshots (owner request, 2026-12-12)
+Two linked items, sequenced after the custom-deck fold below merges: the fold changes the Starter, which is exactly what both need to capture, so review and screenshot the folded UI once, not twice.
+
+- Mobile UI review: a complete pass of every screen as it renders on a phone (Starter with the folded Custom section, question, reveal, pass-and-play interstitial, game-over, About, installed-PWA mode) against SPEC §4 (portrait mandated). Audit touch-target sizes, viewport and scroll behavior, and fr-locale rendering. Emulation-based in this environment; real-device confirmation stays with the owner, same as the Phase 4.4 check and the resume device items above. Findings become one issue per defect, fixed through the normal PR flow.
+- Fresh README screenshots: the README embeds four (start, question, answer, game-over) and they predate the custom-deck loader, the new themes, flag-this-question, A-E choice labels, and the player name on game-over. Regenerate them from the post-fold, post-review UI, same filenames so the README needs no edits; while in there, consider adding an About shot since the launcher is now the custom banks' front door.
+
 ## Special categories from course materials (shipped 2026-12-11)
 - Shipped: the offline generation pipeline, no AI calls from the client (SPEC non-goal unchanged). The [`.claude/commands/course-questions.md`](../.claude/commands/course-questions.md) recipe turns a course PDF/text into a pending batch (`category: "course-materials"`), `promote:pending` routes reviewed questions into `questions/course-materials_<lang>.json`, and the Starter's **Course materials** chip drills them. Worked example: 6 fr questions from the IAE Bordeaux "capital humain" deck (Arezki, Keramidas & Soldo, 2016).
 
