@@ -3,6 +3,10 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
+  # Issue #35: PRs merge untested without this — the same validate/test/build
+  # steps run on every pull_request, without the Pages upload/deploy steps
+  # (those stay gated on push to main below).
+  pull_request:
   workflow_dispatch:
 
 permissions:
@@ -10,19 +14,22 @@ permissions:
   pages: write
   id-token: write
 
+# Pull-request builds run in their own concurrency lane so they can never
+# cancel an in-flight production deploy; main pushes keep the shared
+# 'pages' lane (cancel-in-progress, as before).
 concurrency:
-  group: pages
+  group: ${{ github.event_name == 'pull_request' && format('ci-pr-{0}', github.event.number) || 'pages' }}
   cancel-in-progress: true
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           fetch-depth: 0 # full history so the build can stamp the question-bank date
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: lts/*
           cache: npm
@@ -39,14 +46,19 @@ jobs:
       - name: Build
         run: npm run build
 
-      - uses: actions/configure-pages@v5
+      # Pages upload only on main pushes: pull_request builds are the
+      # pre-merge gate and must not touch the Pages artifact.
+      - if: github.event_name == 'push'
+        uses: actions/configure-pages@v5
 
-      - uses: actions/upload-pages-artifact@v3
+      - if: github.event_name == 'push'
+        uses: actions/upload-pages-artifact@v3
         with:
           path: dist
 
   deploy:
     needs: build
+    if: github.event_name == 'push'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
