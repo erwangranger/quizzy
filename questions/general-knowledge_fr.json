@@ -7869,7 +7869,7 @@
     "id": "scie-fr-0071",
     "lang": "fr",
     "category": "science",
-    "difficulty": 2,
+    "difficulty": 1,
     "question": "Combien de paires de chromosomes compte une cellule humaine normale ?",
     "correct_answer": "23",
     "incorrect_answers": [
