@@ -20,7 +20,7 @@
       <!-- Primary page components -->
       <transition name="fade" mode="out-in">
         <Intro v-if="store.currentView === 'app-intro'" />
-        <GameBoard v-else-if="store.currentView === 'app-game-board'" />
+        <GameBoard v-else-if="store.currentView === 'app-game-board' && !store.isGameOver" />
 
       </transition>
 
