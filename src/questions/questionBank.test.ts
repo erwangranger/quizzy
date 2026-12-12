@@ -99,6 +99,37 @@ describe('questionBank', () => {
     expect(second.questions).toHaveLength(secondCount)
   })
 
+  it('keeps SEEN_LIMIT above the largest shipped pool with no eviction on a full draw', () => {
+    const en = loadAllQuestions().filter((q) => q.lang === 'en').length
+    const fr = loadAllQuestions().filter((q) => q.lang === 'fr').length
+    expect(SEEN_LIMIT).toBeGreaterThan(Math.max(en, fr))
+    // Whole-pool play must not evict anything: no silent recycle, and the
+    // documented pool-reset banner stays the only repeat signal.
+    drawQuestions({ lang: 'fr', categories: [], count: fr })
+    expect(JSON.parse(store.get('quizzy.evicted-question-ids') ?? '[]')).toEqual([])
+  })
+
+  it('flags poolReset when a drawn id was evicted from the seen window', () => {
+    const enPool = loadAllQuestions().filter((q) => q.lang === 'en')
+    const real = enPool[0]
+    // Overfill the window past SEEN_LIMIT with the real id oldest, so the
+    // next save evicts it while synthetic seeds (never in the pool) pad it.
+    const seeds = [real.id, ...Array.from({ length: SEEN_LIMIT + 4 }, (_, i) => `seed-${i}`)]
+    store.set('quizzy.seen-question-ids', JSON.stringify(seeds))
+    drawQuestions({ lang: 'en', categories: [], count: 1 })
+    // The oldest seen id fell off into the evicted window.
+    expect(JSON.parse(store.get('quizzy.evicted-question-ids') ?? '[]')).toContain(real.id)
+
+    // Drawing exactly the remaining unseen questions stays in the fresh
+    // branch (no blend), yet it must flag the reset: the evicted id came
+    // back around and the player has answered it before.
+    const second = drawQuestions({ lang: 'en', categories: [], count: enPool.length - 1 })
+    expect(second.questions.map((q) => q.id)).toContain(real.id)
+    expect(second.poolReset).toBe(true)
+    // Back inside the window: the id leaves the evicted list.
+    expect(JSON.parse(store.get('quizzy.evicted-question-ids') ?? '[]')).not.toContain(real.id)
+  })
+
   it('caps draws at the available pool size per language', () => {
     const enPool = loadAllQuestions().filter((q) => q.lang === 'en').length
     const { questions, poolReset } = drawQuestions({ lang: 'en', categories: [], count: 1000 })
