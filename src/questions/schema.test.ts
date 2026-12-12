@@ -41,12 +41,28 @@ describe('validateQuestion', () => {
     expect(issues.map((i) => i.field)).toContain('question')
   })
 
+  it('rejects hex numeric HTML entities in question text', () => {
+    const issues = validateQuestion(validQuestion({ question: 'What &#x27; where?' }))
+    expect(issues.map((i) => i.field)).toContain('question')
+  })
+
   it('rejects wrong incorrect_answers count and duplicates of the correct answer', () => {
     const issues = validateQuestion(validQuestion({ incorrect_answers: ['A', 'B'] as never }))
     expect(issues.map((i) => i.field)).toContain('incorrect_answers')
     const tooMany = validateQuestion(validQuestion({ incorrect_answers: ['A', 'B', 'C', 'D', 'E'] as never }))
     expect(tooMany.map((i) => i.field)).toContain('incorrect_answers')
     const dup = validateQuestion(validQuestion({ incorrect_answers: ['Saint Lawrence River', 'B', 'C', 'D'] }))
+    expect(dup.map((i) => i.field)).toContain('incorrect_answers')
+    expect(dup.map((i) => i.message).some((m) => m.includes('equals correct answer'))).toBe(true)
+  })
+
+  it('does not count an abbreviation like "Dr." as a sentence boundary (ente-0038)', () => {
+    // The live ente-0038 explanation: "Dr. Caligari" used to eat one of the
+    // three allowed sentences, so this text failed with a phantom 4th sentence.
+    const explanation =
+      "Directed by Robert Wiene, The Cabinet of Dr. Caligari follows a hypnotist who uses a sleepwalker to commit murders, and its final reveal reframes the whole story as a patient's delusion. Its skewed, painted backdrops became the visual shorthand for German Expressionism. One more sentence still fits the headroom."
+    const issues = validateQuestion(validQuestion({ explanation }))
+    expect(issues.map((i) => i.field)).not.toContain('explanation')
   })
 
   it('rejects explanations over 400 chars or with more than 3 sentences', () => {
