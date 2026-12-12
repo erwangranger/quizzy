@@ -8,9 +8,11 @@ import { afterEach, beforeEach, describe, expect, it } from 'vitest'
 import { enableAutoUnmount, flushPromises, mount } from '@vue/test-utils'
 import { createPinia, setActivePinia } from 'pinia'
 import Starter from './components/Starter.vue'
+import About from './components/About.vue'
 import { customBankName, getCustomBank, setCustomBank } from './customBank'
 import { useGameStore } from './store/store'
 import { customLoadedStatus, setLocale, t } from './locales'
+import { customQuizzes } from './shippedBanks'
 
 enableAutoUnmount(afterEach)
 
@@ -300,5 +302,244 @@ describe('Starter custom deck loader', () => {
     const wrapper = mount(Starter)
     await expandCustomDeck(wrapper)
     expect(wrapper.find('button.custom-load').attributes('disabled')).toBeDefined()
+  })
+})
+
+// Shipped banks (Custom section): the pre-made banks render as chips above
+// the bring-your-own loader and load in place through the same ?bank=
+// plumbing the bootstrap uses (loadCustomBankParam on a synthesized href).
+// The fetch mock follows customBank.test.ts's installation pattern.
+describe('Starter shipped-bank section', () => {
+  // A valid 2-question bank with asks that collide with no bundled question
+  // (the #44 cross-pool gate would drop colliding items before any assertion)
+  const shippedBank = JSON.stringify([
+    {
+      id: 'ship-0001',
+      question: 'Which river flows through the Gaspé Peninsula?',
+      correct_answer: 'Saint Lawrence River',
+      incorrect_answers: ['Ottawa River', 'Hudson River', 'Richelieu River', 'A very wide creek'],
+      explanation: 'Montreal sits on an island at the confluence of the Saint Lawrence and Ottawa rivers.',
+    },
+    {
+      id: 'ship-0002',
+      question: 'Which province contains the Gaspé Peninsula?',
+      correct_answer: 'Quebec',
+      incorrect_answers: ['Ontario', 'New Brunswick', 'Nova Scotia', 'A maritime legend'],
+      explanation: 'The Gaspé Peninsula juts into the Gulf of St. Lawrence from Quebec.',
+    },
+  ])
+
+  function installFetch(impl: (url: string, init?: { signal?: AbortSignal }) => Promise<Response>): typeof window.fetch {
+    const original = window.fetch
+    Object.defineProperty(window, 'fetch', { configurable: true, value: impl })
+    return original
+  }
+
+  function restoreFetch(original: typeof window.fetch): void {
+    Object.defineProperty(window, 'fetch', { configurable: true, value: original })
+  }
+
+  it('expands to the shipped banks first, then the bring-your-own loader, in DOM order', async () => {
+    const wrapper = mount(Starter)
+    expect(wrapper.find('.shipped-banks').exists()).toBe(false) // folded
+
+    await expandCustomDeck(wrapper)
+    const panel = wrapper.find('#custom-deck-panel')
+    const kids = Array.from(panel.element.children).map((el) => el.className || el.tagName.toLowerCase())
+    expect(kids).toEqual(['custom-lead', 'chips shipped-banks', 'custom-lead', 'custom-file', 'textarea', 'custom-load'])
+
+    const names = wrapper.findAll('.shipped-banks button').map((b) => b.text())
+    expect(names).toEqual(customQuizzes.map((q) => q.name))
+    const leads = wrapper.findAll('.custom-lead').map((p) => p.text())
+    expect(leads).toEqual([t('starter.customShipped'), t('starter.customOwn')])
+  })
+
+  it('renders the same bank set as the About panel, in the same order', async () => {
+    const wrapper = mount(Starter)
+    await expandCustomDeck(wrapper)
+    const about = mount(About, { global: { plugins: [createPinia()] } })
+
+    const shipped = wrapper.findAll('.shipped-banks button').map((b) => b.text())
+    const aboutLinks = about.findAll('.quizzes-list a')
+    expect(shipped).toHaveLength(customQuizzes.length)
+    expect(shipped).toEqual(aboutLinks.map((a) => a.text()))
+    // About keeps its plain ?bank= anchors over the same shared array
+    aboutLinks.forEach((a, i) => {
+      expect((a.element as HTMLAnchorElement).getAttribute('href')).toContain(`?bank=${customQuizzes[i].file}`)
+    })
+  })
+
+  it('loads a shipped bank in place on click: same fetch chain, naming, preset, ok status', async () => {
+    const store = useGameStore()
+    const wrapper = mount(Starter)
+    await expandCustomDeck(wrapper)
+
+    let fetched: string | null = null
+    const original = installFetch((url) => {
+      fetched = url
+      return Promise.resolve(new Response(shippedBank))
+    })
+    try {
+      await wrapper.findAll('.shipped-banks button')[0].trigger('click') // Canada sample
+      await flushPromises()
+    } finally {
+      restoreFetch(original)
+    }
+
+    // No navigation: the panel (and its state) is still on the page
+    expect(wrapper.find('#custom-deck-panel').exists()).toBe(true)
+    expect(fetched).toBe('sample-bank.json') // the ?bank= param, fetched exactly like the bootstrap
+    const status = wrapper.find('.custom-status')
+    expect(status.classes()).toContain('ok')
+    expect(status.text()).toBe(customLoadedStatus(2))
+    expect(customBankName()).toBe('sample-bank')
+    expect(chipTexts(wrapper)).toContain('Custom: sample-bank')
+    expect(store.setup.categories).toEqual(['custom'])
+    expect(store.setup.lang).toBe('en')
+    expect(store.setup.count).toBe(2)
+  })
+
+  it('shows the busy state while the bank fetches and refuses concurrent loads', async () => {
+    const wrapper = mount(Starter)
+    await expandCustomDeck(wrapper)
+    await wrapper.find('textarea').setValue(validDeck) // load button otherwise enabled
+
+    let resolveFetch!: (r: Response) => void
+    let calls = 0
+    const original = installFetch(() => {
+      calls++
+      return new Promise<Response>((resolve) => {
+        resolveFetch = resolve
+      })
+    })
+    try {
+      await wrapper.findAll('.shipped-banks button')[0].trigger('click')
+      await flushPromises()
+
+      const status = wrapper.find('.custom-status')
+      expect(status.text()).toBe(t('starter.customLoading'))
+      expect(status.classes()).not.toContain('ok')
+      expect(status.classes()).not.toContain('bad')
+      for (const chip of wrapper.findAll('.shipped-banks button')) {
+        expect(chip.attributes('disabled')).toBeDefined()
+      }
+      expect(wrapper.find('button.custom-load').attributes('disabled')).toBeDefined()
+
+      // A second shipped-bank click during the fetch is a no-op
+      await wrapper.findAll('.shipped-banks button')[1].trigger('click')
+      await flushPromises()
+      expect(calls).toBe(1)
+
+      resolveFetch(new Response(shippedBank))
+      await flushPromises()
+    } finally {
+      restoreFetch(original)
+    }
+
+    expect(wrapper.find('.custom-status').classes()).toContain('ok')
+    for (const chip of wrapper.findAll('.shipped-banks button')) {
+      expect(chip.attributes('disabled')).toBeUndefined()
+    }
+    expect(wrapper.find('button.custom-load').attributes('disabled')).toBeUndefined()
+  })
+
+  it('reports a failed shipped-bank fetch through the shared error path', async () => {
+    const store = useGameStore()
+    const wrapper = mount(Starter)
+    await expandCustomDeck(wrapper)
+
+    const original = installFetch(() => Promise.resolve(new Response('nope', { status: 404 })))
+    try {
+      await wrapper.findAll('.shipped-banks button')[0].trigger('click')
+      await flushPromises()
+    } finally {
+      restoreFetch(original)
+    }
+
+    const status = wrapper.find('.custom-status')
+    expect(status.classes()).toContain('bad')
+    expect(status.text()).toBe(t('starter.customFailed'))
+    expect(wrapper.find('.custom-errors').text()).toContain('bank fetch failed')
+    expect(wrapper.find('.custom-errors').text()).toContain('HTTP 404')
+    expect(getCustomBank()).toHaveLength(0)
+    expect(store.setup.categories).toEqual([]) // no preset applied
+  })
+
+  it('restores the full pre-deck setup when a shipped-bank load fails after a loaded deck (#40)', async () => {
+    const store = useGameStore()
+    store.setSetup({ lang: 'en', count: 20 })
+    const wrapper = mount(Starter)
+    await expandCustomDeck(wrapper)
+
+    await wrapper.find('textarea').setValue(validDeck)
+    await wrapper.find('button.custom-load').trigger('click')
+    expect(getCustomBank()).toHaveLength(2)
+
+    const original = installFetch(() => Promise.resolve(new Response('nope', { status: 404 })))
+    try {
+      await wrapper.findAll('.shipped-banks button')[0].trigger('click')
+      await flushPromises()
+    } finally {
+      restoreFetch(original)
+    }
+
+    expect(wrapper.find('.custom-status').classes()).toContain('bad')
+    expect(getCustomBank()).toHaveLength(0)
+    expect(store.setup.lang).toBe('en')
+    expect(store.setup.count).toBe(20)
+    expect(store.setup.categories).toEqual([])
+    expect(chipTexts(wrapper)).not.toContain('Custom')
+  })
+
+  it('ignores a file chosen while a bank fetch is in flight', async () => {
+    const wrapper = mount(Starter)
+    await expandCustomDeck(wrapper)
+
+    let resolveFetch!: (r: Response) => void
+    const original = installFetch(
+      () =>
+        new Promise<Response>((resolve) => {
+          resolveFetch = resolve
+        }),
+    )
+    let textRead = false
+    try {
+      await wrapper.findAll('.shipped-banks button')[0].trigger('click')
+      await flushPromises()
+
+      const input = wrapper.find('input[type="file"]')
+      const file = {
+        name: 'late.json',
+        size: 10,
+        text: async () => {
+          textRead = true
+          return validDeck
+        },
+      } as unknown as File
+      Object.defineProperty(input.element, 'files', { value: [file], configurable: true })
+      await input.trigger('change')
+      await flushPromises()
+
+      expect(textRead).toBe(false)
+      expect((input.element as HTMLInputElement).value).toBe('')
+
+      resolveFetch(new Response(shippedBank))
+      await flushPromises()
+    } finally {
+      restoreFetch(original)
+    }
+    expect(getCustomBank()).toHaveLength(2) // the bank, not the late file
+  })
+
+  it('localizes the custom section in French', async () => {
+    setLocale('fr')
+    const wrapper = mount(Starter)
+    await expandCustomDeck(wrapper)
+
+    expect(wrapper.find('button.custom-fold').text()).toBe('Quiz personnalisés')
+    const leads = wrapper.findAll('.custom-lead').map((p) => p.text())
+    expect(leads).toEqual(["Quiz prêts à l'emploi", 'Votre propre quiz'])
+    expect(wrapper.findAll('.shipped-banks button')).toHaveLength(customQuizzes.length)
+    expect(wrapper.find('button.custom-load').text()).toBe('Charger le quiz')
   })
 })
