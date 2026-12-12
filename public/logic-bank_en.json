@@ -700,5 +700,380 @@
     "explanation": "The control arm measures recovery from expectation and natural course. Only improvement beyond that baseline is attributable to the drug, and blinding keeps belief from leaking into measurement. That is what a placebo arm actually licenses you to infer.",
     "lang": "en",
     "difficulty": 2
+  },
+  {
+    "id": "logic-0051",
+    "question": "As I was going to St Ives, I met a man with seven wives, each wife carrying seven sacks, each sack holding seven cats, each cat with seven kits: how many were going to St Ives?",
+    "correct_answer": "Just one, the storyteller going to St Ives",
+    "incorrect_answers": [
+      "All of them, kits and cats included",
+      "The man and his seven wives together",
+      "Everyone met along the road that day",
+      "Whoever was carrying all the luggage"
+    ],
+    "explanation": "Only the narrator is said to be going to St Ives; everyone else is met along the way. Adding up 2802 travelers is the trap the rhyme sets.",
+    "source_url": "https://en.wikipedia.org/wiki/As_I_was_going_to_St_Ives",
+    "lang": "en",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-0052",
+    "question": "A drawer holds nothing but black socks and white socks, and you are dressing in complete darkness: how many socks must you pull out to guarantee a matching pair?",
+    "correct_answer": "Three, since two colors force a match",
+    "incorrect_answers": [
+      "Two, taking one of each color",
+      "Four, giving both feet a spare",
+      "Five, leaving a margin for error",
+      "One, if you believe in yourself"
+    ],
+    "explanation": "With only two colors, three draws must contain two of one color: two colors cannot fill three socks without a repeat. The pigeonhole principle guarantees the pair.",
+    "source_url": "https://en.wikipedia.org/wiki/Pigeonhole_principle",
+    "lang": "en",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-0053",
+    "question": "A dead office plant could be unwatered, fungus-struck, or cursed by a rival gardener, and all three fit the facts: which principle prefers the explanation needing the fewest assumptions?",
+    "correct_answer": "Occam's razor, favoring fewer assumptions",
+    "incorrect_answers": [
+      "Murphy's law, expecting the worst outcome",
+      "Hanlon's razor, ruling out bad intent",
+      "Pascal's wager, hedging uncertain belief",
+      "Vibes-based horticulture, fully peer reviewed"
+    ],
+    "explanation": "Occam's razor prefers, among explanations that fit the facts equally, the one needing the fewest assumptions. A curse adds a whole unsupported story on top.",
+    "source_url": "https://en.wikipedia.org/wiki/Occam%27s_razor",
+    "lang": "en",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-0054",
+    "question": "A councilor calls another councilor's traffic plan worthless because, in her words, he cannot even drive: what is the flaw in her argument?",
+    "correct_answer": "It targets the person, not the plan",
+    "incorrect_answers": [
+      "It defers to a famous motorist's taste",
+      "It counts how many drivers agree",
+      "It assumes drivers always act selfishly",
+      "Cycling councilors cannot be trusted"
+    ],
+    "explanation": "An ad hominem rejects an argument by attacking its speaker instead of the argument itself. Whether he drives says nothing about the traffic plan's merits.",
+    "source_url": "https://en.wikipedia.org/wiki/Ad_hominem",
+    "lang": "en",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-0055",
+    "question": "A coach tells the team that anyone who is not fully with the reform is against it: which option does this framing wrongly erase?",
+    "correct_answer": "The middle ground of partial support",
+    "incorrect_answers": [
+      "The loyal members who back the coach",
+      "The outright opponents of the reform",
+      "The members who have not read it yet",
+      "The kit sponsors, who fund both sides"
+    ],
+    "explanation": "Presenting two extremes as the only choices is the false dilemma: it hides every position between wholehearted support and opposition.",
+    "source_url": "https://en.wikipedia.org/wiki/False_dilemma",
+    "lang": "en",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-0056",
+    "question": "When Mia proposes repainting the office green, Ana answers that painting the whole building green every month would be absurd, and declares the idea dead: what move did Ana make?",
+    "correct_answer": "She argued against a version Mia never made",
+    "incorrect_answers": [
+      "She proved monthly repainting costs too much",
+      "She weighed repainting against deeper repairs",
+      "She tested the plan against its real budget",
+      "She just prefers the smell of fresh paint"
+    ],
+    "explanation": "A straw man refutes a distorted stand-in for the real proposal. Mia said green once; Ana attacked green every month, a position nobody defended.",
+    "source_url": "https://en.wikipedia.org/wiki/Straw_man",
+    "lang": "en",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-0057",
+    "question": "A shampoo bottle claims its formula is entirely natural, therefore gentle and safe: which assumption does that claim smuggle in?",
+    "correct_answer": "That whatever is natural must be harmless",
+    "incorrect_answers": [
+      "That chemical labels predict product quality",
+      "That laboratory testing was quietly skipped",
+      "That plant extracts always cost less",
+      "That the shampoo smells like a forest"
+    ],
+    "explanation": "The appeal to nature treats natural as proof of safety or goodness. Arsenic is entirely natural, and many synthetic compounds are perfectly gentle.",
+    "source_url": "https://en.wikipedia.org/wiki/Appeal_to_nature",
+    "lang": "en",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-0058",
+    "question": "The cafe writes the wrong name on your cup for the third day in a row, and your first thought is that the staff are doing it to needle you: what does Hanlon's razor suggest instead?",
+    "correct_answer": "Read it as an honest mistake, not a jab",
+    "incorrect_answers": [
+      "Read it as a nudge to order black coffee",
+      "Read it as proof the staff resent early risers",
+      "Read it as a sign you should change cafes",
+      "Read it as your new legal name, effective today"
+    ],
+    "explanation": "Hanlon's razor: never attribute to malice what an honest mistake adequately explains. A busy barista is a far simpler cause than a three-day grudge.",
+    "source_url": "https://en.wikipedia.org/wiki/Hanlon%27s_razor",
+    "lang": "en",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-0059",
+    "question": "After one bad lunch at a new bistro, Theo tells everyone the bistro is always terrible: what error is he making?",
+    "correct_answer": "Judging every lunch from a single one",
+    "incorrect_answers": [
+      "Punishing the bistro for his bad day",
+      "Trusting his taste more than he should",
+      "Sharing a private opinion too loudly",
+      "Ordering the same dish again anyway"
+    ],
+    "explanation": "A conclusion about every lunch from a single sample is a hasty generalization. One meal is one data point; kitchens and luck both vary by the day.",
+    "source_url": "https://en.wikipedia.org/wiki/Faulty_generalization",
+    "lang": "en",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-0060",
+    "question": "A farmer must ferry a wolf, a goat and a cabbage across a river in a boat that carries only him and one passenger, and the wolf eats the goat and the goat eats the cabbage whenever either pair is left alone: what is the minimum number of river crossings?",
+    "correct_answer": "Seven crossings",
+    "incorrect_answers": [
+      "Five crossings",
+      "Six crossings",
+      "Nine crossings",
+      "Twelve crossings and a ferry pass"
+    ],
+    "explanation": "The goat crosses first, and the trick most solvers miss is bringing the goat back on a return trip. Seven crossings, four forward and three back, is the known minimum.",
+    "source_url": "https://en.wikipedia.org/wiki/Wolf,_goat_and_cabbage_problem",
+    "lang": "en",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-0061",
+    "question": "You hold an unmarked 6-liter jug, an unmarked 9-liter jug and a tap, and every pour must fill or empty a jug completely: which quantity can you never measure?",
+    "correct_answer": "Exactly 4 liters",
+    "incorrect_answers": [
+      "Exactly 3 liters",
+      "Exactly 6 liters",
+      "Exactly 9 liters",
+      "Bottled water from the shop next door"
+    ],
+    "explanation": "Pouring can only ever produce multiples of the jugs' greatest common divisor, here 3. Four is not a multiple of 3, so no pour sequence reaches it.",
+    "source_url": "https://en.wikipedia.org/wiki/Water_pouring_puzzle",
+    "lang": "en",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-0062",
+    "question": "Three guests pay 30 coins for a room, the manager refunds 5 coins via the bellhop, who returns 1 coin to each guest and keeps 2, so the guests paid 27 and the bellhop kept 2, yet 27 plus 2 is 29: where did the missing coin go?",
+    "correct_answer": "Nowhere, the two sums are mixed up",
+    "incorrect_answers": [
+      "Into the manager's back pocket",
+      "Into the bellhop's second tip jar",
+      "Into the hotel's rounding error",
+      "Into a currency exchange fee, surely"
+    ],
+    "explanation": "The 27 already includes the bellhop's 2; adding it again double counts. The true ledger is 25 in the register, 3 refunded and 2 pocketed, which is 30.",
+    "source_url": "https://en.wikipedia.org/wiki/Missing_dollar_riddle",
+    "lang": "en",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-0063",
+    "question": "Nine dots sit in a three-by-three square, and the challenge is to connect all nine with straight strokes of a pen that never lifts or retraces: how many strokes does it take at minimum?",
+    "correct_answer": "Four strokes",
+    "incorrect_answers": [
+      "Five strokes",
+      "Six strokes",
+      "Eight strokes",
+      "Zero strokes, dots are friends already"
+    ],
+    "explanation": "The strokes must run past the square's edge to sweep the outer rows in four, which is where the phrase thinking outside the box comes from.",
+    "source_url": "https://en.wikipedia.org/wiki/Nine_dots_puzzle",
+    "lang": "en",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-0064",
+    "question": "A museum ship is restored plank by plank over decades until no original plank remains, while a collector secretly reassembles the discarded planks into a second hull: which question does this setup pose?",
+    "correct_answer": "Which hull, if either, is the original ship",
+    "incorrect_answers": [
+      "Which hull is the better museum exhibit",
+      "Which hull is the cheaper one to keep",
+      "Which hull the collector now legally owns",
+      "Which hull floats better in a storm"
+    ],
+    "explanation": "The Ship of Theseus asks whether identity survives complete part replacement, and the reassembled planks sharpen it: two candidates cannot both be the original.",
+    "source_url": "https://en.wikipedia.org/wiki/Ship_of_Theseus",
+    "lang": "en",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-0065",
+    "question": "In Zeno's race paradox, Achilles can never catch a tortoise that starts ahead of him: what does the argument claim about the distance between them?",
+    "correct_answer": "It splits into infinitely many ever-smaller gaps",
+    "incorrect_answers": [
+      "It grows by a fixed amount at every step",
+      "It stays constant however long he runs",
+      "It shrinks only when the tortoise stops",
+      "It is measured in tortoise lengths"
+    ],
+    "explanation": "The paradox splits the head start into infinitely many stages: by the time Achilles reaches where the tortoise was, it has crawled a little farther. Each gap shrinks, yet the argument claims the chase never ends.",
+    "source_url": "https://en.wikipedia.org/wiki/Zeno%27s_paradoxes",
+    "lang": "en",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-0066",
+    "question": "A magazine puts a championship team on its cover, the team slumps the next season, and fans blame the cover: what better explains the slump?",
+    "correct_answer": "Extreme luck rarely repeats two seasons running",
+    "incorrect_answers": [
+      "The cover photo distracted the players",
+      "Rivals studied the champions more closely",
+      "Sponsorship money ruined the team spirit",
+      "The magazine withheld the lucky socks"
+    ],
+    "explanation": "A title run mixes skill with luck, and the lucky share is unlikely to repeat, so results drift back toward the mean. The cover happened in between; it did not cause it.",
+    "source_url": "https://en.wikipedia.org/wiki/Regression_toward_the_mean",
+    "lang": "en",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-0067",
+    "question": "A cafe owner polls forty dishes, picks the three that sold best on rainy Tuesdays, and advertises her proven rainy-Tuesday menu: what is wrong with the proven part?",
+    "correct_answer": "The pattern was found after the data came in",
+    "incorrect_answers": [
+      "Forty dishes are too few to judge",
+      "Best sellers rarely keep their lead",
+      "Rain changes what people order anyway",
+      "The menu is printed in invisible ink"
+    ],
+    "explanation": "Drawing the target around the cluster after shooting is the Texas sharpshooter fallacy: with enough ways to slice data, some pattern appears by chance alone.",
+    "source_url": "https://en.wikipedia.org/wiki/Texas_sharpshooter_fallacy",
+    "lang": "en",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-0068",
+    "question": "A golfer declares no member of his club ever cheats, a fellow member is caught marking his card, and the golfer replies that no true member would ever cheat: what did the reply do?",
+    "correct_answer": "Redefined the group to dodge the counterexample",
+    "incorrect_answers": [
+      "Proved the caught member joined recently",
+      "Showed most members still play honestly",
+      "Distinguished cheating from card tricks",
+      "Confiscated the member's lucky pencil"
+    ],
+    "explanation": "Adding true to the group is an ad hoc rescue: the counterexample is excluded by definition instead of faced. The claim shrinks into a tautology no fact can touch.",
+    "source_url": "https://en.wikipedia.org/wiki/No_true_Scotsman",
+    "lang": "en",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-0069",
+    "question": "A shopkeeper recommends an almanac as trustworthy because the almanac itself declares it so: what is wrong with the reasoning?",
+    "correct_answer": "It concludes from itself what it claims to prove",
+    "incorrect_answers": [
+      "The pages could share the same error",
+      "The checking was done too quickly",
+      "The manual was never reviewed by anyone else",
+      "The manual needs a bigger font size"
+    ],
+    "explanation": "Begging the question uses the conclusion as its own proof: the almanac vouches for the almanac. Circular reasoning can be perfectly consistent and still prove nothing.",
+    "source_url": "https://en.wikipedia.org/wiki/Begging_the_question",
+    "lang": "en",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-0070",
+    "question": "Every time the sales team hits its target, the director raises the target and calls the effort still unfinished: what pattern is this?",
+    "correct_answer": "The success criterion keeps shifting away",
+    "incorrect_answers": [
+      "The targets were badly set from the start",
+      "The team sandbagged its earlier forecasts",
+      "The market rewards ever higher goals",
+      "The director enjoys whistles, not goals"
+    ],
+    "explanation": "Moving the goalposts dismisses each met demand by demanding another. Judged against a target that moves after every hit, the team can never finish.",
+    "source_url": "https://en.wikipedia.org/wiki/Moving_the_goalposts",
+    "lang": "en",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-0071",
+    "question": "Four travelers cross a night bridge that carries at most two at a time and needs the one torch, taking 1, 2, 5 and 10 minutes respectively, with pairs moving at the slower pace: what is the minimum total time?",
+    "correct_answer": "17 minutes",
+    "incorrect_answers": [
+      "19 minutes",
+      "21 minutes",
+      "15 minutes",
+      "42 minutes, plus a long argument"
+    ],
+    "explanation": "The two slowest must cross together so their times overlap: 2 across, 1 back, 10 with 5 across, 2 back, 2 across totals 17. Ferrying each slow hiker separately costs 19.",
+    "source_url": "https://en.wikipedia.org/wiki/Bridge_and_torch_problem",
+    "lang": "en",
+    "difficulty": 3
+  },
+  {
+    "id": "logic-0072",
+    "question": "Three mud-smeared children see everyone's face but their own, the teacher says at least one face is muddy, and at each count every child certain of their own face must step forward: with exactly two muddy faces, on which count do the muddy children step forward?",
+    "correct_answer": "On the second count",
+    "incorrect_answers": [
+      "On the first count",
+      "On the third count",
+      "On the fourth count",
+      "Whenever the mud finally dries"
+    ],
+    "explanation": "Each muddy child sees one muddy face and waits: if she were clean, that child would have stepped forward on the first count. Nobody does, so both know their own face is muddy and step on the second.",
+    "source_url": "https://en.wikipedia.org/wiki/Induction_puzzles",
+    "lang": "en",
+    "difficulty": 3
+  },
+  {
+    "id": "logic-0073",
+    "question": "A judge promises a prisoner a surprise hanging on a weekday next week, and the prisoner eliminates Friday, then Thursday, then every remaining day in turn, concluding that no hanging can surprise him: when it comes on Wednesday, what did his proof miss?",
+    "correct_answer": "His own deduction was part of the setup",
+    "incorrect_answers": [
+      "The judge never meant to keep the promise",
+      "Weekday surprises are legally void",
+      "The guard forgot to file the schedule",
+      "Wednesdays are legally not weekdays"
+    ],
+    "explanation": "The backward induction erases days only if the announcement is reliable, and the deduction itself is what makes a Wednesday hanging a surprise. Self-referential predictions misbehave exactly like this.",
+    "source_url": "https://en.wikipedia.org/wiki/Unexpected_hanging_paradox",
+    "lang": "en",
+    "difficulty": 3
+  },
+  {
+    "id": "logic-0074",
+    "question": "Two generals on opposite hills can coordinate an attack only by sending riders through a valley where riders may be caught, and both armies must strike together or each is destroyed alone: why can no protocol guarantee they both attack?",
+    "correct_answer": "The last confirmation may always be lost",
+    "incorrect_answers": [
+      "Riders are slower than the attack timing",
+      "The generals distrust each other's nerve",
+      "The valley's defenders jam every signal",
+      "One general sleeps through the alarm"
+    ],
+    "explanation": "Any finite exchange has a last message whose delivery neither side can confirm, so certainty never closes the loop. This was the first problem proved unsolvable in computer communication.",
+    "source_url": "https://en.wikipedia.org/wiki/Two_Generals_Problem",
+    "lang": "en",
+    "difficulty": 3
+  },
+  {
+    "id": "logic-0075",
+    "question": "A city opens a new connecting road to offer drivers a shortcut through the middle, and after the ribbon-cutting every commute takes longer: what switched on the day it opened?",
+    "correct_answer": "Everyone chasing their fastest route",
+    "incorrect_answers": [
+      "Faulty signals on the new road",
+      "A sudden wave of new drivers",
+      "Closed lanes on the old roads",
+      "The ribbon cut the city in half"
+    ],
+    "explanation": "When every driver takes the self-interested shortcut, the equilibrium shifts and every route slows down. Braess's paradox: adding capacity can impede the very flow it was built to help.",
+    "source_url": "https://en.wikipedia.org/wiki/Braess%27s_paradox",
+    "lang": "en",
+    "difficulty": 3
   }
 ]
