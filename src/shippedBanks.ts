@@ -14,5 +14,4 @@ export const customQuizzes = [
   { name: 'Pluralisme dans les organisations (fr)', file: 'pluralisme.json' },
   { name: 'Logique et raisonnement (fr)', file: 'logic-bank_fr.json' },
   { name: 'Red Hat AI 3.6', file: 'redhat-ai-36-bank_en.json' },
-  { name: 'kserveR (R models on OpenShift AI)', file: 'kserver-bank.json' },
 ]
