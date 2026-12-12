@@ -3695,7 +3695,7 @@
     "incorrect_answers": [
       "Billie Jean",
       "Thriller",
-      "Sweet Dreams",
+      "Sweet Dreams (Are Made of This)",
       "The channel's dial-up modem tone"
     ],
     "explanation": "The Buggles opened MTV's first broadcast on August 1, 1981. The song, written in 1979 by Trevor Horn and Geoff Downes with Bruce Woolley, had already topped the UK chart two years earlier.",
@@ -3713,7 +3713,7 @@
     "correct_answer": "Dilwale Dulhania Le Jayenge",
     "incorrect_answers": [
       "Mother India",
-      "Sholay",
+      "Lagaan: Once Upon a Time in India",
       "Mughal-e-Azam",
       "A soap opera about the ticket booth"
     ],
@@ -4852,8 +4852,8 @@
     "question": "Which 1920 silent horror film, famous for its distorted painted sets and a twist ending inside an asylum, is a landmark of German Expressionist cinema?",
     "correct_answer": "The Cabinet of Dr. Caligari",
     "incorrect_answers": [
-      "Nosferatu",
-      "The Golem",
+      "Nosferatu: A Symphony of Horror",
+      "The Golem: How He Came into the World",
       "Waxworks",
       "A crooked town drawing"
     ],
@@ -8517,7 +8517,7 @@
     "category": "technology",
     "difficulty": 1,
     "question": "What does a firewall do in a computer network?",
-    "correct_answer": "Filters traffic between networks",
+    "correct_answer": "Filters network traffic",
     "incorrect_answers": [
       "Cools the processors",
       "Stores backup copies",
