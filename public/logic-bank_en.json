@@ -16,7 +16,7 @@
   {
     "id": "logic-0002",
     "question": "In her village the rule holds that whenever it rains, the main street gets wet. A visitor sees the main street is wet. What follows?",
-    "correct_answer": "Nothing about the rain; the street may be wet from other causes",
+    "correct_answer": "Nothing follows about the rain",
     "incorrect_answers": [
       "It must have rained",
       "It probably rained last night",
@@ -44,7 +44,7 @@
   {
     "id": "logic-0004",
     "question": "Three sealed boxes sit on a table: one red, one blue, one green. Exactly one holds a prize. Clue 1: the prize is not in the red box. Clue 2: the prize is in the blue box or the green box. Where is the prize?",
-    "correct_answer": "Cannot be determined from the two clues",
+    "correct_answer": "Cannot be determined",
     "incorrect_answers": [
       "The blue box",
       "The green box",
@@ -142,7 +142,7 @@
   {
     "id": "logic-0011",
     "question": "Two doors guard a courtyard: one leads to safety, one does not. Two guards know which is which; one always tells the truth, the other always lies. You may ask one guard one question. Which question reveals the safe door?",
-    "correct_answer": "Ask either guard which door the other guard would say leads to safety",
+    "correct_answer": "Ask either guard which door the other would call safe",
     "incorrect_answers": [
       "Ask either guard whether he is the truth-teller",
       "Ask either guard whether the safe door is behind him",
@@ -184,7 +184,7 @@
   {
     "id": "logic-0014",
     "question": "A village posts a rule: the barber shaves every man in the village who does not shave himself, and shaves no one else. The barber is a man of the village. What follows?",
-    "correct_answer": "The rule is self-contradictory, so no such barber can exist",
+    "correct_answer": "The rule contradicts itself; no such barber exists",
     "incorrect_answers": [
       "The barber shaves himself",
       "The barber does not shave himself",
@@ -240,7 +240,7 @@
   {
     "id": "logic-0018",
     "question": "A court hears that a partial fingerprint matches the accused, and the analyst says a random innocent person would match with probability 1 in 1000000. The town has 1000000 residents including the culprit. What does the fingerprint evidence alone establish?",
-    "correct_answer": "The match is roughly as likely on an innocent person as on the culprit",
+    "correct_answer": "A match is about as likely on an innocent as on the culprit",
     "incorrect_answers": [
       "The accused is guilty beyond reasonable doubt",
       "The accused is innocent, since coincidences happen",
@@ -296,7 +296,7 @@
   {
     "id": "logic-0022",
     "question": "A charity raffle sells 10000 tickets at 2 coins each. The single prize is worth 12000 coins. What does expected value say about buying one ticket?",
-    "correct_answer": "The ticket is a bad deal, returning about 1.2 coins per 2 spent",
+    "correct_answer": "The ticket is a bad deal, returning 1.2 coins per 2 spent",
     "incorrect_answers": [
       "The ticket is fair, since the prize covers the pool",
       "The ticket is a good deal, since 12000 beats 2",
@@ -366,7 +366,7 @@
   {
     "id": "logic-0027",
     "question": "A casino earns a small mathematical edge on every bet. Some nights it loses heavily. Over a full year of millions of bets, what does the law of large numbers imply?",
-    "correct_answer": "Aggregate results converge on the edge, making a yearly profit near certain",
+    "correct_answer": "Averages converge on the edge; yearly profit near certain",
     "incorrect_answers": [
       "The edge only appears on losing nights",
       "Luck evens out, so the yearly result is a coin flip",
@@ -380,7 +380,7 @@
   {
     "id": "logic-0028",
     "question": "Two hospitals publish success rates. Overall, Hospital A cures a higher share of its patients. But within each severity group, mild cases and severe cases alike, Hospital B does better. A patient whose case is known to be severe should choose which hospital?",
-    "correct_answer": "Hospital B, since the within-group rates are what apply to the patient",
+    "correct_answer": "Hospital B; the within-group rates are what apply",
     "incorrect_answers": [
       "Hospital A, since its overall rate is higher",
       "Either, since the figures cancel out",
@@ -394,7 +394,7 @@
   {
     "id": "logic-0029",
     "question": "During the Second World War, analysts mapped bullet holes on bombers returning from missions and proposed armoring the spots with the most holes. Statistician Abraham Wald told them to armor the opposite spots. Why?",
-    "correct_answer": "Planes hit in the clean spots never returned, so those hits were the lethal ones",
+    "correct_answer": "A hit there downed the plane before it could return",
     "incorrect_answers": [
       "The holes in dense spots were all cosmetic",
       "The clean spots took more shots on average",
@@ -409,7 +409,7 @@
   {
     "id": "logic-0030",
     "question": "Twenty years into a career she no longer enjoys, Amara says she cannot leave now, having come so far. What does sound reasoning say about the twenty years?",
-    "correct_answer": "They are spent either way and should not drive the choice",
+    "correct_answer": "Spent either way, they should not drive the choice",
     "incorrect_answers": [
       "They make leaving wasteful",
       "They obligate at least a few more years",
@@ -437,7 +437,7 @@
   {
     "id": "logic-0032",
     "question": "After saturation news coverage of a plane crash, travellers cancel flights and drive instead, though driving is far riskier per kilometre. What steered their choice?",
-    "correct_answer": "The vivid recent crash came to mind easily and inflated the perceived risk",
+    "correct_answer": "The crash's vividness made flying feel riskier",
     "incorrect_answers": [
       "They updated correctly on new evidence",
       "Roads become safer right after a crash",
@@ -493,7 +493,7 @@
   {
     "id": "logic-0036",
     "question": "Offer one person a sure gain of 500 coins or a coin flip paying 1000 on heads and nothing on tails; most take the sure gain. Offer another a sure loss of 500 or a coin flip losing 1000 on heads and nothing on tails; most take the flip. What single tendency explains both choices?",
-    "correct_answer": "Losses hurt more than equal gains please, so people risk losses to avoid them",
+    "correct_answer": "Losses hurt more than equal gains please, so people gamble to avoid them",
     "incorrect_answers": [
       "People always prefer gambles to sure things",
       "The two choices contradict each other and show mere randomness",
@@ -507,7 +507,7 @@
   {
     "id": "logic-0037",
     "question": "In a lab experiment, people given a mug demand roughly twice as much money to part with it as strangers offered the same mug will pay for it. What drives the gap?",
-    "correct_answer": "Owning the mug makes losing it feel like a loss, inflating its price",
+    "correct_answer": "Owning it makes giving it up feel like a loss",
     "incorrect_answers": [
       "Sellers know the mug is worth more",
       "Buyers are simply bargain hunters",
@@ -522,7 +522,7 @@
   {
     "id": "logic-0038",
     "question": "A team plans a kitchen renovation. The lead confidently promises six weeks, having ignored the neighbor project that ran four months. Which planning habit produced the promise?",
-    "correct_answer": "Building the plan from the best case instead of real past outcomes",
+    "correct_answer": "Building the plan from the best case, not from past outcomes",
     "incorrect_answers": [
       "Overestimating how long work takes out of caution",
       "Ignoring the client late fee",
@@ -578,7 +578,7 @@
   {
     "id": "logic-0042",
     "question": "Four farmers share a pasture. Each figures that grazing one more cow benefits her alone while the trampling cost spreads across all four, so each adds cows until the grass is gone. What does this illustrate?",
-    "correct_answer": "Individual rational choices can jointly destroy a shared resource",
+    "correct_answer": "Individually rational choices can ruin a shared resource",
     "incorrect_answers": [
       "Shared property always outperforms private plots",
       "Farmers should simply buy more land",
@@ -620,7 +620,7 @@
   {
     "id": "logic-0045",
     "question": "A small game has three options for a player, with payoffs depending on the opponent. Whatever the opponent does, option C gives 2 coins and option A gives at least 3. What can be said about a rational player choosing C?",
-    "correct_answer": "A rational player never picks C, since A is better whatever happens",
+    "correct_answer": "Rational players never pick C; A pays more whatever happens",
     "incorrect_answers": [
       "C is the safest choice against a clever opponent",
       "C and A tie when the opponent plays cleverly",
@@ -634,7 +634,7 @@
   {
     "id": "logic-0046",
     "question": "An urn is known to hold exactly 50 red and 50 black balls. A second urn holds 100 red or black balls in an unknown ratio. People typically pay more to draw from the known urn, whichever color they bet on. What does this pattern reveal?",
-    "correct_answer": "People treat known odds as safer than unknown ones beyond what logic allows",
+    "correct_answer": "People shun unknown odds beyond what logic allows",
     "incorrect_answers": [
       "People correctly detect the second urn is rigged",
       "The known urn mathematically pays better",
@@ -676,7 +676,7 @@
   {
     "id": "logic-0049",
     "question": "A gym advertises that its members are far healthier than non-members, so joining must make you healthy. What alternative reading does the advert skip past?",
-    "correct_answer": "People who already value health are the ones who sign up",
+    "correct_answer": "Health seekers are the ones who join",
     "incorrect_answers": [
       "The gym sessions work instantly",
       "Non-members are secretly healthier",
@@ -690,7 +690,7 @@
   {
     "id": "logic-0050",
     "question": "A drug trial gives half the patients the drug and half an identical-looking dummy, with neither patients nor staff knowing who got which. What does the dummy arm let researchers conclude?",
-    "correct_answer": "How much improvement exceeds what expectation and time alone produce",
+    "correct_answer": "The improvement beyond expectation and natural recovery",
     "incorrect_answers": [
       "That the drug works for everyone in the trial",
       "That the drug has no side effects",
