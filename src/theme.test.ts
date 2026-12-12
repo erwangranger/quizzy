@@ -81,7 +81,7 @@ const REQUIRED_TOKENS = [
   '--c-bg-start', '--c-bg-end', '--c-gradient', '--c-panel', '--c-reveal',
   '--c-reveal-strong', '--c-ink', '--c-surface', '--c-on-surface', '--c-accent',
   '--c-btn-accent', '--c-on-accent', '--c-accent-strong', '--c-correct',
-  '--c-incorrect', '--c-on-signal', '--c-hairline', '--c-glass',
+  '--c-incorrect', '--c-on-signal', '--c-hairline', '--c-glass', '--c-shade',
 ]
 
 describe('shipped scheme palettes', () => {
@@ -122,10 +122,35 @@ describe('shipped scheme palettes', () => {
         expect(ratio(t['--c-accent'], t['--c-panel'])).toBeGreaterThanOrEqual(3.0)
       })
 
-      it('keeps text readable on the page gradient (worst stop >= 3.0)', () => {
+      it('keeps large header text readable on the bare gradient (>= 3.0)', () => {
+        // The h1 header (2em, weight 900) is the only text allowed bare on
+        // the gradient; WCAG large-text threshold is 3.0. Functional-size
+        // text on the gradient must use the --c-shade backing instead and
+        // meets 4.5 over the composite (asserted below).
         const stops = [t['--c-bg-start'], t['--c-bg-end']]
         const worst = [...stops].sort((a, b) => lum(b) - lum(a))[0]
         expect(ratio(t['--c-ink'], worst)).toBeGreaterThanOrEqual(3.0)
+      })
+
+      it('keeps functional gradient text AA over the shade backing (>= 4.5)', () => {
+        // --c-shade is a flat black rgba; composite it over EACH stop in
+        // sRGB space (how the browser blends it), then assert the ink
+        // contrast. Seg labels and the instructions blurb ride this backing.
+        const m = t['--c-shade'].match(/rgba\(0,\s*0,\s*0,\s*([\d.]+)\)/)
+        expect(m, `unexpected --c-shade: ${t['--c-shade']}`).not.toBeNull()
+        const alpha = parseFloat((m as RegExpMatchArray)[1])
+        const stops = [t['--c-bg-start'], t['--c-bg-end']]
+        for (const stop of stops) {
+          const hex = (NAMED[stop] ?? stop).replace('#', '')
+          const n = hex.length === 3 ? hex.split('').map((c) => c + c).join('') : hex
+          const blended =
+            '#' + [0, 2, 4]
+              .map((i) => Math.round(alpha * 0 + (1 - alpha) * parseInt(n.slice(i, i + 2), 16)))
+              .map((v) => v.toString(16).padStart(2, '0'))
+              .join('')
+          expect(ratio(t['--c-ink'], blended), `ink on shade over ${stop}`)
+            .toBeGreaterThanOrEqual(4.5)
+        }
       })
 
       it('separates graphics from the page (signals, panel, surface >= 1.2)', () => {
