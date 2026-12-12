@@ -330,11 +330,14 @@ h3 {
     opacity: 0.6;
     font-size: 0.7em;
     font-family: 'Quicksand', sans-serif;
-    padding: 0.2em 0.4em;
+    // Tap-target pass (issue #86): measured 85x24; the 44px box-sizing strip
+    // brings the height to the iOS HIG minimum without raising the type size
+    box-sizing: border-box;
+    min-height: 44px;
+    padding: 0.2em 0.9em;
     cursor: pointer;
     width: auto;
     max-width: none;
-    min-height: 24px;
 }
 
 .flag-btn:hover {
@@ -386,7 +389,14 @@ h3 {
 
 .source-link {
     display: inline-block;
-    margin-top: 0.5em;
+    margin-top: 0.25em;
+    // Tap-target pass (issue #86): the bare text link measured 39x15, under
+    // the 44px iOS HIG minimum on both axes. The padding widens the strip
+    // and line-height centers the label inside it.
+    box-sizing: border-box;
+    min-height: 44px;
+    line-height: 44px;
+    padding: 0 0.75em;
     color: var(--c-ink);
     text-decoration: underline;
     font-size: 0.9em;
@@ -675,11 +685,15 @@ button.correct {
     opacity: 0.75;
     font-size: 0.85em;
     font-family: 'Quicksand', sans-serif;
-    padding: 0.4em 0.6em;
+    // Tap-target pass (issue #86): height was already 44 but Skip measured
+    // only 36 wide; min-width plus a wider strip clears the 44px minimum
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px;
+    padding: 0.4em 1em;
     cursor: pointer;
     width: auto;
     max-width: none;
-    min-height: 44px;
 }
 
 .text-btn:hover {
@@ -695,6 +709,10 @@ button.correct {
     font-size: 0.95em;
     font-weight: bold;
     margin: 0 0 0 auto;
+    // Tap-target pass (issue #86): Next measured 69x33; the 44px strip lifts
+    // the height to the iOS HIG minimum (button content centers itself)
+    box-sizing: border-box;
+    min-height: 44px;
     padding: 0.5em 1.4em;
     width: auto;
 }
