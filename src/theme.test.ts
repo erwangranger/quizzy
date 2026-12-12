@@ -14,6 +14,8 @@
 import { readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { beforeEach, describe, expect, it } from 'vitest'
+import postcss from 'postcss'
+import type { Declaration as PostcssDeclaration, Rule as PostcssRule } from 'postcss'
 import { mount } from '@vue/test-utils'
 import { createPinia, setActivePinia } from 'pinia'
 import About from './components/About.vue'
@@ -57,16 +59,24 @@ interface Palette {
 function parseThemes(): Palette[] {
   // vitest runs from the project root; import.meta.url is unreliable at
   // module-eval time under the jsdom environment, so read via cwd.
-  const scss = readFileSync(resolve(process.cwd(), 'src/styles/themes.css'), 'utf8')
+  const css = readFileSync(resolve(process.cwd(), 'src/styles/themes.css'), 'utf8')
+  // Parse with a real CSS parser (#34 regression guard): themes.css is served
+  // as plain CSS, so // line comments are invalid there and a browser drops
+  // the declarations that follow them. postcss rejects // outright, so this
+  // parse doubles as the guard — no stripping, no forgiving regexes.
+  const root = postcss.parse(css, { from: 'src/styles/themes.css' })
   const palettes: Palette[] = []
-  const blockRe = /:root(\[data-scheme='([a-z]+)'\])?\s*\{([^}]+)\}/g
-  let m: RegExpExecArray | null
-  while ((m = blockRe.exec(scss)) !== null) {
+  for (const node of root.nodes ?? []) {
+    if (node.type !== 'rule') continue
+    const rule = node as PostcssRule
+    const m = rule.selector.match(/^:root(\[data-scheme='([a-z]+)'\])?$/)
+    if (!m) continue
     const tokens: Record<string, string> = {}
-    for (const line of m[3].split('\n')) {
-      const decl = line.replace(/\/\/.*$/, '').trim()
-      const hit = decl.match(/(--c-[a-z-]+):\s*([^;]+);/)
-      if (hit) tokens[hit[1]] = hit[2].trim()
+    for (const child of rule.nodes ?? []) {
+      if (child.type === 'decl') {
+        const decl = child as PostcssDeclaration
+        tokens[decl.prop] = (decl.value ?? '').trim()
+      }
     }
     palettes.push({ id: m[2] ?? 'default', tokens })
   }
@@ -82,6 +92,7 @@ const REQUIRED_TOKENS = [
   '--c-reveal-strong', '--c-ink', '--c-surface', '--c-on-surface', '--c-accent',
   '--c-btn-accent', '--c-on-accent', '--c-accent-strong', '--c-correct',
   '--c-incorrect', '--c-on-signal', '--c-hairline', '--c-glass', '--c-shade',
+  '--c-star',
 ]
 
 describe('shipped scheme palettes', () => {
@@ -90,6 +101,19 @@ describe('shipped scheme palettes', () => {
     expect(ids).toContain('default')
     expect(ids.slice(1)).toEqual(SCHEMES.filter((s) => s.id !== 'default').map((s) => s.id))
     expect(palettes.length - 1).toBe(SCHEMES.length - 1)
+  })
+
+  it('survives a real CSS parse: the default :root palette and --c-star are intact (#34)', () => {
+    // Regression for #34: // line comments in the plain-CSS themes.css made
+    // browsers drop the tokens that followed them (postcss, unlike the old
+    // stripping parser, refuses to parse the file at all). The tokens the
+    // default scheme visibly lost — plus --c-star, lost in every scheme —
+    // must survive a parse of the real file.
+    const def = palettes.find((p) => p.id === 'default')
+    expect(def, 'default :root block').toBeDefined()
+    for (const k of ['--c-ink', '--c-correct', '--c-btn-accent', '--c-on-accent', '--c-star']) {
+      expect(def!.tokens[k], k).toBeDefined()
+    }
   })
 
   for (const p of palettes) {
