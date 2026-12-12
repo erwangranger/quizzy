@@ -113,7 +113,7 @@
   },
   {
     "question": "What does external model and provider registration in MaaS, generally available in Red Hat AI 3.6, let IT teams do?",
-    "correct_answer": "Register external services alongside self-hosted models behind a shared gateway",
+    "correct_answer": "Register external services alongside self-hosted models",
     "incorrect_answers": [
       "Register external services only after moving them fully on-site",
       "Register external services directly onto raw GPU hardware",
@@ -365,7 +365,7 @@
   },
   {
     "question": "Why does Airbus Helicopters run its AI projects on Red Hat AI, according to its AI innovation manager?",
-    "correct_answer": "Strict on-premise control of sensitive aerospace data without sacrificing speed",
+    "correct_answer": "On-premise control of sensitive data without sacrificing speed",
     "incorrect_answers": [
       "The lowest achievable price on public cloud GPU rentals",
       "Exclusive early access to unreleased foundation models",
