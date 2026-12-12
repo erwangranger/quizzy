@@ -1,0 +1,23 @@
+name: Debug forge context (temporary, PR-only)
+
+on:
+  pull_request:
+  push:
+    branches: [ci/forge-gates]
+
+jobs:
+  debug:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Dump forge context
+        run: |
+          echo "event_name=${{ github.event_name }}"
+          echo "expr github.server_url=[${{ github.server_url }}]"
+          echo "expr github.api_url=[${{ github.api_url }}]"
+          echo "env  GITHUB_SERVER_URL=[${GITHUB_SERVER_URL:-<unset>}]"
+          echo "env  GITHUB_API_URL=[${GITHUB_API_URL:-<unset>}]"
+          echo "expr github.repository=[${{ github.repository }}]"
+          echo "expr github.event.repository.html_url=[${{ github.event.repository.html_url }}]"
+          echo "expr contains(server_url,'erwans-agentic-minions')=${{ contains(github.server_url, 'erwans-agentic-minions') }}"
+          echo "expr contains(server_url,'github.com')=${{ contains(github.server_url, 'github.com') }}"
+          echo "expr server_url=='https://github.com' -> ${{ github.server_url == 'https://github.com' }}"
