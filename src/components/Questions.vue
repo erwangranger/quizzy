@@ -330,11 +330,14 @@ h3 {
     opacity: 0.6;
     font-size: 0.7em;
     font-family: 'Quicksand', sans-serif;
-    padding: 0.2em 0.4em;
+    // Tap-target pass (issue #86): measured 85x24; the 44px box-sizing strip
+    // brings the height to the iOS HIG minimum without raising the type size
+    box-sizing: border-box;
+    min-height: 44px;
+    padding: 0.2em 0.9em;
     cursor: pointer;
     width: auto;
     max-width: none;
-    min-height: 24px;
 }
 
 .flag-btn:hover {
@@ -386,7 +389,14 @@ h3 {
 
 .source-link {
     display: inline-block;
-    margin-top: 0.5em;
+    margin-top: 0.25em;
+    // Tap-target pass (issue #86): the bare text link measured 39x15, under
+    // the 44px iOS HIG minimum on both axes. The padding widens the strip
+    // and line-height centers the label inside it.
+    box-sizing: border-box;
+    min-height: 44px;
+    line-height: 44px;
+    padding: 0 0.75em;
     color: var(--c-ink);
     text-decoration: underline;
     font-size: 0.9em;
@@ -469,6 +479,17 @@ ul.revealed {
     margin-right: 0.2em;
 }
 
+// At the reveal the player-tag stack is absolutely pinned to the pill's
+// right edge while the text reserves no room for it: on the demo bank the
+// "Player 1" tag ran to within 0-2px of the answer text, and longer answers
+// slide straight under it (issue #86). Reserve the tag zone in the text
+// flow and cap the stack to the same width, so text and tags keep a
+// constant gap for any player-name length; longer names ellipsize instead
+// of colliding (full names stay visible in the score tally).
+ul.revealed .choice-text {
+    margin-right: 5em;
+}
+
 @keyframes mark-in {
     from {
         transform: translateY(-50%) translateX(-16px);
@@ -541,6 +562,9 @@ button {
     flex-direction: column;
     align-items: flex-end;
     gap: 4px;
+    // Paired with the ul.revealed .choice-text margin-right above: the tag
+    // column can never grow wider than the zone the text reserves
+    max-width: 5em;
 
     .ptag {
         font-size: 0.7em;
@@ -551,6 +575,9 @@ button {
         border-radius: 190px;
         padding: 0.2em 0.7em;
         white-space: nowrap;
+        max-width: 100%;
+        overflow: hidden;
+        text-overflow: ellipsis;
         opacity: 0;
         animation: tag-in 0.3s ease-out 1.1s forwards;
 
@@ -675,11 +702,15 @@ button.correct {
     opacity: 0.75;
     font-size: 0.85em;
     font-family: 'Quicksand', sans-serif;
-    padding: 0.4em 0.6em;
+    // Tap-target pass (issue #86): height was already 44 but Skip measured
+    // only 36 wide; min-width plus a wider strip clears the 44px minimum
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px;
+    padding: 0.4em 1em;
     cursor: pointer;
     width: auto;
     max-width: none;
-    min-height: 44px;
 }
 
 .text-btn:hover {
@@ -695,6 +726,10 @@ button.correct {
     font-size: 0.95em;
     font-weight: bold;
     margin: 0 0 0 auto;
+    // Tap-target pass (issue #86): Next measured 69x33; the 44px strip lifts
+    // the height to the iOS HIG minimum (button content centers itself)
+    box-sizing: border-box;
+    min-height: 44px;
     padding: 0.5em 1.4em;
     width: auto;
 }
