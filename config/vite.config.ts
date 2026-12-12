@@ -9,7 +9,7 @@ import pkg from '../package.json' with { type: 'json' }
 // Falls back to the build date when git history isn't available.
 const contentDate = (() => {
   try {
-    const d = execSync('git log -1 --format=%cs -- questions', { stdio: ['ignore', 'pipe', 'ignore'] })
+    const d = execSync('git log -1 --format=%cs -- questions public', { stdio: ['ignore', 'pipe', 'ignore'] })
       .toString()
       .trim()
     if (d) return d
