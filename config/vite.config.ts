@@ -34,7 +34,7 @@ export default defineConfig({
         name: 'Quizzy 🥴 — Road Trip Quiz',
         short_name: 'Quizzy',
         description: 'A single or multiplayer (local) quiz game for the road.',
-        theme_color: '#5CDB80',
+        theme_color: '#1187d6',
         background_color: '#1a1a2e',
         display: 'standalone',
         orientation: 'portrait',

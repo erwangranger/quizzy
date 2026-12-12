@@ -1,6 +1,7 @@
 import { beforeEach, describe, expect, it } from 'vitest'
 import { createPinia, setActivePinia } from 'pinia'
 import { loadAllQuestions } from '../questions/questionBank'
+import { activeLocale, setLocale } from '../locales'
 import { peekSavedGame, useGameStore } from './store'
 
 // jsdom localStorage needs --localstorage-file; in-memory mock so the
@@ -630,6 +631,94 @@ describe('useGameStore', () => {
           removeItem: (key: string) => void storage.delete(key),
         })
       }
+    })
+
+    it('pins every saved-game field through a write and a restore', () => {
+      const store = useGameStore()
+      // Every optional field set to a non-default value: quizmaster
+      // open-answer play, weighted scoring, a language switch, a category
+      // selection and a difficulty cap. A field dropped from writeSavedGame
+      // or resumeGame fails here; without this pin, a resumed quizmaster
+      // game leaks answers on screen and a resumed fr game renders English
+      // (BACKLOG.md P2).
+      store.setSetup({
+        lang: 'fr',
+        categories: ['geography'],
+        count: 5,
+        difficulty: 2,
+        players: 2,
+        hideChoices: true,
+        weightByDifficulty: true,
+      })
+      store.setMultiplayerMode('quizmaster')
+      store.startGame()
+
+      // Quizmaster open-answer play saves hidden choices on the draw
+      const initial = JSON.parse(storage.get(KEY)!)
+      expect(initial.hiddenChoices).toBe(true)
+
+      store.revealAnswer()
+      store.toggleMark(1)
+      // Flag rides the save; the end-to-end pool exhaustion trigger is
+      // pinned by the 'flags poolReset when the seen pool is exhausted' test
+      store.poolReset = true
+      store.saveGame()
+
+      const raw = JSON.parse(storage.get(KEY)!)
+      // Exact key set: dropping a field from writeSavedGame fails here
+      expect(Object.keys(raw).sort()).toEqual(
+        [
+          'version',
+          'questions',
+          'round',
+          'players',
+          'mode',
+          'setup',
+          'answering',
+          'playerChoices',
+          'revealed',
+          'marks',
+          'hiddenChoices',
+          'isPaused',
+          'poolReset',
+        ].sort(),
+      )
+      expect(raw.hiddenChoices).toBe(false) // revealAnswer opened the choices back up
+      expect(raw.poolReset).toBe(true)
+      expect(raw.marks).toEqual([false, true])
+      expect(raw.isPaused).toBe(true)
+      expect(raw.setup).toEqual({
+        lang: 'fr',
+        categories: ['geography'],
+        count: 5,
+        difficulty: 2,
+        players: 2,
+        hideChoices: true,
+        weightByDifficulty: true,
+      })
+
+      // Restore in a fresh store: every field lands back where it was
+      setActivePinia(createPinia())
+      const fresh = useGameStore()
+      expect(fresh.resumeGame()).toBe(true)
+      expect(fresh.currentView).toBe('app-game-board')
+      expect(fresh.setup).toEqual({
+        lang: 'fr',
+        categories: ['geography'],
+        count: 5,
+        difficulty: 2,
+        players: 2,
+        hideChoices: true,
+        weightByDifficulty: true,
+      })
+      expect(fresh.mode).toBe('quizmaster')
+      expect(fresh.hiddenChoices).toBe(false)
+      expect(fresh.poolReset).toBe(true)
+      expect(fresh.marks).toEqual([false, true])
+      expect(fresh.isPaused).toBe(true)
+      // A resumed fr game renders fr, not English
+      expect(activeLocale.value).toBe('fr')
+      setLocale('en') // leave the shared locale as other tests found it
     })
   })
 

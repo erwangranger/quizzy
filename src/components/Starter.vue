@@ -118,6 +118,36 @@
         >{{ n }}</button>
       </div>
     </div>
+    <!-- Custom deck loader: a deck that cannot live at a URL gets in without
+         hosting. Last before the launch button, since it rewrites the setup
+         above (language, categories, count). -->
+    <div class="chips-row custom-deck">
+      <span class="seg-label">{{ t('starter.customDeck') }}</span>
+      <label class="custom-file">
+        <input type="file" accept=".json,application/json" @change="onFile" />
+        <span>{{ t('starter.customFile') }}</span>
+      </label>
+      <textarea
+        v-model="deckText"
+        rows="3"
+        spellcheck="false"
+        :placeholder="t('starter.customPaste')"
+        :aria-label="t('starter.customDeck')"
+      ></textarea>
+      <button
+        type="button"
+        class="custom-load"
+        :disabled="deckText.trim() === ''"
+        @click="loadPasted"
+      >{{ t('starter.customLoad') }}</button>
+      <p v-if="deckStatus" class="custom-status" :class="deckOk ? 'ok' : 'bad'" role="status">
+        {{ deckStatus }}
+      </p>
+      <ul v-if="deckErrors.length > 0" class="custom-errors">
+        <li v-for="(error, i) in deckErrors" :key="i">{{ error }}</li>
+      </ul>
+    </div>
+
     <!-- Launch button: clearly differentiated primary action, always last -->
     <button class="start" @click="startGame">{{ t('starter.start') }}</button>
   </section>
@@ -127,6 +157,7 @@
 import { ref } from 'vue'
 import { useGameStore, MAX_PLAYERS, peekSavedGame } from '../store/store'
 import { t, categoryLabel } from '../locales'
+import { loadCustomBankText, presetSetup, setCustomBank, type CustomBankResult } from '../customBank'
 import type { Category, Difficulty, Lang } from '../questions/schema'
 
 const store = useGameStore()
@@ -138,6 +169,55 @@ const questionCounts = [5, 10, 15, 20]
 const maxPlayers = MAX_PLAYERS
 // Read once on mount; starting a new game discards the save
 const saved = ref(peekSavedGame())
+
+// Custom deck loader state (paste box + file picker share one outcome line)
+const deckText = ref('')
+const deckStatus = ref('')
+const deckOk = ref(false)
+const deckErrors = ref<string[]>([])
+const deckLoaded = ref(false)
+
+// Registers a parsed deck: into the bank module, then the store preset (same
+// sequence as the ?bank= bootstrap in main.ts), then the reactive nudge that
+// makes bank-derived getters (category chips) recompute. Errors never throw:
+// they land in the readable status line.
+function applyDeck(result: CustomBankResult) {
+  deckErrors.value = result.errors
+  if (result.questions.length === 0) {
+    // A failed load must not leave a previously loaded deck active behind a
+    // "nothing loaded" message: clear it and drop its forced custom preset.
+    if (deckLoaded.value) {
+      setCustomBank([])
+      store.setSetup({ categories: [] })
+      store.noteBankChanged()
+      deckLoaded.value = false
+    }
+    deckOk.value = false
+    deckStatus.value = t('starter.customFailed')
+    return
+  }
+  setCustomBank(result.questions, result.name)
+  store.setSetup(presetSetup(result.questions))
+  store.noteBankChanged()
+  deckLoaded.value = true
+  deckOk.value = true
+  deckStatus.value = t('starter.customLoaded', { n: result.questions.length })
+}
+
+async function onFile(event: Event) {
+  const input = event.target as HTMLInputElement
+  const file = input.files?.[0]
+  if (!file) return
+  const text = await file.text()
+  applyDeck(loadCustomBankText(text, file.name))
+  input.value = '' // allow re-choosing the same file later
+}
+
+function loadPasted() {
+  const text = deckText.value.trim()
+  if (!text) return
+  applyDeck(loadCustomBankText(text))
+}
 
 
 // Toggle a category in the multi-select (empty list = all categories)
@@ -196,8 +276,11 @@ function closeAbout() {
 }
 
 .seg-label {
+    background: var(--c-shade);
+    border-radius: 12px;
     font-size: 1em;
     min-width: 110px;
+    padding: 0.2em 0.5em;
     text-align: right;
 }
 
@@ -214,7 +297,7 @@ function closeAbout() {
         background: transparent;
         border: 2px solid transparent;
         border-radius: 9px;
-        color: $color-white;
+        color: var(--c-ink);
         flex: 1;
         font-size: 1em;
         margin: 0;
@@ -225,8 +308,8 @@ function closeAbout() {
         width: auto;
 
         &.on {
-            background: $color-green;
-            color: $color-darkest;
+            background: var(--c-correct);
+            color: var(--c-on-signal);
             font-weight: bold;
         }
     }
@@ -253,9 +336,9 @@ function closeAbout() {
 
     button {
         background: transparent;
-        border: 2px solid $color-white;
+        border: 2px solid var(--c-ink);
         border-radius: 999px;
-        color: $color-white;
+        color: var(--c-ink);
         font-size: 1em;
         margin: 0;
         max-width: none;
@@ -265,9 +348,9 @@ function closeAbout() {
         width: auto;
 
         &.on {
-            background: $color-green;
-            border-color: $color-green;
-            color: $color-darkest;
+            background: var(--c-correct);
+            border-color: var(--c-correct);
+            color: var(--c-on-signal);
             font-weight: bold;
         }
     }
@@ -275,34 +358,34 @@ function closeAbout() {
 
 @media (hover:hover) {
     .seg button:hover {
-        background: rgba(255, 255, 255, 0.16);
+        background: var(--c-glass);
         border-color: transparent;
-        color: $color-white;
+        color: var(--c-ink);
     }
 
     .chips button:hover {
-        background: rgba(255, 255, 255, 0.16);
-        border-color: $color-white;
-        color: $color-white;
+        background: var(--c-glass);
+        border-color: var(--c-ink);
+        color: var(--c-ink);
     }
 
     .seg button.on:hover {
-        background: $color-green;
+        background: var(--c-correct);
         border-color: transparent;
-        color: $color-darkest;
+        color: var(--c-on-signal);
     }
 
     .chips button.on:hover {
-        background: $color-green;
-        border-color: $color-green;
-        color: $color-darkest;
+        background: var(--c-correct);
+        border-color: var(--c-correct);
+        color: var(--c-on-signal);
     }
 }
 // Launch button: differentiated primary action
 .start {
-    background-color: $color-green;
-    border: 2px solid $color-green;
-    color: $color-darkest;
+    background-color: var(--c-correct);
+    border: 2px solid var(--c-correct);
+    color: var(--c-on-signal);
     font-size: 1.5em;
     font-weight: bold;
     max-width: none;
@@ -311,9 +394,9 @@ function closeAbout() {
 @media (hover:hover) {
     .start:hover,
     .start:active {
-        background-color: $color-green;
-        border: 2px solid $color-green;
-        color: $color-darkest;
+        background-color: var(--c-correct);
+        border: 2px solid var(--c-correct);
+        color: var(--c-on-signal);
     }
 }
 
@@ -336,9 +419,10 @@ function closeAbout() {
     max-width: 400px;
 
     input {
-        border: 2px solid $color-white;
+        border: 2px solid var(--c-ink);
         border-radius: 12px;
-        color: $color-darkest;
+        background: var(--c-surface);
+        color: var(--c-on-surface);
         font-family: 'Quicksand', sans-serif;
         font-size: 1em;
         margin: 0.25em 0;
@@ -359,6 +443,98 @@ function closeAbout() {
     input {
         height: 22px;
         width: 22px;
+    }
+}
+
+// Custom deck loader: file button + paste box + load button, outcome line
+// and per-question errors below. File input is native but visually replaced
+// by its styled label span (the label wraps the input, so taps still work).
+.custom-deck {
+    textarea {
+        border: 2px solid var(--c-ink);
+        border-radius: 12px;
+        box-sizing: border-box;
+        background: var(--c-surface);
+        color: var(--c-on-surface);
+        font-family: 'Quicksand', sans-serif;
+        font-size: 0.9em;
+        margin: 0.25em 0;
+        padding: 0.6em 1em;
+        width: 100%;
+
+        &::placeholder {
+            color: var(--c-accent-strong);
+        }
+    }
+
+    .custom-file {
+        cursor: pointer;
+
+        input {
+            // Keep the input focusable for keyboard/AT while invisible
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            opacity: 0;
+        }
+
+        span {
+            background: rgba(0, 0, 0, 0.2);
+            border: 2px solid transparent;
+            border-radius: 9px;
+            color: var(--c-ink);
+            display: inline-block;
+            font-size: 1em;
+            min-height: 44px;
+            padding: 0.4em 1.1em;
+            transition: background 0.2s ease;
+        }
+    }
+
+    .custom-load {
+        background: rgba(0, 0, 0, 0.2);
+        border: 2px solid transparent;
+        border-radius: 9px;
+        color: var(--c-ink);
+        font-size: 1em;
+        margin: 0;
+        max-width: none;
+        min-height: 44px;
+        padding: 0.4em 1.1em;
+        width: auto;
+
+        &:disabled {
+            opacity: 0.4;
+        }
+    }
+
+    .custom-status {
+        margin: 0.25em 0 0;
+        font-weight: bold;
+
+        &.ok {
+            color: var(--c-ink);
+        }
+
+        &.bad {
+            color: var(--c-ink);
+        }
+    }
+
+    .custom-errors {
+        color: var(--c-ink);
+        font-size: 0.85em;
+        margin: 0.25em 0 0;
+        padding-left: 1.2em;
+        text-align: left;
+    }
+}
+
+@media (hover:hover) {
+    .custom-deck .custom-file span:hover,
+    .custom-deck .custom-load:not(:disabled):hover {
+        background: var(--c-glass);
+        color: var(--c-ink);
     }
 }
 </style>

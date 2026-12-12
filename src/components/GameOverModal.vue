@@ -106,9 +106,9 @@ function newGame(payload: boolean) {
 @use '../styles/variables' as *;
 
 button {
-  background-color: $color-med;
-  border: 2px solid $color-med;
-  color: $color-white;
+  background-color: var(--c-btn-accent);
+  border: 2px solid var(--c-btn-accent);
+  color: var(--c-on-accent);
   width: 90%;
   &:first-child {
     margin-top: 2em;
@@ -116,22 +116,22 @@ button {
 }
 
 h1, p {
-  color: $color-darkest;
+  color: var(--c-on-surface);
 }
 
 .player-name {
-  color: $color-dark;
+  color: var(--c-accent-strong);
   font-size: 1.2em;
   font-weight: bold;
   margin: 0;
 }
 
 h2 {
-  color: $color-dark;
+  color: var(--c-accent-strong);
 }
 
 h3 {
-  color: $color-darkest;
+  color: var(--c-on-surface);
   margin-top: 1em;
 }
 
@@ -149,14 +149,14 @@ h3 {
   font-size: 0.9em;
 
   li {
-    color: $color-dark;
+    color: var(--c-on-surface);
   }
 }
 
 .container {
-  background-color: $color-white;
+  background-color: var(--c-surface);
   border-radius: 25px;
-  color: $color-med;
+  color: var(--c-on-surface);
   margin-top: 4em;
   max-height: 80vh;
   overflow-y: auto;
@@ -197,9 +197,9 @@ h3 {
 
 @media (hover:hover) {
   button:hover {
-    background-color: $color-white;
-    border: 2px solid $color-med;
-    color: $color-med;
+    background-color: var(--c-surface);
+    border: 2px solid var(--c-btn-accent);
+    color: var(--c-accent-strong);
   }
 }
 

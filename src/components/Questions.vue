@@ -223,7 +223,7 @@ function toMenu() {
 @use '../styles/variables' as *;
 
 div {
-    background-color: #0277BD;
+    background-color: var(--c-panel);
     border-radius: 25px;
     margin-bottom: 2em;
     padding: 1em 1em .5em;
@@ -231,7 +231,7 @@ div {
 }
 
 h3 {
-    color: $color-med;
+    color: var(--c-accent);
 }
 
 .difficulty {
@@ -246,22 +246,22 @@ h3 {
     margin-left: 0.5em;
 
     &[data-level='1'] {
-        color: $color-green;
+        color: var(--c-accent);
     }
 
     &[data-level='2'] {
-        color: $color-white;
+        color: var(--c-accent);
     }
 
     &[data-level='3'] {
-        color: $color-red;
+        color: var(--c-accent);
     }
 }
 
 .pool-reset {
-    background-color: $color-alt-med;
+    background-color: var(--c-reveal);
     border-radius: 12px;
-    color: $color-white;
+    color: var(--c-ink);
     font-size: 0.9em;
     margin: 0 0 1em;
     padding: 0.4em 1em;
@@ -280,7 +280,7 @@ h3 {
     letter-spacing: 0.08em;
     text-transform: uppercase;
     margin: 1em 0 0.25em;
-    color: $color-med;
+    color: var(--c-accent);
 }
 
 
@@ -298,7 +298,7 @@ h3 {
 .flag-lead {
     font-size: 0.8em;
     margin: 0.5em 0 0.25em;
-    color: $color-med;
+    color: var(--c-accent);
 }
 
 .flag {
@@ -309,7 +309,7 @@ h3 {
     background: transparent;
     border: 0;
     border-radius: 0;
-    color: $color-white;
+    color: var(--c-ink);
     opacity: 0.6;
     font-size: 0.7em;
     font-family: 'Quicksand', sans-serif;
@@ -337,10 +337,10 @@ h3 {
 
 // Small pill options in the vein of the quizmaster marks pills
 .flag-chip {
-    background-color: $color-alt-dark;
-    border: 1px solid $color-alt-med;
+    background-color: var(--c-reveal);
+    border: 1px solid var(--c-reveal-strong);
     border-radius: 10px;
-    color: $color-white;
+    color: var(--c-ink);
     font-size: 0.8em;
     margin: 0;
     min-height: 44px;
@@ -350,12 +350,12 @@ h3 {
 }
 
 .flag-chip:hover {
-    background-color: $color-alt-med;
+    background-color: var(--c-reveal);
 }
 
 .flag-copied {
     font-size: 0.75em;
-    color: $color-med;
+    color: var(--c-accent);
     margin: 0.5em 0 0;
 }
 
@@ -363,14 +363,14 @@ h3 {
 .as-of-badge {
     display: block;
     font-size: 0.75em;
-    color: $color-med;
+    color: var(--c-accent);
     margin-top: 0.15em;
 }
 
 .source-link {
     display: inline-block;
     margin-top: 0.5em;
-    color: $color-green;
+    color: var(--c-ink);
     text-decoration: underline;
     font-size: 0.9em;
 }
@@ -403,9 +403,9 @@ h3 {
 }
 
 .mark-active {
-    background-color: $color-green;
-    border: 2px solid $color-green;
-    color: $color-white;
+    background-color: var(--c-correct);
+    border: 2px solid var(--c-correct);
+    color: var(--c-on-signal);
 }
 
 // Verdict marks beside the answers (scheme 3, answer-marks mockup):
@@ -439,8 +439,8 @@ ul.revealed {
     width: 1.9em;
     height: 1.9em;
     border-radius: 50%;
-    background-color: $color-darkest;
-    color: $color-white;
+    background-color: var(--c-panel);
+    color: var(--c-ink);
     font-size: 0.65em;
     font-weight: bold;
 }
@@ -503,13 +503,13 @@ button {
     }
 
     &.ok {
-        circle { stroke: $color-green; }
-        path { stroke: $color-green; }
+        circle { stroke: var(--c-correct); }
+        path { stroke: var(--c-correct); }
     }
 
     &.bad {
-        circle { stroke: $color-red; }
-        path { stroke: $color-red; }
+        circle { stroke: var(--c-incorrect); }
+        path { stroke: var(--c-incorrect); }
         path:nth-child(2) { animation-delay: 0.45s; }
         path:nth-child(3) { animation-delay: 0.65s; }
     }
@@ -528,9 +528,9 @@ button {
     .ptag {
         font-size: 0.7em;
         font-weight: bold;
-        background: $color-red;
-        color: $color-white;
-        border: 2px solid $color-white;
+        background: var(--c-incorrect);
+        color: var(--c-on-signal);
+        border: 2px solid var(--c-ink);
         border-radius: 190px;
         padding: 0.2em 0.7em;
         white-space: nowrap;
@@ -538,7 +538,7 @@ button {
         animation: tag-in 0.3s ease-out 1.1s forwards;
 
         &.ok {
-            background: $color-green;
+            background: var(--c-correct);
         }
 
         &:nth-child(2) {
@@ -610,15 +610,15 @@ button.correct {
 }
 
 .correct {
-    background-color: $color-green;
-    border: 2px solid $color-green;
-    color: $color-white;
+    background-color: var(--c-correct);
+    border: 2px solid var(--c-correct);
+    color: var(--c-on-signal);
 }
 
 .incorrect {
-    background-color: $color-red;
-    border: 2px solid $color-red;
-    color: $color-white;
+    background-color: var(--c-incorrect);
+    border: 2px solid var(--c-incorrect);
+    color: var(--c-on-signal);
 }
 // Footer strip: everything that is not an answer sits below a hairline,
 // separated from the answer buttons' visual zone
@@ -631,9 +631,9 @@ button.correct {
 }
 
 .reveal {
-    background-color: $color-alt-dark;
+    background-color: var(--c-reveal);
     border-radius: 12px;
-    color: $color-white;
+    color: var(--c-ink);
     margin: 0.8em 0;
     padding: 1em;
     text-align: left;
@@ -654,7 +654,7 @@ button.correct {
     background: transparent;
     border: 0;
     border-radius: 0;
-    color: $color-white;
+    color: var(--c-ink);
     opacity: 0.75;
     font-size: 0.85em;
     font-family: 'Quicksand', sans-serif;
@@ -671,10 +671,10 @@ button.correct {
 
 // Compact primary action: reveal the answer, next question
 .primary {
-    background-color: $color-green;
-    border: 2px solid $color-green;
+    background-color: var(--c-correct);
+    border: 2px solid var(--c-correct);
     border-radius: 10px;
-    color: $color-darkest;
+    color: var(--c-on-signal);
     font-size: 0.95em;
     font-weight: bold;
     margin: 0 0 0 auto;
@@ -685,9 +685,9 @@ button.correct {
 @media (hover:hover) {
     .primary:hover,
     .primary:active {
-        background-color: $color-green;
-        border-color: $color-green;
-        color: $color-darkest;
+        background-color: var(--c-correct);
+        border-color: var(--c-correct);
+        color: var(--c-on-signal);
     }
 }
 </style>

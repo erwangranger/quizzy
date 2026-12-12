@@ -54,10 +54,10 @@ const quantity = computed(() => Math.max(store.answeredTotal, 1))
 }
 
 .correct {
-  background-color: $color-green;
+  background-color: var(--c-correct);
 }
 
 .incorrect {
-  background-color: $color-red;
+  background-color: var(--c-incorrect);
 }
 </style>

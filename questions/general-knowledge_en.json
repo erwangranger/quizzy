@@ -3804,7 +3804,7 @@
     "lang": "en",
     "category": "geography",
     "difficulty": 1,
-    "question": "Which is the largest lake in Africa by surface area?",
+    "question": "Which is the largest lake in Africa?",
     "correct_answer": "Lake Victoria",
     "incorrect_answers": [
       "Lake Tanganyika",

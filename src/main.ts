@@ -8,6 +8,7 @@
 import { createApp } from 'vue'
 import { createPinia } from 'pinia'
 import './main.scss'
+import './styles/themes.css'
 import { analytics } from './analytics'
 import App from './App.vue'
 import { loadCustomBankParam, setCustomBank, presetSetup } from './customBank'

@@ -85,8 +85,7 @@ function onRefresh() {
 $header-shrink-scale: .66;
 
 header {
-  //background-color: $color-darkest;
-  color: $color-white;
+  color: var(--c-ink);
   transform: scale(1); //width: 100%;
 }
 
@@ -106,8 +105,8 @@ main {
 
 .about-button {
   align-items: center;
-  background-color: $color-darkest;
-  border: 2px solid $color-med;
+  background-color: var(--c-panel);
+  border: 2px solid var(--c-btn-accent);
   border-radius: 100%;
   cursor: pointer;
   display: flex;
@@ -129,16 +128,16 @@ main {
   transition: all .3s ease;
 
   &:hover {
-    color: $color-med;
+    color: var(--c-ink);
   }
 }
 
 .grow {
-  animation: grow 0.5s ease forwards; //background-color: $color-dark;
+  animation: grow 0.5s ease forwards;
 }
 
 .small {
-  animation: squeeze 0.5s ease forwards; //background-color: $color-darkest;
+  animation: squeeze 0.5s ease forwards;
 }
 
 @keyframes grow {

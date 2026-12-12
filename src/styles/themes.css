@@ -1,0 +1,164 @@
+// Color scheme tokens (issue #23). One :root block (the default look) plus
+// one block per data-scheme value; src/theme.ts sets the attribute (pre-paint
+// in index.html, live via the About picker). Components only ever reference
+// var(--c-*), so a scheme switch is a data-attribute flip.
+//
+// Contrast policy, asserted programmatically in src/theme.test.ts against
+// these exact values:
+//  - 4.5:1  functional text on solid surfaces: --c-ink on --c-panel and
+//           --c-reveal, --c-on-surface on --c-surface, --c-on-signal on
+//           --c-correct and --c-incorrect, --c-on-accent on --c-btn-accent,
+//           --c-accent-strong on --c-surface
+//  - 4.5:1  functional text on the page gradient must ride the --c-shade
+//           backing (seg labels, the instructions blurb); asserted against
+//           the shade composited over EACH gradient stop
+//  - 3.0:1  large text on the bare page gradient (the h1 header, 2em/900:
+//           WCAG large-text threshold) and metadata --c-accent on --c-panel
+//  - 1.2:1  graphic separation: signals, panel and surface against the page
+//  - correct vs incorrect: ratio >= 1.5, luminance gap >= .12 and hue gap
+//           >= 30 deg (the colorblind-safe axis; the reveal marks also
+//           differ by icon: drawn check vs drawn cross)
+
+:root {
+    --c-bg-start: #4481eb;
+    --c-bg-end: #1187d6;
+    --c-gradient: linear-gradient(to top, #4481eb 0%, #1187d6 100%);
+    --c-panel: #0277BD;
+    --c-reveal: #5C6BC0;
+    --c-reveal-strong: #7986CB; // borders only, never a text background
+    --c-ink: #ffffff;
+    --c-surface: #ffffff;
+    --c-on-surface: #0277BD;
+    --c-accent: #8FD9FF; // accent-colored text on dark surfaces
+    --c-btn-accent: #4FC3F7; // interactive accent backgrounds and borders
+    --c-on-accent: #063A5C;
+    --c-accent-strong: #0277BD; // deep accent text on light surfaces
+    --c-correct: #5CDB80;
+    --c-incorrect: #FF5593;
+    --c-on-signal: #14202B;
+    --c-hairline: rgba(255, 255, 255, 0.25);
+    --c-glass: rgba(255, 255, 255, 0.16);
+    --c-veil: rgba(0, 0, 0, 0.5);
+    --c-shade: rgba(0, 0, 0, 0.2); // backing for functional text on the gradient
+    --c-star: #FDD835;
+}
+
+:root[data-scheme='dark'] {
+    --c-bg-start: #0b101b;
+    --c-bg-end: #182238;
+    --c-gradient: linear-gradient(to top, #0b101b 0%, #182238 100%);
+    --c-panel: #223154;
+    --c-reveal: #26365a;
+    --c-reveal-strong: #31426b;
+    --c-ink: #f2f6fc;
+    --c-surface: #e8eef9;
+    --c-on-surface: #14263f;
+    --c-accent: #7cc7ff;
+    --c-btn-accent: #7cc7ff;
+    --c-on-accent: #0b2239;
+    --c-accent-strong: #1565c0;
+    --c-correct: #66e690;
+    --c-incorrect: #ff4d88;
+    --c-on-signal: #0f1f16;
+    --c-hairline: rgba(255, 255, 255, 0.28);
+    --c-glass: rgba(255, 255, 255, 0.10);
+    --c-veil: rgba(0, 0, 0, 0.5);
+    --c-shade: rgba(0, 0, 0, 0.2); // backing for functional text on the gradient
+    --c-star: #FDD835;
+}
+
+:root[data-scheme='contrast'] {
+    --c-bg-start: #000000;
+    --c-bg-end: #000000;
+    --c-gradient: none;
+    --c-panel: #1c1c1c;
+    --c-reveal: #262626;
+    --c-reveal-strong: #3d3d3d;
+    --c-ink: #ffffff;
+    --c-surface: #ffffff;
+    --c-on-surface: #000000;
+    --c-accent: #ffeb3b;
+    --c-btn-accent: #ffeb3b;
+    --c-on-accent: #000000;
+    --c-accent-strong: #7a5c00;
+    --c-correct: #00e676;
+    --c-incorrect: #ff3d71;
+    --c-on-signal: #000000;
+    --c-hairline: rgba(255, 255, 255, 0.7);
+    --c-glass: rgba(255, 255, 255, 0.06);
+    --c-veil: rgba(0, 0, 0, 0.5);
+    --c-shade: rgba(0, 0, 0, 0.2); // backing for functional text on the gradient
+    --c-star: #FDD835;
+}
+
+:root[data-scheme='ocean'] {
+    --c-bg-start: #155e75;
+    --c-bg-end: #0e7490;
+    --c-gradient: linear-gradient(to top, #155e75 0%, #0e7490 100%);
+    --c-panel: #0c4a6e;
+    --c-reveal: #0e7490;
+    --c-reveal-strong: #155e75;
+    --c-ink: #f0f9ff;
+    --c-surface: #f0f9ff;
+    --c-on-surface: #0c4a6e;
+    --c-accent: #a5f3fc;
+    --c-btn-accent: #67e8f9;
+    --c-on-accent: #083344;
+    --c-accent-strong: #0e7490;
+    --c-correct: #4ade80;
+    --c-incorrect: #ff6b9e;
+    --c-on-signal: #0b2b18;
+    --c-hairline: rgba(255, 255, 255, 0.3);
+    --c-glass: rgba(255, 255, 255, 0.14);
+    --c-veil: rgba(0, 0, 0, 0.5);
+    --c-shade: rgba(0, 0, 0, 0.2); // backing for functional text on the gradient
+    --c-star: #FDD835;
+}
+
+:root[data-scheme='sunset'] {
+    --c-bg-start: #7c2d12;
+    --c-bg-end: #c2410c;
+    --c-gradient: linear-gradient(to top, #7c2d12 0%, #c2410c 100%);
+    --c-panel: #9a3412;
+    --c-reveal: #92400e;
+    --c-reveal-strong: #b45309;
+    --c-ink: #fff7ed;
+    --c-surface: #fff7ed;
+    --c-on-surface: #7c2d12;
+    --c-accent: #fdba74;
+    --c-btn-accent: #fdba74;
+    --c-on-accent: #431407;
+    --c-accent-strong: #b45309;
+    --c-correct: #4ade80;
+    --c-incorrect: #ff5c8a;
+    --c-on-signal: #3b1104;
+    --c-hairline: rgba(255, 255, 255, 0.3);
+    --c-glass: rgba(255, 255, 255, 0.14);
+    --c-veil: rgba(0, 0, 0, 0.5);
+    --c-shade: rgba(0, 0, 0, 0.2); // backing for functional text on the gradient
+    --c-star: #FDD835;
+}
+
+:root[data-scheme='grape'] {
+    --c-bg-start: #4c1d95;
+    --c-bg-end: #7c3aed;
+    --c-gradient: linear-gradient(to top, #4c1d95 0%, #7c3aed 100%);
+    --c-panel: #5b21b6;
+    --c-reveal: #6d28d9;
+    --c-reveal-strong: #7c3aed;
+    --c-ink: #f5f3ff;
+    --c-surface: #f5f3ff;
+    --c-on-surface: #4c1d95;
+    --c-accent: #d8b4fe;
+    --c-btn-accent: #c4b5fd;
+    --c-on-accent: #2e1065;
+    --c-accent-strong: #6d28d9;
+    --c-correct: #4ade80;
+    --c-incorrect: #ff6b9e;
+    --c-on-signal: #241035;
+    --c-hairline: rgba(255, 255, 255, 0.28);
+    --c-glass: rgba(255, 255, 255, 0.12);
+    --c-veil: rgba(0, 0, 0, 0.5);
+    --c-shade: rgba(0, 0, 0, 0.2); // backing for functional text on the gradient
+    --c-star: #FDD835;
+}
