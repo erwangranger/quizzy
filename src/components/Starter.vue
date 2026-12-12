@@ -101,7 +101,7 @@
         :class="store.setup.categories.includes(category) ? 'on' : null"
         :aria-pressed="store.setup.categories.includes(category)"
         @click="toggleCategory(category)"
-        >{{ categoryLabel(category) }}</button>
+        >{{ categoryCountLabel(category) }}</button>
       </div>
     </div>
 
@@ -175,10 +175,11 @@
 </template>
 
 <script setup lang="ts">
-import { ref } from 'vue'
+import { computed, ref } from 'vue'
 import { useGameStore, MAX_PLAYERS, peekSavedGame, type GameSetup } from '../store/store'
 import { t, categoryLabel, customLoadedStatus } from '../locales'
 import { BANK_MAX_BYTES, bankLabel, loadCustomBankParam, loadCustomBankText, presetSetup, setCustomBank, type CustomBankResult } from '../customBank'
+import { categoryCounts } from '../questions/questionBank'
 import { bankCountLabel, loadBankCounts } from '../bankCounts'
 import { customQuizzes } from '../shippedBanks'
 import type { Category, Difficulty, Lang } from '../questions/schema'
@@ -322,6 +323,24 @@ function loadPasted() {
   applyDeck(loadCustomBankText(text))
 }
 
+
+// Category multi-select chips carry their live supply count ("Geography (12)"),
+// the same "name (N)" shape the shipped-bank chips show. The counts mirror the
+// draw filter (lang + selected difficulty) over the active pool, so the number
+// is what the category can actually contribute to the round being set up.
+// bankEpoch is read inside the computed so a custom-bank load recomputes:
+// pinia cannot see loadAllQuestions' custom-bank state (same trick the
+// store's categories getter uses).
+const catCounts = computed(() => {
+  void store.bankEpoch
+  return categoryCounts(store.setup.lang, store.setup.difficulty)
+})
+
+function categoryCountLabel(category: Category): string {
+  const n = catCounts.value[category]
+  const label = categoryLabel(category)
+  return n === undefined ? label : `${label} (${n})`
+}
 
 // Toggle a category in the multi-select (empty list = all categories)
 function toggleCategory(category: Category) {
