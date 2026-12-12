@@ -135,9 +135,9 @@
       "Notaire de campagne",
       "Directeur de banque à Québec",
       "Marchand général à Lévis",
-      "Pigeon voyageur, carrière écourtée par la grève"
+      "Pigeon voyageur, jamais récupéré"
     ],
-    "explanation": "Sur sa chaise de sténographe de la Chambre des communes, Desjardins entend en 1897 les révélations sur l’usure, qui déclenchent tout ; il importe le modèle européen par milliers de lettres, sans jamais traverser l’Atlantique. À sa mort en 1920 : 220 caisses fondées et 30 000 membres (Barmeyer et Rodrigue, 2023). En décembre 2025, le Mouvement fêtait les 125 ans de la caisse de Lévis."
+    "explanation": "Sur sa chaise de sténographe de la Chambre des communes, Desjardins entend en avril 1897 un député révéler un prêt usuraire à 3 000 % d’intérêts : le déclic. Il importe ensuite le modèle européen par des milliers de lettres, sans jamais traverser l’Atlantique. À sa mort en 1920 : 220 caisses et 30 000 membres (Barmeyer et Rodrigue, 2023) ; décembre 2025, les 125 ans de la caisse de Lévis."
   },
   {
     "id": "pluralisme-0011",
@@ -174,12 +174,12 @@
     "question": "En stage, tu découvres le portail de reddition de comptes qu’exige ton financeur : navigation laborieuse, zéro consultation depuis des mois. Selon Ruff et al. (2022), qu’est-ce qui explique ce flop ?",
     "correct_answer": "La valeur d’une norme tient à la qualité de sa communauté d’utilisateurs",
     "incorrect_answers": [
-      "La valeur d’une norme tient à la qualité de sa documentation",
+      "Une norme vaut par la qualité de sa documentation technique",
       "Une norme ne fonctionne que si ses règles sont strictes et uniformes",
       "Une norme ne vaut que si un organisme officiel l’impose",
       "Le logo doré du comité"
     ],
-    "explanation": "C’est le titre d’une section de l’article de Ruff et al. (2022), l’équipe canadienne derrière la démarche Common Approach : une norme vit par le raffinement continu qu’entretient sa communauté. L’analogie du téléphone fait le reste — une norme de partage ne sert que si vos partenaires l’adoptent aussi."
+    "explanation": "« Standards are communities, not documents » : c’est le titre d’une section de l’article de Ruff et al. (2022), l’équipe canadienne derrière la démarche Common Approach. Une norme vit par le raffinement continu qu’entretient sa communauté ; l’analogie du téléphone fait le reste — une norme de partage ne sert que si vos partenaires l’adoptent aussi."
   },
   {
     "id": "pluralisme-0014",
@@ -213,7 +213,7 @@
     "id": "pluralisme-0016",
     "lang": "fr",
     "difficulty": 2,
-    "question": "Deux organisations de microfinance latino-américaines : l’une embauche à parts égales des vétérans du secteur bancaire et du secteur social ; l’autre préfère de jeunes diplômés sans expérience, formés en interne. Pourquoi ce second choix ?",
+    "question": "Deux organisations de microfinance latino-américaines : l’une embauche des vétérans venus du secteur bancaire et du secteur social ; l’autre préfère de jeunes diplômés sans expérience, formés en interne. Pourquoi ce second choix ?",
     "correct_answer": "Pour éviter que les habitudes d’un secteur prennent le dessus sur la mission",
     "incorrect_answers": [
       "Pour réduire les coûts salariaux à long terme",
@@ -221,7 +221,7 @@
       "Pour garantir la loyauté politique du personnel",
       "Pour leur collection de cravates"
     ],
-    "explanation": "BancoSol a mélangé vétérans des deux mondes : les habitudes de chaque secteur ont alimenté des conflits si vifs que l’organisation peinait à fonctionner. Los Andes (Battilana et al., 2012) a préféré de jeunes diplômés sans préjugés, avec un salaire lié au nombre ET à la qualité des prêts — croissance plus lente, mais plus durable."
+    "explanation": "BancoSol a mélangé des vétérans des deux mondes : les habitudes de chaque secteur ont alimenté des conflits si vifs que l’organisation peinait à fonctionner. Los Andes (Battilana et al., 2012) a préféré de jeunes diplômés sans préjugés : sans expérience d’un seul secteur, plus facile d’adhérer à la double mission. Salaire lié au nombre ET à la qualité des prêts, croissance plus lente mais durable."
   },
   {
     "id": "pluralisme-0017",
@@ -232,16 +232,16 @@
     "incorrect_answers": [
       "Un accord entre 150 experts de 40 pays, en deux ans",
       "Un accord entre 800 experts de 120 pays, en dix ans",
-      "Un accord entre 300 experts de 60 pays, en sept ans",
+      "Un accord entre 900 experts de 150 pays, en trois ans",
       "Trois experts et un chat"
     ],
-    "explanation": "Le GT RS, plus vaste groupe de travail de l’histoire d’ISO, réunissait six catégories d’intervenants (industrie, gouvernements, travailleurs, consommateurs, ONG, chercheurs) et 42 organisations internationales, sous coprésidence brésilienne et suédoise. Pour Brès et al. (2018), le pluralisme y devient une méthode de travail : la délibération remplace l’autorité hiérarchique."
+    "explanation": "Le GT RS, plus vaste groupe de travail de l’histoire d’ISO, réunissait six catégories d’intervenants (industrie, gouvernements, travailleurs, consommateurs, ONG, autres) et 42 organisations en liaison, sous co-secrétariat brésilien et suédois. Pour Brès et al. (2018), le pluralisme y devient une méthode de travail : la délibération remplace l’autorité hiérarchique."
   },
   {
     "id": "pluralisme-0018",
     "lang": "fr",
     "difficulty": 2,
-    "question": "En 2025, le distributeur de gaz naturel Énergir est visé par une enquête du Bureau de la concurrence pour écoblanchiment. Au-delà de ce que fait l’entreprise, les parties prenantes en sont venues à douter de ce qu’elle veut vouloir être. Quelle distinction cette interrogation mobilise-t-elle ?",
+    "question": "En 2025, le distributeur de gaz naturel Énergir est visé par une enquête du Bureau de la concurrence pour écoblanchiment. Au-delà de ce que fait l’entreprise, les parties prenantes en sont venues à douter de ce qu’elle veut vouloir être. Quelle distinction conceptuelle cette interrogation mobilise-t-elle ?",
     "correct_answer": "Celle des désirs de premier ordre et de second ordre",
     "incorrect_answers": [
       "Celle du vouloir et du pouvoir",
@@ -249,7 +249,7 @@
       "Celle des besoins primaires et des besoins secondaires",
       "Celle du gazon"
     ],
-    "explanation": "Pour Frankfurt, un désir de premier ordre vise une chose ; un désir de second ordre vise un autre désir, jusqu’au vouloir vouloir. Kraatz et Block (2010) transposent : les parties prenantes évaluent ce qu’une organisation veut vouloir être, et jugent ses signaux de second ordre, comme la réputation."
+    "explanation": "Distinction de Frankfurt, reprise par Kraatz et Block (2010) : un désir de premier ordre vise une chose ; un désir de second ordre vise un autre désir — ce que l’on veut vouloir. Transposé aux organisations : les parties prenantes jugent aussi les signaux de second ordre, comme la réputation, preuve de ce que l’organisation veut être."
   },
   {
     "id": "pluralisme-0019",
@@ -269,13 +269,13 @@
     "id": "pluralisme-0020",
     "lang": "fr",
     "difficulty": 2,
-    "question": "Une jeune entreprise d’IA à Montréal crée un « lab » où explorer sans frein, pendant que les unités opérationnelles doivent optimiser chaque cycle. Pourquoi cette ambidextrie organisationnelle, coqueluche de l’ère des labs, est-elle jugée insuffisante face à la fluidité ?",
+    "question": "Une jeune entreprise d’IA à Montréal crée un « lab » où explorer sans frein, pendant que les unités opérationnelles doivent optimiser chaque cycle. Pourquoi cette ambidextrie structurelle, coqueluche de l’ère des labs, est-elle jugée insuffisante par Schreyögg et Sydow (2010) ?",
     "correct_answer": "Parce que la séparation crée des interfaces rigides et des coûts de coordination croissants",
     "incorrect_answers": [
       "Parce que les unités opérationnelles finissent par absorber le lab",
       "Parce que les deux logiques entrent en concurrence pour les mêmes talents",
       "Parce qu’elle double les coûts fixes sans garantie d’innovation",
-      "Deux cerveaux requis, stock limité"
+      "Un deuxième lab pour explorer le premier lab"
     ],
     "explanation": "Duncan (1976), puis O’Reilly et Tushman, ont fait de l’ambidextrie la réponse classique : des unités distinctes pour explorer et pour exploiter. Schreyögg et Sydow (2010) lui préfèrent un équilibrage réflexif des processus opposés, incluant même le « non-apprentissage » délibéré — un art que les labs d’IA d’aujourd’hui pratiquent à leurs dépens."
   }
