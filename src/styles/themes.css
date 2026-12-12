@@ -1,23 +1,24 @@
-// Color scheme tokens (issue #23). One :root block (the default look) plus
-// one block per data-scheme value; src/theme.ts sets the attribute (pre-paint
-// in index.html, live via the About picker). Components only ever reference
-// var(--c-*), so a scheme switch is a data-attribute flip.
-//
-// Contrast policy, asserted programmatically in src/theme.test.ts against
-// these exact values:
-//  - 4.5:1  functional text on solid surfaces: --c-ink on --c-panel and
-//           --c-reveal, --c-on-surface on --c-surface, --c-on-signal on
-//           --c-correct and --c-incorrect, --c-on-accent on --c-btn-accent,
-//           --c-accent-strong on --c-surface
-//  - 4.5:1  functional text on the page gradient must ride the --c-shade
-//           backing (seg labels, the instructions blurb); asserted against
-//           the shade composited over EACH gradient stop
-//  - 3.0:1  large text on the bare page gradient (the h1 header, 2em/900:
-//           WCAG large-text threshold) and metadata --c-accent on --c-panel
-//  - 1.2:1  graphic separation: signals, panel and surface against the page
-//  - correct vs incorrect: ratio >= 1.5, luminance gap >= .12 and hue gap
-//           >= 30 deg (the colorblind-safe axis; the reveal marks also
-//           differ by icon: drawn check vs drawn cross)
+/*
+ Color scheme tokens (issue #23). One :root block (the default look) plus
+ one block per data-scheme value; src/theme.ts sets the attribute (pre-paint
+ in index.html, live via the About picker). Components only ever reference
+ var(--c-*), so a scheme switch is a data-attribute flip.
+ Contrast policy, asserted programmatically in src/theme.test.ts against
+ these exact values:
+  - 4.5:1  functional text on solid surfaces: --c-ink on --c-panel and
+           --c-reveal, --c-on-surface on --c-surface, --c-on-signal on
+           --c-correct and --c-incorrect, --c-on-accent on --c-btn-accent,
+           --c-accent-strong on --c-surface
+  - 4.5:1  functional text on the page gradient must ride the --c-shade
+           backing (seg labels, the instructions blurb); asserted against
+           the shade composited over EACH gradient stop
+  - 3.0:1  large text on the bare page gradient (the h1 header, 2em/900:
+           WCAG large-text threshold) and metadata --c-accent on --c-panel
+  - 1.2:1  graphic separation: signals, panel and surface against the page
+  - correct vs incorrect: ratio >= 1.5, luminance gap >= .12 and hue gap
+           >= 30 deg (the colorblind-safe axis; the reveal marks also
+           differ by icon: drawn check vs drawn cross)
+*/
 
 :root {
     --c-bg-start: #4481eb;
@@ -25,21 +26,21 @@
     --c-gradient: linear-gradient(to top, #4481eb 0%, #1187d6 100%);
     --c-panel: #0277BD;
     --c-reveal: #5C6BC0;
-    --c-reveal-strong: #7986CB; // borders only, never a text background
+    --c-reveal-strong: #7986CB; /* borders only, never a text background */
     --c-ink: #ffffff;
     --c-surface: #ffffff;
     --c-on-surface: #0277BD;
-    --c-accent: #8FD9FF; // accent-colored text on dark surfaces
-    --c-btn-accent: #4FC3F7; // interactive accent backgrounds and borders
+    --c-accent: #8FD9FF; /* accent-colored text on dark surfaces */
+    --c-btn-accent: #4FC3F7; /* interactive accent backgrounds and borders */
     --c-on-accent: #063A5C;
-    --c-accent-strong: #0277BD; // deep accent text on light surfaces
+    --c-accent-strong: #0277BD; /* deep accent text on light surfaces */
     --c-correct: #5CDB80;
     --c-incorrect: #FF5593;
     --c-on-signal: #14202B;
     --c-hairline: rgba(255, 255, 255, 0.25);
     --c-glass: rgba(255, 255, 255, 0.16);
     --c-veil: rgba(0, 0, 0, 0.5);
-    --c-shade: rgba(0, 0, 0, 0.2); // backing for functional text on the gradient
+    --c-shade: rgba(0, 0, 0, 0.2); /* backing for functional text on the gradient */
     --c-star: #FDD835;
 }
 
@@ -63,7 +64,7 @@
     --c-hairline: rgba(255, 255, 255, 0.28);
     --c-glass: rgba(255, 255, 255, 0.10);
     --c-veil: rgba(0, 0, 0, 0.5);
-    --c-shade: rgba(0, 0, 0, 0.2); // backing for functional text on the gradient
+    --c-shade: rgba(0, 0, 0, 0.2); /* backing for functional text on the gradient */
     --c-star: #FDD835;
 }
 
@@ -87,7 +88,7 @@
     --c-hairline: rgba(255, 255, 255, 0.7);
     --c-glass: rgba(255, 255, 255, 0.06);
     --c-veil: rgba(0, 0, 0, 0.5);
-    --c-shade: rgba(0, 0, 0, 0.2); // backing for functional text on the gradient
+    --c-shade: rgba(0, 0, 0, 0.2); /* backing for functional text on the gradient */
     --c-star: #FDD835;
 }
 
@@ -111,7 +112,7 @@
     --c-hairline: rgba(255, 255, 255, 0.3);
     --c-glass: rgba(255, 255, 255, 0.14);
     --c-veil: rgba(0, 0, 0, 0.5);
-    --c-shade: rgba(0, 0, 0, 0.2); // backing for functional text on the gradient
+    --c-shade: rgba(0, 0, 0, 0.2); /* backing for functional text on the gradient */
     --c-star: #FDD835;
 }
 
@@ -135,7 +136,7 @@
     --c-hairline: rgba(255, 255, 255, 0.3);
     --c-glass: rgba(255, 255, 255, 0.14);
     --c-veil: rgba(0, 0, 0, 0.5);
-    --c-shade: rgba(0, 0, 0, 0.2); // backing for functional text on the gradient
+    --c-shade: rgba(0, 0, 0, 0.2); /* backing for functional text on the gradient */
     --c-star: #FDD835;
 }
 
@@ -159,6 +160,6 @@
     --c-hairline: rgba(255, 255, 255, 0.28);
     --c-glass: rgba(255, 255, 255, 0.12);
     --c-veil: rgba(0, 0, 0, 0.5);
-    --c-shade: rgba(0, 0, 0, 0.2); // backing for functional text on the gradient
+    --c-shade: rgba(0, 0, 0, 0.2); /* backing for functional text on the gradient */
     --c-star: #FDD835;
 }
