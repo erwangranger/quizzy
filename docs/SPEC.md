@@ -80,7 +80,7 @@ Field rules:
 |---|---|---|
 | `id` | string | Unique across all files. Format `<category-prefix>-<4 digits>` for human questions and claude-generated general knowledge, `news-YYYYMMDD-<nn>` for news-pipeline questions. |
 | `lang` | `"en"` or `"fr"` | Required. The game filters by selected language. |
-| `category` | enum | `geography`, `history`, `science`, `arts-literature`, `entertainment`, `sports-leisure`, `music`, `food-drink`, `technology`, `recent-news`. (Nine classic categories, plus recent news.) |
+| `category` | enum | `geography`, `history`, `science`, `arts-literature`, `entertainment`, `sports-leisure`, `music`, `food-drink`, `technology`, `recent-news`, `course-materials`, `custom`. (Nine classic categories, plus recent news; `course-materials` for shipped banks generated offline from course material, and `custom`, forced onto questions arriving via ?bank= URLs so bank authors never set categories.) |
 | `difficulty` | 1, 2 or 3 | 1 easy, 3 hard. |
 | `question` | string | Plain text, no HTML entities. |
 | `correct_answer` | string | Short. |
