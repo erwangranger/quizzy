@@ -3,7 +3,7 @@
 // French dictionary spot checks. Only compile-time key parity existed before.
 import { afterEach, beforeEach, describe, expect, it } from 'vitest'
 import { watch } from 'vue'
-import { activeLocale, categoryLabel, LANG_KEY, restoreLang, syncDocumentLocale, setLocale, storedLang, t } from './index'
+import { activeLocale, categoryLabel, en, fr, LANG_KEY, restoreLang, syncDocumentLocale, setLocale, storedLang, t } from './index'
 import { setCustomBank } from '../customBank'
 import type { Question } from '../questions/schema'
 
@@ -73,6 +73,28 @@ describe('locales', () => {
     setLocale('fr')
     expect(categoryLabel('geography')).toBe('Géographie')
     expect(categoryLabel('not-a-category')).toBe('not-a-category')
+  })
+})
+
+// Dictionary parity (issue #148): the fr type annotation pins parity at
+// compile time; this pins it at runtime too, so a key added to one
+// dictionary but not the other can never ship silently. The news-horizon
+// key is asserted in both dictionaries with its exact shipped strings.
+describe('dictionary parity (issue #148)', () => {
+  beforeEach(() => {
+    // The preceding describe's last test leaves the locale on fr.
+    setLocale('en')
+  })
+
+  it('fr carries every en key and nothing else', () => {
+    expect(Object.keys(fr).sort()).toEqual(Object.keys(en).sort())
+    expect(Object.keys(en)).toContain('about.newsHorizon')
+  })
+
+  it('about.newsHorizon ships in both dictionaries with the {date} placeholder', () => {
+    expect(t('about.newsHorizon', { date: '2026-12-11' })).toBe('news through 2026-12-11')
+    setLocale('fr')
+    expect(t('about.newsHorizon', { date: '2026-12-09' })).toBe("actualités jusqu'au 2026-12-09")
   })
 })
 
