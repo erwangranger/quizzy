@@ -414,6 +414,35 @@ describe('colour scheme picker', () => {
   })
 })
 
+// ---- scheme select tap target (#188) ----------------------------------------
+
+// The About scheme select was the last control under the 44px tap-target
+// policy #86 established (measured 37px at 390x844): the #86 pass lifted the
+// About link rows but left the native select untouched. PM triage fixed the
+// shape: keep the native select, lift it with house styling. These guards pin
+// the policy line and the token pair so the control cannot quietly regress.
+
+describe('scheme select tap target (#188)', () => {
+  const about = readFileSync(resolve(process.cwd(), 'src/components/About.vue'), 'utf8')
+
+  it('lifts the native select onto the 44px policy', () => {
+    const rule = blockOf(about, /\.scheme-select \{/)
+    expect(rule, 'scheme select min-height (44px tap-target policy, #86)')
+      .toMatch(/min-height:\s*44px/)
+    expect(rule, 'border-box so the floor measures the real control')
+      .toMatch(/box-sizing:\s*border-box/)
+  })
+
+  it('styles the select with the house tokens (border and ink)', () => {
+    const rule = blockOf(about, /\.scheme-select \{/)
+    expect(rule, 'scheme select border token (house interactive border)')
+      .toMatch(/border:\s*2px solid var\(--c-btn-accent\)/)
+    expect(rule, 'the old self-colored (invisible) border must not return')
+      .not.toMatch(/border:\s*2px solid var\(--c-surface\)/)
+    expect(rule, 'scheme select ink token').toMatch(/color:\s*var\(--c-on-surface\)/)
+  })
+})
+
 // ---- pre-paint drift guard -------------------------------------------------
 
 describe('index.html pre-paint script', () => {
