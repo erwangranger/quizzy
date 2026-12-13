@@ -1,0 +1,572 @@
+[
+  {
+    "id": "arts-0107",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Which Colombian novelist, awarded the 1982 Nobel Prize in Literature, wrote One Hundred Years of Solitude?",
+    "correct_answer": "Gabriel Garcia Marquez",
+    "incorrect_answers": [
+      "Mario Vargas Llosa",
+      "Jorge Luis Borges",
+      "Isabel Allende",
+      "The ghost of Macondo's postman"
+    ],
+    "explanation": "Gabriel Garcia Marquez took the 1982 Nobel Prize in Literature; his 1967 novel One Hundred Years of Solitude made him the standard-bearer of magical realism.",
+    "source_url": "https://en.wikipedia.org/wiki/Gabriel_Garc%C3%ADa_M%C3%A1rquez",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0108",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "Which novelist won the 1961 Pulitzer Prize for To Kill a Mockingbird?",
+    "correct_answer": "Harper Lee",
+    "incorrect_answers": [
+      "Carson McCullers",
+      "Truman Capote",
+      "Flannery O'Connor",
+      "Atticus Finch's librarian"
+    ],
+    "explanation": "To Kill a Mockingbird, Harper Lee's only novel for over half a century, took the 1961 Pulitzer Prize for Fiction.",
+    "source_url": "https://en.wikipedia.org/wiki/To_Kill_a_Mockingbird",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0109",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Mary Shelley first imagined Frankenstein during a famous 1816 ghost-story contest at a villa on which lake?",
+    "correct_answer": "Lake Geneva",
+    "incorrect_answers": [
+      "Lake Como",
+      "Lake Lucerne",
+      "Lake Windermere",
+      "A puddle in the Shelleys' garden"
+    ],
+    "explanation": "The 1816 contest at Villa Diodati on Lake Geneva also produced John Polidori's The Vampyre, a founding text of vampire fiction.",
+    "source_url": "https://en.wikipedia.org/wiki/Frankenstein",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0110",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "James Joyce's Ulysses follows Leopold Bloom through Dublin on a single day now celebrated worldwide under what name?",
+    "correct_answer": "Bloomsday",
+    "incorrect_answers": [
+      "Bloomstide",
+      "Joycetide",
+      "Dublin Day",
+      "Leopold's Day Off"
+    ],
+    "explanation": "Ulysses compresses Homer's Odyssey into one Dublin day, 16 June 1904; fans still mark Bloomsday each 16 June with readings and retraced walks.",
+    "source_url": "https://en.wikipedia.org/wiki/Ulysses_(novel)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0111",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "In One Thousand and One Nights, which storyteller survives by leaving a new tale unfinished for her king each night?",
+    "correct_answer": "Scheherazade",
+    "incorrect_answers": [
+      "Dunyazad",
+      "Zubaidah",
+      "The vizier himself",
+      "The palace gossip queen"
+    ],
+    "explanation": "Scheherazade, the vizier's daughter, marries King Shahryar and suspends her execution 1,001 times by leaving each night's story on a cliffhanger.",
+    "source_url": "https://en.wikipedia.org/wiki/One_Thousand_and_One_Nights",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0112",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "The 16th-century Chinese novel Journey to the West follows which monkey warrior as he protects the monk Xuanzang on his pilgrimage?",
+    "correct_answer": "Sun Wukong",
+    "incorrect_answers": [
+      "Zhu Bajie",
+      "Sha Wujing",
+      "Jade Rabbit",
+      "Kongming on a cloud"
+    ],
+    "explanation": "Attributed to Wu Cheng'en in the Ming dynasty, the novel fictionalises the monk Xuanzang's real 7th-century pilgrimage to India, guarded by Sun Wukong, the Monkey King.",
+    "source_url": "https://en.wikipedia.org/wiki/Journey_to_the_West",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0113",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Margaret Atwood's The Handmaid's Tale is set in the Republic of Gilead, a totalitarian state that replaced what?",
+    "correct_answer": "The United States",
+    "incorrect_answers": [
+      "Canada",
+      "The United Kingdom",
+      "The Soviet Union",
+      "The DMV"
+    ],
+    "explanation": "Published in 1985, the novel imagines a theonomic regime, the Republic of Gilead, that has overthrown the United States government.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Handmaid%27s_Tale",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0114",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "Which novelist won the 1988 Pulitzer Prize for Beloved and the 1993 Nobel Prize in Literature?",
+    "correct_answer": "Toni Morrison",
+    "incorrect_answers": [
+      "Alice Walker",
+      "Maya Angelou",
+      "Zora Neale Hurston",
+      "Sethe's ghost"
+    ],
+    "explanation": "Toni Morrison won the 1988 Pulitzer Prize for Beloved, inspired by the true account of an escaped enslaved woman, and in 1993 became the first Black woman to receive the Nobel Prize in Literature.",
+    "source_url": "https://en.wikipedia.org/wiki/Toni_Morrison",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0115",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "J. R. R. Tolkien published which epic fantasy novel in three volumes between 1954 and 1955?",
+    "correct_answer": "The Lord of the Rings",
+    "incorrect_answers": [
+      "The Chronicles of Narnia",
+      "The Sword of Shannara",
+      "The Worm Ouroboros",
+      "The Silmarillion's Rough Draft"
+    ],
+    "explanation": "The Lord of the Rings, Tolkien's sequel to The Hobbit, was issued in three volumes, The Fellowship of the Ring, The Two Towers and The Return of the King, in 1954 and 1955.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0116",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Which Brontë sister published Wuthering Heights in 1847 under the pen name Ellis Bell?",
+    "correct_answer": "Emily Brontë",
+    "incorrect_answers": [
+      "Charlotte Brontë",
+      "Anne Brontë",
+      "Branwell Brontë",
+      "Their neighbour's cat"
+    ],
+    "explanation": "Wuthering Heights, Emily Brontë's only novel, appeared in 1847 as by Ellis Bell; the sisters used the surnames Currer, Ellis and Acton to skirt contemporary prejudice.",
+    "source_url": "https://en.wikipedia.org/wiki/Wuthering_Heights",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0117",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "Which novelist's 1981 novel Midnight's Children won the Booker Prize and was later judged the Booker of Bookers?",
+    "correct_answer": "Salman Rushdie",
+    "incorrect_answers": [
+      "Vikram Seth",
+      "Arundhati Roy",
+      "V. S. Naipaul",
+      "The narrator's pickle jar"
+    ],
+    "explanation": "Midnight's Children, narrated by a boy born at the stroke of Indian independence, won the 1981 Booker Prize and in 1993 the Booker of Bookers for the award's 25th anniversary.",
+    "source_url": "https://en.wikipedia.org/wiki/Midnight%27s_Children",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0118",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "Which English author sent young Alice down a rabbit hole in his 1865 novel?",
+    "correct_answer": "Lewis Carroll",
+    "incorrect_answers": [
+      "J. M. Barrie",
+      "A. A. Milne",
+      "Kenneth Grahame",
+      "The March Hare's tailor"
+    ],
+    "explanation": "Lewis Carroll, the Oxford mathematics don Charles Dodgson, published Alice's Adventures in Wonderland in 1865.",
+    "source_url": "https://en.wikipedia.org/wiki/Alice%27s_Adventures_in_Wonderland",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0119",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Dante's Divine Comedy is divided into three canticles named Inferno, Purgatorio and which third?",
+    "correct_answer": "Paradiso",
+    "incorrect_answers": [
+      "Convivio",
+      "Vita Nuova",
+      "Monarchia",
+      "Dante's pizza menu"
+    ],
+    "explanation": "The Divine Comedy's three canticles, Inferno, Purgatorio and Paradiso, carry Dante from Hell up through Purgatory to Paradise, guided first by Virgil and then by Beatrice.",
+    "source_url": "https://en.wikipedia.org/wiki/Divine_Comedy",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0120",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "The Old English epic Beowulf is set in Denmark and in the homeland of which people, the hero's own tribe?",
+    "correct_answer": "The Geats",
+    "incorrect_answers": [
+      "The Danes",
+      "The Swedes",
+      "The Frisians",
+      "The neighbourhood watch"
+    ],
+    "explanation": "Beowulf, a hero of the Geats from southern Sweden, sails to help Hrothgar, king of the Danes, whose hall Grendel has been raiding.",
+    "source_url": "https://en.wikipedia.org/wiki/Beowulf",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0121",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "Which American poet, the only one to win four Pulitzer Prizes for Poetry, wrote 'The Road Not Taken'?",
+    "correct_answer": "Robert Frost",
+    "incorrect_answers": [
+      "Carl Sandburg",
+      "Wallace Stevens",
+      "Edgar Allan Poe",
+      "The fork in the road"
+    ],
+    "explanation": "Robert Frost took four Pulitzer Prizes for Poetry; his 'The Road Not Taken' remains one of the most quoted American poems.",
+    "source_url": "https://en.wikipedia.org/wiki/Robert_Frost",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0122",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Which reclusive poet of Amherst wrote nearly 1,800 poems, of which only ten were published in her lifetime?",
+    "correct_answer": "Emily Dickinson",
+    "incorrect_answers": [
+      "Christina Rossetti",
+      "Elizabeth Barrett Browning",
+      "Anne Bradstreet",
+      "Her diary's padlock"
+    ],
+    "explanation": "Emily Dickinson lived in near-seclusion in Amherst; only ten poems and a letter of hers were published during her lifetime, and the collection of nearly 1,800 emerged after her death.",
+    "source_url": "https://en.wikipedia.org/wiki/Emily_Dickinson",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0123",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "A sonnet is a poem of exactly how many lines?",
+    "correct_answer": "14",
+    "incorrect_answers": [
+      "12",
+      "16",
+      "18",
+      "A baker's dozen"
+    ],
+    "explanation": "The 14-line sonnet came to England from Petrarch's Italian model; Shakespeare's variant ends in a rhyming couplet.",
+    "source_url": "https://en.wikipedia.org/wiki/Sonnet",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0124",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Which poet's 1922 poem The Waste Land opens with the line 'April is the cruellest month'?",
+    "correct_answer": "T. S. Eliot",
+    "incorrect_answers": [
+      "Ezra Pound",
+      "Hart Crane",
+      "H. D.",
+      "April's angry florist"
+    ],
+    "explanation": "Ezra Pound heavily edited the manuscript, but The Waste Land is T. S. Eliot's 1922 landmark, opening 'April is the cruellest month' in its section The Burial of the Dead.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Waste_Land",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0125",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "The Epic of Gilgamesh, the world's oldest surviving example of narrative literature, comes from which ancient region?",
+    "correct_answer": "Mesopotamia",
+    "incorrect_answers": [
+      "Ancient Egypt",
+      "Ancient Greece",
+      "The Indus Valley",
+      "Atlantis (allegedly)"
+    ],
+    "explanation": "The Epic of Gilgamesh, from ancient Mesopotamia, is the world's oldest surviving example of narrative literature, preserved on clay tablets in cuneiform.",
+    "source_url": "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0126",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Which English poet, by then completely blind, dictated his 1667 epic Paradise Lost?",
+    "correct_answer": "John Milton",
+    "incorrect_answers": [
+      "Andrew Marvell",
+      "John Dryden",
+      "William Blake",
+      "His daughter's stenographer"
+    ],
+    "explanation": "John Milton, blind by the time he wrote it, dictated the blank-verse Paradise Lost to amanuenses; it was first published in 1667.",
+    "source_url": "https://en.wikipedia.org/wiki/Paradise_Lost",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0127",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Which poet recited 'On the Pulse of Morning' at Bill Clinton's first inauguration in 1993?",
+    "correct_answer": "Maya Angelou",
+    "incorrect_answers": [
+      "Rita Dove",
+      "Nikki Giovanni",
+      "Audre Lorde",
+      "The caged bird itself"
+    ],
+    "explanation": "Maya Angelou's 1993 inaugural recitation made her the first poet to perform one since Robert Frost at Kennedy's 1961 inauguration.",
+    "source_url": "https://en.wikipedia.org/wiki/Maya_Angelou",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0128",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Frank Lloyd Wright's Fallingwater, built partly over a waterfall on Bear Run, stands in which US state?",
+    "correct_answer": "Pennsylvania",
+    "incorrect_answers": [
+      "Wisconsin",
+      "New York",
+      "Ohio",
+      "Nevada (no stream needed)"
+    ],
+    "explanation": "Fallingwater, designed in 1935, cantilevers over the Bear Run waterfall in southwest Pennsylvania, about 70 miles southeast of Pittsburgh.",
+    "source_url": "https://en.wikipedia.org/wiki/Fallingwater",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0129",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "Antoni Gaudí's Sagrada Família has been under construction in which Spanish city since 1882?",
+    "correct_answer": "Barcelona",
+    "incorrect_answers": [
+      "Madrid",
+      "Valencia",
+      "Seville",
+      "Gaudí's garage"
+    ],
+    "explanation": "Work began on Barcelona's Sagrada Família in 1882; Gaudí took over in 1883 and devoted his last decades to it, and it remains the largest unfinished Catholic church in the world.",
+    "source_url": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0130",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Which Danish architect designed the Sydney Opera House but resigned mid-project and never saw it completed?",
+    "correct_answer": "Jørn Utzon",
+    "incorrect_answers": [
+      "Alvar Aalto",
+      "Arne Jacobsen",
+      "Eero Saarinen",
+      "A jury of sailmakers"
+    ],
+    "explanation": "Jørn Utzon won the 1957 design competition for the Sydney Opera House, quit the troubled project in 1966, and never returned to Australia to see it finished.",
+    "source_url": "https://en.wikipedia.org/wiki/J%C3%B8rn_Utzon",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0131",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "Which Mughal emperor built the Taj Mahal at Agra as a tomb for his wife Mumtaz Mahal?",
+    "correct_answer": "Shah Jahan",
+    "incorrect_answers": [
+      "Akbar",
+      "Aurangzeb",
+      "Babur",
+      "The marble mason"
+    ],
+    "explanation": "Shah Jahan commissioned the white-marble mausoleum in 1631 for Mumtaz Mahal, who died giving birth to their fourteenth child.",
+    "source_url": "https://en.wikipedia.org/wiki/Taj_Mahal",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0132",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Which arched support built outside a Gothic cathedral carries the vault's outward thrust and frees the walls for stained glass?",
+    "correct_answer": "The flying buttress",
+    "incorrect_answers": [
+      "The rose window",
+      "The clerestory",
+      "The pinnacle crown",
+      "The cathedral's crutch"
+    ],
+    "explanation": "A flying buttress is an arch reaching from a vault's upper wall to a massive outer pier, conveying the lateral thrust to the ground so walls can open into glass.",
+    "source_url": "https://en.wikipedia.org/wiki/Flying_buttress",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0133",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Walter Gropius founded which German school of art and design in Weimar in 1919?",
+    "correct_answer": "The Bauhaus",
+    "incorrect_answers": [
+      "The Wiener Werkstätte",
+      "The Deutscher Werkbund",
+      "The HfG Ulm",
+      "A very tidy kindergarten"
+    ],
+    "explanation": "The Bauhaus, founded by Walter Gropius in Weimar in 1919, combined crafts and fine arts and reshaped modern design before the Nazis forced its closure in 1933.",
+    "source_url": "https://en.wikipedia.org/wiki/Bauhaus",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0134",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "Which Roman building, rebuilt under Hadrian around 126 AD, still holds the world's largest unreinforced concrete dome?",
+    "correct_answer": "The Pantheon",
+    "incorrect_answers": [
+      "The Colosseum",
+      "The Basilica of Maxentius",
+      "The Baths of Caracalla",
+      "Hadrian's garden gazebo"
+    ],
+    "explanation": "The Pantheon's dome, completed under Hadrian around 126 AD, remains the world's largest unreinforced concrete dome, lit by its central oculus.",
+    "source_url": "https://en.wikipedia.org/wiki/Pantheon,_Rome",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0135",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "In which city does the Hagia Sophia, completed for Emperor Justinian in 537, still stand today?",
+    "correct_answer": "Istanbul",
+    "incorrect_answers": [
+      "Athens",
+      "Rome",
+      "Alexandria",
+      "Justinian's timeshare"
+    ],
+    "explanation": "The Hagia Sophia was built in Istanbul, then Constantinople, between 532 and 537 under Justinian I, and served as the world's largest cathedral for centuries.",
+    "source_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0136",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Angkor Wat, the largest religious monument in the world, stands in which country?",
+    "correct_answer": "Cambodia",
+    "incorrect_answers": [
+      "Thailand",
+      "Indonesia",
+      "Vietnam",
+      "The jungle's secret"
+    ],
+    "explanation": "Angkor Wat in Cambodia, begun in the 12th century as a Hindu temple to Vishnu for the Khmer Empire, is the largest religious monument in the world.",
+    "source_url": "https://en.wikipedia.org/wiki/Angkor_Wat",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  }
+]
