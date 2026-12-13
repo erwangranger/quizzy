@@ -1,0 +1,667 @@
+[
+  {
+    "id": "musi-0019",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "In which American city did jazz emerge as a distinct musical style in the early 20th century?",
+    "correct_answer": "New Orleans",
+    "incorrect_answers": [
+      "Chicago",
+      "New York City",
+      "Kansas City",
+      "Jazzberg, obviously"
+    ],
+    "explanation": "Jazz grew out of the African-American communities of New Orleans in the late 19th and early 20th centuries, blending ragtime, blues and brass-band traditions before spreading north to Chicago and New York.",
+    "source_url": "https://en.wikipedia.org/wiki/Jazz",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0020",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "The grunge sound that dominated early-1990s alternative rock grew out of the music scene of which American city?",
+    "correct_answer": "Seattle",
+    "incorrect_answers": [
+      "Portland",
+      "Minneapolis",
+      "San Francisco",
+      "Wherever flannel was invented"
+    ],
+    "explanation": "Grunge, often called the Seattle sound, fused punk and heavy metal in the Pacific Northwest; Nirvana, Pearl Jam, Alice in Chains and Soundgarden carried it worldwide.",
+    "source_url": "https://en.wikipedia.org/wiki/Grunge",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0021",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Which Belgian instrument maker patented the saxophone in 1846?",
+    "correct_answer": "Adolphe Sax",
+    "incorrect_answers": [
+      "Theobald Boehm",
+      "Antoine Courtois",
+      "Henri Selmer",
+      "Mr. Tenor Saxophone"
+    ],
+    "explanation": "Antoine-Joseph 'Adolphe' Sax, a Belgian instrument maker working in Paris, patented the saxophone on 28 June 1846, having invented two families of seven instruments each.",
+    "source_url": "https://en.wikipedia.org/wiki/Saxophone",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0022",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "When the music channel MTV launched on 1 August 1981, which song's video did it play first?",
+    "correct_answer": "Video Killed the Radio Star",
+    "incorrect_answers": [
+      "Thriller",
+      "Don't You Want Me",
+      "Ashes to Ashes",
+      "MTV's Grand Opening Theme"
+    ],
+    "explanation": "MTV's first broadcast on 1 August 1981 opened with 'Video Killed the Radio Star' by the Buggles, a choice whose irony commentators have mined ever since.",
+    "source_url": "https://en.wikipedia.org/wiki/MTV",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0023",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Which 1982 album remains the best-selling album of all time?",
+    "correct_answer": "Thriller",
+    "incorrect_answers": [
+      "Back in Black",
+      "Rumours",
+      "Hotel California",
+      "The Greatest Hits of Earth"
+    ],
+    "explanation": "Michael Jackson's Thriller remains the best-selling album of all time at an estimated 70 million copies, and it spent a record 37 non-consecutive weeks at number one on the Billboard 200.",
+    "source_url": "https://en.wikipedia.org/wiki/Thriller_(album)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0024",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Which song won the 1974 Eurovision Song Contest for Sweden's ABBA?",
+    "correct_answer": "Waterloo",
+    "incorrect_answers": [
+      "Dancing Queen",
+      "Fernando",
+      "Mamma Mia",
+      "The One in Swedish"
+    ],
+    "explanation": "'Waterloo' won the 1974 contest in Brighton and launched ABBA internationally, and at the contest's 50th-anniversary celebration in 2005 it was voted the best song in Eurovision history.",
+    "source_url": "https://en.wikipedia.org/wiki/Waterloo_(song)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0025",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Which note's line does the treble clef curl around on the staff, giving the clef its alternate name?",
+    "correct_answer": "G",
+    "incorrect_answers": [
+      "C",
+      "F",
+      "E",
+      "Z"
+    ],
+    "explanation": "The treble clef is a G-clef: its spiral wraps the second line from the bottom of the staff, the line for the G above middle C, which is why the symbol doubles as a shorthand for music itself.",
+    "source_url": "https://en.wikipedia.org/wiki/Clef",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0026",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "The musical term a cappella comes from Italian and literally means what?",
+    "correct_answer": "In the style of the chapel",
+    "incorrect_answers": [
+      "In the style of the orchestra",
+      "In the style of the court",
+      "In the style of the street",
+      "With extra parmesan"
+    ],
+    "explanation": "A cappella is Italian for 'in the style of the chapel', a nod to unaccompanied church singing of earlier centuries; the term now covers everything from barbershop quartets to Pentatonix.",
+    "source_url": "https://en.wikipedia.org/wiki/A_cappella",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0027",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Tchaikovsky's 1812 Overture is famous for scoring its climactic battle with which unusual 'instrument'?",
+    "correct_answer": "A cannon",
+    "incorrect_answers": [
+      "A church bell",
+      "A bass drum",
+      "A wind machine",
+      "A very loud violinist"
+    ],
+    "explanation": "The 1812 Overture, premiered at Moscow's 1882 Arts and Industry Exhibition, calls for an orchestra plus real cannon fire and chimes; performances still fire blanks on the beats.",
+    "source_url": "https://en.wikipedia.org/wiki/1812_Overture",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0028",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "By which nickname was jazz trumpeter and singer Louis Armstrong known for most of his career?",
+    "correct_answer": "Satchmo",
+    "incorrect_answers": [
+      "Bird",
+      "Dizzy",
+      "Duke",
+      "Cool Hand Lou"
+    ],
+    "explanation": "Louis Armstrong was born in New Orleans in 1901 and answered to 'Satchmo', short for 'satchel mouth'; in 1964 his 'Hello, Dolly!' dislodged the Beatles from the number-one spot they had held for 14 consecutive weeks.",
+    "source_url": "https://en.wikipedia.org/wiki/Louis_Armstrong",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0029",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "In 2012, Psy's Gangnam Style became the first video in YouTube's history to do what?",
+    "correct_answer": "Reach one billion views",
+    "incorrect_answers": [
+      "Top the Billboard Hot 100",
+      "Win a Grammy Award",
+      "Feature a Hollywood cameo",
+      "Learn to dance on its own"
+    ],
+    "explanation": "Gangnam Style passed a billion YouTube views on 21 December 2012, the first video in the site's history to do so, roughly five months after its July release.",
+    "source_url": "https://en.wikipedia.org/wiki/Gangnam_Style",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0030",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "At the 1824 Vienna premiere of his Ninth Symphony, what did the deaf Beethoven have to be turned around to see?",
+    "correct_answer": "The audience's applause",
+    "incorrect_answers": [
+      "The orchestra's downbeat",
+      "The soprano's entrance",
+      "The conductor's cue",
+      "The exit signs"
+    ],
+    "explanation": "Witnesses say the deaf Beethoven, several bars off and still conducting at the Ninth's 1824 premiere, had to be turned around by contralto Caroline Unger to see the audience's cheers and applause.",
+    "source_url": "https://en.wikipedia.org/wiki/Symphony_No._9_(Beethoven)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0031",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "How old was Wolfgang Amadeus Mozart when he wrote his first symphony?",
+    "correct_answer": "Eight",
+    "incorrect_answers": [
+      "Twelve",
+      "Sixteen",
+      "Twenty",
+      "Older than Mozart"
+    ],
+    "explanation": "Mozart wrote his first symphony at eight, in London in 1764-65 during the family's grand tour; his father Leopold probably transcribed most of it.",
+    "source_url": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0032",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "The vinyl LP, the long-playing 33 1/3 rpm record that dominated home listening for four decades, was introduced in 1948 by which company?",
+    "correct_answer": "Columbia Records",
+    "incorrect_answers": [
+      "RCA Victor",
+      "Decca Records",
+      "Capitol Records",
+      "Spinny Disc Inc"
+    ],
+    "explanation": "Columbia introduced the microgroove LP in 1948, holding 23 minutes per side at first, and the format dominated home listening for decades.",
+    "source_url": "https://en.wikipedia.org/wiki/LP_record",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0033",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "A popular story that Philips's own chief engineer calls a myth says the compact disc's 74-minute capacity was chosen so which work could fit on one disc?",
+    "correct_answer": "Beethoven's Ninth Symphony",
+    "incorrect_answers": [
+      "Handel's Messiah",
+      "Vivaldi's Four Seasons",
+      "Mozart's Requiem",
+      "The White Album, allegedly"
+    ],
+    "explanation": "Philips history credits Sony's Norio Ohga with specifying the capacity to fit Beethoven's Ninth, but engineer Kees Immink calls that a myth; the disc Sony and Philips launched in Japan in October 1982 held 74 to 99 minutes of audio.",
+    "source_url": "https://en.wikipedia.org/wiki/Compact_disc",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0034",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Which Japanese musician assembled tape-and-amplifier karaoke machines that he began renting to Kobe bars in 1971?",
+    "correct_answer": "Daisuke Inoue",
+    "incorrect_answers": [
+      "Akio Morita",
+      "Masaru Ibuka",
+      "Toshio Kashio",
+      "Kara Oke of Osaka"
+    ],
+    "explanation": "Inoue assembled eleven tape-and-amplifier machines with friends and rented them to Kobe bars from 1971, never patenting the idea; Harvard's Ig Nobel committee gave him its 2004 Peace Prize for inventing karaoke.",
+    "source_url": "https://en.wikipedia.org/wiki/Daisuke_Inoue",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0035",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Which guitar maker put the first mass-produced electric bass guitar, the Precision Bass, on sale in 1951?",
+    "correct_answer": "Leo Fender",
+    "incorrect_answers": [
+      "Orville Gibson",
+      "Ted McCarty",
+      "Jim Marshall",
+      "The Fender Bender"
+    ],
+    "explanation": "Leo Fender's Precision Bass, or P-Bass, went into production in October 1951, a fretted, portable alternative to the upright double bass.",
+    "source_url": "https://en.wikipedia.org/wiki/Bass_guitar",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0036",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Frédéric Chopin wrote almost all of his music for which single instrument?",
+    "correct_answer": "The piano",
+    "incorrect_answers": [
+      "The violin",
+      "The orchestra",
+      "The harpsichord",
+      "The kazoo"
+    ],
+    "explanation": "Chopin composed almost exclusively for solo piano, and his mazurkas and polonaises carried Polish dance idioms into the Romantic concert hall; beyond the piano he left only a handful of chamber and orchestral works.",
+    "source_url": "https://en.wikipedia.org/wiki/Frédéric_Chopin",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0037",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Antonio Stradivari built the violins that still carry his name in which northern Italian city?",
+    "correct_answer": "Cremona",
+    "incorrect_answers": [
+      "Milan",
+      "Venice",
+      "Turin",
+      "Cremona, New Jersey"
+    ],
+    "explanation": "Stradivari worked in Cremona, home too of the Amati and Guarneri workshops; of over 1,100 instruments he made, roughly 650 survive, and the methods behind their famed sound remain unknown.",
+    "source_url": "https://en.wikipedia.org/wiki/Stradivarius",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0038",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Motown Records, whose 1960s output was branded 'The Sound of Young America', was founded in 1959 in which city?",
+    "correct_answer": "Detroit",
+    "incorrect_answers": [
+      "Chicago",
+      "Philadelphia",
+      "Cleveland",
+      "Motorhome City"
+    ],
+    "explanation": "Berry Gordy founded Motown in Detroit in 1959, and the label that called itself 'The Sound of Young America' minted the Supremes, Stevie Wonder, Marvin Gaye and Smokey Robinson.",
+    "source_url": "https://en.wikipedia.org/wiki/Motown",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0039",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "The Billboard Hot 100, American pop's main singles chart, has been published weekly since which year?",
+    "correct_answer": "1958",
+    "incorrect_answers": [
+      "1946",
+      "1964",
+      "1972",
+      "Last Tuesday"
+    ],
+    "explanation": "Billboard consolidated its sales, airplay and jukebox listings into one Hot 100 starting with the issue dated 4 August 1958; Ricky Nelson's 'Poor Little Fool' was its first number one.",
+    "source_url": "https://en.wikipedia.org/wiki/Billboard_Hot_100",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0040",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Who wrote 'I Will Always Love You', the 1992 Whitney Houston ballad that spent 14 weeks at number one?",
+    "correct_answer": "Dolly Parton",
+    "incorrect_answers": [
+      "Carole King",
+      "Diane Warren",
+      "Linda Ronstadt",
+      "The Bodyguard's Screenwriter"
+    ],
+    "explanation": "Dolly Parton wrote the song in 1973 as a farewell to her mentor Porter Wagoner; Houston's version for the film The Bodyguard won the 1994 Grammy for Record of the Year.",
+    "source_url": "https://en.wikipedia.org/wiki/I_Will_Always_Love_You",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0041",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "In 2016 Bob Dylan became the first songwriter to win a Nobel Prize; in which category was he honored?",
+    "correct_answer": "Literature",
+    "incorrect_answers": [
+      "Peace",
+      "Physics",
+      "Economics",
+      "Best Liner Notes"
+    ],
+    "explanation": "The Swedish Academy gave Dylan the 2016 Nobel Prize in Literature for 'having created new poetic expressions within the great American song tradition'; he stayed silent about it publicly for weeks.",
+    "source_url": "https://en.wikipedia.org/wiki/Bob_Dylan",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0042",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Which artist holds the record for the most Grammy Awards won, currently 35?",
+    "correct_answer": "Beyoncé",
+    "incorrect_answers": [
+      "Georg Solti",
+      "Stevie Wonder",
+      "Alison Krauss",
+      "The Grammy Trophy Itself"
+    ],
+    "explanation": "Beyoncé's 35 lifetime wins put her past Hungarian-British conductor Georg Solti, whose 31 had stood as the record and still ranks second.",
+    "source_url": "https://en.wikipedia.org/wiki/Grammy_Award_milestones",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0043",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "In a symphony orchestra, which instrument traditionally sounds the tuning note before a performance?",
+    "correct_answer": "The oboe",
+    "incorrect_answers": [
+      "The first violin",
+      "The clarinet",
+      "The flute",
+      "The triangle, heroically"
+    ],
+    "explanation": "The oboe's pitch is secure and its penetrating sound carries across the orchestra, which is why players tune to its distinctive A before performances.",
+    "source_url": "https://en.wikipedia.org/wiki/Oboe",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0044",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Which Chuck Berry recording was included on the Voyager Golden Record sent into interstellar space in 1977?",
+    "correct_answer": "Johnny B. Goode",
+    "incorrect_answers": [
+      "Maybellene",
+      "Roll Over Beethoven",
+      "Rock and Roll Music",
+      "Berries Gone Wild"
+    ],
+    "explanation": "Curated by a committee Carl Sagan chaired, the golden records aboard the two 1977 Voyager probes carry Chuck Berry's 'Johnny B. Goode'; when Lomax called rock 'adolescent', Sagan replied there are a lot of adolescents on the planet.",
+    "source_url": "https://en.wikipedia.org/wiki/Voyager_Golden_Record",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0045",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "DJ Kool Herc's celebrated 1973 back-to-school party in the recreation room of 1520 Sedgwick Avenue launched hip hop in which New York City borough?",
+    "correct_answer": "The Bronx",
+    "incorrect_answers": [
+      "Brooklyn",
+      "Queens",
+      "Harlem",
+      "The Rooftop District"
+    ],
+    "explanation": "Hip hop coalesced around Kool Herc's August 1973 party in a Bronx recreation room, where his 'merry-go-round' technique of looping breakbeats between two turntables set the style's foundation.",
+    "source_url": "https://en.wikipedia.org/wiki/Hip-hop",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0046",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Auto-Tune was built to correct off-key vocals, but Cher's 1998 hit 'Believe' popularized its deliberate overuse as an effect. What did the technique become known as?",
+    "correct_answer": "The Cher effect",
+    "incorrect_answers": [
+      "The Believe bend",
+      "The autotune warble",
+      "The robot glide",
+      "The T-Pain Tornado"
+    ],
+    "explanation": "Auto-Tune was designed to disguise off-key inaccuracies; 'Believe' pushed it to deliberately distort vocals instead, and the technique became known as the 'Cher effect', later used by Daft Punk, Radiohead, T-Pain and Kanye West.",
+    "source_url": "https://en.wikipedia.org/wiki/AutoTune",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0047",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Which company marketed the round aluminum 'Frying Pan', generally cited as the first commercially produced electric guitar, in the early 1930s?",
+    "correct_answer": "Rickenbacker",
+    "incorrect_answers": [
+      "Gibson",
+      "Gretsch",
+      "Epiphone",
+      "Frying Pan Co."
+    ],
+    "explanation": "George Beauchamp and Paul Barth built the horseshoe-pickup A-22 'Frying Pan', sold from 1932 by the Ro-Pat-In company that became Rickenbacker, named for its Swiss-born founder Adolph Rickenbacker.",
+    "source_url": "https://en.wikipedia.org/wiki/Electric_guitar",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0048",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Frank Sinatra's signature 'My Way' was fitted with new English lyrics to a melody borrowed from which country's pop song?",
+    "correct_answer": "France",
+    "incorrect_answers": [
+      "Italy",
+      "Spain",
+      "Belgium",
+      "Sinatra's kitchen"
+    ],
+    "explanation": "'My Way' reworks 'Comme d'habitude', a 1967 chanson by Claude François; Paul Anka rewrote it in English for Sinatra, swapping a story of marital routine for one of defiant self-review.",
+    "source_url": "https://en.wikipedia.org/wiki/My_Way",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0049",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Which Miles Davis album, recorded in 1959, is the best-selling jazz record of all time?",
+    "correct_answer": "Kind of Blue",
+    "incorrect_answers": [
+      "Bitches Brew",
+      "Sketches of Spain",
+      "'Round About Midnight",
+      "The Really Blue Album"
+    ],
+    "explanation": "Miles Davis cut Kind of Blue at Columbia's 30th Street Studio in two 1959 sessions, on March 2 and April 22, with Cannonball Adderley, John Coltrane and Bill Evans; its modal framework reshaped jazz.",
+    "source_url": "https://en.wikipedia.org/wiki/Kind_of_Blue",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0050",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Which composer's 1607 work L'Orfeo is conventionally named as the earliest opera still regularly performed today?",
+    "correct_answer": "Claudio Monteverdi",
+    "incorrect_answers": [
+      "Jacopo Peri",
+      "Giuseppe Verdi",
+      "Christoph Gluck",
+      "Orpheus, Uncredited"
+    ],
+    "explanation": "Monteverdi's L'Orfeo premiered at the Gonzaga court in Mantua in 1607 and is the earliest opera that remains a fixture of the repertoire; Jacopo Peri's earlier Euridice survives but is rarely staged.",
+    "source_url": "https://en.wikipedia.org/wiki/L'Orfeo",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0051",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "The melody of 'The Star-Spangled Banner' was borrowed from a popular British song written for which London institution?",
+    "correct_answer": "A gentlemen's music club",
+    "incorrect_answers": [
+      "A royal chapel choir",
+      "A military marching band",
+      "A university glee club",
+      "The King's Karaoke Night"
+    ],
+    "explanation": "Francis Scott Key's 1814 poem was fitted to 'The Anacreontic Song', written by John Stafford Smith for the Anacreontic Society, a gentlemen's club in London; newspapers printed it with the note 'Tune: Anacreon in Heaven'.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Star-Spangled_Banner",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0052",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Baroque composer Antonio Vivaldi earned which nickname from his red hair and his ordination as a Catholic priest?",
+    "correct_answer": "The Red Priest",
+    "incorrect_answers": [
+      "The Priest of Venice",
+      "The Red Violinist",
+      "The Venetian Monk",
+      "The Pope's Concertmaster"
+    ],
+    "explanation": "Vivaldi was ordained in 1703 and nicknamed il Prete Rosso, the Red Priest; 'rosso' would have referred to the color of his hair, a family trait, and he spent decades teaching at Venice's Ospedale della Pietà.",
+    "source_url": "https://en.wikipedia.org/wiki/Antonio_Vivaldi",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0053",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Elvis Presley played hundreds of shows between 1954 and 1977, but he never toured outside which continent?",
+    "correct_answer": "North America",
+    "incorrect_answers": [
+      "Europe",
+      "Asia",
+      "South America",
+      "Atlantis"
+    ],
+    "explanation": "Except for a few 1957 concerts in Canada, Elvis never performed outside the United States; his manager, Colonel Tom Parker, had been born in the Netherlands and entered the country illegally at 20.",
+    "source_url": "https://en.wikipedia.org/wiki/Colonel_Tom_Parker",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  }
+]
