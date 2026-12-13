@@ -393,3 +393,24 @@ describe('THEME_COLORS vs the token file (#26)', () => {
     return p.tokens['--c-bg-end'].toLowerCase()
   }
 })
+
+// ---- keyboard focus visibility (F1) -----------------------------------------
+
+// F1 (a11y triage 0398a05): every interactive control must show a visible
+// keyboard focus indicator. main.scss carries the one global :focus-visible
+// rule; these guards fail if the rule is removed or an outline-blanking
+// declaration sneaks back into the global stylesheet.
+describe('main.scss keyboard focus styles (F1)', () => {
+  const scss = readFileSync(resolve(process.cwd(), 'src/main.scss'), 'utf8')
+
+  it('carries a global :focus-visible rule with a solid 3px outline', () => {
+    const rule = scss.match(/:focus-visible\s*\{[^}]*\}/)
+    expect(rule).not.toBeNull()
+    expect(rule?.[0]).toMatch(/outline:\s*3px\s+solid\s+var\(--c-btn-accent\)/)
+    expect(rule?.[0]).toMatch(/outline-offset:\s*2px/)
+  })
+
+  it('blanks no focus outline in the global stylesheet', () => {
+    expect(scss).not.toMatch(/outline:\s*none/)
+  })
+})
