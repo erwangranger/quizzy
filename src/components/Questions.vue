@@ -35,13 +35,28 @@
          hairline, so no action resembles the answer buttons above -->
     <div class="foot">
       <div v-if="store.revealed" class="reveal">
-        <p class="reveal-answer">
-          <strong>{{ t('reveal.correctAnswer', { answer: currentQuestion.correct_answer }) }}</strong>
-        </p>
-        <p class="reveal-explanation-label">{{ t('reveal.explanation') }}</p>
-        <p class="reveal-explanation">{{ currentQuestion.explanation }}</p>
-        <span v-if="currentQuestion.as_of" class="as-of-badge">{{ t('reveal.asOf', { date: formatDate(currentQuestion.as_of) }) }}</span>
-        <a v-if="currentQuestion.source_url" :href="currentQuestion.source_url" target="_blank" rel="noopener noreferrer" class="source-link">{{ t('reveal.source') }}</a>
+        <!-- F3: the reveal announces itself. This wrapper is ONE polite live
+             region carrying the result plus the per-player score (a visually
+             hidden mirror of the tally below, same store expressions, kept
+             in lockstep by a test), so a screen reader hears "Correct
+             answer: X" and the score together, exactly once per reveal. The
+             flag tray's own status messages stay separate regions: they sit
+             outside this wrapper, so a flag action can never re-announce or
+             nest inside the reveal region. aria-atomic="false" keeps mark
+             toggles from re-reading everything: a change reads only the
+             changed line. -->
+        <div class="reveal-result" role="status" aria-atomic="false">
+          <p class="reveal-answer">
+            <strong>{{ t('reveal.correctAnswer', { answer: currentQuestion.correct_answer }) }}</strong>
+          </p>
+          <p class="reveal-explanation-label">{{ t('reveal.explanation') }}</p>
+          <p class="reveal-explanation">{{ currentQuestion.explanation }}</p>
+          <span v-if="currentQuestion.as_of" class="as-of-badge">{{ t('reveal.asOf', { date: formatDate(currentQuestion.as_of) }) }}</span>
+          <a v-if="currentQuestion.source_url" :href="currentQuestion.source_url" target="_blank" rel="noopener noreferrer" class="source-link">{{ t('reveal.source') }}</a>
+          <p v-for="(player, i) in store.players" :key="i" class="sr-only">
+            <strong>{{ player.name }}</strong>: {{ t('gameover.points', { points: player.score.total + store.pendingPoints(i) }) }}
+          </p>
+        </div>
         <!-- Flag this question: reason chips open a prefilled GitHub issue;
              the tap that opens the tray also copies the report to the
              clipboard as a fallback for players without a GitHub account -->
@@ -101,7 +116,7 @@
 </template>
 
 <script setup lang="ts">
-import { computed, nextTick, ref, watch } from 'vue'
+import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
 import { t, categoryLabel, activeLocale } from '../locales'
 import { useGameStore, type Choice } from '../store/store'
 import { buildQuestionReport, clipboardText } from '../questionReport'
@@ -189,6 +204,42 @@ const overlayUp = computed(() => {
     store.answering > 0
   )
 })
+
+// F9 keyboard answer shortcuts: digits 1-5 and letters A-E pick the matching
+// answer button (the on-screen A-E labels), as the current player, identical
+// to a tap on it. Guarded exactly like the buttons: inert at the reveal,
+// while paused, when the choices are hidden (quizmaster open-answer play
+// hides them until the reveal) and while an overlay covers the board (the
+// game-over modal or the pass-and-play handoff interstitial: the board
+// wrapper is inert there and shortcuts must not act on the hidden board).
+// Modifier chords, key auto-repeat and events rising from form fields are
+// ignored. Listener rides on window because focus may sit on the page body
+// (the component root is not focusable); removed with the component so the
+// Starter and menu screens never shortcut.
+function shortcutIndex(key: string): number {
+  if (key.length !== 1) return -1
+  const digit = '12345'.indexOf(key)
+  if (digit >= 0) return digit
+  return 'abcde'.indexOf(key.toLowerCase())
+}
+
+function onShortcutKey(event: KeyboardEvent) {
+  if (event.repeat) return
+  if (event.shiftKey || event.altKey || event.ctrlKey || event.metaKey) return
+  const target = event.target
+  if (
+    target instanceof HTMLElement &&
+    target.closest('input, textarea, select, [contenteditable="true"], [contenteditable=""]')
+  ) {
+    return
+  }
+  if (overlayUp.value || store.isPaused || store.revealed || !choicesVisible.value) return
+  const choice = choices.value[shortcutIndex(event.key)]
+  if (choice) answer(choice)
+}
+
+onMounted(() => window.addEventListener('keydown', onShortcutKey))
+onUnmounted(() => window.removeEventListener('keydown', onShortcutKey))
 
 // Flag-this-question: the first tap copies the prefilled report to the
 // clipboard (fallback for players without GitHub) and opens the reason tray;
@@ -713,6 +764,33 @@ button.correct {
     margin: 0.8em 0;
     padding: 1em;
     text-align: left;
+}
+
+// F3 status wrapper: the scoped bare-div card rule above leaks onto every
+// child div (the reason .flag/.tally carry explicit resets); the live region
+// must stay invisible on the reveal panel and let the result block's own
+// elements lay out exactly as before the wrapper existed.
+.reveal-result {
+    margin: 0;
+    padding: 0;
+    min-width: 0;
+    border-radius: 0;
+    background: transparent;
+}
+
+// Visually hidden, exposed to assistive tech: the score half of the reveal
+// announcement (see .reveal-result). Clipped to nothing so it cannot shift
+// the panel layout; the visible tally stays the sighted players' copy.
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
 }
 
 .foot-actions {
