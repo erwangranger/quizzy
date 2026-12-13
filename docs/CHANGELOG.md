@@ -64,7 +64,6 @@ The 2026-12-12 hardening wave: 34 PRs, all merged the same day, against the revi
 
 - BACKLOG: mobile UI review notes and fresh README screenshots (Gitea #32); the custom-deck fold marked shipped (Gitea #75).
 - QA runtime checklist for parity checks and sync verification (Gitea #61).
-
 ## Unreleased — Flag this question
 
 - New "Flag this question" button on the reveal screen (`Questions.vue`): tapping it copies a prefilled report to the clipboard (a fallback for players without a GitHub account, confirmed by a "Report copied" note) and shows reason chips — Wrong answer, Wrong or unclear explanation, plus Outdated (only when the question has an `as_of`) and Dead source link (only when it has a `source_url`; new `questions.flag` + `flag.*` locale keys, en + fr). Picking a reason opens `github.com/erwangranger/quizzy/issues/new?title=&body=` in a new tab with the reason in the issue title and the full question context in the body: id, category (custom banks read "Custom: {bank}"), lang, difficulty, question, correct answer, explanation, as_of, source and version footer, built by `src/questionReport.ts` (URLSearchParams-encoded). The tray resets when the round advances, is skipped or the game is left. Unit tests 89 → 96 (`questionReport.test.ts` + `questions-flag.test.ts`).
