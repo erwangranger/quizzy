@@ -1,0 +1,952 @@
+[
+  {
+    "id": "spor-fr-0073",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "Au basket-ball, combien de joueurs chaque équipe aligne-t-elle sur le terrain ?",
+    "correct_answer": "5",
+    "incorrect_answers": [
+      "6",
+      "7",
+      "11",
+      "Un match en solo"
+    ],
+    "explanation": "Sur un terrain de basket, chaque équipe compte cinq joueurs, le reste de l'effectif attendant sur le banc.",
+    "source_url": "https://fr.wikipedia.org/wiki/Basket-ball",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0074",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "En combien de manches se dispute un match de baseball standard ?",
+    "correct_answer": "9",
+    "incorrect_answers": [
+      "7",
+      "12",
+      "6",
+      "Selon la météo"
+    ],
+    "explanation": "Un match de baseball se joue en neuf manches, chacune découpée en deux demi-manches, l'équipe passant une fois à la batte, une fois en défense.",
+    "source_url": "https://fr.wikipedia.org/wiki/Baseball",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0075",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "Combien de joueurs compte une équipe de beach-volley ?",
+    "correct_answer": "2",
+    "incorrect_answers": [
+      "4",
+      "3",
+      "6",
+      "Une marée haute"
+    ],
+    "explanation": "Le beach-volley oppose deux équipes de deux joueurs sur un terrain de sable, et figure au programme olympique depuis 1996.",
+    "source_url": "https://fr.wikipedia.org/wiki/Beach-volley",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0076",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Quel tournoi de golf, disputé pour la première fois en 1860, est le plus ancien du jeu professionnel ?",
+    "correct_answer": "L'Open britannique",
+    "incorrect_answers": [
+      "L'US Open",
+      "Le Masters",
+      "L'Open de France",
+      "Le tournoi du club-house"
+    ],
+    "explanation": "Mis en place en 1860, l'Open britannique est le premier tournoi de golf disputé par des professionnels ; Willie Park Senior en est le premier vainqueur.",
+    "source_url": "https://fr.wikipedia.org/wiki/Golf",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0077",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "Combien de cases compte un échiquier de jeu d'échecs ?",
+    "correct_answer": "64",
+    "incorrect_answers": [
+      "36",
+      "49",
+      "100",
+      "Une par pion"
+    ],
+    "explanation": "L'échiquier est une grille carrée de 8 cases de côté, soit 64 cases en tout, dans une alternance de cases sombres et claires.",
+    "source_url": "https://fr.wikipedia.org/wiki/%C3%89chiquier",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0078",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "Combien de cartes compte un jeu de cartes standard, hors jokers ?",
+    "correct_answer": "52",
+    "incorrect_answers": [
+      "32",
+      "40",
+      "48",
+      "Ce qui reste dans la boîte"
+    ],
+    "explanation": "Le jeu standard réunit quatre enseignes de treize valeurs, du deux à l'as, soit 52 cartes ; les jokers s'y ajoutent parfois.",
+    "source_url": "https://fr.wikipedia.org/wiki/Jeu_de_cartes_fran%C3%A7ais",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0079",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "Combien de pions faut-il aligner pour remporter une partie de Puissance 4 ?",
+    "correct_answer": "4",
+    "incorrect_answers": [
+      "3",
+      "5",
+      "6",
+      "La grille complète"
+    ],
+    "explanation": "Dans la grille à sept colonnes et six rangées du Puissance 4, le premier joueur qui aligne au moins quatre pions remporte la partie.",
+    "source_url": "https://fr.wikipedia.org/wiki/Puissance_4",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0080",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "Combien de faces colorées porte un Rubik's Cube classique ?",
+    "correct_answer": "6",
+    "incorrect_answers": [
+      "4",
+      "8",
+      "12",
+      "Une seule, si on ferme les yeux"
+    ],
+    "explanation": "Inventé par l'architecte hongrois Ernő Rubik en 1974, le cube classique porte six couleurs, une par face, sur 26 petits cubes mobiles.",
+    "source_url": "https://fr.wikipedia.org/wiki/Rubik%27s_Cube",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0081",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "Pendant combien de temps les voitures roulent-elles aux 24 Heures du Mans ?",
+    "correct_answer": "24 heures",
+    "incorrect_answers": [
+      "12 heures",
+      "6 heures",
+      "48 heures",
+      "Un week-end pluvieux"
+    ],
+    "explanation": "Créée en 1923, l'épreuve d'endurance mancelle impose aux équipages un tour d'horloge complet sur le circuit de la Sarthe.",
+    "source_url": "https://fr.wikipedia.org/wiki/24_Heures_du_Mans",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0082",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "Combien de quilles attendent la boule au bout d'une piste de bowling ?",
+    "correct_answer": "10",
+    "incorrect_answers": [
+      "9",
+      "7",
+      "12",
+      "Toutes couchées d'avance"
+    ],
+    "explanation": "L'ajout d'une dixième quille, dont l'alignement en triangle permettait de contourner une loi, donna probablement naissance au bowling moderne.",
+    "source_url": "https://fr.wikipedia.org/wiki/Bowling",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0083",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "Sur un terrain de football, quel joueur a seul le droit de toucher le ballon de la main ?",
+    "correct_answer": "Le gardien de but",
+    "incorrect_answers": [
+      "Le capitaine",
+      "Le buteur",
+      "Le latéral gauche",
+      "Le ramasseur de balles"
+    ],
+    "explanation": "Dans la surface de réparation de son camp, le gardien de but a le privilège de pouvoir utiliser toutes les parties de son corps pour manier le ballon.",
+    "source_url": "https://fr.wikipedia.org/wiki/Gardien_de_but_%28football%29",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0084",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "À combien de points un set de badminton est-il gagné ?",
+    "correct_answer": "21",
+    "incorrect_answers": [
+      "15",
+      "11",
+      "25",
+      "Au beau fixe"
+    ],
+    "explanation": "Le set de badminton se gagne en 21 points depuis 2006, avec en principe deux points d'écart à franchir pour conclure la manche.",
+    "source_url": "https://fr.wikipedia.org/wiki/Badminton",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0085",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Combien de points faut-il pour gagner une manche en tennis de table ?",
+    "correct_answer": "11",
+    "incorrect_answers": [
+      "15",
+      "21",
+      "7",
+      "Selon le service"
+    ],
+    "explanation": "Depuis 2001, la manche de tennis de table se joue en 11 points, avec un service qui change tous les deux points.",
+    "source_url": "https://fr.wikipedia.org/wiki/Tennis_de_table",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0086",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Combien de joueurs de chaque équipe patinent simultanément sur la glace en hockey sur glace ?",
+    "correct_answer": "6",
+    "incorrect_answers": [
+      "5",
+      "7",
+      "11",
+      "Le conducteur de la déneigeuse"
+    ],
+    "explanation": "À un même instant, une équipe ne peut avoir que six joueurs sur la glace ; des lignes de cinq joueurs se relaient autour d'un gardien de but.",
+    "source_url": "https://fr.wikipedia.org/wiki/Hockey_sur_glace",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0087",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Combien de joueurs par équipe occupent le terrain pendant un match de handball ?",
+    "correct_answer": "7",
+    "incorrect_answers": [
+      "6",
+      "5",
+      "11",
+      "Trente"
+    ],
+    "explanation": "Le handball se joue à sept joueurs par équipe sur un terrain de 40 sur 20 mètres, dont un gardien de but.",
+    "source_url": "https://fr.wikipedia.org/wiki/Handball",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0088",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Combien de joueurs composent une équipe sur le terrain en rugby à XIII ?",
+    "correct_answer": "13",
+    "incorrect_answers": [
+      "15",
+      "11",
+      "7",
+      "Cent treize"
+    ],
+    "explanation": "Le rugby à XIII, né d'une scission avec l'union, oppose treize joueurs par équipe, là où la version à XV en compte quinze.",
+    "source_url": "https://fr.wikipedia.org/wiki/Rugby_%C3%A0_XIII",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0089",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Combien de joueurs par équipe évoluent sur le terrain en futsal ?",
+    "correct_answer": "5",
+    "incorrect_answers": [
+      "6",
+      "7",
+      "11",
+      "Le public"
+    ],
+    "explanation": "Le futsal oppose deux équipes de cinq joueurs dans un gymnase, sur un terrain de handball, en version en salle du football.",
+    "source_url": "https://fr.wikipedia.org/wiki/Futsal",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0090",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "Combien de joueurs par équipe nagent dans le bassin pendant un match de water-polo ?",
+    "correct_answer": "7",
+    "incorrect_answers": [
+      "6",
+      "5",
+      "11",
+      "Les poissons aussi"
+    ],
+    "explanation": "Le water-polo oppose deux équipes de sept joueurs dans l'eau, dont un gardien, dans un bassin dont la profondeur minimale est de 1,80 mètre.",
+    "source_url": "https://fr.wikipedia.org/wiki/Water-polo",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0091",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "En escrime, quelle arme valide les touches sur tout le corps de l'adversaire ?",
+    "correct_answer": "L'épée",
+    "incorrect_answers": [
+      "Le fleuret",
+      "Le sabre",
+      "La dague",
+      "La grande baguette"
+    ],
+    "explanation": "L'une des trois armes de l'escrime, l'épée valide les touches sur tout le corps de l'adversaire, mais uniquement avec la pointe de la lame.",
+    "source_url": "https://fr.wikipedia.org/wiki/%C3%89p%C3%A9e_%28escrime%29",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0092",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Dans quel ordre les épreuves se succèdent-elles lors d'un triathlon ?",
+    "correct_answer": "Natation, cyclisme, course à pied",
+    "incorrect_answers": [
+      "Cyclisme, natation, course à pied",
+      "Natation, course à pied, cyclisme",
+      "Course à pied, cyclisme, natation",
+      "Apéro, sieste, récupération"
+    ],
+    "explanation": "Le triathlon enchaîne la natation, le cyclisme puis la course à pied, les transitions entre disciplines faisant partie de l'épreuve.",
+    "source_url": "https://fr.wikipedia.org/wiki/Triathlon",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0093",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Combien de rameurs compte un huit d'aviron, hors barreur ?",
+    "correct_answer": "8",
+    "incorrect_answers": [
+      "6",
+      "4",
+      "9",
+      "Un rameur par vague"
+    ],
+    "explanation": "Dans la nomenclature de la FISA, le huit de pointe avec barreur se note 8+ : huit rameurs, plus un barreur qui dirige l'embarcation.",
+    "source_url": "https://fr.wikipedia.org/wiki/Aviron_%28sport%29",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0094",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Quelle nage est la plus rapide en natation ?",
+    "correct_answer": "Le crawl",
+    "incorrect_answers": [
+      "Le papillon",
+      "La brasse",
+      "Le dos",
+      "La marche aquatique"
+    ],
+    "explanation": "Le crawl est le type de nage de surface le plus rapide et le plus économe en énergie, ce qui explique qu'il soit généralement utilisé lors des compétitions de nage libre.",
+    "source_url": "https://fr.wikipedia.org/wiki/Crawl",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0095",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Dans quelle station française les premiers Jeux olympiques d'hiver ont-ils eu lieu en 1924 ?",
+    "correct_answer": "À Chamonix",
+    "incorrect_answers": [
+      "À Grenoble",
+      "À Albertville",
+      "À Megève",
+      "À Paris-Plages"
+    ],
+    "explanation": "Chamonix accueille en 1924 une Semaine internationale des sports d'hiver que le CIO reconnaîtra ensuite comme les premiers Jeux olympiques d'hiver.",
+    "source_url": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d%27hiver_de_1924",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0096",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Comment le skeleton se distingue-t-il du bobsleigh sur la piste ?",
+    "correct_answer": "La tête devant",
+    "incorrect_answers": [
+      "Les pieds devant",
+      "Debout sur la luge",
+      "À deux par véhicule",
+      "En marchant"
+    ],
+    "explanation": "Le skeleton se pratique individuellement dans un couloir de glace étroit, le skeletonneur se plaçant sur son engin à plat ventre, la tête devant.",
+    "source_url": "https://fr.wikipedia.org/wiki/Skeleton",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0097",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Dans quel pays le saut à ski est-il né ?",
+    "correct_answer": "En Norvège",
+    "incorrect_answers": [
+      "En Finlande",
+      "En Autriche",
+      "En Allemagne",
+      "Sur la Lune"
+    ],
+    "explanation": "Le saut à ski trouve ses origines en Norvège, où la première compétition se tient en 1862, puis la première grande compétition sur le mont Husebybakken.",
+    "source_url": "https://fr.wikipedia.org/wiki/Saut_%C3%A0_ski",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0098",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Quel maillot distingue le leader du classement général du Tour d'Italie ?",
+    "correct_answer": "Le maillot rose",
+    "incorrect_answers": [
+      "Le maillot jaune",
+      "Le maillot arc-en-ciel",
+      "Le maillot rouge",
+      "Le maillot de bain"
+    ],
+    "explanation": "Le leader du Giro porte le maillot rose, couleur des pages de la Gazzetta dello Sport, le journal qui organise la course.",
+    "source_url": "https://fr.wikipedia.org/wiki/Tour_d%27Italie",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0099",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Quel maillot récompense le meilleur grimpeur du Tour de France ?",
+    "correct_answer": "Le maillot à pois rouges",
+    "incorrect_answers": [
+      "Le maillot vert",
+      "Le maillot blanc",
+      "Le maillot jaune",
+      "Le maillot à micro-rayures"
+    ],
+    "explanation": "Créé en 1933, le Grand Prix de la montagne se distingue depuis 1975 par un maillot blanc à pois rouges, un choix qui n'est pas, contrairement à une idée répandue, un hommage au sponsor Chocolat Poulain.",
+    "source_url": "https://fr.wikipedia.org/wiki/Grand_Prix_de_la_montagne_du_Tour_de_France",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0100",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Quel club détient le record de victoires en Ligue des champions de l'UEFA ?",
+    "correct_answer": "Le Real Madrid",
+    "incorrect_answers": [
+      "Le Milan AC",
+      "Le Bayern Munich",
+      "Le FC Barcelone",
+      "L'Étoile sportive du coin"
+    ],
+    "explanation": "Créée en 1955 sous le nom de Coupe des clubs champions européens, la compétition a pour club le plus titré le Real Madrid, lauréat quinze fois.",
+    "source_url": "https://fr.wikipedia.org/wiki/Ligue_des_champions_de_l%27UEFA",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0101",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Le « Fosbury flop » est une technique révolutionnaire de quelle discipline ?",
+    "correct_answer": "Du saut en hauteur",
+    "incorrect_answers": [
+      "Du saut en longueur",
+      "Du saut à la perche",
+      "Du triple saut",
+      "De la sieste olympique"
+    ],
+    "explanation": "Le Fosbury flop doit son nom à Dick Fosbury, qui l'utilise pour la première fois dans une compétition internationale aux Jeux olympiques de 1968.",
+    "source_url": "https://fr.wikipedia.org/wiki/Saut_en_hauteur",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0102",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Quelle épreuve de ski alpin impose les portes les plus rapprochées ?",
+    "correct_answer": "Le slalom",
+    "incorrect_answers": [
+      "Le slalom géant",
+      "Le super-G",
+      "La descente",
+      "Le télésiège express"
+    ],
+    "explanation": "En slalom, les piquets qui forment les portes sont plus rapprochés qu'au slalom géant, au super-G et à la descente, ce qui en fait l'épreuve technique du ski alpin.",
+    "source_url": "https://fr.wikipedia.org/wiki/Slalom_%28ski%29",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0103",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Combien de catégories de questions compte le camembert du Trivial Pursuit ?",
+    "correct_answer": "6",
+    "incorrect_answers": [
+      "4",
+      "5",
+      "8",
+      "Autant que d'invités"
+    ],
+    "explanation": "Inventé au Canada en 1979, le Trivial Pursuit fait gagner une part de camembert par catégorie, dans six domaines de connaissances.",
+    "source_url": "https://fr.wikipedia.org/wiki/Trivial_Pursuit",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0104",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Combien de cases compte le côté d'une grille de sudoku classique ?",
+    "correct_answer": "9",
+    "incorrect_answers": [
+      "6",
+      "8",
+      "12",
+      "Peu importe, on triche"
+    ],
+    "explanation": "La grille classique de sudoku compte 9 lignes et 9 colonnes, découpées en neuf blocs de 3 sur 3 où chaque chiffre de 1 à 9 ne peut paraître qu'une fois.",
+    "source_url": "https://fr.wikipedia.org/wiki/Sudoku",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0105",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Combien de cartes fermées chaque joueur reçoit-il au Texas hold'em ?",
+    "correct_answer": "2",
+    "incorrect_answers": [
+      "3",
+      "1",
+      "5",
+      "Un paquet entier"
+    ],
+    "explanation": "Au Texas hold'em, chaque joueur associe ses deux cartes fermées aux cinq cartes ouvertes au centre pour composer la meilleure main de cinq.",
+    "source_url": "https://fr.wikipedia.org/wiki/Texas_hold%27em",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0106",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Avec quel jeu de cartes joue-t-on à la bélote ?",
+    "correct_answer": "Un jeu de 32 cartes",
+    "incorrect_answers": [
+      "Un jeu de 52 cartes",
+      "Un jeu de 48 cartes",
+      "Un jeu de tarot",
+      "Avec un paquet de nouilles"
+    ],
+    "explanation": "Arrivée en France vers 1914, la belote se joue à quatre en deux équipes, avec un jeu de 32 cartes.",
+    "source_url": "https://fr.wikipedia.org/wiki/Belote",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0107",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Dans la pratique ancienne du surf à Hawaï, comment les chefs se distinguaient-ils socialement ?",
+    "correct_answer": "Par leurs longues planches",
+    "incorrect_answers": [
+      "Par leurs pirogues rapides",
+      "Par leurs tatouages de vague",
+      "Par leurs huttes de sable",
+      "En possédant la plus grosse vague"
+    ],
+    "explanation": "À Hawaï, la majorité des surfeurs utilisaient des planches courtes nommées alaia ; les chefs se distinguaient socialement par la possession des très longues planches olo, dont la construction était coûteuse et ritualisée.",
+    "source_url": "https://fr.wikipedia.org/wiki/Surf",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0108",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Combien de fantômes poursuivent Pac-Man dans le jeu d'arcade culte ?",
+    "correct_answer": "4",
+    "incorrect_answers": [
+      "3",
+      "5",
+      "6",
+      "Un fantôme timide"
+    ],
+    "explanation": "Sorti en 1980, Pac-Man est traqué par quatre fantômes, Blinky, Pinky, Inky et Clyde, auxquels Toru Iwatani a donné à chacun sa propre personnalité et sa propre manière de se déplacer.",
+    "source_url": "https://fr.wikipedia.org/wiki/Pac-Man",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0109",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "À quelle distance les archers tirent-ils lors des épreuves olympiques de tir à l'arc ?",
+    "correct_answer": "70 mètres",
+    "incorrect_answers": [
+      "50 mètres",
+      "90 mètres",
+      "30 mètres",
+      "À vol d'oiseau"
+    ],
+    "explanation": "Aux Jeux olympiques, la distance de l'archer à la cible est de 70 mètres pour les cinq épreuves du programme, individuelles, par équipes et mixtes.",
+    "source_url": "https://fr.wikipedia.org/wiki/Tir_%C3%A0_l%27arc_aux_Jeux_olympiques",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0110",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "Quelle masse l'engin des hommes pèse-t-il en lancer du poids ?",
+    "correct_answer": "7,26 kg",
+    "incorrect_answers": [
+      "5 kg",
+      "6 kg",
+      "8 kg",
+      "Une boule de pétanque"
+    ],
+    "explanation": "L'engin du lancer du poids a une masse de 7 260 grammes pour les hommes, soit 7,26 kg, contre 4 kilogrammes pour les femmes.",
+    "source_url": "https://fr.wikipedia.org/wiki/Lancer_du_poids",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0111",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "Quelle est la largeur d'une poutre de gymnastique artistique féminine ?",
+    "correct_answer": "10 cm",
+    "incorrect_answers": [
+      "20 cm",
+      "5 cm",
+      "40 cm",
+      "Une piste de bowling"
+    ],
+    "explanation": "Longue de cinq mètres et large de dix centimètres seulement, la poutre repose à l'horizontale à une hauteur variable, un couloir étroit pour les acrobates.",
+    "source_url": "https://fr.wikipedia.org/wiki/Poutre_%28gymnastique%29",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0112",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "Combien de tours compte la rotation d'un axel simple, le saut lancé en marche avant du patinage artistique ?",
+    "correct_answer": "Un tour et demi",
+    "incorrect_answers": [
+      "Un tour",
+      "Deux tours",
+      "Demi-tour",
+      "Selon la musique"
+    ],
+    "explanation": "L'axel part sur une carre extérieure avant, ce qui lui ajoute une demi-rotation par rapport aux autres sauts : un axel simple compte un tour et demi dans l'espace.",
+    "source_url": "https://fr.wikipedia.org/wiki/Axel_%28patinage%29",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0113",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "Quel surnom porte la classique cycliste Paris-Roubaix, à cause de ses pavés ?",
+    "correct_answer": "L'enfer du Nord",
+    "incorrect_answers": [
+      "La classicissima",
+      "La Doyenne",
+      "La course au soleil",
+      "Le balai du Nord"
+    ],
+    "explanation": "Surnommée l'enfer du Nord pour ses secteurs pavés épuisants, Paris-Roubaix récompense son vainqueur d'un trophée taillé dans une pierre du dallage.",
+    "source_url": "https://fr.wikipedia.org/wiki/Paris-Roubaix",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0114",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "Quelle compétition continentale de football, née en 1916, est la plus vieille de l'histoire ?",
+    "correct_answer": "La Copa América",
+    "incorrect_answers": [
+      "L'Euro",
+      "La CAN",
+      "La Gold Cup",
+      "Le tournoi des voisins"
+    ],
+    "explanation": "Née en 1916 sous le nom de championnat sud-américain, la Copa América est, depuis la disparition du British Home Championship en 1984, le plus vieux tournoi continental de l'histoire du football.",
+    "source_url": "https://fr.wikipedia.org/wiki/Copa_Am%C3%A9rica",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0115",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "Combien de billes compte une partie de billard carambole ?",
+    "correct_answer": "3",
+    "incorrect_answers": [
+      "2",
+      "4",
+      "16",
+      "Autant que de poches"
+    ],
+    "explanation": "Le billard français, appelé aussi billard carambole, se joue à trois billes, en général deux blanches et une rouge, sur une table sans poches.",
+    "source_url": "https://fr.wikipedia.org/wiki/Billard_fran%C3%A7ais",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0116",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "Combien de tuiles compte un jeu de dominos double-six complet ?",
+    "correct_answer": "28",
+    "incorrect_answers": [
+      "24",
+      "32",
+      "36",
+      "On n'en finit jamais"
+    ],
+    "explanation": "Le jeu double-six regroupe les 28 combinaisons possibles de deux faces de zéro à six points, du double-blanc au double-six.",
+    "source_url": "https://fr.wikipedia.org/wiki/Dominos_%28jeu%29",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0117",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "Combien de tuiles compte un jeu de mah-jong complet ?",
+    "correct_answer": "144",
+    "incorrect_answers": [
+      "108",
+      "120",
+      "156",
+      "Trop pour la table"
+    ],
+    "explanation": "Le jeu de mah-jong réunit 144 tuiles gravées : familles de cercles, bambous et caractères, honneurs des vents et dragons, plus fleurs et saisons.",
+    "source_url": "https://fr.wikipedia.org/wiki/Mah-jong",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0118",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "Combien d'intersections compte le goban standard du jeu de go ?",
+    "correct_answer": "361",
+    "incorrect_answers": [
+      "324",
+      "400",
+      "256",
+      "Selon le plateau du voisin"
+    ],
+    "explanation": "Le goban standard compte 19 lignes sur 19, soit 361 intersections où Noir et Blanc posent tour à tour leurs pierres.",
+    "source_url": "https://fr.wikipedia.org/wiki/Go_%28jeu%29",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0119",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "Combien de cases compte le damier du jeu de dames international ?",
+    "correct_answer": "100",
+    "incorrect_answers": [
+      "64",
+      "81",
+      "144",
+      "Toutes grises"
+    ],
+    "explanation": "Le dames international se joue sur un damier de dix par dix cases, chaque camp alignant vingt pions, là où l'échiquier n'en compte que 64.",
+    "source_url": "https://fr.wikipedia.org/wiki/Dames",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0120",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "Quel trophée de voile, attribué depuis 1851, est l'une des plus anciennes compétitions sportives encore disputées ?",
+    "correct_answer": "La Coupe de l'America",
+    "incorrect_answers": [
+      "La Coupe Davis",
+      "La Coupe du monde",
+      "Le Vendée Globe",
+      "La coupe du club de pétanque"
+    ],
+    "explanation": "Remise pour la première fois en 1851, la Coupe de l'America doit son nom à la goélette victorieuse America et figure parmi les plus anciennes compétitions sportives encore disputées.",
+    "source_url": "https://fr.wikipedia.org/wiki/Coupe_de_l%27America",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0121",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "Aux Jeux olympiques de quelle ville l'escalade a-t-elle fait ses débuts ?",
+    "correct_answer": "À Tokyo",
+    "incorrect_answers": [
+      "À Rio",
+      "À Pékin",
+      "À Londres",
+      "Au sommet de l'Annapurna"
+    ],
+    "explanation": "L'escalade fait ses premiers pas olympiques aux Jeux de Tokyo, du 3 au 6 août 2021, avec une épreuve combinée des trois disciplines, vitesse, bloc et difficulté.",
+    "source_url": "https://fr.wikipedia.org/wiki/Escalade_aux_Jeux_olympiques_d%27%C3%A9t%C3%A9_de_2020",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0122",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "Combien de pions chaque joueur possède-t-il au backgammon ?",
+    "correct_answer": "15",
+    "incorrect_answers": [
+      "12",
+      "18",
+      "20",
+      "Trente, s'il pleut"
+    ],
+    "explanation": "Au backgammon, chaque joueur déplace quinze pions sur un tablier composé de deux compartiments de douze flèches.",
+    "source_url": "https://fr.wikipedia.org/wiki/Backgammon",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  }
+]
