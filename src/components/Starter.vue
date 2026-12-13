@@ -85,12 +85,14 @@
     <!-- Quizmaster open-answer toggle -->
     <label class="toggle" v-if="store.mode === 'quizmaster'">
       <input type="checkbox" :checked="store.setup.hideChoices" @change="store.setSetup({ hideChoices: ($event.target as HTMLInputElement).checked })" />
+      <span class="toggle-track" aria-hidden="true"><span class="toggle-knob"></span></span>
       <span>{{ t('starter.hideChoices') }}</span>
     </label>
 
     <!-- Weighted scoring toggle (all modes) -->
     <label class="toggle">
       <input type="checkbox" :checked="store.setup.weightByDifficulty" @change="store.setSetup({ weightByDifficulty: ($event.target as HTMLInputElement).checked })" />
+      <span class="toggle-track" aria-hidden="true"><span class="toggle-knob"></span></span>
       <span>{{ t('starter.weightByDifficulty') }}</span>
     </label>
 
@@ -572,6 +574,12 @@ function closeAbout() {
 }
 
 // Setup toggles (hide choices, weighted scoring)
+// F11 (UX review 0398a05): the 22x22 native checkbox clashed with the fully
+// custom pill UI. The native input stays the accessibility anchor (role,
+// label text via the wrapping label, Space toggling) but is visually hidden;
+// the look moves to a track/knob switch in the .seg grammar: shade pill
+// track, ink knob, correct/on-signal when checked. The tap target is the
+// whole label row (min-height 44px per the #86 policy), not the switch.
 .toggle {
     align-items: center;
     display: flex;
@@ -579,10 +587,54 @@ function closeAbout() {
     gap: 0.5em;
     margin: 0.25em 0;
     min-height: 44px;
+    position: relative;
 
     input {
-        height: 22px;
-        width: 22px;
+        // Keep the input focusable for keyboard/AT while invisible; without
+        // top/left it stays at its layout position, so focusing it never
+        // scrolls the page (same pattern as the custom-file input).
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        opacity: 0;
+    }
+
+    .toggle-track {
+        background: rgba(0, 0, 0, 0.2);
+        border-radius: 999px;
+        box-sizing: border-box;
+        flex: none;
+        height: 26px;
+        position: relative;
+        transition: background 0.2s ease;
+        width: 48px;
+
+        .toggle-knob {
+            background: var(--c-ink);
+            border-radius: 100%;
+            height: 20px;
+            left: 3px;
+            position: absolute;
+            top: 3px;
+            transition: left 0.2s ease, background 0.2s ease;
+            width: 20px;
+        }
+    }
+
+    input:checked + .toggle-track {
+        background: var(--c-correct);
+
+        .toggle-knob {
+            background: var(--c-on-signal);
+            left: 25px;
+        }
+    }
+
+    // Focus lands on the hidden 1px input, which cannot carry a visible ring:
+    // surface the keyboard focus state on the track instead.
+    input:focus-visible + .toggle-track {
+        outline: 3px solid var(--c-btn-accent);
+        outline-offset: 2px;
     }
 }
 
