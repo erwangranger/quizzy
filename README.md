@@ -138,6 +138,28 @@ The About panel shows the result as a news horizon per language (`news through 2
 
 **Course-material batches** (a deck or handout turned into a study quiz) follow the same review flow with the [`.claude/commands/course-questions.md`](.claude/commands/course-questions.md) recipe: give it a `source` (PDF path or URL), a `lang` and a `slug`, and it opens a PR of pending questions grounded strictly in that material, shipped under the **Course materials** category. No web search, no outside facts: the material is the only source.
 
+## Contributing: secret scanning
+
+A [pre-commit](https://pre-commit.com) hook blocks a commit whose **staged** changes contain a secret. CI scans the PR as well. Policy and rules: [`docs/SECRET-SCANNING.md`](docs/SECRET-SCANNING.md). Config: [`.pre-commit-config.yaml`](.pre-commit-config.yaml), [`.gitleaks.toml`](.gitleaks.toml), [`.gitleaks-baseline.json`](.gitleaks-baseline.json).
+
+One-time setup, from the repo root:
+
+1. **Install gitleaks 8.30.1** (the same version as CI). Download `gitleaks_8.30.1_linux_x64.tar.gz` (or the archive for your OS) from the [gitleaks releases](https://github.com/gitleaks/gitleaks/releases), check it against `gitleaks_8.30.1_checksums.txt`, and put `gitleaks` on your `PATH`. Confirm with `gitleaks version`, which must print `8.30.1`.
+2. **Install pre-commit**: `pip install pre-commit` (or `pipx install pre-commit`). Confirm with `pre-commit --version`.
+3. **Unset the old hook path, if you set it.** Earlier instructions used `git config core.hooksPath .githooks`. `pre-commit install` refuses to run while that is set, so run `git config --unset-all core.hooksPath` first.
+4. **Install the hook**: `pre-commit install`. This writes `.git/hooks/pre-commit`.
+
+Check it:
+
+```sh
+pre-commit run --all-files          # the commit hook on the staged index; passes with nothing staged
+pre-commit run --hook-stage manual gitleaks-dir --all-files   # full working-tree scan
+```
+
+`pre-commit run --all-files` checks only what is staged, because it runs the same `--staged` scan as the commit hook. To scan every file in the working tree, use the manual `gitleaks-dir` stage above. Neither command scans git history; the CI job covers the PR commit range.
+
+If a commit is blocked: remove the value, or read it from an environment variable or secret store. If it is a real secret, rotate it. Do not add it to the allowlist to get past the hook. Bypassing with `git commit --no-verify` is discouraged, and CI still checks the PR.
+
 ## Releases
 
 Quizzy uses [Semantic Versioning](https://semver.org) (`MAJOR.MINOR.PATCH`, tags `vX.Y.Z`). The version, the date the question banks last changed and the per-language news horizon are shown at the top of the About panel, e.g. `v0.2.0 · questions updated 2026-10-23 · news through 2026-12-11 · 218 questions`. The horizon segment is hidden for a language with no news questions.
