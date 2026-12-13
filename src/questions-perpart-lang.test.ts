@@ -121,7 +121,7 @@ describe('per-part lang on drawn question text (WCAG 3.1.2)', () => {
     expect(wrapper.find('.reveal-answer strong').attributes('lang')).toBe('en')
     expect(wrapper.find('.reveal-explanation').attributes('lang')).toBe('en')
     // Chrome stays unmarked: category header and difficulty chip carry no lang
-    expect(wrapper.find('h3').attributes('lang')).toBeUndefined()
+    expect(wrapper.find('.category-label').attributes('lang')).toBeUndefined()
     expect(wrapper.find('.difficulty').attributes('lang')).toBeUndefined()
   })
 

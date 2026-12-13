@@ -1,10 +1,10 @@
 <template>
   <div :inert="overlayUp">
     <p v-if="store.poolReset" class="pool-reset">{{ t('questions.poolReset') }}</p>
-    <h3>
+    <p class="category-label">
       {{ categoryLabel(currentQuestion.category) }}
       <span class="difficulty" :data-level="currentQuestion.difficulty">{{ t(`difficulty.${currentQuestion.difficulty}`) }}</span>
-    </h3>
+    </p>
     <!-- WCAG 3.1.2 Language of Parts: a drawn question carries its own lang
          ('en'/'fr', normalized at custom-bank load), which can differ from the
          page language (persisted locale restored over a bank preset after a
@@ -336,7 +336,12 @@ div {
     min-width: 320px;
 }
 
-h3 {
+// Was an h3 (category labels the question, not a section, so it stays out of
+// the heading outline). Keeps the h3 look: UA size 1.17em and bold.
+.category-label {
+    font-size: 1.17em;
+    font-weight: bold;
+    margin: 1em 0;
     color: var(--c-accent);
 }
 
