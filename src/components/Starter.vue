@@ -101,7 +101,7 @@
       <span class="seg-label">{{ t('starter.chooseCategory') }}</span>
       <div class="chips" role="group" :aria-label="t('starter.chooseCategory')">
         <button
-        v-for="category in store.categories"
+        v-for="category in visibleCategories"
         :key="category"
         type="button"
         :class="store.setup.categories.includes(category) ? 'on' : null"
@@ -206,6 +206,12 @@ function diffOn(level: Difficulty | undefined): boolean {
 }
 
 const questionCounts = [5, 10, 15, 20]
+// A chip is a surface that can fill the largest offered game from its full
+// pool (issue #147): the visibility gate below is the largest game length the
+// game offers, so every chip shown can serve every count promised. Derived
+// from questionCounts so the threshold and the offered counts stay one
+// source of truth.
+const CHIP_MIN_POOL = Math.max(...questionCounts)
 const maxPlayers = MAX_PLAYERS
 // Read once on mount; starting a new game discards the save
 const saved = ref(peekSavedGame())
@@ -342,6 +348,28 @@ const catCounts = computed(() => {
   void store.bankEpoch
   return categoryCounts(store.setup.lang, store.setup.difficulty)
 })
+
+// Visibility gate input: the category's FULL unfiltered per-language pool
+// (categoryCounts with no difficulty argument). Under a difficulty filter
+// real categories legitimately dip below the threshold (music fr at hard is
+// 12, technology en at hard is 10) and must stay visible, while a small
+// worked example (fr course-materials, full pool 6) must disappear at every
+// difficulty setting. Only VISIBILITY is gated: the chip label keeps using
+// the difficulty-filtered catCounts. 'custom' is exempt: its chip exists
+// only because the player deliberately loaded that deck, and the load
+// presets the count to what the deck can actually draw (presetSetup), so a
+// short game there is never silent.
+const fullPoolCounts = computed(() => {
+  void store.bankEpoch
+  return categoryCounts(store.setup.lang)
+})
+
+const visibleCategories = computed(() =>
+  store.categories.filter(
+    (category) =>
+      category === 'custom' || (fullPoolCounts.value[category] ?? 0) >= CHIP_MIN_POOL,
+  ),
+)
 
 function categoryCountLabel(category: Category): string {
   const n = catCounts.value[category]

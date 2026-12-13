@@ -11,7 +11,7 @@ import { enableAutoUnmount, mount } from '@vue/test-utils'
 import { createPinia, setActivePinia } from 'pinia'
 import Starter from './components/Starter.vue'
 import { useGameStore } from './store/store'
-import { categoryLabel, setLocale } from './locales'
+import { t, categoryLabel, setLocale } from './locales'
 import { setCustomBank } from './customBank'
 import { categoryCounts, loadAllQuestions } from './questions/questionBank'
 import type { Category, Question } from './questions/schema'
@@ -48,14 +48,29 @@ function expectedCounts(lang: 'en' | 'fr', difficulty?: 1 | 2 | 3): Partial<Reco
   return counts
 }
 
+// The Starter's chip visibility gate (issue #147): a chip renders only when
+// the category's FULL unfiltered per-language pool can fill the largest
+// offered game (20 today, the max of questionCounts). Restated here
+// independently of the component, like the counts above; 'custom' is exempt
+// exactly like in the component (player-loaded deck, never a silent short
+// game because the load presets the count).
+const CHIP_GATE = 20
+
 function expectChipsMatch(wrapper: ReturnType<typeof mount<typeof Starter>>, lang: 'en' | 'fr', difficulty?: 1 | 2 | 3) {
-  const expected = expectedCounts(lang, difficulty)
+  const fullPool = expectedCounts(lang)
+  const filtered = expectedCounts(lang, difficulty)
+  const gated = Object.keys(fullPool).filter(
+    (category) => category === 'custom' || (fullPool[category as Category] ?? 0) >= CHIP_GATE,
+  )
   const chips = categoryChipTexts(wrapper)
-  // One chip per category the pool serves for this language, each labeled
-  // "Name (N)" with N equal to the category's supply under this filter.
-  expect(chips).toHaveLength(Object.keys(expected).length)
-  for (const [category, n] of Object.entries(expected)) {
-    expect(chips).toContain(`${categoryLabel(category)} (${n})`)
+  // One chip per gated category, each labeled "Name (N)" with N equal to
+  // the category's supply under this filter: visibility is gated by the
+  // full pool, the label is not.
+  expect(chips).toHaveLength(gated.length)
+  for (const category of gated) {
+    const n = filtered[category as Category]
+    const label = categoryLabel(category as Category)
+    expect(chips).toContain(n === undefined ? label : `${label} (${n})`)
   }
 }
 
@@ -150,5 +165,85 @@ describe('Starter category chip counts', () => {
 
     setCustomBank([])
     expect(categoryCounts('en')['custom']).toBeUndefined()
+  })
+})
+
+// The visibility gate (issue #147): a chip is a surface that can fill the
+// largest offered game from its full pool, so the fr course-materials worked
+// example (6 questions) renders no chip at any difficulty, while real
+// categories whose difficulty-filtered count dips below the gate stay.
+describe('Starter chip pool gate', () => {
+  async function switchToFrench(wrapper: ReturnType<typeof mount<typeof Starter>>) {
+    const fr = wrapper.findAll('.seg button').find((b) => b.text() === 'Français')
+    expect(fr).toBeDefined()
+    await fr!.trigger('click')
+  }
+
+  // The language switch also switches the UI locale (setSetup calls
+  // setLocale), so difficulty buttons are found through the active
+  // dictionary, not hardcoded words.
+  function difficultyButton(wrapper: ReturnType<typeof mount<typeof Starter>>, level: 1 | 2 | 3) {
+    return wrapper
+      .findAll('.seg-difficulty button')
+      .find((b) => b.text() === t(`difficulty.${level}`))
+  }
+
+  it('renders no chip for fr course-materials: full pool 6 cannot fill a 20-question game', async () => {
+    const wrapper = mount(Starter)
+    await switchToFrench(wrapper)
+
+    const label = categoryLabel('course-materials')
+    const chips = categoryChipTexts(wrapper)
+    expect(chips.some((chip) => chip.startsWith(label))).toBe(false)
+
+    // The gate hides only pools too small for the largest game: every other
+    // fr category (full pool 50+) stays.
+    const fullPool = expectedCounts('fr')
+    const gated = Object.keys(fullPool).filter(
+      (category) => category !== 'custom' && (fullPool[category as Category] ?? 0) >= CHIP_GATE,
+    )
+    expect(gated.length).toBeGreaterThan(0)
+    expect(chips).toHaveLength(gated.length)
+  })
+
+  it('renders no fr course-materials chip at any difficulty setting', async () => {
+    const wrapper = mount(Starter)
+    await switchToFrench(wrapper)
+    const label = categoryLabel('course-materials')
+
+    for (const level of [1, 2, 3] as const) {
+      const button = difficultyButton(wrapper, level)
+      expect(button).toBeDefined()
+      await button!.trigger('click')
+      expect(categoryChipTexts(wrapper).some((chip) => chip.startsWith(label))).toBe(false)
+    }
+  })
+
+  it('renders a category whose full pool fills the largest game (fr music)', async () => {
+    const wrapper = mount(Starter)
+    await switchToFrench(wrapper)
+
+    const fullPool = expectedCounts('fr')
+    expect(fullPool.music).toBeGreaterThanOrEqual(CHIP_GATE)
+    expect(categoryChipTexts(wrapper)).toContain(`${categoryLabel('music')} (${fullPool.music})`)
+  })
+
+  it('keeps a category whose filtered count dips below the gate (fr music at hard)', async () => {
+    const wrapper = mount(Starter)
+    await switchToFrench(wrapper)
+
+    const hard = difficultyButton(wrapper, 3)
+    expect(hard).toBeDefined()
+    await hard!.trigger('click')
+
+    // music fr: full pool 50 fills the largest game, hard-filtered supply is
+    // 12 today. Both sides of the gate must hold for this to be the edge
+    // case it exercises; the chip stays with the FILTERED count as its label,
+    // because only visibility is gated, never the label.
+    const fullPool = expectedCounts('fr')
+    const filtered = expectedCounts('fr', 3)
+    expect(fullPool.music).toBeGreaterThanOrEqual(CHIP_GATE)
+    expect(filtered.music).toBeLessThan(CHIP_GATE)
+    expect(categoryChipTexts(wrapper)).toContain(`${categoryLabel('music')} (${filtered.music})`)
   })
 })
