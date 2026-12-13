@@ -100,6 +100,19 @@
     <div class="chips-row">
       <span class="seg-label">{{ t('starter.chooseCategory') }}</span>
       <div class="chips" role="group" :aria-label="t('starter.chooseCategory')">
+        <!-- The represented default (UX review t_d722a575): no category
+             picked (empty setup.categories) means every category plays, and
+             the row must show that value like every neighboring control
+             does. The All chip is .on exactly when the selection is empty;
+             tapping it, or deselecting the last picked category, returns
+             the row to this default. -->
+        <button
+        type="button"
+        class="all-categories"
+        :class="store.setup.categories.length === 0 ? 'on' : null"
+        :aria-pressed="store.setup.categories.length === 0"
+        @click="chooseAllCategories"
+        >{{ allCategoriesLabel }}</button>
         <button
         v-for="category in visibleCategories"
         :key="category"
@@ -377,7 +390,26 @@ function categoryCountLabel(category: Category): string {
   return n === undefined ? label : `${label} (${n})`
 }
 
-// Toggle a category in the multi-select (empty list = all categories)
+// The All chip carries the same draw-filter count the category chips do,
+// summed over every category the pool holds: with an empty selection the
+// draw is not limited to the chips' visible categories (the #147 gate hides
+// small pools from the row but All still plays them), so the number is what
+// Start can actually draw. Countless pools fall back to the bare label, the
+// same way a zero-supply category chip renders without "(N)".
+const allCategoriesLabel = computed(() => {
+  const n = Object.values(catCounts.value).reduce((sum, count) => sum + count, 0)
+  const label = t('starter.allCategories')
+  return n === 0 ? label : `${label} (${n})`
+})
+
+// Back to the represented default: an empty selection draws every category
+// the pool holds, which the All chip now shows as the row's active value.
+function chooseAllCategories() {
+  store.setSetup({ categories: [] })
+}
+
+// Toggle a category in the multi-select (empty list = all categories, shown
+// by the All chip's .on state)
 function toggleCategory(category: Category) {
   const chosen = store.setup.categories
   const next = chosen.includes(category)
