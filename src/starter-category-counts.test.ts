@@ -53,11 +53,12 @@ function expectedCounts(lang: 'en' | 'fr', difficulty?: 1 | 2 | 3): Partial<Reco
 }
 
 // The Starter's chip visibility gate (issue #147): a chip renders only when
-// the category's FULL unfiltered per-language pool can fill the largest
-// offered game (20 today, the max of questionCounts). Restated here
-// independently of the component, like the counts above; 'custom' is exempt
-// exactly like in the component (player-loaded deck, never a silent short
-// game because the load presets the count).
+// the category's FULL unfiltered per-language pool can fill the largest game
+// offered in every mode: 20, the max of the BASE_COUNTS list (the host pack
+// added quizmaster-only 30/40 chips, gated separately on the live selection
+// pool). Restated here independently of the component, like the counts
+// above; 'custom' is exempt exactly like in the component (player-loaded
+// deck, never a silent short game because the load presets the count).
 const CHIP_GATE = 20
 
 function expectChipsMatch(wrapper: ReturnType<typeof mount<typeof Starter>>, lang: 'en' | 'fr', difficulty?: 1 | 2 | 3) {

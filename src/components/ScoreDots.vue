@@ -6,6 +6,11 @@
       :key="p"
       :class="store.players.length > 1 ? 'multi' : 'single'"
     >
+      <!-- Row label: with the roster cap lifted to 8 quizmaster teams, a
+           stack of anonymous dot rows no longer maps to the teams (the
+           marks pills and the tally carry names; this strip must too).
+           Solo keeps no label: one row, nothing to tell apart. -->
+      <span v-if="store.players.length > 1" class="who">{{ player.name }}</span>
       <i
       class="droplet"
       v-for="(drop, i) in quantity"
@@ -22,7 +27,7 @@ import { useGameStore } from '../store/store'
 const store = useGameStore()
 
 // Dots follow the rounds actually played; skipped questions show no dot
-// (works for 1-6 players, one history row per player).
+// (works for 1-8 players, one history row per player).
 const quantity = computed(() => Math.max(store.answeredTotal, 1))
 </script>
 
@@ -33,6 +38,17 @@ const quantity = computed(() => Math.max(store.answeredTotal, 1))
   display: flex;
   flex-direction: row;
   margin-bottom: 2em;
+}
+
+.who {
+  color: var(--c-on-surface);
+  flex: 0 0 auto;
+  font-size: 0.9em;
+  margin-right: 0.5em;
+  max-width: 9em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .droplet {
