@@ -211,6 +211,16 @@ function clearSavedGame(): void {
   }
 }
 
+// Saved games are parsed JSON: every field can hold any value at runtime no
+// matter what the SavedGame types say. A hand-edited or corrupt lang would
+// reach setLocale verbatim and crash the next t() call (there is no message
+// dictionary for an unknown locale), so the restore accepts only the shipped
+// locales and keeps the store's current lang otherwise: a lang typo must not
+// cost the player their saved game.
+function isLang(value: unknown): value is Lang {
+  return value === 'en' || value === 'fr'
+}
+
 // Drop setup categories the current pool cannot supply. A save restored on a
 // later visit (resumeGame) or a rematch after a custom-bank game (newGame,
 // startGame) can carry 'custom' — or any category absent from the pool as it
@@ -497,7 +507,11 @@ export const useGameStore = defineStore('game', {
       this.round = saved.round
       this.players = saved.players
       this.mode = saved.mode
+      const currentLang = this.setup.lang
       this.setup = { ...this.setup, ...saved.setup }
+      if (!isLang(saved.setup.lang)) {
+        this.setup.lang = currentLang
+      }
       setLocale(this.setup.lang)
       // The save can carry categories the current pool no longer has (a
       // custom bank that is not loaded in this visit, an older category
