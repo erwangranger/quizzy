@@ -131,6 +131,13 @@ for (const path of files) {
         if (typeof wrong !== 'string' || wrong.trim().length === 0) fail(path, id, 'incorrect_answers items must be non-empty strings')
         if (wrong === q.correct_answer) fail(path, id, `incorrect answer equals correct answer: "${wrong}"`)
       }
+      // 4 distinct distractors: two identical strings render as identical
+      // option buttons, so the trimmed items must be pairwise distinct.
+      // Type problems are already reported above.
+      if (q.incorrect_answers.every((wrong) => typeof wrong === 'string')) {
+        const distinct = new Set(q.incorrect_answers.map((wrong) => wrong.trim()))
+        if (distinct.size !== 4) fail(path, id, `incorrect_answers must be 4 distinct values (found ${distinct.size} distinct after trim)`)
+      }
     }
 
     if (typeof q.explanation !== 'string' || q.explanation.trim().length === 0) {
