@@ -328,5 +328,380 @@
     "as_of": "2026-12-13",
     "difficulty": 1,
     "id": "costa-rica-0022"
+  },
+  {
+    "question": "Costa Rica's capital and largest city is which one?",
+    "correct_answer": "San José",
+    "incorrect_answers": [
+      "Cartago",
+      "Alajuela",
+      "Heredia",
+      "Costa Rica City"
+    ],
+    "explanation": "San José is the capital and largest city, home to around 350,000 residents and two million people in the surrounding metropolitan area.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0023"
+  },
+  {
+    "question": "Which is Costa Rica's highest volcano?",
+    "correct_answer": "Irazú",
+    "incorrect_answers": [
+      "Poás",
+      "Arenal",
+      "Turrialba",
+      "Mount Baldy"
+    ],
+    "explanation": "Irazú is Costa Rica's highest volcano at 3,432 m, and a paved road reaches near the summit, from where both the Atlantic and Pacific coasts can be seen.",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0024"
+  },
+  {
+    "question": "Which Costa Rican volcano has been active almost continuously since 1968?",
+    "correct_answer": "Arenal",
+    "incorrect_answers": [
+      "Poás",
+      "Irazú",
+      "Rincón de la Vieja",
+      "Volcano Nacho"
+    ],
+    "explanation": "Arenal Volcano, 1,633 m in elevation, has been active almost continuously since 1968; its neighbor Chato has a lake in its crater.",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0025"
+  },
+  {
+    "question": "The sky-blue Río Celeste, a hugely popular sight with foreign and domestic tourists, lies in which national park?",
+    "correct_answer": "Tenorio Volcano",
+    "incorrect_answers": [
+      "Rincón de la Vieja",
+      "Juan Castro Blanco",
+      "Braulio Carrillo",
+      "Blue Lagoon National Park"
+    ],
+    "explanation": "Celeste River, located at Tenorio Volcano National Park, is among the most popular destinations for foreign and domestic tourists.",
+    "source_url": "https://en.wikipedia.org/wiki/Tourism_in_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0026"
+  },
+  {
+    "question": "Monteverde, one of Costa Rica's best-known ecotourism draws, protects which kind of high-elevation forest?",
+    "correct_answer": "Cloud forest",
+    "incorrect_answers": [
+      "Dry forest",
+      "Mangrove forest",
+      "Lowland rainforest",
+      "Indoor forest"
+    ],
+    "explanation": "Monteverde's Cloud Forest Preserve became an early symbol of Costa Rican ecotourism, and resplendent quetzals live there.",
+    "source_url": "https://en.wikipedia.org/wiki/Tourism_in_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0027"
+  },
+  {
+    "question": "Corcovado National Park, internationally renowned for its lowland rainforest, occupies which peninsula?",
+    "correct_answer": "The Osa Peninsula",
+    "incorrect_answers": [
+      "The Nicoya Peninsula",
+      "The Burica Peninsula",
+      "The Papagayo Peninsula",
+      "All of it, it's one big peninsula"
+    ],
+    "explanation": "On the southern Osa Peninsula sits the internationally renowned Corcovado National Park, preserving a remnant of sizeable lowland tropical rainforest unique in the world.",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0028"
+  },
+  {
+    "question": "Which park leads Costa Rica's list of most-visited national parks?",
+    "correct_answer": "Manuel Antonio",
+    "incorrect_answers": [
+      "Corcovado",
+      "Rincón de la Vieja",
+      "Poás Volcano",
+      "Your Backyard"
+    ],
+    "explanation": "The most visited parks are Manuel Antonio, Tortuguero, Cahuita, and the parks around the volcanoes Poás, Arenal and Irazú.",
+    "source_url": "https://en.wikipedia.org/wiki/Tourism_in_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0029"
+  },
+  {
+    "question": "Which is Costa Rica's largest lake?",
+    "correct_answer": "Lake Arenal",
+    "incorrect_answers": [
+      "Lake Nicaragua",
+      "Lake Cachí",
+      "Lake Hule",
+      "The Pacific Ocean (show-off)"
+    ],
+    "explanation": "Lake Arenal, at 85 km2, is the country's largest lake, sitting beneath Arenal Volcano in the northern highlands.",
+    "source_url": "https://en.wikipedia.org/wiki/Geography_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0030"
+  },
+  {
+    "question": "Which Caribbean-coast national park protects Costa Rica's largest coral reef?",
+    "correct_answer": "Cahuita",
+    "incorrect_answers": [
+      "Tortuguero",
+      "Barbilla",
+      "Chirripó",
+      "Coral City Park"
+    ],
+    "explanation": "Cahuita National Park, on the Atlantic coast, includes Costa Rica's largest coral reef and preserves marine life; most of its area is water.",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 3,
+    "id": "costa-rica-0031"
+  },
+  {
+    "question": "The Camino de Costa Rica, a 280-km cross-country hiking trail, runs from the Caribbean coast to where?",
+    "correct_answer": "The Pacific coast",
+    "incorrect_answers": [
+      "The Nicaraguan border",
+      "The capital, San José",
+      "Arenal's summit",
+      "The nearest gift shop"
+    ],
+    "explanation": "The 280-km Camino de Costa Rica starts at the Atlantic (Caribbean) coast at the southern Tortuguero Canals and ends at the Pacific coast in Quepos.",
+    "source_url": "https://en.wikipedia.org/wiki/Tourism_in_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0032"
+  },
+  {
+    "question": "Roughly how much of Costa Rica's national territory is protected?",
+    "correct_answer": "Over 25%",
+    "incorrect_answers": [
+      "Under 5%",
+      "About 10%",
+      "Over 70%",
+      "None, the sloths unionized"
+    ],
+    "explanation": "Over 25% of Costa Rica's national territory is protected by SINAC, the National System of Conservation Areas, which oversees all of the country's protected areas.",
+    "source_url": "https://en.wikipedia.org/wiki/Geography_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0033"
+  },
+  {
+    "question": "How many sloth species live in Costa Rica?",
+    "correct_answer": "Two",
+    "incorrect_answers": [
+      "Three",
+      "Four",
+      "One",
+      "Zero, they move too slow to count"
+    ],
+    "explanation": "Costa Rica's celebrated mammals include four monkey species, two sloth species and the opportunistic white-nosed coati.",
+    "source_url": "https://en.wikipedia.org/wiki/Wildlife_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0034"
+  },
+  {
+    "question": "The resplendent quetzal, with tail feathers stretching up to a meter long, lives in which Costa Rican habitat?",
+    "correct_answer": "Cloud forests",
+    "incorrect_answers": [
+      "Mangrove swamps",
+      "Dry lowland forests",
+      "Open grasslands",
+      "Cloud Nine, literally"
+    ],
+    "explanation": "Resplendent quetzals live in cloud forests and are most active in the canopy, appearing in parks and reserves including the Monteverde Cloud Forest.",
+    "source_url": "https://en.wikipedia.org/wiki/Wildlife_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0035"
+  },
+  {
+    "question": "Tortuguero National Park hosts the Americas' largest nesting beach for which turtle?",
+    "correct_answer": "The green sea turtle",
+    "incorrect_answers": [
+      "The leatherback turtle",
+      "The hawksbill turtle",
+      "The olive ridley turtle",
+      "The Teenage Mutant Ninja Turtle"
+    ],
+    "explanation": "Tortuguero National Park hosts the largest green turtle nesting beach in the Americas; two-thirds of the park is water.",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0036"
+  },
+  {
+    "question": "Costa Rica's largest reptile, reaching 500 kg and 150 cm, is which turtle?",
+    "correct_answer": "The leatherback turtle",
+    "incorrect_answers": [
+      "The green turtle",
+      "The loggerhead turtle",
+      "The hawksbill turtle",
+      "The inflatable pool turtle"
+    ],
+    "explanation": "Costa Rica's reptiles range from a delicate 15 cm snake to the hulking leatherback turtle at 500 kg and 150 cm; five of the world's seven sea turtle species nest on its beaches.",
+    "source_url": "https://en.wikipedia.org/wiki/Wildlife_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 3,
+    "id": "costa-rica-0037"
+  },
+  {
+    "question": "Which is the largest wild cat found in Costa Rica?",
+    "correct_answer": "The jaguar",
+    "incorrect_answers": [
+      "The puma",
+      "The ocelot",
+      "The margay",
+      "The neighbor's tabby"
+    ],
+    "explanation": "Costa Rica's wild cats include jaguars, ocelots, pumas, jaguarundis and margays; large fauna like the jaguar are rarely encountered, being elusive and tied to fragmented habitats.",
+    "source_url": "https://en.wikipedia.org/wiki/Wildlife_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0038"
+  },
+  {
+    "question": "Carara National Park, near the Central Pacific coast, is popular with bird watchers for its large population of which bird?",
+    "correct_answer": "The scarlet macaw",
+    "incorrect_answers": [
+      "The great green macaw",
+      "The keel-billed toucan",
+      "The roseate spoonbill",
+      "One very confident pigeon"
+    ],
+    "explanation": "Carara is the northernmost coastal rainforest in Costa Rica, popular with bird watchers and home to a large population of scarlet macaws.",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0039"
+  },
+  {
+    "question": "Which marine park on Costa Rica's Pacific coast gets seasonal visits from humpback whales?",
+    "correct_answer": "Ballena National Marine Park",
+    "incorrect_answers": [
+      "Las Baulas Marine National Park",
+      "Cocos Island National Park",
+      "Caño Island Biological Reserve",
+      "A very enthusiastic tide pool"
+    ],
+    "explanation": "Ballena National Marine Park on the Pacific Ocean is mostly water, with seasonal visits by humpback whales, dolphins and other marine life.",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0040"
+  },
+  {
+    "question": "Which red-eyed amphibian is among Costa Rica's most famous frogs?",
+    "correct_answer": "The red-eyed tree frog",
+    "incorrect_answers": [
+      "The glass frog",
+      "The smoky jungle frog",
+      "The giant toad",
+      "The frog prince"
+    ],
+    "explanation": "Notable frog species include the red-eyed tree frog, a few species of poison dart frogs, the semitransparent glassfrogs and the large smoky jungle frog.",
+    "source_url": "https://en.wikipedia.org/wiki/Wildlife_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0041"
+  },
+  {
+    "question": "After independence in 1821, Costa Rica briefly joined which empire?",
+    "correct_answer": "The First Mexican Empire",
+    "incorrect_answers": [
+      "The Brazilian Empire",
+      "The French Empire",
+      "The Inca Empire",
+      "The Galactic Empire"
+    ],
+    "explanation": "Following the Mexican War of Independence, Costa Rica became part of the First Mexican Empire in 1821, then joined the Federal Republic of Central America in 1823.",
+    "source_url": "https://en.wikipedia.org/wiki/History_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 3,
+    "id": "costa-rica-0042"
+  },
+  {
+    "question": "In 1838 Costa Rica seceded from which union?",
+    "correct_answer": "The Federal Republic of Central America",
+    "incorrect_answers": [
+      "The Republic of Gran Colombia",
+      "The United Provinces of the Río de la Plata",
+      "The West Indies Federation",
+      "The Neighborhood Group Chat"
+    ],
+    "explanation": "Costa Rica joined the Federal Republic of Central America in 1823, but degrading relations with the other states caused it to secede in 1838.",
+    "source_url": "https://en.wikipedia.org/wiki/History_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 3,
+    "id": "costa-rica-0043"
+  },
+  {
+    "question": "Which US-born filibuster did Costa Rica fight against in the 1856 Filibuster War?",
+    "correct_answer": "William Walker",
+    "incorrect_answers": [
+      "Francisco Morazán",
+      "Narciso López",
+      "Henry Crabb",
+      "Walker, Texas Ranger"
+    ],
+    "explanation": "In 1856 Costa Rica joined several other Central American countries in the Filibuster War to prevent William Walker from mounting a take-over of the Nicaraguan government.",
+    "source_url": "https://en.wikipedia.org/wiki/History_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0044"
+  },
+  {
+    "question": "Which US businessman did Costa Rica contract in the 1870s to build its railroad to Limón?",
+    "correct_answer": "Minor C. Keith",
+    "incorrect_answers": [
+      "Cornelius Vanderbilt",
+      "Samuel Zemurray",
+      "Henry Flagler",
+      "Thomas the Tank Engine"
+    ],
+    "explanation": "Costa Rica contracted U.S. businessman Minor C. Keith to build the railroad from San José to the Caribbean port of Limón, completed in 1890; in exchange he received land he used to produce bananas.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 3,
+    "id": "costa-rica-0045"
+  },
+  {
+    "question": "Which US company became a symbol of Costa Rica's exploitative banana-export economy?",
+    "correct_answer": "The United Fruit Company",
+    "incorrect_answers": [
+      "The Standard Fruit Company",
+      "The Cuyamel Fruit Company",
+      "The Dole Food Company",
+      "The Banana Stand"
+    ],
+    "explanation": "Foreign-owned corporations including the United Fruit Company came to hold a major role in the national economy; the Great Banana Strike later became a landmark labor victory.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0046"
+  },
+  {
+    "question": "Which right did Costa Rica's post-1948 constitution establish for all adults?",
+    "correct_answer": "Universal suffrage",
+    "incorrect_answers": [
+      "The 8-hour workday",
+      "Free healthcare for all",
+      "Land reform grants",
+      "The right to nap"
+    ],
+    "explanation": "After the 1948 civil war, the new constitution established universal suffrage, strengthened civil liberties, and permanently abolished the military.",
+    "source_url": "https://en.wikipedia.org/wiki/History_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0047"
   }
 ]
