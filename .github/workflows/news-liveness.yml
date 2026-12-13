@@ -1,0 +1,122 @@
+name: News pipeline liveness
+
+# Closes the news-pipeline liveness gap (issue #149): the weekly news
+# promotion lives on the owner's laptop, so a silently stalled pipeline used
+# to be invisible from CI. This workflow watches the two news bank files and
+# raises a level-triggered alert when no promotion has landed for 14 days
+# (two consecutive missed weekly batches).
+#
+# Triggers: the Saturday 06:00 UTC weekly check, plus workflow_dispatch with
+# a force_alert input so the alert path is verifiable on demand without
+# waiting for a real stall.
+
+on:
+  schedule:
+    - cron: '0 6 * * 6' # Saturday 06:00 UTC
+  workflow_dispatch:
+    inputs:
+      force_alert:
+        description: 'Post the stale alert even when main is fresh (exercises the alert path on demand)'
+        type: boolean
+        default: false
+
+# The job token only checks out code; all issue/comment writes go through
+# secrets.AUTOMERGE_TOKEN (the same repo secret deploy.yml's merge lane uses).
+permissions:
+  contents: read
+
+# Serialize liveness runs so a forced dispatch can never race another run's
+# issue lookup + comment idempotency check.
+concurrency:
+  group: news-liveness
+  cancel-in-progress: false
+
+jobs:
+  liveness:
+    # Deliberately no `needs:`: deploy.yml documents the Gitea quirk where a
+    # needs-job's job-level if is evaluated with a reduced github context
+    # (no server_url). A needs-less job keeps the full context, which this
+    # job's API calls depend on.
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out main history
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0, same pin as deploy.yml
+        with:
+          fetch-depth: 0 # full history: the freshness math walks the bank files' commit history
+
+      - name: Compute freshness and alert or recover
+        env:
+          GITEA_TOKEN: ${{ secrets.AUTOMERGE_TOKEN }}
+          FORCE_ALERT: ${{ github.event.inputs.force_alert }}
+        run: |
+          set -euo pipefail
+
+          api="${GITHUB_SERVER_URL%/}/api/v1/repos/${GITHUB_REPOSITORY}"
+          auth="Authorization: token ${GITEA_TOKEN}"
+          title="News pipeline liveness"
+          threshold=14
+
+          # Last promotion = newest commit touching either news bank.
+          last=$(git log -1 --format=%H -- questions/recent-news.json questions/fr-recent-news.json)
+          last_ts=$(git log -1 --format=%ct -- questions/recent-news.json questions/fr-recent-news.json)
+          last_date=$(git log -1 --format=%cI -- questions/recent-news.json questions/fr-recent-news.json)
+          last_subject=$(git log -1 --format=%s -- questions/recent-news.json questions/fr-recent-news.json | tr -d '"\\')
+          days=$(( ($(date +%s) - last_ts) / 86400 ))
+
+          # Per-locale horizon = max as_of in each bundled bank (no new deps).
+          en_horizon=$(grep -hoE '"as_of"[[:space:]]*:[[:space:]]*"[0-9]{4}-[0-9]{2}-[0-9]{2}"' questions/recent-news.json | grep -oE '[0-9]{4}-[0-9]{2}-[0-9]{2}' | sort | tail -1)
+          fr_horizon=$(grep -hoE '"as_of"[[:space:]]*:[[:space:]]*"[0-9]{4}-[0-9]{2}-[0-9]{2}"' questions/fr-recent-news.json | grep -oE '[0-9]{4}-[0-9]{2}-[0-9]{2}' | sort | tail -1)
+
+          echo "last promotion: ${last} at ${last_date} (${days} whole days ago)"
+          echo "horizons: en ${en_horizon}, fr ${fr_horizon}"
+
+          # Find an OPEN issue titled exactly "News pipeline liveness" (q
+          # narrows the candidate set server-side; the exact title check is
+          # the real gate). One exact GET per candidate keeps the parsing
+          # away from any body text that could mimic issue fields.
+          issue_num=""
+          candidates=$(curl -sS -H "$auth" "${api}/issues?state=open&type=issues&limit=50&q=liveness")
+          for n in $(printf '%s' "$candidates" | grep -o '"number":[0-9]*' | cut -d: -f2 | sort -un); do
+            t=$(curl -sS -H "$auth" "${api}/issues/${n}" | sed -n 's/.*"title":"\([^"]*\)".*/\1/p')
+            if [ "$t" = "$title" ]; then issue_num=$n; break; fi
+          done
+
+          force=false
+          case "$(printf '%s' "${FORCE_ALERT:-}" | tr '[:upper:]' '[:lower:]')" in
+            true|1) force=true ;;
+          esac
+
+          if [ "$days" -ge "$threshold" ] || [ "$force" = "true" ]; then
+            echo "alert path (days=${days}, threshold=${threshold}, force_alert=${force})"
+            if [ -z "$issue_num" ]; then
+              create=$(curl -sS -X POST -H "$auth" -H 'Content-Type: application/json' \
+                -d '{"title":"News pipeline liveness","body":"Level-triggered liveness alert for the weekly news pipeline: 14 days without a promotion means two consecutive missed weekly batches. Stalled-promotion details land in the comments."}' \
+                "${api}/issues")
+              issue_num=$(printf '%s' "$create" | grep -o '"number":[0-9]*' | head -1 | cut -d: -f2)
+              echo "created issue #${issue_num}"
+            fi
+            # Level-triggered, not weekly noise: skip when this exact stall
+            # (same last promotion) has already been alerted.
+            comments=$(curl -sS -H "$auth" "${api}/issues/${issue_num}/comments")
+            if printf '%s' "$comments" | grep -qF "promotion ${last}"; then
+              echo "promotion ${last} already alerted on #${issue_num}; nothing to post"
+            else
+              alert_body="News pipeline liveness alert.\n\n- Days since last promotion: ${days} (threshold: ${threshold})\n- Last promotion: ${last}\n- Landed: ${last_date}\n- Subject: ${last_subject}\n- en horizon (max as_of in questions/recent-news.json): ${en_horizon}\n- fr horizon (max as_of in questions/fr-recent-news.json): ${fr_horizon}\n\nLevel-triggered: this alert posts once per stalled promotion and stays silent while the same promotion is still the newest. Recovery: when a promotion lands (any commit touching questions/recent-news.json or questions/fr-recent-news.json), the next scheduled or non-forced dispatch posts a recovered note and closes this issue.\n\nNote: the watchdog itself inherits the single shared Gitea Actions runner fragility, so a stalled runner stalls this check too (tracked on the board as t_ec38fa16).\n\npromotion ${last}"
+              curl -sS -X POST -H "$auth" -H 'Content-Type: application/json' \
+                -d "$(printf '{"body":"%s"}' "$alert_body")" \
+                "${api}/issues/${issue_num}/comments" > /dev/null
+              echo "alert comment posted on #${issue_num}"
+            fi
+          else
+            echo "fresh (days=${days} < threshold=${threshold}) and not forced"
+            if [ -n "$issue_num" ]; then
+              curl -sS -X POST -H "$auth" -H 'Content-Type: application/json' \
+                -d "$(printf '{"body":"%s"}' "recovered: promotion ${last} landed ${last_date}")" \
+                "${api}/issues/${issue_num}/comments" > /dev/null
+              curl -sS -X PATCH -H "$auth" -H 'Content-Type: application/json' \
+                -d '{"state":"closed"}' "${api}/issues/${issue_num}" > /dev/null
+              echo "recovery comment posted and issue #${issue_num} closed"
+            else
+              echo "healthy week: no open liveness issue, staying silent"
+            fi
+          fi

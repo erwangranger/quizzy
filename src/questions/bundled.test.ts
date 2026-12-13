@@ -15,8 +15,10 @@ vi.mock('./schema', async (importOriginal) => {
   }
 })
 
-import { bundledPoolIndex, bundledQuestions, poolCollision, resetBundledPool } from './bundled'
-import type { Question } from './schema'
+import { bundledPoolIndex, bundledQuestions, newsHorizon, poolCollision, resetBundledPool } from './bundled'
+import enNewsBank from '../../questions/recent-news.json'
+import frNewsBank from '../../questions/fr-recent-news.json'
+import type { Lang, Question } from './schema'
 
 // The bundled pool memo (#135): the import.meta.glob input is static at
 // runtime, so the validated pool and its derived index must be built once
@@ -85,5 +87,91 @@ describe('bundled pool memoization (#135)', () => {
     resetBundledPool()
     bundledQuestions()
     expect(validateCalls.n).toBeGreaterThan(afterFirst)
+  })
+})
+
+// The news horizon (#148): max as_of over the reviewed recent-news questions
+// of one language, read from the RAW modules (no staleness filter), shown on
+// the About meta line as the news-coverage signal.
+describe('newsHorizon (#148)', () => {
+  beforeEach(() => {
+    resetBundledPool()
+  })
+
+  function makeNews(overrides: Partial<Question> & Pick<Question, 'id' | 'lang'>): Question {
+    return {
+      category: 'recent-news',
+      difficulty: 2,
+      question: 'In December 2026, did the fixture event happen?',
+      correct_answer: 'Yes',
+      incorrect_answers: ['No', 'Perhaps', 'Never', 'Sometimes'],
+      explanation: 'The fixture source says so.',
+      source_url: 'https://example.com/news',
+      as_of: '2026-12-01',
+      origin: 'human',
+      reviewed: true,
+      ...overrides,
+    }
+  }
+
+  function maxAsOf(bank: readonly { as_of: unknown }[]): string | null {
+    const dates = bank.map((q) => q.as_of).filter((d): d is string => typeof d === 'string')
+    return dates.length > 0 ? dates.sort().at(-1)! : null
+  }
+
+  it('equals the max as_of on disk in questions/recent-news.json for en', () => {
+    expect(newsHorizon('en')).toBe(maxAsOf(enNewsBank))
+  })
+
+  it('equals the max as_of on disk in questions/fr-recent-news.json for fr', () => {
+    expect(newsHorizon('fr')).toBe(maxAsOf(frNewsBank))
+  })
+
+  it('memoizes per language and resetBundledPool clears the horizon cache', () => {
+    const en = newsHorizon('en')
+    const fr = newsHorizon('fr')
+    expect(en).not.toBeNull()
+    expect(newsHorizon('en')).toBe(en)
+    expect(newsHorizon('fr')).toBe(fr)
+    // After reset the value is rebuilt from the same raw pool, so it reads
+    // identical even though the memo slot was cleared.
+    resetBundledPool()
+    expect(newsHorizon('en')).toBe(en)
+  })
+
+  it('counts an as_of older than 18 months toward the horizon: the stale exclusion must not apply', () => {
+    // A single aged item is still the horizon: the About signal must read
+    // "coverage ended here", not hide behind the 18-month play cutoff.
+    const old = makeNews({ id: 'news-20240501-01', lang: 'en', as_of: '2024-05-01' })
+    expect(newsHorizon('en', [old])).toBe('2024-05-01')
+    // With a fresher item present, the max wins.
+    const pool = [old, makeNews({ id: 'news-20240601-01', lang: 'en', as_of: '2024-06-01' })]
+    expect(newsHorizon('en', pool)).toBe('2024-06-01')
+  })
+
+  it('excludes unreviewed, non-news and other-language items from the max', () => {
+    const pool = [
+      makeNews({ id: 'news-20261201-01', lang: 'en', as_of: '2026-12-01' }),
+      makeNews({ id: 'news-20261202-01', lang: 'en', as_of: '2026-12-02', reviewed: false }),
+      makeNews({ id: 'news-20261203-01', lang: 'en', as_of: '2026-12-03', category: 'history' }),
+      makeNews({ id: 'news-20261204-01', lang: 'fr', as_of: '2026-12-04' }),
+    ]
+    expect(newsHorizon('en', pool)).toBe('2026-12-01')
+    expect(newsHorizon('fr', pool)).toBe('2026-12-04')
+  })
+
+  it('returns null when the language has no news questions', () => {
+    expect(newsHorizon('en', [])).toBeNull()
+    expect(
+      newsHorizon('en', [makeNews({ id: 'hist-0001', lang: 'en', category: 'history', source_url: null, as_of: null })]),
+    ).toBeNull()
+  })
+
+  it('a caller-supplied pool never poisons the memoized horizon', () => {
+    const before = newsHorizon('en')
+    expect(
+      newsHorizon('en', [makeNews({ id: 'news-20200101-01', lang: 'en', as_of: '2020-01-01' })]),
+    ).toBe('2020-01-01')
+    expect(newsHorizon('en')).toBe(before)
   })
 })
