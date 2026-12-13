@@ -86,14 +86,14 @@
     <label class="toggle" v-if="store.mode === 'quizmaster'">
       <input type="checkbox" :checked="store.setup.hideChoices" @change="store.setSetup({ hideChoices: ($event.target as HTMLInputElement).checked })" />
       <span class="toggle-track" aria-hidden="true"><span class="toggle-knob"></span></span>
-      <span>{{ t('starter.hideChoices') }}</span>
+      <span class="toggle-label">{{ t('starter.hideChoices') }}</span>
     </label>
 
     <!-- Weighted scoring toggle (all modes) -->
     <label class="toggle">
       <input type="checkbox" :checked="store.setup.weightByDifficulty" @change="store.setSetup({ weightByDifficulty: ($event.target as HTMLInputElement).checked })" />
       <span class="toggle-track" aria-hidden="true"><span class="toggle-knob"></span></span>
-      <span>{{ t('starter.weightByDifficulty') }}</span>
+      <span class="toggle-label">{{ t('starter.weightByDifficulty') }}</span>
     </label>
 
     <!-- Category multi-select chips -->
@@ -616,6 +616,16 @@ function closeAbout() {
     margin: 0.25em 0;
     min-height: 44px;
     position: relative;
+
+    // Label text rides the shade backing per the gradient-text policy
+    // (themes.css): bare, the ink measured 3.76:1/3.85:1 on the default
+    // stops (F6); backed, the per-scheme assertions in theme.test.ts
+    // guarantee >= 4.5:1. Same pill backing as .seg-label.
+    .toggle-label {
+        background: var(--c-shade);
+        border-radius: 12px;
+        padding: 0.2em 0.5em;
+    }
 
     input {
         // Keep the input focusable for keyboard/AT while invisible; without
