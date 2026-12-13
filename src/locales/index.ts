@@ -222,6 +222,18 @@ const messages: Record<Locale, Record<keyof typeof en, string>> = { en, fr }
 // The store sets it when the language selection changes; defaults to 'en'.
 export const activeLocale = ref<Locale>('en')
 
+// A11y (UX review F2): keep the document's language metadata in step with the
+// active locale. Screen readers switch pronunciation rules on <html lang>, so
+// a French session must never keep lang="en", and the tab title must carry
+// the localized app title. main.ts wires this onto activeLocale with an
+// immediate, sync watch: immediate applies the boot locale before first
+// render, sync lands every later switch in the same tick as the click.
+// index.html keeps lang="en" as the static pre-JS default.
+export function syncDocumentLocale(): void {
+  document.documentElement.lang = activeLocale.value
+  document.title = t('app.title')
+}
+
 export function setLocale(locale: Locale): void {
   activeLocale.value = locale
 }

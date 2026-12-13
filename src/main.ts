@@ -5,13 +5,14 @@
 // without the custom questions. One pinia instance is created here and reused
 // for both the preset and the mount: a second createPinia() would install the
 // preset into a store the mounted app never sees.
-import { createApp } from 'vue'
+import { createApp, watch } from 'vue'
 import { createPinia } from 'pinia'
 import './main.scss'
 import './styles/themes.css'
 import { analytics } from './analytics'
 import App from './App.vue'
 import { loadCustomBankParam, setCustomBank, presetSetup } from './customBank'
+import { activeLocale, syncDocumentLocale } from './locales'
 import { useGameStore } from './store/store'
 
 const pinia = createPinia()
@@ -23,5 +24,12 @@ if (bankResult && bankResult.questions.length > 0) {
 } else if (bankResult && bankResult.errors.length > 0) {
   console.warn(`Custom bank failed to load (${bankResult.source}): ${bankResult.errors.join('; ')}`)
 }
+
+// A11y (UX review F2): <html lang> and the tab title follow the active locale
+// from boot on — screen readers switch pronunciation rules on lang, so a
+// French session must never keep lang="en". immediate applies the boot locale
+// before first render; sync keeps every later switch in the same tick as the
+// click. index.html keeps lang="en" as the static pre-JS default.
+watch(activeLocale, syncDocumentLocale, { immediate: true, flush: 'sync' })
 
 createApp(App).use(pinia).mount('#app')

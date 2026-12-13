@@ -1,8 +1,9 @@
 // Pins the locale layer (BACKLOG.md P2: src/locales/ had no test file):
 // t() placeholder substitution, the custom-bank categoryLabel branch, and
 // French dictionary spot checks. Only compile-time key parity existed before.
-import { beforeEach, describe, expect, it } from 'vitest'
-import { activeLocale, categoryLabel, setLocale, t } from './index'
+import { afterEach, beforeEach, describe, expect, it } from 'vitest'
+import { watch } from 'vue'
+import { activeLocale, categoryLabel, syncDocumentLocale, setLocale, t } from './index'
 import { setCustomBank } from '../customBank'
 import type { Question } from '../questions/schema'
 
@@ -72,5 +73,52 @@ describe('locales', () => {
     setLocale('fr')
     expect(categoryLabel('geography')).toBe('Géographie')
     expect(categoryLabel('not-a-category')).toBe('not-a-category')
+  })
+})
+
+// A11y (UX review F2): <html lang> and the tab title must follow the active
+// locale. main.ts itself cannot be imported here (it boots and mounts the
+// whole app at module scope), so the wiring test replicates main.ts's shape:
+// an immediate, sync watch on activeLocale calling syncDocumentLocale.
+describe('document locale sync (F2)', () => {
+  beforeEach(() => {
+    setLocale('en')
+  })
+
+  afterEach(() => {
+    // Leave the shared jsdom document as this file found it.
+    document.documentElement.lang = 'en'
+    document.title = ''
+  })
+
+  it('syncDocumentLocale() sets <html lang> and the localized tab title', () => {
+    setLocale('fr')
+    syncDocumentLocale()
+    expect(document.documentElement.lang).toBe('fr')
+    expect(document.title).toBe(t('app.title'))
+
+    setLocale('en')
+    syncDocumentLocale()
+    expect(document.documentElement.lang).toBe('en')
+    expect(document.title).toBe(t('app.title'))
+  })
+
+  it('main.ts wiring: an immediate, sync watch syncs on boot and on every switch', () => {
+    // Same options main.ts passes: immediate covers boot (restored or default
+    // locale) before first render; sync keeps the attribute in the same tick
+    // as the switch instead of a later render flush.
+    const stop = watch(activeLocale, syncDocumentLocale, { immediate: true, flush: 'sync' })
+    expect(document.documentElement.lang).toBe('en')
+    expect(document.title).toBe(t('app.title'))
+
+    setLocale('fr')
+    expect(document.documentElement.lang).toBe('fr')
+    expect(document.title).toBe(t('app.title'))
+
+    // After stop() the document no longer follows: main.ts keeps its watcher
+    // alive for the app's lifetime, this test does not.
+    stop()
+    setLocale('en')
+    expect(document.documentElement.lang).toBe('fr')
   })
 })
