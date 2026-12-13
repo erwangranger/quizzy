@@ -232,7 +232,7 @@ describe('Starter chip pool gate', () => {
     expect(categoryChipTexts(wrapper)).toContain(`${categoryLabel('music')} (${fullPool.music})`)
   })
 
-  it('keeps a category whose filtered count dips below the gate (fr music at hard)', async () => {
+  it('keeps a category whose filtered count dips below the gate (fr thin hard supply)', async () => {
     const wrapper = mount(Starter)
     await switchToFrench(wrapper)
 
@@ -240,14 +240,34 @@ describe('Starter chip pool gate', () => {
     expect(hard).toBeDefined()
     await hard!.trigger('click')
 
-    // music fr: full pool 50 fills the largest game, hard-filtered supply is
-    // 12 today. Both sides of the gate must hold for this to be the edge
-    // case it exercises; the chip stays with the FILTERED count as its label,
+    // Find whichever fr category currently straddles the gate at hard: the
+    // full pool fills the largest game while the hard-filtered supply cannot.
+    // The pool grows batch by batch, so the straddling category changes (it
+    // was fr music 12/50, later fr technology 14/51); the behavior under
+    // test must not: the chip stays, labeled with the FILTERED count,
     // because only visibility is gated, never the label.
     const fullPool = expectedCounts('fr')
     const filtered = expectedCounts('fr', 3)
-    expect(fullPool.music).toBeGreaterThanOrEqual(CHIP_GATE)
-    expect(filtered.music).toBeLessThan(CHIP_GATE)
-    expect(categoryChipTexts(wrapper)).toContain(`${categoryLabel('music')} (${filtered.music})`)
+    const straddler = (Object.keys(fullPool) as Category[]).find(
+      (category) =>
+        category !== 'custom' &&
+        (fullPool[category] ?? 0) >= CHIP_GATE &&
+        (filtered[category] ?? 0) < CHIP_GATE,
+    )
+    if (!straddler) {
+      // No category straddles the gate at hard in the shipped pool: the
+      // edge case cannot be exercised from data. Assert the invariant that
+      // replaced it (every visible chip stays visible at hard) and stop.
+      const gated = (Object.keys(fullPool) as Category[]).filter(
+        (category) => category !== 'custom' && (fullPool[category] ?? 0) >= CHIP_GATE,
+      )
+      for (const category of gated) {
+        expect(categoryChipTexts(wrapper)).toContain(
+          `${categoryLabel(category)} (${filtered[category] ?? 0})`,
+        )
+      }
+      return
+    }
+    expect(categoryChipTexts(wrapper)).toContain(`${categoryLabel(straddler)} (${filtered[straddler]})`)
   })
 })
