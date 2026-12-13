@@ -1,5 +1,5 @@
 <template>
-  <div class="about-panel">
+  <div id="about-panel" class="about-panel">
     <p class="version">v{{ version }} · {{ t('about.contentUpdated', { date: contentDate }) }} · {{ t('about.questionCount', { n: bankSize }) }}</p>
     <ul class="links">
       <li>
