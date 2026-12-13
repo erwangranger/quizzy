@@ -177,6 +177,20 @@ test('a field-rule violation on a reviewed question aborts before any disk write
   rmSync(dir, { recursive: true, force: true })
 })
 
+test('duplicate distractors on a reviewed question abort before any disk write', () => {
+  const dir = makeSandbox({
+    bank: [question('musi-0001', 'Which instrument does a violinist play in a string quartet?')],
+    pending: { 'gk-music-en-b1.json': [question('musi-0002', 'How many strings does a standard classical guitar have?', { incorrect: ['Lyon', 'Lyon', 'Nice', 'Toulouse'] })] },
+  })
+  const before = readFileSync(join(dir, 'questions', 'pending', 'gk-music-en-b1.json'), 'utf8')
+  const r = runPromote(dir)
+  assert.equal(r.code, 1)
+  assert.match(r.stderr, /incorrect_answers must be 4 distinct values/)
+  assert.equal(readJSON(join(dir, 'questions', 'general-knowledge_en.json')).length, 1, 'bank untouched')
+  assert.equal(readFileSync(join(dir, 'questions', 'pending', 'gk-music-en-b1.json'), 'utf8'), before)
+  rmSync(dir, { recursive: true, force: true })
+})
+
 test('a near-duplicate of a shipped bank question blocks promotion pre-write', () => {
   const dir = makeSandbox({
     bank: [question('musi-0001', 'In which city is the Eiffel Tower located?')],
