@@ -4,10 +4,13 @@ import { customBankName } from '../customBank'
 export type Locale = 'en' | 'fr'
 export type LocaleKey = keyof typeof en
 
-const en = {
+// Exported for the runtime dictionary-parity test (locales.test.ts); the
+// app itself only ever reads through t()/categoryLabel().
+export const en = {
     'app.title': 'Quizzy 🥴',
     'about.menu': 'Menu',
     'about.contentUpdated': 'questions updated {date}',
+    'about.newsHorizon': 'news through {date}',
     'about.questionCount': '{n} questions',
     'about.source': 'Source on GitHub',
     'about.creditLead': 'Quizzy started life as a fork of',
@@ -26,7 +29,11 @@ const en = {
     'about.installSafari': 'Safari (iOS): tap the Share button → "Add to Home Screen".',
     'about.installFirefox': 'Firefox (Android): tap the menu (⋮) → "Add to Home Screen" or "Install".',
     'about.installAfter': 'Once installed, Quizzy launches full screen like any other app, with no browser bars.',
+    'about.howtoLead': 'How to play',
     'instructions.body': 'Symptoms may include knowledge vertigo.',
+    'instructions.quizmaster': 'Quizmaster: one phone for the whole group. One person reads each question aloud and everyone answers out loud; tap Reveal, then mark who was right.',
+    'instructions.passPlay': 'Pass and Play: the phone goes around the table, and each player answers their turn in private.',
+    'instructions.hideChoices': 'Quizmaster tip: turn on Hide Choices for open answers. The options stay hidden until the reveal.',
     'starter.start': 'Start',
     'starter.resume': 'Resume game',
     'starter.resumeHint': 'Question {round} of {total}',
@@ -112,10 +119,11 @@ const en = {
     'update.refresh': 'Refresh',
 } as const
 
-const fr: Record<keyof typeof en, string> = {
+export const fr: Record<keyof typeof en, string> = {
     'app.title': 'Quizzy 🥴',
     'about.menu': 'Menu',
     'about.contentUpdated': 'questions mises à jour le {date}',
+    'about.newsHorizon': "actualités jusqu'au {date}",
     'about.questionCount': '{n} questions',
     'about.source': 'Source sur GitHub',
     'about.issues': 'Signaler un problème',
@@ -134,7 +142,11 @@ const fr: Record<keyof typeof en, string> = {
     'about.installSafari': "Safari (iOS) : touchez le bouton Partager → « Sur l'écran d'accueil ».",
     'about.installFirefox': "Firefox (Android) : touchez le menu (⋮) → « Ajouter à l'écran d'accueil » ou « Installer ».",
     'about.installAfter': "Une fois installée, Quizzy s'ouvre en plein écran comme n'importe quelle app, sans barres de navigateur.",
+    'about.howtoLead': 'Comment jouer',
     'instructions.body': 'Peut provoquer un savoir vertigineux',
+    'instructions.quizmaster': 'Meneur de jeu : un seul téléphone pour tout le groupe. Une personne lit chaque question à voix haute et tout le monde répond oralement ; touchez Révéler, puis marquez qui avait raison.',
+    'instructions.passPlay': 'De main en main : le téléphone passe autour de la table et chaque joueur répond à son tour en privé.',
+    'instructions.hideChoices': 'Astuce Meneur de jeu : activez Masquer les choix pour jouer en questions ouvertes. Les options restent invisibles jusqu’à la révélation.',
     'starter.start': 'Commencer',
     'starter.resume': 'Reprendre la partie',
     'starter.resumeHint': 'Question {round} sur {total}',
