@@ -11730,9 +11730,9 @@
     "question": "Which British curry of grilled chicken in a creamy tomato sauce has been credited to a Glasgow restaurant in the 1970s?",
     "correct_answer": "Chicken tikka masala",
     "incorrect_answers": [
-      "Korma",
-      "Vindaloo",
-      "Dhansak",
+      "Chicken korma",
+      "Chicken vindaloo",
+      "Chicken dhansak",
       "A curry with a scarf"
     ],
     "explanation": "Chicken tikka masala's invention has been credited to Ali Ahmed Aslam of the Shish Mahal in Glasgow, who said he added a creamy tomato sauce to chicken tikka in the 1970s.",
