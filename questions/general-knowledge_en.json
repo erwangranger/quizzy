@@ -1950,7 +1950,7 @@
       "4",
       "Anyone hungry enough for a knight"
     ],
-    "explanation": "Chess is strictly a one-on-one game, one player commanding white and the other black on a 64-square board. Team formats exist only in exhibitions and online relays, never in a standard game.",
+    "explanation": "Chess is a two-player game, one player commanding white and the other black on a 64-square board. Team competitions such as the Chess Olympiad, a biennial event between national teams, still play two players per board.",
     "source_url": "https://en.wikipedia.org/wiki/Chess",
     "as_of": null,
     "origin": "claude",
