@@ -12,7 +12,6 @@ Open work only. Finished work lives in `CHANGELOG.md` and git history; the roadm
 - GA `question_shown` by category can show whether Recent News earns a weekly batch, or whether a fortnightly cadence is enough.
 
 ## Resume follow-ups
-- Wake Lock is not re-acquired when the tab is hidden and shown again (affects normal quizmaster games too, not just resumed ones).
 - Not yet verified on a device: resume after a real phone call / iOS tab kill, French resume UI.
 
 ## Mobile UI review and fresh README screenshots (owner request, 2026-12-12)

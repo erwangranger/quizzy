@@ -1,4 +1,4 @@
-import { beforeEach, describe, expect, it } from 'vitest'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { createPinia, setActivePinia } from 'pinia'
 import { loadAllQuestions } from '../questions/questionBank'
 import { setCustomBank } from '../customBank'
@@ -914,6 +914,121 @@ describe('useGameStore', () => {
       expect(store.currentView).toBe('app-game-board')
       expect(store.questions.length).toBeGreaterThan(0)
       expect(store.setup.categories).toEqual([])
+    })
+  })
+
+  // #142: browsers drop the WakeLockSentinel whenever the tab is hidden
+  // (app switch, phone lock); the game must re-request the lock when the
+  // board is visible again, or the keep-screen-on promise silently dies
+  // for the rest of a quizmaster game. Pass-and-play never notices because
+  // the phone stays on the quiz app; the quizmaster phone is the board.
+  describe('wake lock re-acquire on visibilitychange (#142)', () => {
+    let request: ReturnType<typeof vi.fn>
+
+    const setVisibilityState = (state: 'visible' | 'hidden') => {
+      // Shadow jsdom's prototype getter with an own configurable property.
+      Object.defineProperty(document, 'visibilityState', {
+        configurable: true,
+        get: () => state,
+      })
+    }
+    const fireVisibilityChange = () => {
+      document.dispatchEvent(new Event('visibilitychange'))
+    }
+
+    beforeEach(() => {
+      request = vi.fn(async () => ({ release: async () => {} }))
+      Object.defineProperty(navigator, 'wakeLock', {
+        configurable: true,
+        value: { request },
+      })
+      setVisibilityState('visible')
+    })
+
+    afterEach(() => {
+      Reflect.deleteProperty(navigator as unknown as Record<string, unknown>, 'wakeLock')
+      Reflect.deleteProperty(document, 'visibilityState')
+    })
+
+    // The setMultiplayerMode idiom from the quizmaster tests above: the
+    // roster must exist (>= 2 players) before the mode is set, and a second
+    // setSetup at the same player count leaves an explicit mode alone.
+    function startQuizmasterGame(count: number) {
+      const store = useGameStore()
+      store.setSetup({ players: 2, count })
+      store.setMultiplayerMode('quizmaster')
+      store.setSetup({ players: 2, count })
+      store.startGame()
+      return store
+    }
+
+    it('re-requests the lock when the board becomes visible again after a hide', () => {
+      const store = startQuizmasterGame(2)
+      expect(store.mode).toBe('quizmaster')
+      expect(store.currentView).toBe('app-game-board')
+      // Game start acquired the lock once.
+      expect(request).toHaveBeenCalledTimes(1)
+      // App switch: tab hidden, the browser releases the sentinel. Nothing
+      // re-acquires while the page stays hidden.
+      setVisibilityState('hidden')
+      fireVisibilityChange()
+      expect(request).toHaveBeenCalledTimes(1)
+      // Back on the board: the lock comes back.
+      setVisibilityState('visible')
+      fireVisibilityChange()
+      expect(request).toHaveBeenCalledTimes(2)
+    })
+
+    it('re-requests after a resume too: the saved-game path gets the same guarantee', () => {
+      startQuizmasterGame(2)
+      setActivePinia(createPinia())
+      const fresh = useGameStore()
+      expect(fresh.resumeGame()).toBe(true)
+      // Original start + the resume's own request.
+      expect(request).toHaveBeenCalledTimes(2)
+      // A hide/visible cycle mid-round re-acquires on the restored game.
+      setVisibilityState('hidden')
+      fireVisibilityChange()
+      setVisibilityState('visible')
+      fireVisibilityChange()
+      expect(request).toHaveBeenCalledTimes(3)
+    })
+
+    it('does not re-acquire after game over or when back on the menu', () => {
+      const store = startQuizmasterGame(1)
+      expect(request).toHaveBeenCalledTimes(1)
+      // Single round: game over, the lock was released on purpose.
+      store.next()
+      expect(store.isGameOver).toBe(true)
+      fireVisibilityChange() // document is 'visible', but the game is over
+      expect(request).toHaveBeenCalledTimes(1)
+      // Leaving to the menu: no game on screen, no lock to keep.
+      store.resetGame()
+      store.newGame()
+      expect(store.currentView).toBe('app-intro')
+      fireVisibilityChange()
+      expect(request).toHaveBeenCalledTimes(1)
+    })
+
+    it('pass-and-play and solo games never acquire or re-acquire', () => {
+      const store = useGameStore()
+      store.setSetup({ players: 2 })
+      store.setMultiplayerMode('pass-and-play')
+      store.setSetup({ players: 2 })
+      store.startGame()
+      expect(store.mode).toBe('pass-and-play')
+      // requestWakeLock no-ops outside quizmaster mode...
+      expect(request).toHaveBeenCalledTimes(0)
+      // ...and the visibilitychange handler cannot acquire either.
+      fireVisibilityChange()
+      expect(request).toHaveBeenCalledTimes(0)
+
+      const solo = useGameStore()
+      solo.setSetup({ players: 1 })
+      solo.startGame()
+      expect(solo.mode).toBe('solo')
+      fireVisibilityChange()
+      expect(request).toHaveBeenCalledTimes(0)
     })
   })
 
