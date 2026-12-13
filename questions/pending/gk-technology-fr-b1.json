@@ -1,0 +1,667 @@
+[
+  {
+    "id": "tech-fr-0017",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Qui a forgé le mot « ordinateur » en 1955, à la demande d'IBM France ?",
+    "correct_answer": "Jacques Perret",
+    "incorrect_answers": [
+      "Émile Littré",
+      "Ferdinand Brunot",
+      "Alain Rey",
+      "Maître Capello"
+    ],
+    "explanation": "Le philologue Jacques Perret propose le mot « ordinateur » dans une lettre du 16 avril 1955, à la demande d'IBM France qui cherchait un équivalent français de « computer ».",
+    "source_url": "https://fr.wikipedia.org/wiki/Ordinateur",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0018",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Quelle mathématicienne, fille du poète Lord Byron, est considérée comme l'auteure du premier programme de l'histoire ?",
+    "correct_answer": "Ada Lovelace",
+    "incorrect_answers": [
+      "Sophie Germain",
+      "Mary Somerville",
+      "Émilie du Châtelet",
+      "La muse du British Museum"
+    ],
+    "explanation": "Ada Lovelace publie en 1843, dans ses notes sur la machine analytique de Charles Babbage, le premier algorithme pensé pour une machine ; le langage Ada porte son nom.",
+    "source_url": "https://fr.wikipedia.org/wiki/Ada_Lovelace",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0019",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Quel mathématicien anglais conçoit dans les années 1830 la « machine analytique », un calculateur mécanique programmable ?",
+    "correct_answer": "Charles Babbage",
+    "incorrect_answers": [
+      "Michael Faraday",
+      "George Boole",
+      "William Whewell",
+      "Le cousin mécanicien de Frankenstein"
+    ],
+    "explanation": "Charles Babbage conçoit la machine analytique, un calculateur à vapeur programmé par cartes perforées empruntées au métier Jacquard ; elle n'est jamais achevée de son vivant.",
+    "source_url": "https://fr.wikipedia.org/wiki/Charles_Babbage",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0020",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Quel insecte, extrait d'un relais du Harvard Mark II en 1947, est resté collé au journal de bord comme premier « bug » ?",
+    "correct_answer": "Un papillon de nuit",
+    "incorrect_answers": [
+      "Un cafard",
+      "Une araignée",
+      "Un moustique",
+      "Un stagiaire affamé"
+    ],
+    "explanation": "En 1947, les opérateurs du Harvard Mark II collent au journal de bord un papillon de nuit trouvé dans un relais avec la note « First actual case of bug being found » ; Grace Hopper a popularisé cette anecdote.",
+    "source_url": "https://en.wikipedia.org/wiki/Software_bug",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0021",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Quel langage de programmation, créé à partir de 1959, reste le socle de nombreux systèmes bancaires ?",
+    "correct_answer": "COBOL",
+    "incorrect_answers": [
+      "FORTRAN",
+      "ALGOL",
+      "BASIC",
+      "COFFEE, avec deux sucres"
+    ],
+    "explanation": "Le COBOL (COmmon Business Oriented Language), né en 1959 et inspiré du FLOW-MATIC de Grace Hopper, gère encore des millions de lignes de code dans la banque et l'assurance.",
+    "source_url": "https://fr.wikipedia.org/wiki/Cobol",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0022",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Quel langage, créé par Dennis Ritchie en 1972 aux Bell Labs, sert à réécrire le système Unix ?",
+    "correct_answer": "Le langage C",
+    "incorrect_answers": [
+      "Le langage B",
+      "Le langage F",
+      "Le langage K",
+      "Le langage des signaux fumants"
+    ],
+    "explanation": "Dennis Ritchie développe le langage C aux Bell Labs à partir de 1972 ; Unix, d'abord écrit en assembleur, est réécrit en C et le langage devient universel.",
+    "source_url": "https://fr.wikipedia.org/wiki/C_(langage)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0023",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "En hommage à quelle troupe d'humoristes britanniques Guido van Rossum a-t-il nommé le langage Python ?",
+    "correct_answer": "Monty Python",
+    "incorrect_answers": [
+      "Monty Hall",
+      "Monty Burns",
+      "Flying Circus Airways",
+      "Un boa très célèbre"
+    ],
+    "explanation": "Guido van Rossum, amateur des Monty Python, baptise son langage « Python » en 1991 pour l'humour du nom, bien avant que les serpents n'en deviennent le logo officieux.",
+    "source_url": "https://fr.wikipedia.org/wiki/Python_(langage)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0024",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Quel code de caractères, normalisé en 1963, représente le texte sur 7 bits ?",
+    "correct_answer": "ASCII",
+    "incorrect_answers": [
+      "EBCDIC",
+      "Baudot",
+      "UTF-16",
+      "Le morse, très strict"
+    ],
+    "explanation": "L'American Standard Code for Information Interchange, normalisé dès 1963, code 128 caractères sur 7 bits et reste la base des encodages de texte modernes.",
+    "source_url": "https://fr.wikipedia.org/wiki/American_Standard_Code_for_Information_Interchange",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0025",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "De quels deux mots le terme « modem » est-il la contraction ?",
+    "correct_answer": "Modulateur-démodulateur",
+    "incorrect_answers": [
+      "Modérateur-démolisseur",
+      "Module-décodeur",
+      "Moteur-démarreur",
+      "Maurice, le déménageur"
+    ],
+    "explanation": "Le modem, contraction de « modulateur-démodulateur », convertit les données numériques en signaux analogiques pour passer sur la ligne téléphonique, et inversement.",
+    "source_url": "https://fr.wikipedia.org/wiki/Modem",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0026",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Quel ingénieur d'Intel, co-inventeur de l'USB, est devenu le héros d'une publicité de la marque en 2009 ?",
+    "correct_answer": "Ajay Bhatt",
+    "incorrect_answers": [
+      "Satya Nadella",
+      "Vinod Khosla",
+      "Ravi Shankar",
+      "Le premier câble venu"
+    ],
+    "explanation": "Ajay Bhatt définit l'USB chez Intel à la fin des années 1990 ; Intel le met en scène dans une publicité de 2009 qui le rend célèbre du jour au lendemain.",
+    "source_url": "https://fr.wikipedia.org/wiki/Ajay_Bhatt",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0027",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Quelle entreprise lance en 1956 le premier disque dur, d'une capacité d'environ cinq millions de caractères ?",
+    "correct_answer": "IBM",
+    "incorrect_answers": [
+      "Remington Rand",
+      "Bull",
+      "General Electric",
+      "Un coffre-fort très organisé"
+    ],
+    "explanation": "L'IBM 350, premier disque dur, équipe le RAMAC 305 en 1956 : cinq millions de caractères sur 50 disques de 24 pouces de diamètre.",
+    "source_url": "https://fr.wikipedia.org/wiki/Disque_dur",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0028",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Dans quel domaine britannique les décrypteurs, dont Alan Turing, ont-ils cassé le code de la machine Enigma ?",
+    "correct_answer": "Bletchley Park",
+    "incorrect_answers": [
+      "Sandhurst",
+      "Portsmouth",
+      "Whitehall",
+      "Le château de Dumbledore"
+    ],
+    "explanation": "À Bletchley Park, les « bombes » mécaniques déchiffrent les messages codés par les Enigma allemandes ; le renseignement issu de ces décryptages porte le nom de code « Ultra ».",
+    "source_url": "https://fr.wikipedia.org/wiki/Bletchley_Park",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0029",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Dans quels laboratoires américains le transistor est-il inventé en décembre 1947 ?",
+    "correct_answer": "Les Laboratoires Bell",
+    "incorrect_answers": [
+      "Les laboratoires RCA",
+      "Les ateliers Philips",
+      "L'université Stanford",
+      "Un garage de la Silicon Valley"
+    ],
+    "explanation": "John Bardeen, Walter Brattain et William Shockley inventent le transistor aux Laboratoires Bell en décembre 1947, et reçoivent le prix Nobel de physique en 1956.",
+    "source_url": "https://fr.wikipedia.org/wiki/Transistor",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0030",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Quel réseau, relié à ses premiers nœuds en 1969, est considéré comme l'ancêtre d'Internet ?",
+    "correct_answer": "ARPANET",
+    "incorrect_answers": [
+      "BITNET",
+      "Usenet",
+      "Fidonet",
+      "Le réseau de la tour Eiffel"
+    ],
+    "explanation": "ARPANET relie ses quatre premiers nœuds en 1969 ; le tout premier message, envoyé de l'UCLA vers le Stanford Research Institute, plante après les deux lettres « LO ».",
+    "source_url": "https://fr.wikipedia.org/wiki/ARPANET",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0031",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Qui choisit l'arobase pour séparer l'utilisateur du nom de machine dans la première adresse électronique, en 1971 ?",
+    "correct_answer": "Ray Tomlinson",
+    "incorrect_answers": [
+      "Vint Cerf",
+      "Bob Kahn",
+      "Paul Mockapetris",
+      "L'arobasieur en chef"
+    ],
+    "explanation": "En 1971, Ray Tomlinson envoie le premier courrier entre deux machines d'ARPANET et choisit l'arobase, l'un des rares signes alors absent des noms d'utilisateurs.",
+    "source_url": "https://fr.wikipedia.org/wiki/Ray_Tomlinson",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0032",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Quel produit en conserve, chanté en chœur par des Vikings dans un sketch des Monty Python, a donné son nom au courrier indésirable ?",
+    "correct_answer": "Le porc en conserve Spam",
+    "incorrect_answers": [
+      "Le corned beef",
+      "La sardine en boîte",
+      "Le pâté de foie",
+      "La soupe chantée par des crustacés"
+    ],
+    "explanation": "Dans le sketch « Spam » des Monty Python, des Vikings noient la conversation en chantant « Spam » à répétition ; les usagers des forums y ont vu l'image du courrier non sollicité.",
+    "source_url": "https://fr.wikipedia.org/wiki/Spam",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0033",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Quel chercheur de l'université Carnegie Mellon propose le premier émoticône textuel, « :-) », en 1982 ?",
+    "correct_answer": "Scott Fahlman",
+    "incorrect_answers": [
+      "Donald Knuth",
+      "Noam Chomsky",
+      "Ray Kurzweil",
+      "Monsieur Bonhomme-jaune"
+    ],
+    "explanation": "Le 19 septembre 1982, Scott Fahlman propose « :-) » sur un forum de Carnegie Mellon pour marquer l'humour ; le « :-( » des messages tristes suit dans la même discussion.",
+    "source_url": "https://fr.wikipedia.org/wiki/Émoticône",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0034",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "En quelle année Wikipédia est-elle fondée par Jimmy Wales et Larry Sanger ?",
+    "correct_answer": "2001",
+    "incorrect_answers": [
+      "1996",
+      "1999",
+      "2004",
+      "L'an 2000, à minuit pile"
+    ],
+    "explanation": "Wikipédia est lancée le 15 janvier 2001 par Jimmy Wales et Larry Sanger, d'abord comme complément libre de l'encyclopédie Nupedia.",
+    "source_url": "https://fr.wikipedia.org/wiki/Wikipédia",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0035",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "De quel mot désignant le nombre 10 puissance 100 le nom « Google » est-il une déformation ?",
+    "correct_answer": "Googol",
+    "incorrect_answers": [
+      "Googleplex",
+      "Gogol",
+      "Gigagol",
+      "Le nombre de pixels d'une selfie"
+    ],
+    "explanation": "Le googol vaut 10 puissance 100 ; le nom « Google », orthographié ainsi par jeu, suggère une ambition de classement du savoir gigantesque.",
+    "source_url": "https://fr.wikipedia.org/wiki/Gogol_(nombre)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0036",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Quel navigateur, lancé en 1994, domine le Web avant la guerre des navigateurs ?",
+    "correct_answer": "Netscape",
+    "incorrect_answers": [
+      "Internet Explorer",
+      "Mosaic",
+      "Opera",
+      "Le Minitel version voyage"
+    ],
+    "explanation": "Netscape Navigator, publié fin 1994, occupe jusqu'à 90 % du marché au milieu des années 1990, avant que la guerre des navigateurs lancée par Internet Explorer ne l'érode.",
+    "source_url": "https://fr.wikipedia.org/wiki/Netscape_Navigator",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0037",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Quel nom de domaine, enregistré le 15 mars 1985, est le plus ancien domaine toujours enregistré ?",
+    "correct_answer": "symbolics.com",
+    "incorrect_answers": [
+      "ibm.com",
+      "microsoft.com",
+      "google.com",
+      "dispo-encore-enfin.fr"
+    ],
+    "explanation": "Le 15 mars 1985, le fabricant d'ordinateurs Symbolics enregistre symbolics.com, premier domaine .com ; il reste le plus ancien nom de domaine encore enregistré.",
+    "source_url": "https://en.wikipedia.org/wiki/Symbolics",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0038",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "De quel mot anglais désignant la pêche le terme « phishing » dérive-t-il ?",
+    "correct_answer": "Fishing",
+    "incorrect_answers": [
+      "Fitting",
+      "Whishing",
+      "Finishing",
+      "La pêche au trésor du capitaine Crochet"
+    ],
+    "explanation": "« Phishing » détourne « fishing » : les fraudeurs jettent des hameçons, des messages trompeurs, pour capturer identifiants et cartes bancaires ; le « ph » vient du jargon pirate.",
+    "source_url": "https://fr.wikipedia.org/wiki/Hameçonnage",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0039",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "De quelle expression, littéralement « journal du Web », le mot « blog » est-il la contraction ?",
+    "correct_answer": "Weblog",
+    "incorrect_answers": [
+      "Netlog",
+      "Webzine",
+      "Webmail",
+      "Le carnet du webmaster"
+    ],
+    "explanation": "Jorn Barger invente « weblog » en 1997 ; Peter Merholz le scinde en « we blog » en 1999, donnant aux blogs leur nom et aux blogueurs leur verbe.",
+    "source_url": "https://fr.wikipedia.org/wiki/Blog",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0040",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Quel satellite soviétique, lancé le 4 octobre 1957, ouvre l'ère spatiale ?",
+    "correct_answer": "Spoutnik 1",
+    "incorrect_answers": [
+      "Spoutnik 2",
+      "Explorer 1",
+      "Vostok 1",
+      "Le frisbee de Baïkonour"
+    ],
+    "explanation": "Spoutnik 1, boule métallique de 58 centimètres lancée le 4 octobre 1957 depuis Baïkonour, émet des bips radio entendus dans le monde entier et déclenche la crise Spoutnik aux États-Unis.",
+    "source_url": "https://fr.wikipedia.org/wiki/Spoutnik_1",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0041",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Quelle chienne devient le premier animal en orbite à bord de Spoutnik 2, en novembre 1957 ?",
+    "correct_answer": "Laïka",
+    "incorrect_answers": [
+      "Belka",
+      "Strelka",
+      "Albina",
+      "Le chien du voisin, très méchant"
+    ],
+    "explanation": "Laïka, chienne du programme spatial soviétique, devient le premier être vivant mis en orbite le 3 novembre 1957 à bord de Spoutnik 2, où elle meurt.",
+    "source_url": "https://fr.wikipedia.org/wiki/Laïka",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0042",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Quel cosmonaute devient le premier humain dans l'espace, le 12 avril 1961 ?",
+    "correct_answer": "Youri Gagarine",
+    "incorrect_answers": [
+      "German Titov",
+      "Alexeï Leonov",
+      "Neil Armstrong",
+      "Le cosmonaute de l'Expo 58"
+    ],
+    "explanation": "Le 12 avril 1961, Youri Gagarine devient le premier homme à voyager dans l'espace et à effectuer une orbite autour de la Terre ; son « Et c'est parti ! » (Поехали!) au décollage est resté célèbre.",
+    "source_url": "https://fr.wikipedia.org/wiki/Youri_Gagarine",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0043",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Quelle ancienne parachutiste, ouvrière textile, devient la première femme dans l'espace en juin 1963 ?",
+    "correct_answer": "Valentina Terechkova",
+    "incorrect_answers": [
+      "Svetlana Savitskaïa",
+      "Sally Ride",
+      "Claudie Haigneré",
+      "La cosmonaute de carte postale"
+    ],
+    "explanation": "Valentina Terechkova, parachutiste amateur recrutée pour cette qualité, orbite 48 fois à bord de Vostok 6 du 16 au 19 juin 1963 ; aucune femme ne repartira dans l'espace avant 1982.",
+    "source_url": "https://fr.wikipedia.org/wiki/Valentina_Terechkova",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0044",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Sur quelle mer lunaire le module lunaire Eagle se pose-t-il le 20 juillet 1969 ?",
+    "correct_answer": "La mer de la Tranquillité",
+    "incorrect_answers": [
+      "La mer des Tempêtes",
+      "L'océan des Tempêtes",
+      "La mer de la Sérénité",
+      "La piscine d'Armstrong"
+    ],
+    "explanation": "Le 20 juillet 1969, Eagle se pose dans la mer de la Tranquillité ; Armstrong et Aldrin y passent environ une journée, tandis que Michael Collins les attend en orbite lunaire.",
+    "source_url": "https://fr.wikipedia.org/wiki/Apollo_11",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0045",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Quelle fusée allemande, mise au point à Peenemünde sous la direction de Wernher von Braun, est directement à l'origine des lanceurs qui ont ouvert l'ère spatiale ?",
+    "correct_answer": "Le V2",
+    "incorrect_answers": [
+      "Le V1",
+      "La Saturn V",
+      "Le Redstone",
+      "Le fusil spatial de James Bond"
+    ],
+    "explanation": "Le V2, mis au point à Peenemünde par l'équipe de Wernher von Braun, est directement à l'origine des missiles balistiques intercontinentaux, mais aussi du vol spatial et de la conquête de l'espace.",
+    "source_url": "https://fr.wikipedia.org/wiki/V2_(missile)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0046",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Depuis quelle base spatiale de Guyane les fusées Ariane décollent-elles ?",
+    "correct_answer": "Kourou",
+    "incorrect_answers": [
+      "Cayenne",
+      "Baïkonour",
+      "Saint-Laurent-du-Maroni",
+      "La base de loisirs de la Guyane"
+    ],
+    "explanation": "Le Centre spatial guyanais, ouvert à Kourou en 1968, est choisi pour sa proximité de l'équateur, qui donne un supplément de vitesse aux fusées au lancement.",
+    "source_url": "https://fr.wikipedia.org/wiki/Centre_spatial_guyanais",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0047",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "En quelle année le télescope spatial Hubble est-il placé en orbite par la navette Discovery ?",
+    "correct_answer": "1990",
+    "incorrect_answers": [
+      "1986",
+      "1993",
+      "1981",
+      "L'année dernière, presque"
+    ],
+    "explanation": "Hubble, lancé le 24 avril 1990 par Discovery, souffre d'un miroir à l'aberration sphérique, corrigé par les astronautes lors d'une mission d'entretien en 1993.",
+    "source_url": "https://fr.wikipedia.org/wiki/Hubble_(télescope_spatial)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0048",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Quelle sonde, lancée en 1977, devient le 18 novembre 2026 le premier objet d'origine humaine à dépasser une distance d'un jour-lumière de la Terre ?",
+    "correct_answer": "Voyager 1",
+    "incorrect_answers": [
+      "Voyager 2",
+      "Pioneer 10",
+      "New Horizons",
+      "La bouée du lac Baïkal"
+    ],
+    "explanation": "Lancée en 1977, Voyager 1 a quitté l'héliosphère en août 2012 et progresse dans le milieu interstellaire ; le 18 novembre 2026, elle devient le premier objet d'origine humaine à dépasser une distance d'un jour-lumière de la Terre.",
+    "source_url": "https://fr.wikipedia.org/wiki/Voyager_1",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0049",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Quel module, lancé le 20 novembre 1998, constitue le premier élément de la Station spatiale internationale ?",
+    "correct_answer": "Zarya",
+    "incorrect_answers": [
+      "Zvezda",
+      "Unity",
+      "Columbus",
+      "Le transat orbital de luxe"
+    ],
+    "explanation": "Zarya, module russe financé par les États-Unis, est lancé le 20 novembre 1998 et amorce l'assemblage de l'ISS ; Zvezda, l'habitacle de service, le rejoint en 2000.",
+    "source_url": "https://fr.wikipedia.org/wiki/Station_spatiale_internationale",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0050",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Quel atterrisseur de la sonde européenne Rosetta se pose le 12 novembre 2014 sur la comète Tchouri ?",
+    "correct_answer": "Philae",
+    "incorrect_answers": [
+      "Beagle 2",
+      "Huygens",
+      "Rosetta",
+      "Le klaxon de la comète"
+    ],
+    "explanation": "Le 12 novembre 2014, Philae se détache de Rosetta et se pose sur la comète 67P/Tchourioumov-Guérassimenko ; il rebondit et finit à l'ombre, avant de se réveiller brièvement en 2015.",
+    "source_url": "https://fr.wikipedia.org/wiki/Rosetta_(sonde_spatiale)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0051",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Quel satellite, lancé en juillet 1962, permet la première retransmission télévisée en direct en mondovision ?",
+    "correct_answer": "Telstar 1",
+    "incorrect_answers": [
+      "Echo 1",
+      "Early Bird",
+      "Syncom 3",
+      "L'antenne du voisin"
+    ],
+    "explanation": "Telstar 1, lancé le 10 juillet 1962, permet la première retransmission télévisée en direct en mondovision ; touché par les radiations, il perd ses transistors d'émission quelques mois plus tard.",
+    "source_url": "https://fr.wikipedia.org/wiki/Telstar_1",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  }
+]
