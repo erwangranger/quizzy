@@ -35,11 +35,11 @@ if (!Array.isArray(data)) {
 
 // Aligned with normalizeCustomQuestion (src/customBank.ts): missing or blank
 // explanations are normalized to '' and stay playable, so only a present,
-// over-long explanation can still get a question dropped. The two things the
+// over-long explanation can still get a question dropped. The things the
 // app DOES drop at runtime (an incorrect answer equal to the correct answer,
-// duplicate ids/texts) are checked here so a broken bank never becomes a
-// broken link. scripts/validate-questions.mjs is the stricter arbiter for
-// banks checked into the repo.
+// non-distinct distractors, duplicate ids/texts) are checked here so a
+// broken bank never becomes a broken link. scripts/validate-questions.mjs
+// is the stricter arbiter for banks checked into the repo.
 const issues = []
 const seenIds = new Map()
 const seenTexts = new Map()
@@ -53,6 +53,10 @@ for (const [index, q] of data.entries()) {
   if (!Array.isArray(q.incorrect_answers) || q.incorrect_answers.length !== 4) issues.push(`question ${index}: incorrect_answers must have exactly 4 items`)
   else {
     if (q.incorrect_answers.some((a) => typeof a !== 'string' || a.trim().length === 0)) issues.push(`question ${index}: incorrect_answers items must be non-empty strings`)
+    if (q.incorrect_answers.every((a) => typeof a === 'string')) {
+      const distinct = new Set(q.incorrect_answers.map((a) => a.trim()))
+      if (distinct.size !== 4) issues.push(`question ${index}: incorrect_answers must be 4 distinct values (found ${distinct.size} distinct after trim)`)
+    }
     if (typeof q.correct_answer === 'string') {
       for (const a of q.incorrect_answers) {
         if (a === q.correct_answer) issues.push(`question ${index}: incorrect answer equals the correct answer ("${a}")`)
