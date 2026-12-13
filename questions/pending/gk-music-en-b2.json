@@ -1,0 +1,667 @@
+[
+  {
+    "id": "musi-0054",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "How many pedals does a concert pedal harp have?",
+    "correct_answer": "7",
+    "incorrect_answers": [
+      "5",
+      "9",
+      "12",
+      "One per mood"
+    ],
+    "explanation": "The pedal harp contains seven pedals, each affecting the tuning of all strings of one pitch class, which lets it play a wide classical repertoire.",
+    "source_url": "https://en.wikipedia.org/wiki/Harp",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0055",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "What fitting supports a modern cello's weight on the floor?",
+    "correct_answer": "An endpin",
+    "incorrect_answers": [
+      "A chinrest",
+      "A shoulder rest",
+      "A foot pedal",
+      "A tiny butler"
+    ],
+    "explanation": "Similar to the double bass, the cello has an endpin that rests on the floor to support the instrument's weight; modern cellos carry one at the bottom.",
+    "source_url": "https://en.wikipedia.org/wiki/Cello",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0056",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "The accordion sounds when its bellows push air past which parts?",
+    "correct_answer": "Free reeds",
+    "incorrect_answers": [
+      "Vibrating strings",
+      "Struck metal bars",
+      "A rotating cylinder",
+      "The player's dinner"
+    ],
+    "explanation": "Accordions are bellows-driven free-reed aerophones, producing sound as air flows past a reed held in a frame.",
+    "source_url": "https://en.wikipedia.org/wiki/Accordion",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0057",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "In which Pacific archipelago was the ukulele, an instrument of Portuguese origin, popularized?",
+    "correct_answer": "Hawaii",
+    "incorrect_answers": [
+      "Tahiti",
+      "Fiji",
+      "Samoa",
+      "The Shetland Islands"
+    ],
+    "explanation": "The ukulele is of Portuguese origin, based on small guitar-like instruments such as the machete, and was popularized in Hawaii in the 19th century.",
+    "source_url": "https://en.wikipedia.org/wiki/Ukulele",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0058",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Which orchestral woodwind is an edge-blown aerophone that needs no reed?",
+    "correct_answer": "The flute",
+    "incorrect_answers": [
+      "The oboe",
+      "The clarinet",
+      "The bassoon",
+      "The kazoo"
+    ],
+    "explanation": "In the Hornbostel-Sachs classification, flutes are edge-blown aerophones: a narrow stream of air is directed against an edge, with no vibrating reed.",
+    "source_url": "https://en.wikipedia.org/wiki/Flute",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0059",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Which large woodwind sounds through a double reed, as the oboe also does?",
+    "correct_answer": "The bassoon",
+    "incorrect_answers": [
+      "The clarinet",
+      "The saxophone",
+      "The recorder",
+      "The hoover"
+    ],
+    "explanation": "The bassoon is a double-reed woodwind: like the oboe, its tone comes from a double reed rather than a single reed or an edge.",
+    "source_url": "https://en.wikipedia.org/wiki/Bassoon",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0060",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Which Central American country proclaimed the marimba its national instrument in 1821?",
+    "correct_answer": "Guatemala",
+    "incorrect_answers": [
+      "Honduras",
+      "El Salvador",
+      "Belize",
+      "Wakanda"
+    ],
+    "explanation": "In 1821, the marimba was proclaimed the national instrument of Guatemala in its independence proclamation.",
+    "source_url": "https://en.wikipedia.org/wiki/Marimba",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0061",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Which 13-string zither, played with fingerpicks, is the national instrument of Japan?",
+    "correct_answer": "The koto",
+    "incorrect_answers": [
+      "The shamisen",
+      "The shakuhachi",
+      "The taiko",
+      "The karaoke machine"
+    ],
+    "explanation": "The koto, derived from the Chinese guzheng, is Japan's national instrument; its most common type uses 13 strings plucked with three fingerpicks.",
+    "source_url": "https://en.wikipedia.org/wiki/Koto_(instrument)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0062",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "The steelpan, built from oil drums, is the national instrument of which Caribbean nation?",
+    "correct_answer": "Trinidad and Tobago",
+    "incorrect_answers": [
+      "Jamaica",
+      "Barbados",
+      "The Bahamas",
+      "The Isle of Man"
+    ],
+    "explanation": "Trinidad and Tobago declared the steelpan its national instrument in 1992; early steelbands formed as orchestras of frying pans, dustbin lids and oil drums.",
+    "source_url": "https://en.wikipedia.org/wiki/Steelpan",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0063",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "The didgeridoo's hollow bore is the work of which insects at large in eucalyptus trees?",
+    "correct_answer": "Termites",
+    "incorrect_answers": [
+      "Carpenter ants",
+      "Bark beetles",
+      "Wood wasps",
+      "Industrious beavers"
+    ],
+    "explanation": "Didgeridoo makers seek suitably hollow live trees in areas with obvious termite activity; termites attack the living eucalyptus and hollow out the bore.",
+    "source_url": "https://en.wikipedia.org/wiki/Didgeridoo",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0064",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Which kind of control ran the oscillator and filter modules of Robert Moog's 1964 synthesizer?",
+    "correct_answer": "Voltage-controlled",
+    "incorrect_answers": [
+      "Spring-driven",
+      "Hand-cranked",
+      "Steam-powered",
+      "Mood-controlled"
+    ],
+    "explanation": "The Moog synthesizer, a modular synthesizer invented by American engineer Robert Moog in 1964, used voltage-controlled modules, oscillators and filters included.",
+    "source_url": "https://en.wikipedia.org/wiki/Moog_synthesizer",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0065",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "A musical staff has how many lines?",
+    "correct_answer": "5",
+    "incorrect_answers": [
+      "4",
+      "6",
+      "7",
+      "One per finger"
+    ],
+    "explanation": "The standard staff is a set of five horizontal lines with spaces between them, each line and space representing a different musical pitch.",
+    "source_url": "https://en.wikipedia.org/wiki/Staff_(music)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0066",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "What is the interval from one C up to the next C called?",
+    "correct_answer": "An octave",
+    "incorrect_answers": [
+      "A fifth",
+      "A fourth",
+      "A sixth",
+      "An octopus"
+    ],
+    "explanation": "The octave takes its name from the Latin octavus, meaning eighth, and is the interval between one pitch and another with double its frequency.",
+    "source_url": "https://en.wikipedia.org/wiki/Octave",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0067",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Which Italian tempo marking, meaning cheerful, calls for a fast, lively pace?",
+    "correct_answer": "Allegro",
+    "incorrect_answers": [
+      "Adagio",
+      "Andante",
+      "Presto",
+      "Al dente"
+    ],
+    "explanation": "Well-known Italian tempo indications include Allegro (English: cheerful), Andante (walking-pace) and Presto (quickly); presto is the faster of the two quick marks.",
+    "source_url": "https://en.wikipedia.org/wiki/Tempo",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0068",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Which Italian term tells a string player to return to bowing after pizzicato?",
+    "correct_answer": "Arco",
+    "incorrect_answers": [
+      "Legato",
+      "Tremolo",
+      "Vibrato",
+      "Arcade"
+    ],
+    "explanation": "Pizzicato, roughly translated as plucked, is ended when a return to bowing is indicated by the Italian term arco.",
+    "source_url": "https://en.wikipedia.org/wiki/Pizzicato",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0069",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "In a time signature, what does the bottom number specify?",
+    "correct_answer": "The note value that gets one beat",
+    "incorrect_answers": [
+      "The number of beats per measure",
+      "The tempo in beats per minute",
+      "How loud each beat is played",
+      "Which beat is the coolest"
+    ],
+    "explanation": "The bottom numeral of a time signature names the note value that carries the beat, while the top number counts how many of them fill each measure.",
+    "source_url": "https://en.wikipedia.org/wiki/Time_signature",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0070",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "In sheet music, the plain symbol C is shorthand for which time signature?",
+    "correct_answer": "4/4, common time",
+    "incorrect_answers": [
+      "2/2, cut time",
+      "3/4, waltz time",
+      "6/8, compound time",
+      "Coffee time"
+    ],
+    "explanation": "The plain C symbol has come to mean 4/4, or common time; a C cut through by a vertical line instead means cut time, 2/2.",
+    "source_url": "https://en.wikipedia.org/wiki/Alla_breve",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0071",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "What is the smallest interval commonly used in Western music?",
+    "correct_answer": "A semitone",
+    "incorrect_answers": [
+      "A whole tone",
+      "A microtone",
+      "A quarter tone",
+      "A nervous glance"
+    ],
+    "explanation": "Semitones are the smallest intervals commonly used in Western harmony and melody; each whole tone divides into two of them.",
+    "source_url": "https://en.wikipedia.org/wiki/Semitone",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0072",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Which four players make up a string quartet?",
+    "correct_answer": "Two violinists, a violist and a cellist",
+    "incorrect_answers": [
+      "Two violinists, a cellist and a bassist",
+      "A violinist, two violists and a cellist",
+      "A violinist, a violist, a cellist and a bassist",
+      "Two violinists, a banjoist and a thereminist"
+    ],
+    "explanation": "The associated musical ensemble consists of two violinists, a violist and a cellist, four broadly similar instruments whose writing both constrains and tests a composer.",
+    "source_url": "https://en.wikipedia.org/wiki/String_quartet",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0073",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Which notation mark, nicknamed the birdseye, tells a performer to hold a note longer than written?",
+    "correct_answer": "A fermata",
+    "incorrect_answers": [
+      "A crescendo",
+      "A segno",
+      "A da capo",
+      "A snooze button"
+    ],
+    "explanation": "The fermata, also known as a hold or pause and colloquially a birdseye, is held longer at the performer's discretion, with twice as long a common choice.",
+    "source_url": "https://en.wikipedia.org/wiki/Fermata",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0074",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Which two intervals above the root form a major triad?",
+    "correct_answer": "A major third and a perfect fifth",
+    "incorrect_answers": [
+      "A minor third and a perfect fifth",
+      "A major third and a minor sixth",
+      "A perfect fourth and a major sixth",
+      "A wing and a prayer"
+    ],
+    "explanation": "Major triads contain a major third and a perfect fifth above the root, symbolized R 3 5, or 0-4-7 as semitones.",
+    "source_url": "https://en.wikipedia.org/wiki/Triad_(music)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0075",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Which minor key shares C major's key signature of no sharps and no flats?",
+    "correct_answer": "A minor",
+    "incorrect_answers": [
+      "E minor",
+      "D minor",
+      "B minor",
+      "Z minor"
+    ],
+    "explanation": "The relative of C major is A minor, with no sharps or flats in either key signature.",
+    "source_url": "https://en.wikipedia.org/wiki/Relative_key",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0076",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "What term names a short, recurring musical phrase associated with a particular person, place, or idea?",
+    "correct_answer": "A leitmotif",
+    "incorrect_answers": [
+      "An ostinato",
+      "A cadenza",
+      "A libretto",
+      "An encore"
+    ],
+    "explanation": "A leitmotif is a short, recurring musical phrase associated with a particular person, place, or idea, closely related to the idee fixe.",
+    "source_url": "https://en.wikipedia.org/wiki/Leitmotif",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0077",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Which Jamaican style was both a successor of ska and a precursor to reggae?",
+    "correct_answer": "Rocksteady",
+    "incorrect_answers": [
+      "Mento",
+      "Dub",
+      "Dancehall",
+      "Limbo"
+    ],
+    "explanation": "Rocksteady, a successor of ska and a precursor to reggae, was the dominant style of music in Jamaica for nearly two years in the mid-1960s.",
+    "source_url": "https://en.wikipedia.org/wiki/Rocksteady",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0078",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Early tango was played by European immigrants in Buenos Aires and which other city?",
+    "correct_answer": "Montevideo",
+    "incorrect_answers": [
+      "Rosario",
+      "Córdoba",
+      "Valparaíso",
+      "Port Royal"
+    ],
+    "explanation": "Early tango was played by European immigrants in Buenos Aires and Montevideo; the first generation of Buenos Aires tango players was called the Guardia Vieja, the Old Guard.",
+    "source_url": "https://en.wikipedia.org/wiki/Tango_music",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0079",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Flamenco developed within the gitano culture of which Spanish region?",
+    "correct_answer": "Andalusia",
+    "incorrect_answers": [
+      "Catalonia",
+      "Galicia",
+      "The Basque Country",
+      "The Algarve"
+    ],
+    "explanation": "Flamenco developed within the gitano culture of the Andalusian region of southern Spain, with a historical presence also in Extremadura.",
+    "source_url": "https://en.wikipedia.org/wiki/Flamenco",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0080",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Which Portuguese music genre's signature mood is the bittersweet longing called saudade?",
+    "correct_answer": "Fado",
+    "incorrect_answers": [
+      "Morna",
+      "Sevillanas",
+      "Choro",
+      "The hokey cokey"
+    ],
+    "explanation": "Fado's characteristic feeling is loosely captured by the Portuguese word saudade, a longing symbolizing a permanent, irreparable loss.",
+    "source_url": "https://en.wikipedia.org/wiki/Fado",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0081",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "The polka originated in which region, today part of the Czech Republic?",
+    "correct_answer": "Bohemia",
+    "incorrect_answers": [
+      "Moravia",
+      "Bavaria",
+      "Silesia",
+      "Polka Dot Island"
+    ],
+    "explanation": "Polka is a couple dance in 2/4 time originating in nineteenth-century Bohemia, now part of the Czech Republic.",
+    "source_url": "https://en.wikipedia.org/wiki/Polka",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0082",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Which 1940s jazz style traded swing's danceable big bands for small combos and virtuosic improvisation?",
+    "correct_answer": "Bebop",
+    "incorrect_answers": [
+      "Cool jazz",
+      "Boogie-woogie",
+      "Free jazz",
+      "Big-band polka"
+    ],
+    "explanation": "Bebop, developed in the early-to-mid 1940s, was a fast musician's music played by small combos, not as danceable as swing and demanding close listening.",
+    "source_url": "https://en.wikipedia.org/wiki/Bebop",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0083",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "House music took its name from which Chicago club that ran from 1977 to 1982?",
+    "correct_answer": "The Warehouse",
+    "incorrect_answers": [
+      "The Paradise Garage",
+      "The Loft",
+      "The Mudd Club",
+      "The hardware store"
+    ],
+    "explanation": "One account states the name house music originated from a Chicago club called the Warehouse, open from 1977 to 1982, where DJ Frankie Knuckles played.",
+    "source_url": "https://en.wikipedia.org/wiki/House_music",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0084",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Which US city's producers, including the Belleville Three, fastened on the word techno in the mid-1980s?",
+    "correct_answer": "Detroit",
+    "incorrect_answers": [
+      "Chicago",
+      "New York",
+      "Miami",
+      "The Death Valley sound system"
+    ],
+    "explanation": "Techno's cultural origins are listed as mid-1980s Detroit, Michigan; Neil Rushton and the Belleville Three decided to fasten on the word techno.",
+    "source_url": "https://en.wikipedia.org/wiki/Techno",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0085",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Afrobeat fuses Yoruba music, jazz and funk with which Ghanaian style?",
+    "correct_answer": "Highlife",
+    "incorrect_answers": [
+      "Makossa",
+      "Soukous",
+      "Raï",
+      "Lighthouse music"
+    ],
+    "explanation": "Afrobeat is a West African genre fusing influences from Yoruba and Ghanaian music such as highlife, alongside jazz and funk.",
+    "source_url": "https://en.wikipedia.org/wiki/Afrobeat",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0086",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Which vinyl record type, accidentally discovered by Tom Moulton, let disco DJs cut louder grooves?",
+    "correct_answer": "The 12-inch single",
+    "incorrect_answers": [
+      "The 7-inch single",
+      "The 10-inch EP",
+      "The 5-inch flexi disc",
+      "A dinner plate"
+    ],
+    "explanation": "The 12-inch single, said to have been accidentally discovered by Tom Moulton, allows louder levels to be cut on the vinyl and is commonly used in disco, where DJs play it in clubs.",
+    "source_url": "https://en.wikipedia.org/wiki/Twelve-inch_single",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0087",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Which Bowery club, opened in 1973, is where histories of punk place the genre's New York roots?",
+    "correct_answer": "CBGB",
+    "incorrect_answers": [
+      "Max's Kansas City",
+      "Whisky a Go Go",
+      "The Roxy",
+      "The DMV"
+    ],
+    "explanation": "CBGB opened in 1973 at 315 Bowery; histories of punk have positioned it as the venue where the genre took root in New York before its transatlantic spread.",
+    "source_url": "https://en.wikipedia.org/wiki/CBGB",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0088",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Which pocket-sized free-reed instrument is also known as the mouth organ?",
+    "correct_answer": "The harmonica",
+    "incorrect_answers": [
+      "The kazoo",
+      "The ocarina",
+      "The pan flute",
+      "A very small church organ"
+    ],
+    "explanation": "The harmonica, a free-reed wind instrument, is also known as the French harp or the mouth organ.",
+    "source_url": "https://en.wikipedia.org/wiki/Harmonica",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  }
+]
