@@ -12,10 +12,19 @@ import './styles/themes.css'
 import { analytics } from './analytics'
 import App from './App.vue'
 import { loadCustomBankParam, setCustomBank, presetSetup } from './customBank'
-import { activeLocale, syncDocumentLocale } from './locales'
+import { activeLocale, restoreLang, syncDocumentLocale } from './locales'
 import { useGameStore } from './store/store'
 
 const pinia = createPinia()
+
+// Language persistence (UX review F13): put the saved choice back before any
+// store state is built, so localized defaults (player names) and the first
+// render come up in the restored locale, and mirror it into setup.lang so the
+// Starter reflects it. A ?bank= preset below may still override the session
+// language with the deck's own, as before.
+const lang = restoreLang()
+if (lang !== 'en') useGameStore(pinia).setSetup({ lang })
+
 const bankResult = await loadCustomBankParam()
 if (bankResult && bankResult.questions.length > 0) {
   setCustomBank(bankResult.questions, bankResult.name)

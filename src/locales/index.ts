@@ -236,6 +236,40 @@ export function syncDocumentLocale(): void {
 
 export function setLocale(locale: Locale): void {
   activeLocale.value = locale
+  try {
+    window.localStorage.setItem(LANG_KEY, locale)
+  } catch {
+    // Storage unavailable (private mode, quota): the choice just won't
+    // survive a reload. The game keeps working in the chosen language.
+  }
+}
+
+// Language persistence (UX review F13): the chosen language survives a
+// reload. Same pattern as the colour scheme in theme.ts: one localStorage
+// key, guarded writes, validated reads that fall back to 'en'. Only the
+// language persists — players, categories and count stay session state.
+export const LANG_KEY = 'quizzy.lang'
+
+// The persisted language, or 'en' when storage is unavailable, empty, or
+// holds anything that is not a shipped locale. Corrupt values are ignored,
+// never thrown on: the game must always boot.
+export function storedLang(): Locale {
+  try {
+    const raw = window.localStorage.getItem(LANG_KEY)
+    return raw === 'en' || raw === 'fr' ? raw : 'en'
+  } catch {
+    return 'en'
+  }
+}
+
+// Boot restore (main.ts, before any store state is built): reactivate the
+// persisted locale so localized defaults (player names) and the first render
+// use it. Read-only by design: the persisted key is written by setLocale,
+// never here. Returns the restored locale; 'en' means nothing to restore.
+export function restoreLang(): Locale {
+  const lang = storedLang()
+  if (lang !== 'en') activeLocale.value = lang
+  return lang
 }
 
 export function t(key: keyof typeof en, params?: Record<string, string | number>): string {
