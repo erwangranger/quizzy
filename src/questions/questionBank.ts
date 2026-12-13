@@ -44,7 +44,9 @@ const EVICTED_KEY = 'quizzy.evicted-question-ids'
 // and repeats only begin after a genuine pool reset. The pool grows with
 // every batch, so no size belongs here: questionBank.test.ts measures the
 // shipped banks and fails the suite when a batch outgrows this limit.
-export const SEEN_LIMIT = 1000
+// 1600 gives headroom above the 1030-per-language GK target plus the other
+// shipped banks (~1100 en / ~1050 fr projected peak).
+export const SEEN_LIMIT = 1600
 
 // Returns the list of recently seen question IDs from localStorage, wrapped
 // so the game still works when storage is unavailable (private mode, quota).
@@ -74,7 +76,24 @@ function getEvictedIds(): string[] {
   }
 }
 
-function saveSeenIds(ids: string[]): void {
+// Dedupe keeping the LAST occurrence of each id: the seen list is ordered
+// oldest-first, and a repeat draw re-appends ids that are already in it, so
+// the position that must survive is the re-append (the id's current
+// recency), not its original older slot (#139).
+function dedupeKeepLast(ids: string[]): string[] {
+  const lastAt = new Map<string, number>()
+  for (let i = 0; i < ids.length; i++) lastAt.set(ids[i], i)
+  return ids.filter((id, i) => lastAt.get(id) === i)
+}
+
+function saveSeenIds(allIds: string[]): void {
+  // A repeat draw (the not-enough-fresh branch in drawQuestions) re-appends
+  // ids that are already in the seen list. Without a dedupe the SEEN_LIMIT
+  // window fills with copies of the same ids, genuine history evicts early
+  // and the anti-repeat window silently shrinks. Same pattern as the
+  // evicted merge below, which keeps the first occurrence because eviction
+  // order is append-only.
+  const ids = dedupeKeepLast(allIds)
   const kept = ids.slice(-SEEN_LIMIT)
   try {
     window.localStorage.setItem(SEEN_KEY, JSON.stringify(kept))

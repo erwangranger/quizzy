@@ -43,6 +43,12 @@ jobs:
       - name: Run tests
         run: npm test
 
+      # The data-gate scripts' own harness (promote-pending sandbox runs +
+      # the question-validation ruleset unit tests): without this step the
+      # gate code only ever runs as an opaque integration step.
+      - name: Run script tests
+        run: npm run test:scripts
+
       - name: Build
         run: npm run build
 
@@ -58,6 +64,58 @@ jobs:
         uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3.0.1
         with:
           path: dist
+
+  # Pinned headless-Chromium e2e smoke (issue #163): the browser-level
+  # regression net the unit suite cannot see (served origin, service worker,
+  # real browser). Rebuilds and serves the exact dist this run built on a
+  # fresh vite preview origin (a fresh browser context carries no persisted
+  # service worker; the spec additionally busts SW + caches on arrival per
+  # docs/qa/runtime-checklist.md section 0) and drives one real round.
+  # Chromium comes from Playwright's own download (--with-deps pulls the
+  # shared libraries); the launch flags --no-sandbox --disable-dev-shm-usage
+  # match the pod's launch contract. Runs on both hosts like the build job;
+  # deploy/auto-merge gating is unchanged for now (issue #163 notes the
+  # tighten-to-merge follow-up as a separate policy decision).
+  smoke:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          fetch-depth: 0 # full history so the build can stamp the question-bank date
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version-file: .nvmrc # same major the build job pins
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build
+        run: npm run build
+
+      - name: Install Playwright Chromium (browser only; no root on this runner)
+        run: npx playwright install chromium
+
+      - name: Serve the build on a fresh origin
+        run: |
+          npm run preview -- --host 127.0.0.1 --port 4173 --strictPort &
+          for i in $(seq 1 60); do
+            if curl -sf http://127.0.0.1:4173/ >/dev/null; then break; fi
+            sleep 1
+          done
+          curl -sf http://127.0.0.1:4173/ >/dev/null || { echo "preview did not come up"; exit 1; }
+
+      - name: Run the e2e smoke
+        env:
+          # The job image ships none of the atk/at-spi/cups/xkb/X-extension
+          # libraries Chromium links, and the job has no root to install them
+          # (run 333: --with-deps died at 'su: Authentication failure'). The
+          # complete ldd closure is vendored at .ci/chromium-libs; provenance
+          # and the refresh procedure are in its README.
+          LD_LIBRARY_PATH: ${{ github.workspace }}/.ci/chromium-libs
+        run: npm run test:e2e
 
   deploy:
     needs: build

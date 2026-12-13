@@ -1,6 +1,6 @@
 <template>
   <div id="about-panel" class="about-panel">
-    <p class="version">v{{ version }} · {{ t('about.contentUpdated', { date: contentDate }) }} · {{ t('about.questionCount', { n: bankSize }) }}</p>
+    <p class="version">v{{ version }} · {{ t('about.contentUpdated', { date: contentDate }) }}<template v-if="newsHorizonDate"> · {{ t('about.newsHorizon', { date: newsHorizonDate }) }}</template> · {{ t('about.questionCount', { n: bankSize }) }}</p>
     <ul class="links">
       <li>
         <a
@@ -42,6 +42,12 @@
       </ul>
       <p class="install-after">{{ t('about.installAfter') }}</p>
     </div>
+    <div class="howto">
+      <p class="howto-lead">{{ t('about.howtoLead') }}</p>
+      <p>{{ t('instructions.quizmaster') }}</p>
+      <p>{{ t('instructions.passPlay') }}</p>
+      <p>{{ t('instructions.hideChoices') }}</p>
+    </div>
     <p class="credit">
       {{ t('about.creditLead') }}
       <a
@@ -58,10 +64,11 @@
 declare const __APP_VERSION__: string
 declare const __CONTENT_DATE__: string
 
-import { t } from '../locales'
+import { computed } from 'vue'
+import { t, activeLocale } from '../locales'
 import { useGameStore } from '../store/store'
 import { SCHEMES, applyScheme, loadScheme } from '../theme'
-import { bundledQuestions } from '../questions/bundled'
+import { bundledQuestions, newsHorizon } from '../questions/bundled'
 
 const store = useGameStore()
 const version = __APP_VERSION__
@@ -71,6 +78,14 @@ const contentDate = __CONTENT_DATE__
 // reviewed, in-date set drawQuestions plays) at render time. Never hardcoded:
 // adding or removing questions changes this number on the next build.
 const bankSize = bundledQuestions().length
+
+// News horizon (#148): the as_of of the newest shipped news question, per
+// language. newsHorizon reads the raw reviewed pool (stale items included),
+// so the segment ages when coverage ages instead of freezing at the
+// staleness cutoff. Computed over activeLocale so the line re-renders in
+// the active language on switch, like every other t() segment; hidden
+// entirely for a language with no news questions.
+const newsHorizonDate = computed(() => newsHorizon(activeLocale.value))
 
 // Color scheme picker (issue #23): the value comes from the data-attribute
 // the pre-paint script set, so the select always shows the active scheme.
@@ -156,14 +171,21 @@ function resetSeen() {
     margin-bottom: 0.75em;
   }
 
+  // Tap-target pass (issue #188, residual of #86): the native select measured
+  // 37px, the last control under the 44px minimum. It keeps the free native
+  // dropdown behaviour but gets the house styling: the btn-accent border every
+  // other interactive control carries, the on-surface ink, and a 44px
+  // border-box floor so the control lands on the policy line.
   .scheme-select {
     background: var(--c-surface);
-    border: 2px solid var(--c-surface);
+    border: 2px solid var(--c-btn-accent);
     border-radius: 9px;
+    box-sizing: border-box;
     color: var(--c-on-surface);
     font-family: 'Quicksand', sans-serif;
     font-size: 1em;
     max-width: 280px;
+    min-height: 44px;
     padding: 0.5em 0.75em;
     width: 80%;
   }
@@ -190,9 +212,45 @@ function resetSeen() {
   }
 }
 
+// How to play (issue #209): the multiplayer-mode help left the start screen
+// for this panel. Styled like the sibling .install block so the panel reads
+// as one column of accent-tinted reference sections.
+.howto {
+  margin-bottom: 1.5em;
+
+  p {
+    color: var(--c-accent);
+    font-size: 0.85em;
+  }
+
+  .howto-lead {
+    margin-bottom: 0.75em;
+  }
+
+  p + p {
+    margin-top: 0.4em;
+  }
+}
+
 .credit {
   color: var(--c-accent);
   font-size: 0.85em;
   margin-bottom: 2em;
+
+  // Tap-target pass (issue #86, residual): the credit link was one of the
+  // measured About text-link rows (30px tall) and stayed under the 44px
+  // minimum after the .links pass (PR #92 deliberately exempted it as
+  // inline prose). At mobile widths it wraps onto its own line anyway, so
+  // it gets the same 44px strip; the underline stays hugging the text.
+  a {
+    box-sizing: border-box;
+    display: inline-block;
+    min-height: 44px;
+    padding: 0.55em 0.4em;
+  }
+
+  a::before {
+    bottom: calc(0.55em - 2px);
+  }
 }
 </style>

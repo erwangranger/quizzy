@@ -106,6 +106,14 @@ export function validateQuestion(input: unknown): ValidationIssue[] {
       if (typeof wrong !== 'string' || wrong.trim().length === 0) fail('incorrect_answers', 'items must be non-empty strings')
       if (wrong === q.correct_answer) fail('incorrect_answers', `item equals correct answer: "${wrong}"`)
     }
+    // 4 distinct distractors: two identical strings render as identical
+    // option buttons, so the trimmed items must be pairwise distinct. Type
+    // problems are already reported above; distinctness runs only when every
+    // item is a string so it never double-reports.
+    if (q.incorrect_answers.every((w) => typeof w === 'string')) {
+      const distinct = new Set(q.incorrect_answers.map((w) => (w as string).trim()))
+      if (distinct.size !== 4) fail('incorrect_answers', `must be 4 distinct values (found ${distinct.size} distinct after trim)`)
+    }
   }
 
   // An empty explanation is allowed: custom-bank questions normalize missing

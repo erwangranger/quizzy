@@ -9,10 +9,9 @@ Open work only. Finished work lives in `CHANGELOG.md` and git history; the roadm
 
 ## Phase 5 follow-ups
 - One-time setup on the laptop: create a Gitea access token with `write:repository`, export `GITEA_URL` and `GITEA_TOKEN` in the environment the scheduled task inherits, create the `quizzy-news` scheduled task, then "Run now". Not yet done. That first run is the acceptance check. Web search inside a scheduled run is not documented, so confirm it works there.
-- GA `question_shown` by category can show whether Recent News earns a weekly batch, or whether a fortnightly cadence is enough.
+- GA `question_shown` by category can show whether Recent News earns a weekly batch, or whether a fortnightly cadence is enough. Closing condition: decide weekly vs fortnightly when >= 8 full weeks of post-GA `question_shown` data exist AND >= 200 recent-news `question_shown` events.
 
 ## Resume follow-ups
-- Wake Lock is not re-acquired when the tab is hidden and shown again (affects normal quizmaster games too, not just resumed ones).
 - Not yet verified on a device: resume after a real phone call / iOS tab kill, French resume UI.
 
 ## Mobile UI review and fresh README screenshots (owner request, 2026-12-12)
@@ -23,6 +22,7 @@ Two linked items, sequenced after the custom-deck fold below merges: the fold ch
 
 ## Special categories from course materials (shipped 2026-12-11)
 - Shipped: the offline generation pipeline, no AI calls from the client (SPEC non-goal unchanged). The [`.claude/commands/course-questions.md`](../.claude/commands/course-questions.md) recipe turns a course PDF/text into a pending batch (`category: "course-materials"`), `promote:pending` routes reviewed questions into `questions/course-materials_<lang>.json`, and the Starter's **Course materials** chip drills them. Worked example: 6 fr questions from the IAE Bordeaux "capital humain" deck (Arezki, Keramidas & Soldo, 2016).
+- Chip gate (2026-12-13, issue #147): a Starter category chip renders only when the category's full unfiltered per-language pool can fill the largest offered game length (20). The 6-question fr worked example stays below the bar, so its chip is hidden at every difficulty setting while its questions keep serving "all categories" mixed play. Re-entry condition: when any language's course-materials pool reaches 20 questions, the chip reappears automatically, no further work and no doc-driven re-enable step.
 
 ## Custom deck paste/upload (shipped 2026-12-11)
 - Both halves shipped: `?bank=` URLs (remote, relative, inline base64) + the About quick-launch list, and the Starter paste/upload loader (file picker + paste box, readable error lines, category chips refresh). See CHANGELOG "Custom question banks" and issue #11.
