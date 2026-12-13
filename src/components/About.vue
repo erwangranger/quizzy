@@ -194,5 +194,21 @@ function resetSeen() {
   color: var(--c-accent);
   font-size: 0.85em;
   margin-bottom: 2em;
+
+  // Tap-target pass (issue #86, residual): the credit link was one of the
+  // measured About text-link rows (30px tall) and stayed under the 44px
+  // minimum after the .links pass — PR #92 deliberately exempted it as
+  // inline prose. At mobile widths it wraps onto its own line anyway, so
+  // it gets the same 44px strip; the underline stays hugging the text.
+  a {
+    box-sizing: border-box;
+    display: inline-block;
+    min-height: 44px;
+    padding: 0.55em 0.4em;
+  }
+
+  a::before {
+    bottom: calc(0.55em - 2px);
+  }
 }
 </style>
