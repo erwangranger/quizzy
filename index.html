@@ -37,6 +37,23 @@
       if (themeMeta) themeMeta.setAttribute('content', schemeColors[scheme])
     } catch (e) { /* storage unavailable: the default scheme renders */ }
   </script>
+  <style>
+    /* Icon-font ligature gate (design reviews t_6e958c63, t_a3e7cab0; see
+       src/fontGate.ts): Material Icons paints each glyph as its raw word
+       ("menu", "close", "star") until the woff2 lands. This rule must be in
+       force from first paint WITHOUT any third-party fetch, so it lives
+       inline here instead of in main.scss: a stylesheet does not apply while
+       its render-blocking Google @import is pending or after a failed import,
+       which is exactly the cold scenario the gate guards. The !important
+       pre-empts component font-sizes only while the gate is up: the rule
+       stops matching entirely once src/fontGate.ts lands .icons-ready (it
+       does so only once an enumerated Material Icons FontFace reports status
+       "loaded"; fonts.check() reads true for unregistered families and must
+       not be trusted). */
+    html:not(.icons-ready) .material-icons {
+      font-size: 0 !important;
+    }
+  </style>
 </head>
 
 <body>
