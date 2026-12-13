@@ -32,6 +32,22 @@
             </ul>
           </li>
         </ol>
+        <!-- Quizmaster tie-break (host pack): several teams share rank 1
+             and a hosted night needs a winner. One extra question, drawn
+             outside the played pool, is shown here for the host to read
+             aloud; Reveal shows the answer and the host calls the winner.
+             Scores and ranks stay untouched: the tie stands on the board
+             until the host announces the result. -->
+        <div v-if="store.tieBreak" class="tiebreak">
+          <h3>{{ t('gameover.tiebreak.title') }}</h3>
+          <p class="tiebreak-lead">{{ tiebreakLead }}</p>
+          <p class="tiebreak-question">{{ store.tieBreak.question }}</p>
+          <button v-if="!revealed" @click="revealed = true">{{ t('questions.reveal') }}</button>
+          <p v-else class="tiebreak-answer">
+            {{ t('reveal.correctAnswer', { answer: store.tieBreak.correct_answer }) }}
+          </p>
+          <p class="tiebreak-call">{{ t('gameover.tiebreak.call') }}</p>
+        </div>
       </div>
       <!-- Restart game buttons -->
       <button @click="newGame(true)">{{ t('gameover.newGame') }}</button>
@@ -158,6 +174,17 @@ function rankLabel(rank: number): string {
   return `${rank}.`
 }
 
+// Tie-break (host pack): the modal only renders the section when the store
+// drew one, so the tied names and the shared total come straight from the
+// ranking. Up to 8 teams can share rank 1; the list stays a simple join.
+const revealed = ref(false)
+const tiebreakLead = computed(() => {
+  const tied = store.ranking.filter((entry) => entry.rank === 1)
+  const names = tied.map((entry) => entry.player.name).join(', ')
+  const points = tied[0]?.player.score.total ?? 0
+  return t('gameover.tiebreak.lead', { names, points })
+})
+
 // One readable line per category the player answered correctly.
 function breakdownText(player: Player): string[] {
   const index = store.players.indexOf(player)
@@ -226,6 +253,39 @@ h3 {
 
   li {
     color: var(--c-on-surface);
+  }
+}
+
+// Tie-break block: visually set off from the ranking so the host's eye
+// lands on it at the table. Text rides --c-on-surface over the container
+// surface, the same ink the rest of the modal uses.
+.tiebreak {
+  border: 2px solid var(--c-btn-accent);
+  border-radius: 12px;
+  margin-top: 1.5em;
+  padding: 1em 1.25em;
+
+  h3 {
+    margin-top: 0;
+  }
+
+  .tiebreak-lead {
+    color: var(--c-on-surface);
+  }
+
+  .tiebreak-question {
+    color: var(--c-on-surface);
+    font-weight: bold;
+  }
+
+  .tiebreak-answer {
+    color: var(--c-on-surface);
+    font-weight: bold;
+  }
+
+  .tiebreak-call {
+    color: var(--c-on-surface);
+    font-size: 0.9em;
   }
 }
 
