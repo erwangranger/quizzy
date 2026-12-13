@@ -95,8 +95,18 @@ jobs:
       - name: Build
         run: npm run build
 
-      - name: Install Playwright Chromium
-        run: npx playwright install --with-deps chromium
+      - name: Install Playwright Chromium (browser only; no root on this runner)
+        run: npx playwright install chromium
+
+      - name: Runner environment evidence (Refs #163)
+        if: always()
+        run: |
+          echo "== os-release =="; head -5 /etc/os-release || true
+          echo "== id =="; id
+          echo "== tools =="; command -v apt-get dnf microdnf rpm2cpio cpio tar || true
+          BIN=$(find "$HOME/.cache/ms-playwright" -type f \( -name headless_shell -o -name chrome \) | head -1)
+          echo "== browser binary: $BIN =="
+          ldd "$BIN" 2>/dev/null | grep -i 'not found' || echo "NO MISSING LIBS"
 
       - name: Serve the build on a fresh origin
         run: |
