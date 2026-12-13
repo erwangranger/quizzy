@@ -1,6 +1,18 @@
 @use './styles/variables' as *;
-@import url( 'https://fonts.googleapis.com/css?family=Quicksand:400,700');
-@import url( 'https://fonts.googleapis.com/icon?family=Material+Icons');
+@import url( 'https://fonts.googleapis.com/css?family=Quicksand:400,700&display=swap');
+@import url( 'https://fonts.googleapis.com/icon?family=Material+Icons&display=swap');
+
+// Material Icons is a ligature font: until its woff2 lands, every glyph
+// paints as its raw ligature word ("menu", "close", ten flying "star"s),
+// and font-display: swap lengthens that fallback window. Hold icons at
+// size 0 while html lacks .icons-ready; src/fontGate.ts lifts the gate
+// only once the face is confirmed available (fonts.ready alone would also
+// unhide a failed cold-offline load and paint the words again). The
+// !important pre-empts component font-sizes only while the gate is up:
+// the rule stops matching entirely once the class lands.
+html:not(.icons-ready) .material-icons {
+  font-size: 0 !important;
+}
 
 body {
   background-color: var(--c-bg-start);
