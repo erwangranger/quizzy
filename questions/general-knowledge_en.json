@@ -10068,5 +10068,1316 @@
     "question": "Which 19th-century mathematician, working from Charles Babbage's designs, is often called the first computer programmer?",
     "reviewed": true,
     "source_url": "https://en.wikipedia.org/wiki/Ada_Lovelace"
+  },
+  {
+    "id": "food-0054",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which brewing method forces hot water through finely ground coffee under high pressure?",
+    "correct_answer": "Espresso",
+    "incorrect_answers": [
+      "Cold brew",
+      "Percolator",
+      "French press",
+      "Pressure-cooked soup"
+    ],
+    "explanation": "Espresso machines push hot water under pressure through finely ground coffee, producing a small, concentrated serving topped with crema.",
+    "source_url": "https://en.wikipedia.org/wiki/Espresso",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0055",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Which powdered green tea is whisked with hot water in the Japanese tea ceremony?",
+    "correct_answer": "Matcha",
+    "incorrect_answers": [
+      "Sencha",
+      "Oolong",
+      "Jasmine tea",
+      "Tea-flavoured glitter"
+    ],
+    "explanation": "Matcha is a finely ground powder of shade-grown green tea leaves; in the tea ceremony it is whisked with hot water until frothy.",
+    "source_url": "https://en.wikipedia.org/wiki/Matcha",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0056",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Which sparkling wine may legally carry its name only if produced in its namesake region of France?",
+    "correct_answer": "Champagne",
+    "incorrect_answers": [
+      "Prosecco",
+      "Cava",
+      "Asti Spumante",
+      "Fizzy lemonade"
+    ],
+    "explanation": "Only sparkling wine from the Champagne region of France may legally be called Champagne; Prosecco and Cava are the Italian and Spanish equivalents.",
+    "source_url": "https://en.wikipedia.org/wiki/Champagne",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0057",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Which fresh herb is muddled into a mojito with lime, sugar and rum?",
+    "correct_answer": "Mint",
+    "incorrect_answers": [
+      "Basil",
+      "Coriander",
+      "Parsley",
+      "Lawn clippings"
+    ],
+    "explanation": "A mojito's five ingredients are white rum, sugar, lime juice, soda water and mint, mixed with sugar and lime juice to release the herb's flavour.",
+    "source_url": "https://en.wikipedia.org/wiki/Mojito",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0058",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which Indian drink brews black tea with milk, sugar and warm spices such as cardamom?",
+    "correct_answer": "Masala chai",
+    "incorrect_answers": [
+      "Lassi",
+      "Filter coffee",
+      "Sherbet",
+      "Curry smoothie"
+    ],
+    "explanation": "Masala chai is black tea brewed with milk, sugar and aromatic spices, most often cardamom, ginger and cloves.",
+    "source_url": "https://en.wikipedia.org/wiki/Masala_chai",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0059",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Which alcoholic drink is made by fermenting honey with water?",
+    "correct_answer": "Mead",
+    "incorrect_answers": [
+      "Cider",
+      "Sake",
+      "Kvass",
+      "Bee juice"
+    ],
+    "explanation": "Mead is made by fermenting honey with water, sometimes with fruit or spices added; it is often called honey wine.",
+    "source_url": "https://en.wikipedia.org/wiki/Mead",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0060",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which lightly fizzy drink is sweet tea fermented by a symbiotic culture of bacteria and yeast?",
+    "correct_answer": "Kombucha",
+    "incorrect_answers": [
+      "Water kefir",
+      "Ginger beer",
+      "Milk kefir",
+      "Pond water"
+    ],
+    "explanation": "Kombucha ferments sweetened tea through a SCOBY, a symbiotic culture of bacteria and yeast, which converts the sugar into a tangy, lightly fizzy drink.",
+    "source_url": "https://en.wikipedia.org/wiki/Kombucha",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0061",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Which drink results from fermenting apple juice?",
+    "correct_answer": "Cider",
+    "incorrect_answers": [
+      "Perry",
+      "Sake",
+      "Mead",
+      "Juice with ambition"
+    ],
+    "explanation": "Cider is made from the fermented juice of apples; perry is its rarer cousin made from pears.",
+    "source_url": "https://en.wikipedia.org/wiki/Cider",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0062",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Which spirit is mixed with tomato juice and hot sauce in a Bloody Mary?",
+    "correct_answer": "Vodka",
+    "incorrect_answers": [
+      "Gin",
+      "Rum",
+      "Whisky",
+      "Ketchup"
+    ],
+    "explanation": "The Bloody Mary pairs vodka with tomato juice and spices such as Worcestershire and hot sauce; the gin variant is a Red Snapper.",
+    "source_url": "https://en.wikipedia.org/wiki/Bloody_Mary_(cocktail)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0063",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which cocktail of vodka, ginger beer and lime juice is served in a copper mug?",
+    "correct_answer": "Moscow mule",
+    "incorrect_answers": [
+      "Gimlet",
+      "Screwdriver",
+      "White Russian",
+      "Iced tea"
+    ],
+    "explanation": "The Moscow mule combines vodka, spicy ginger beer and lime juice, properly served in a copper mug, which takes on the cold temperature of the drink.",
+    "source_url": "https://en.wikipedia.org/wiki/Moscow_mule",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0064",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which spirit pairs with red vermouth and Campari in equal parts to make a Negroni?",
+    "correct_answer": "Gin",
+    "incorrect_answers": [
+      "Vodka",
+      "Whisky",
+      "Cachaça",
+      "Espresso shot"
+    ],
+    "explanation": "The Negroni is built on equal parts gin, red vermouth and Campari, a bitter, ruby-red Italian aperitivo.",
+    "source_url": "https://en.wikipedia.org/wiki/Negroni",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0065",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which pale lager was first brewed in 1842 in the Bohemian city that gave it its name?",
+    "correct_answer": "Pilsner",
+    "incorrect_answers": [
+      "Lager",
+      "Weissbier",
+      "Porter",
+      "Bathtub beer"
+    ],
+    "explanation": "Pilsner takes its name from the Bohemian city of Plzeň, or Pilsen, where the world's first pale lager, Pilsner Urquell, was produced in 1842.",
+    "source_url": "https://en.wikipedia.org/wiki/Pilsner",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0066",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Which fortified wine has its fermentation cut short by added grape spirit, keeping it sweet, and takes its name from a Portuguese port city?",
+    "correct_answer": "Port",
+    "incorrect_answers": [
+      "Sherry",
+      "Madeira",
+      "Vermouth",
+      "Grape juice"
+    ],
+    "explanation": "Port comes from Portugal's Douro Valley; winemakers interrupt fermentation early with the neutral grape spirit aguardente, which keeps the wine sweet, and it ships through Porto.",
+    "source_url": "https://en.wikipedia.org/wiki/Port_wine",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0067",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Which Taiwanese drink is served with chewy tapioca pearls at the bottom?",
+    "correct_answer": "Bubble tea",
+    "incorrect_answers": [
+      "Thai iced tea",
+      "Lassi",
+      "Horchata",
+      "Tapioca soup"
+    ],
+    "explanation": "Bubble tea originated in Taiwan in the 1980s; the tea-based drink most often pairs milk and flavouring with chewy tapioca pearls.",
+    "source_url": "https://en.wikipedia.org/wiki/Bubble_tea",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0068",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which technique pours liquid into a hot pan to dissolve the browned bits left after searing?",
+    "correct_answer": "Deglazing",
+    "incorrect_answers": [
+      "Basting",
+      "Blanching",
+      "Reduction",
+      "Pan scolding"
+    ],
+    "explanation": "Deglazing adds stock, wine or another liquid to a hot pan to dissolve the browned food residue left after searing, flavouring the sauce.",
+    "source_url": "https://en.wikipedia.org/wiki/Deglazing_(cooking)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0069",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Which technique briefly boils vegetables and then plunges them into ice water?",
+    "correct_answer": "Blanching",
+    "incorrect_answers": [
+      "Steaming",
+      "Braising",
+      "Poaching",
+      "Boiling the kettle"
+    ],
+    "explanation": "Blanching scalds food in boiling water for a short, timed interval, then shocks it in iced water to stop the cooking and set the colour.",
+    "source_url": "https://en.wikipedia.org/wiki/Blanch",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0070",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which technique cooks vacuum-sealed food in a water bath held at a precise temperature?",
+    "correct_answer": "Sous vide",
+    "incorrect_answers": [
+      "Poaching",
+      "Steaming",
+      "Confiting",
+      "Bathtub cooking"
+    ],
+    "explanation": "Sous vide seals food in a pouch and cooks it in a water bath held at an exact temperature, often well below boiling, for longer than usual.",
+    "source_url": "https://en.wikipedia.org/wiki/Sous_vide",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0071",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which kitchen practice, French for 'putting into place', means prepping every ingredient before cooking begins?",
+    "correct_answer": "Mise en place",
+    "incorrect_answers": [
+      "Brigade de cuisine",
+      "En papillote",
+      "Au poivre",
+      "Chaos by design"
+    ],
+    "explanation": "Mise en place, French for 'putting into place', is the setup of measured, chopped and arranged ingredients a cook needs before the cooking starts.",
+    "source_url": "https://en.wikipedia.org/wiki/Mise_en_place",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0072",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Which browning reaction between amino acids and sugars gives seared meat its roasted flavour?",
+    "correct_answer": "Maillard reaction",
+    "incorrect_answers": [
+      "Caramelization",
+      "Oxidation",
+      "Fermentation",
+      "Sunburn"
+    ],
+    "explanation": "The Maillard reaction is the chemical reaction between amino acids and reducing sugars; its melanoidins give browned food their distinctive flavour.",
+    "source_url": "https://en.wikipedia.org/wiki/Maillard_reaction",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0073",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Which technique disperses one liquid into another that normally refuses to mix, as oil into lemon juice?",
+    "correct_answer": "Emulsifying",
+    "incorrect_answers": [
+      "Reducing",
+      "Clarifying",
+      "Skimming",
+      "Blender diplomacy"
+    ],
+    "explanation": "Emulsifying disperses one liquid through another that would otherwise separate; vinaigrettes and homogenized milk are everyday emulsions.",
+    "source_url": "https://en.wikipedia.org/wiki/Emulsion",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0074",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Which browning of sugar, unlike the Maillard reaction, takes onions from sharp to sweet?",
+    "correct_answer": "Caramelization",
+    "incorrect_answers": [
+      "Evaporation",
+      "Hydrolysis",
+      "Oxidation",
+      "Sugar tantrum"
+    ],
+    "explanation": "Caramelization is the browning of sugar; like the Maillard reaction it is a type of non-enzymatic browning, but unlike it, caramelization is pyrolytic and needs no amino acids.",
+    "source_url": "https://en.wikipedia.org/wiki/Caramelization",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0075",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Which chocolate technique melts and cools the mass to staged temperatures so it sets glossy with a snap?",
+    "correct_answer": "Tempering",
+    "incorrect_answers": [
+      "Seizing",
+      "Blooming",
+      "Ganache",
+      "Chocolate yoga"
+    ],
+    "explanation": "Tempering guides melted chocolate through controlled cooling so its cocoa butter forms stable crystals, giving a glossy finish and clean snap.",
+    "source_url": "https://en.wikipedia.org/wiki/Tempered_chocolate",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0076",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which technique sears meat, then simmers it covered in a little liquid until fork-tender?",
+    "correct_answer": "Braising",
+    "incorrect_answers": [
+      "Stewing",
+      "Roasting",
+      "Grilling",
+      "Slow panic"
+    ],
+    "explanation": "Braising sears meat first, then simmers it in a covered pot with less liquid than stewing; osso buco and coq au vin are classic braises.",
+    "source_url": "https://en.wikipedia.org/wiki/Braising",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0077",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Which effect keeps a roast's internal temperature rising for minutes after it leaves the oven?",
+    "correct_answer": "Carryover cooking",
+    "incorrect_answers": [
+      "Marinating",
+      "Searing",
+      "Rendering",
+      "Oven revenge"
+    ],
+    "explanation": "Carryover cooking lets food cook further from its own retained heat after it leaves the source; a roast's internal temperature can climb another 3 to 14 degrees C (5 to 25 degrees F).",
+    "source_url": "https://en.wikipedia.org/wiki/Carryover_cooking",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0078",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which spice comes from the pods of an orchid whose flowers must be pollinated by hand?",
+    "correct_answer": "Vanilla",
+    "incorrect_answers": [
+      "Saffron",
+      "Cardamom",
+      "Cinnamon",
+      "Orchid perfume"
+    ],
+    "explanation": "Vanilla is the pod of an orchid that cannot self-pollinate; since 1841, when 12-year-old Edmond Albius discovered the technique, growers pollinate each flower by hand.",
+    "source_url": "https://en.wikipedia.org/wiki/Vanilla",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0079",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Which spice shares a fruit with mace, the spice made from its reddish seed covering?",
+    "correct_answer": "Nutmeg",
+    "incorrect_answers": [
+      "Cinnamon",
+      "Allspice",
+      "Clove",
+      "Fruitcake dust"
+    ],
+    "explanation": "Nutmeg is the seed of a tree fruit from the Banda Islands; mace is the spice made from its reddish seed covering, the aril, and tastes similar but milder.",
+    "source_url": "https://en.wikipedia.org/wiki/Nutmeg",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0080",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Which spice is harvested from the inner bark of a tropical tree?",
+    "correct_answer": "Cinnamon",
+    "incorrect_answers": [
+      "Nutmeg",
+      "Ginger",
+      "Turmeric",
+      "Bark juice"
+    ],
+    "explanation": "Cinnamon is the inner bark of Cinnamomum trees, dried into quills; Ceylon cinnamon and cassia are the two common types.",
+    "source_url": "https://en.wikipedia.org/wiki/Cinnamon",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0081",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which spice is the dried seed of the plant whose fresh leaves are called cilantro?",
+    "correct_answer": "Coriander",
+    "incorrect_answers": [
+      "Cumin",
+      "Caraway",
+      "Parsley",
+      "Herb impostor"
+    ],
+    "explanation": "Coriander seeds and fresh cilantro leaves come from the same plant; the seeds bring citrusy warmth where the leaf is bright and herbal.",
+    "source_url": "https://en.wikipedia.org/wiki/Coriander",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0082",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Which spice, unrelated to black pepper, gives Sichuan dishes their mouth-numbing tingle?",
+    "correct_answer": "Sichuan pepper",
+    "incorrect_answers": [
+      "Black peppercorn",
+      "Chili flakes",
+      "White pepper",
+      "Buzzy salt"
+    ],
+    "explanation": "Sichuan pepper is the dried husk of a Zanthoxylum fruit, no close relation of black pepper; its hydroxy-alpha sanshool makes the lips tingle and go numb.",
+    "source_url": "https://en.wikipedia.org/wiki/Sichuan_pepper",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0083",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Which Japanese seasoning is a savoury paste of fermented soybeans, salt and koji?",
+    "correct_answer": "Miso",
+    "incorrect_answers": [
+      "Soy sauce",
+      "Tahini",
+      "Gochujang",
+      "Bean glue"
+    ],
+    "explanation": "Miso is a thick paste made by fermenting soybeans with salt and koji, the fungus Aspergillus oryzae; mixed with dashi stock it becomes miso soup.",
+    "source_url": "https://en.wikipedia.org/wiki/Miso",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0084",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which clarified butter, simmered until its milk solids brown, is a staple fat of Indian cooking?",
+    "correct_answer": "Ghee",
+    "incorrect_answers": [
+      "Lard",
+      "Tallow",
+      "Coconut oil",
+      "Butter's ghost"
+    ],
+    "explanation": "Ghee is clarified butter simmered so the solid residue separates and is discarded, leaving the clear fat, prized for its nutty flavour and high smoke point.",
+    "source_url": "https://en.wikipedia.org/wiki/Ghee",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0085",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which opaque liquid is pressed from the grated flesh of mature coconuts?",
+    "correct_answer": "Coconut milk",
+    "incorrect_answers": [
+      "Coconut water",
+      "Almond milk",
+      "Oat milk",
+      "Nut juice"
+    ],
+    "explanation": "Coconut milk is squeezed from the grated pulp of mature coconuts, an emulsion of coconut oil and water; coconut water is the thinner liquid in the nut.",
+    "source_url": "https://en.wikipedia.org/wiki/Coconut_milk",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0086",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Which enzyme preparation curdles milk so cheesemakers can separate curds from whey?",
+    "correct_answer": "Rennet",
+    "incorrect_answers": [
+      "Yeast",
+      "Lactase",
+      "Pectin",
+      "Milk wrangler"
+    ],
+    "explanation": "Rennet's key enzyme, chymosin, coagulates milk casein into curds that become cheese; the leftover liquid is whey.",
+    "source_url": "https://en.wikipedia.org/wiki/Rennet",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0087",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which briny condiment is made from the unopened flower buds of a Mediterranean shrub?",
+    "correct_answer": "Capers",
+    "incorrect_answers": [
+      "Olives",
+      "Cornichons",
+      "Anchovies",
+      "Pickled belly buttons"
+    ],
+    "explanation": "Capers are the unopened flower buds of a Mediterranean shrub, usually eaten salted or pickled; left on the plant, they open into white to pinkish-white flowers.",
+    "source_url": "https://en.wikipedia.org/wiki/Caper",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0088",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which Canadian province alone accounts for 72 percent of the world's maple syrup output?",
+    "correct_answer": "Quebec",
+    "incorrect_answers": [
+      "Ontario",
+      "British Columbia",
+      "New Brunswick",
+      "Syrup Central Station"
+    ],
+    "explanation": "Almost all of the world's maple syrup comes from Canada and the United States, and Quebec alone accounts for 72 percent of global output; Canada produces over 75 percent.",
+    "source_url": "https://en.wikipedia.org/wiki/Maple_syrup",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0019",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "In which American city did jazz emerge as a distinct musical style in the early 20th century?",
+    "correct_answer": "New Orleans",
+    "incorrect_answers": [
+      "Chicago",
+      "New York City",
+      "Kansas City",
+      "Jazzberg, obviously"
+    ],
+    "explanation": "Jazz grew out of the African-American communities of New Orleans in the late 19th and early 20th centuries, blending ragtime, blues and brass-band traditions before spreading north to Chicago and New York.",
+    "source_url": "https://en.wikipedia.org/wiki/Jazz",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0020",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "The grunge sound that dominated early-1990s alternative rock grew out of the music scene of which American city?",
+    "correct_answer": "Seattle",
+    "incorrect_answers": [
+      "Portland",
+      "Minneapolis",
+      "San Francisco",
+      "Wherever flannel was invented"
+    ],
+    "explanation": "Grunge, often called the Seattle sound, fused punk and heavy metal in the Pacific Northwest; Nirvana, Pearl Jam, Alice in Chains and Soundgarden carried it worldwide.",
+    "source_url": "https://en.wikipedia.org/wiki/Grunge",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0021",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Which Belgian instrument maker patented the saxophone in 1846?",
+    "correct_answer": "Adolphe Sax",
+    "incorrect_answers": [
+      "Theobald Boehm",
+      "Antoine Courtois",
+      "Henri Selmer",
+      "Mr. Tenor Saxophone"
+    ],
+    "explanation": "Antoine-Joseph 'Adolphe' Sax, a Belgian instrument maker working in Paris, patented the saxophone on 28 June 1846, having invented two families of seven instruments each.",
+    "source_url": "https://en.wikipedia.org/wiki/Saxophone",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0022",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "When the music channel MTV launched on 1 August 1981, which song's video did it play first?",
+    "correct_answer": "Video Killed the Radio Star",
+    "incorrect_answers": [
+      "Thriller",
+      "Don't You Want Me",
+      "Ashes to Ashes",
+      "MTV's Grand Opening Theme"
+    ],
+    "explanation": "MTV's first broadcast on 1 August 1981 opened with 'Video Killed the Radio Star' by the Buggles, a choice whose irony commentators have mined ever since.",
+    "source_url": "https://en.wikipedia.org/wiki/MTV",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0023",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Which 1982 album remains the best-selling album of all time?",
+    "correct_answer": "Thriller",
+    "incorrect_answers": [
+      "Back in Black",
+      "Rumours",
+      "Hotel California",
+      "The Greatest Hits of Earth"
+    ],
+    "explanation": "Michael Jackson's Thriller remains the best-selling album of all time at an estimated 70 million copies, and it spent a record 37 non-consecutive weeks at number one on the Billboard 200.",
+    "source_url": "https://en.wikipedia.org/wiki/Thriller_(album)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0024",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Which song won the 1974 Eurovision Song Contest for Sweden's ABBA?",
+    "correct_answer": "Waterloo",
+    "incorrect_answers": [
+      "Dancing Queen",
+      "Fernando",
+      "Mamma Mia",
+      "The One in Swedish"
+    ],
+    "explanation": "'Waterloo' won the 1974 contest in Brighton and launched ABBA internationally, and at the contest's 50th-anniversary celebration in 2005 it was voted the best song in Eurovision history.",
+    "source_url": "https://en.wikipedia.org/wiki/Waterloo_(song)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0025",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Which note's line does the treble clef curl around on the staff, giving the clef its alternate name?",
+    "correct_answer": "G",
+    "incorrect_answers": [
+      "C",
+      "F",
+      "E",
+      "Z"
+    ],
+    "explanation": "The treble clef is a G-clef: its spiral wraps the second line from the bottom of the staff, the line for the G above middle C, which is why the symbol doubles as a shorthand for music itself.",
+    "source_url": "https://en.wikipedia.org/wiki/Clef",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0026",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "The musical term a cappella comes from Italian and literally means what?",
+    "correct_answer": "In the style of the chapel",
+    "incorrect_answers": [
+      "In the style of the orchestra",
+      "In the style of the court",
+      "In the style of the street",
+      "With extra parmesan"
+    ],
+    "explanation": "A cappella is Italian for 'in the style of the chapel', a nod to unaccompanied church singing of earlier centuries; the term now covers everything from barbershop quartets to Pentatonix.",
+    "source_url": "https://en.wikipedia.org/wiki/A_cappella",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0027",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Tchaikovsky's 1812 Overture is famous for scoring its climactic battle with which unusual 'instrument'?",
+    "correct_answer": "A cannon",
+    "incorrect_answers": [
+      "A church bell",
+      "A bass drum",
+      "A wind machine",
+      "A very loud violinist"
+    ],
+    "explanation": "The 1812 Overture, premiered at Moscow's 1882 Arts and Industry Exhibition, calls for an orchestra plus real cannon fire and chimes; performances still fire blanks on the beats.",
+    "source_url": "https://en.wikipedia.org/wiki/1812_Overture",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0028",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "By which nickname was jazz trumpeter and singer Louis Armstrong known for most of his career?",
+    "correct_answer": "Satchmo",
+    "incorrect_answers": [
+      "Bird",
+      "Dizzy",
+      "Duke",
+      "Cool Hand Lou"
+    ],
+    "explanation": "Louis Armstrong was born in New Orleans in 1901 and answered to 'Satchmo', short for 'satchel mouth'; in 1964 his 'Hello, Dolly!' dislodged the Beatles from the number-one spot they had held for 14 consecutive weeks.",
+    "source_url": "https://en.wikipedia.org/wiki/Louis_Armstrong",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0029",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "In 2012, Psy's Gangnam Style became the first video in YouTube's history to do what?",
+    "correct_answer": "Reach one billion views",
+    "incorrect_answers": [
+      "Top the Billboard Hot 100",
+      "Win a Grammy Award",
+      "Feature a Hollywood cameo",
+      "Learn to dance on its own"
+    ],
+    "explanation": "Gangnam Style passed a billion YouTube views on 21 December 2012, the first video in the site's history to do so, roughly five months after its July release.",
+    "source_url": "https://en.wikipedia.org/wiki/Gangnam_Style",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0030",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "At the 1824 Vienna premiere of his Ninth Symphony, what did the deaf Beethoven have to be turned around to see?",
+    "correct_answer": "The audience's applause",
+    "incorrect_answers": [
+      "The orchestra's downbeat",
+      "The soprano's entrance",
+      "The conductor's cue",
+      "The exit signs"
+    ],
+    "explanation": "Witnesses say the deaf Beethoven, several bars off and still conducting at the Ninth's 1824 premiere, had to be turned around by contralto Caroline Unger to see the audience's cheers and applause.",
+    "source_url": "https://en.wikipedia.org/wiki/Symphony_No._9_(Beethoven)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0031",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "How old was Wolfgang Amadeus Mozart when he wrote his first symphony?",
+    "correct_answer": "Eight",
+    "incorrect_answers": [
+      "Twelve",
+      "Sixteen",
+      "Twenty",
+      "Older than Mozart"
+    ],
+    "explanation": "Mozart wrote his first symphony at eight, in London in 1764-65 during the family's grand tour; his father Leopold probably transcribed most of it.",
+    "source_url": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0032",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "The vinyl LP, the long-playing 33 1/3 rpm record that dominated home listening for four decades, was introduced in 1948 by which company?",
+    "correct_answer": "Columbia Records",
+    "incorrect_answers": [
+      "RCA Victor",
+      "Decca Records",
+      "Capitol Records",
+      "Spinny Disc Inc"
+    ],
+    "explanation": "Columbia introduced the microgroove LP in 1948, holding 23 minutes per side at first, and the format dominated home listening for decades.",
+    "source_url": "https://en.wikipedia.org/wiki/LP_record",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0033",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "A popular story that Philips's own chief engineer calls a myth says the compact disc's 74-minute capacity was chosen so which work could fit on one disc?",
+    "correct_answer": "Beethoven's Ninth Symphony",
+    "incorrect_answers": [
+      "Handel's Messiah",
+      "Vivaldi's Four Seasons",
+      "Mozart's Requiem",
+      "The White Album, allegedly"
+    ],
+    "explanation": "Philips history credits Sony's Norio Ohga with specifying the capacity to fit Beethoven's Ninth, but engineer Kees Immink calls that a myth; the disc Sony and Philips launched in Japan in October 1982 held 74 to 99 minutes of audio.",
+    "source_url": "https://en.wikipedia.org/wiki/Compact_disc",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0034",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Which Japanese musician assembled tape-and-amplifier karaoke machines that he began renting to Kobe bars in 1971?",
+    "correct_answer": "Daisuke Inoue",
+    "incorrect_answers": [
+      "Akio Morita",
+      "Masaru Ibuka",
+      "Toshio Kashio",
+      "Kara Oke of Osaka"
+    ],
+    "explanation": "Inoue assembled eleven tape-and-amplifier machines with friends and rented them to Kobe bars from 1971, never patenting the idea; Harvard's Ig Nobel committee gave him its 2004 Peace Prize for inventing karaoke.",
+    "source_url": "https://en.wikipedia.org/wiki/Daisuke_Inoue",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0035",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Which guitar maker put the first mass-produced electric bass guitar, the Precision Bass, on sale in 1951?",
+    "correct_answer": "Leo Fender",
+    "incorrect_answers": [
+      "Orville Gibson",
+      "Ted McCarty",
+      "Jim Marshall",
+      "The Fender Bender"
+    ],
+    "explanation": "Leo Fender's Precision Bass, or P-Bass, went into production in October 1951, a fretted, portable alternative to the upright double bass.",
+    "source_url": "https://en.wikipedia.org/wiki/Bass_guitar",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0036",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Frédéric Chopin wrote almost all of his music for which single instrument?",
+    "correct_answer": "The piano",
+    "incorrect_answers": [
+      "The violin",
+      "The orchestra",
+      "The harpsichord",
+      "The kazoo"
+    ],
+    "explanation": "Chopin composed almost exclusively for solo piano, and his mazurkas and polonaises carried Polish dance idioms into the Romantic concert hall; beyond the piano he left only a handful of chamber and orchestral works.",
+    "source_url": "https://en.wikipedia.org/wiki/Frédéric_Chopin",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0037",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Antonio Stradivari built the violins that still carry his name in which northern Italian city?",
+    "correct_answer": "Cremona",
+    "incorrect_answers": [
+      "Milan",
+      "Venice",
+      "Turin",
+      "Cremona, New Jersey"
+    ],
+    "explanation": "Stradivari worked in Cremona, home too of the Amati and Guarneri workshops; of over 1,100 instruments he made, roughly 650 survive, and the methods behind their famed sound remain unknown.",
+    "source_url": "https://en.wikipedia.org/wiki/Stradivarius",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0038",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Motown Records, whose 1960s output was branded 'The Sound of Young America', was founded in 1959 in which city?",
+    "correct_answer": "Detroit",
+    "incorrect_answers": [
+      "Chicago",
+      "Philadelphia",
+      "Cleveland",
+      "Motorhome City"
+    ],
+    "explanation": "Berry Gordy founded Motown in Detroit in 1959, and the label that called itself 'The Sound of Young America' minted the Supremes, Stevie Wonder, Marvin Gaye and Smokey Robinson.",
+    "source_url": "https://en.wikipedia.org/wiki/Motown",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0039",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "The Billboard Hot 100, American pop's main singles chart, has been published weekly since which year?",
+    "correct_answer": "1958",
+    "incorrect_answers": [
+      "1946",
+      "1964",
+      "1972",
+      "Last Tuesday"
+    ],
+    "explanation": "Billboard consolidated its sales, airplay and jukebox listings into one Hot 100 starting with the issue dated 4 August 1958; Ricky Nelson's 'Poor Little Fool' was its first number one.",
+    "source_url": "https://en.wikipedia.org/wiki/Billboard_Hot_100",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0040",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Who wrote 'I Will Always Love You', the 1992 Whitney Houston ballad that spent 14 weeks at number one?",
+    "correct_answer": "Dolly Parton",
+    "incorrect_answers": [
+      "Carole King",
+      "Diane Warren",
+      "Linda Ronstadt",
+      "The Bodyguard's Screenwriter"
+    ],
+    "explanation": "Dolly Parton wrote the song in 1973 as a farewell to her mentor Porter Wagoner; Houston's version for the film The Bodyguard won the 1994 Grammy for Record of the Year.",
+    "source_url": "https://en.wikipedia.org/wiki/I_Will_Always_Love_You",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0041",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "In 2016 Bob Dylan became the first songwriter to win a Nobel Prize; in which category was he honored?",
+    "correct_answer": "Literature",
+    "incorrect_answers": [
+      "Peace",
+      "Physics",
+      "Economics",
+      "Best Liner Notes"
+    ],
+    "explanation": "The Swedish Academy gave Dylan the 2016 Nobel Prize in Literature for 'having created new poetic expressions within the great American song tradition'; he stayed silent about it publicly for weeks.",
+    "source_url": "https://en.wikipedia.org/wiki/Bob_Dylan",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0042",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Which artist holds the record for the most Grammy Awards won, currently 35?",
+    "correct_answer": "Beyoncé",
+    "incorrect_answers": [
+      "Georg Solti",
+      "Stevie Wonder",
+      "Alison Krauss",
+      "The Grammy Trophy Itself"
+    ],
+    "explanation": "Beyoncé's 35 lifetime wins put her past Hungarian-British conductor Georg Solti, whose 31 had stood as the record and still ranks second.",
+    "source_url": "https://en.wikipedia.org/wiki/Grammy_Award_milestones",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0043",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "In a symphony orchestra, which instrument traditionally sounds the tuning note before a performance?",
+    "correct_answer": "The oboe",
+    "incorrect_answers": [
+      "The first violin",
+      "The clarinet",
+      "The flute",
+      "The triangle, heroically"
+    ],
+    "explanation": "The oboe's pitch is secure and its penetrating sound carries across the orchestra, which is why players tune to its distinctive A before performances.",
+    "source_url": "https://en.wikipedia.org/wiki/Oboe",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0044",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Which Chuck Berry recording was included on the Voyager Golden Record sent into interstellar space in 1977?",
+    "correct_answer": "Johnny B. Goode",
+    "incorrect_answers": [
+      "Maybellene",
+      "Roll Over Beethoven",
+      "Rock and Roll Music",
+      "Berries Gone Wild"
+    ],
+    "explanation": "Curated by a committee Carl Sagan chaired, the golden records aboard the two 1977 Voyager probes carry Chuck Berry's 'Johnny B. Goode'; when Lomax called rock 'adolescent', Sagan replied there are a lot of adolescents on the planet.",
+    "source_url": "https://en.wikipedia.org/wiki/Voyager_Golden_Record",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0045",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "DJ Kool Herc's celebrated 1973 back-to-school party in the recreation room of 1520 Sedgwick Avenue launched hip hop in which New York City borough?",
+    "correct_answer": "The Bronx",
+    "incorrect_answers": [
+      "Brooklyn",
+      "Queens",
+      "Harlem",
+      "The Rooftop District"
+    ],
+    "explanation": "Hip hop coalesced around Kool Herc's August 1973 party in a Bronx recreation room, where his 'merry-go-round' technique of looping breakbeats between two turntables set the style's foundation.",
+    "source_url": "https://en.wikipedia.org/wiki/Hip-hop",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0046",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Auto-Tune was built to correct off-key vocals, but Cher's 1998 hit 'Believe' popularized its deliberate overuse as an effect. What did the technique become known as?",
+    "correct_answer": "The Cher effect",
+    "incorrect_answers": [
+      "The Believe bend",
+      "The autotune warble",
+      "The robot glide",
+      "The T-Pain Tornado"
+    ],
+    "explanation": "Auto-Tune was designed to disguise off-key inaccuracies; 'Believe' pushed it to deliberately distort vocals instead, and the technique became known as the 'Cher effect', later used by Daft Punk, Radiohead, T-Pain and Kanye West.",
+    "source_url": "https://en.wikipedia.org/wiki/AutoTune",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0047",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Which company marketed the round aluminum 'Frying Pan', generally cited as the first commercially produced electric guitar, in the early 1930s?",
+    "correct_answer": "Rickenbacker",
+    "incorrect_answers": [
+      "Gibson",
+      "Gretsch",
+      "Epiphone",
+      "Frying Pan Co."
+    ],
+    "explanation": "George Beauchamp and Paul Barth built the horseshoe-pickup A-22 'Frying Pan', sold from 1932 by the Ro-Pat-In company that became Rickenbacker, named for its Swiss-born founder Adolph Rickenbacker.",
+    "source_url": "https://en.wikipedia.org/wiki/Electric_guitar",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0048",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Frank Sinatra's signature 'My Way' was fitted with new English lyrics to a melody borrowed from which country's pop song?",
+    "correct_answer": "France",
+    "incorrect_answers": [
+      "Italy",
+      "Spain",
+      "Belgium",
+      "Sinatra's kitchen"
+    ],
+    "explanation": "'My Way' reworks 'Comme d'habitude', a 1967 chanson by Claude François; Paul Anka rewrote it in English for Sinatra, swapping a story of marital routine for one of defiant self-review.",
+    "source_url": "https://en.wikipedia.org/wiki/My_Way",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0049",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Which Miles Davis album, recorded in 1959, is the best-selling jazz record of all time?",
+    "correct_answer": "Kind of Blue",
+    "incorrect_answers": [
+      "Bitches Brew",
+      "Sketches of Spain",
+      "'Round About Midnight",
+      "The Really Blue Album"
+    ],
+    "explanation": "Miles Davis cut Kind of Blue at Columbia's 30th Street Studio in two 1959 sessions, on March 2 and April 22, with Cannonball Adderley, John Coltrane and Bill Evans; its modal framework reshaped jazz.",
+    "source_url": "https://en.wikipedia.org/wiki/Kind_of_Blue",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0050",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Which composer's 1607 work L'Orfeo is conventionally named as the earliest opera still regularly performed today?",
+    "correct_answer": "Claudio Monteverdi",
+    "incorrect_answers": [
+      "Jacopo Peri",
+      "Giuseppe Verdi",
+      "Christoph Gluck",
+      "Orpheus, Uncredited"
+    ],
+    "explanation": "Monteverdi's L'Orfeo premiered at the Gonzaga court in Mantua in 1607 and is the earliest opera that remains a fixture of the repertoire; Jacopo Peri's earlier Euridice survives but is rarely staged.",
+    "source_url": "https://en.wikipedia.org/wiki/L'Orfeo",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0051",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "The melody of 'The Star-Spangled Banner' was borrowed from a popular British song written for which London institution?",
+    "correct_answer": "A gentlemen's music club",
+    "incorrect_answers": [
+      "A royal chapel choir",
+      "A military marching band",
+      "A university glee club",
+      "The King's Karaoke Night"
+    ],
+    "explanation": "Francis Scott Key's 1814 poem was fitted to 'The Anacreontic Song', written by John Stafford Smith for the Anacreontic Society, a gentlemen's club in London; newspapers printed it with the note 'Tune: Anacreon in Heaven'.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Star-Spangled_Banner",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0052",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Baroque composer Antonio Vivaldi earned which nickname from his red hair and his ordination as a Catholic priest?",
+    "correct_answer": "The Red Priest",
+    "incorrect_answers": [
+      "The Priest of Venice",
+      "The Red Violinist",
+      "The Venetian Monk",
+      "The Pope's Concertmaster"
+    ],
+    "explanation": "Vivaldi was ordained in 1703 and nicknamed il Prete Rosso, the Red Priest; 'rosso' would have referred to the color of his hair, a family trait, and he spent decades teaching at Venice's Ospedale della Pietà.",
+    "source_url": "https://en.wikipedia.org/wiki/Antonio_Vivaldi",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
   }
 ]
