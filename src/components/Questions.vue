@@ -83,8 +83,11 @@
           {{ t('questions.reveal') }}
         </button>
         <!-- Next: scores and advances (quizmaster after marking, pass-and-play
-             and solo after the reveal) -->
-        <button v-if="showNext" class="primary" @click="advance">
+             and solo after the reveal). Receives keyboard focus at the reveal:
+             the disabled answer buttons just dropped focus to the page
+             wrapper, and this hand-off saves keyboard users the re-Tab
+             (see the revealed watch in the script). -->
+        <button v-if="showNext" ref="nextButton" class="primary" @click="advance">
           {{ t('questions.next') }}
         </button>
       </div>
@@ -93,7 +96,7 @@
 </template>
 
 <script setup lang="ts">
-import { computed, ref } from 'vue'
+import { computed, nextTick, ref, watch } from 'vue'
 import { t, categoryLabel, activeLocale } from '../locales'
 import { useGameStore, type Choice } from '../store/store'
 import { buildQuestionReport, clipboardText } from '../questionReport'
@@ -143,6 +146,27 @@ function pickedWrong(choice: Choice) {
 // Next appears at the reveal in every mode: quizmaster after marking,
 // pass-and-play and solo after every player has answered.
 const showNext = computed(() => store.revealed)
+
+// F8 focus hand-off: the answer buttons bind :disabled="store.isPaused", so
+// at the reveal the clicked button disables and focus drops to the page
+// wrapper. Keyboard users had to re-Tab from the top of the page every
+// question. Instead, when the reveal opens, focus lands on the Next button:
+// answer -> Enter (focus on Next) -> Enter advances. nextTick first because
+// the button is v-if'd and only exists in the DOM after this re-render.
+// Guard: at the last question next() sets isGameOver and the game-over modal
+// mounts separately, focusing its own dialog; revealed stays true there so
+// this watch does not fire, but if a store path ever sets revealed while the
+// modal is up, the guard keeps the hidden board from stealing focus back out
+// of the dialog.
+const nextButton = ref<HTMLButtonElement | null>(null)
+watch(
+  () => store.revealed,
+  async (revealed) => {
+    if (!revealed || store.isGameOver) return
+    await nextTick()
+    nextButton.value?.focus()
+  },
+)
 
 // While an overlay covers the board (pass-and-play handoff interstitial or
 // the game-over modal), the board must leave the tab order too: inert keeps
