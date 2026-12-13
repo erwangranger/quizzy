@@ -123,7 +123,7 @@ Deliverables for the data model:
 
 1. **Players:** 1 to 4, each with an editable name. Remember names in `localStorage`. Replace the `playerOne` / `playerTwo` state with an array of players.
 2. **Two multiplayer modes**, chosen at setup:
-   - **Quizmaster mode** (default for multiplayer): the phone shows the question and choices; one person reads it aloud; everyone answers out loud. A "Reveal" button shows the correct answer and explanation. Then a row of player-name toggle buttons lets the quizmaster mark who was right. "Next" scores and advances. Include a setup toggle **"Hide choices"** that hides the multiple-choice options until reveal (open-answer play).
+   - **Quizmaster mode** (opt-in; the shipped app defaults 2+ players to pass-and-play): the phone shows the question and choices; one person reads it aloud; everyone answers out loud. A "Reveal" button shows the correct answer and explanation. Then a row of player-name toggle buttons lets the quizmaster mark who was right. "Next" scores and advances. Include a setup toggle **"Hide choices"** that hides the multiple-choice options until reveal (open-answer play).
    - **Pass-and-play:** each player in turn taps their answer privately. Between players, show a full-screen interstitial: "Pass to {name}" with a "Ready" button, so the next player cannot see the previous answer. After the last player answers, show the reveal screen with every player's choice, the correct answer and the explanation.
 3. **Solo mode** behaves like pass-and-play with one player and no interstitial.
 4. **Scoring:** 1 point per correct answer. Setup option "Weight by difficulty" (1/2/3 points). Score dots show a per-player history row.
