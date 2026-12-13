@@ -116,7 +116,7 @@
 </template>
 
 <script setup lang="ts">
-import { computed, nextTick, ref, watch } from 'vue'
+import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
 import { t, categoryLabel, activeLocale } from '../locales'
 import { useGameStore, type Choice } from '../store/store'
 import { buildQuestionReport, clipboardText } from '../questionReport'
@@ -204,6 +204,42 @@ const overlayUp = computed(() => {
     store.answering > 0
   )
 })
+
+// F9 keyboard answer shortcuts: digits 1-5 and letters A-E pick the matching
+// answer button (the on-screen A-E labels), as the current player, identical
+// to a tap on it. Guarded exactly like the buttons: inert at the reveal,
+// while paused, when the choices are hidden (quizmaster open-answer play
+// hides them until the reveal) and while an overlay covers the board (the
+// game-over modal or the pass-and-play handoff interstitial: the board
+// wrapper is inert there and shortcuts must not act on the hidden board).
+// Modifier chords, key auto-repeat and events rising from form fields are
+// ignored. Listener rides on window because focus may sit on the page body
+// (the component root is not focusable); removed with the component so the
+// Starter and menu screens never shortcut.
+function shortcutIndex(key: string): number {
+  if (key.length !== 1) return -1
+  const digit = '12345'.indexOf(key)
+  if (digit >= 0) return digit
+  return 'abcde'.indexOf(key.toLowerCase())
+}
+
+function onShortcutKey(event: KeyboardEvent) {
+  if (event.repeat) return
+  if (event.shiftKey || event.altKey || event.ctrlKey || event.metaKey) return
+  const target = event.target
+  if (
+    target instanceof HTMLElement &&
+    target.closest('input, textarea, select, [contenteditable="true"], [contenteditable=""]')
+  ) {
+    return
+  }
+  if (overlayUp.value || store.isPaused || store.revealed || !choicesVisible.value) return
+  const choice = choices.value[shortcutIndex(event.key)]
+  if (choice) answer(choice)
+}
+
+onMounted(() => window.addEventListener('keydown', onShortcutKey))
+onUnmounted(() => window.removeEventListener('keydown', onShortcutKey))
 
 // Flag-this-question: the first tap copies the prefilled report to the
 // clipboard (fallback for players without GitHub) and opens the reason tray;
