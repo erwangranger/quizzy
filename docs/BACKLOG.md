@@ -22,6 +22,7 @@ Two linked items, sequenced after the custom-deck fold below merges: the fold ch
 
 ## Special categories from course materials (shipped 2026-12-11)
 - Shipped: the offline generation pipeline, no AI calls from the client (SPEC non-goal unchanged). The [`.claude/commands/course-questions.md`](../.claude/commands/course-questions.md) recipe turns a course PDF/text into a pending batch (`category: "course-materials"`), `promote:pending` routes reviewed questions into `questions/course-materials_<lang>.json`, and the Starter's **Course materials** chip drills them. Worked example: 6 fr questions from the IAE Bordeaux "capital humain" deck (Arezki, Keramidas & Soldo, 2016).
+- Chip gate (2026-12-13, issue #147): a Starter category chip renders only when the category's full unfiltered per-language pool can fill the largest offered game length (20). The 6-question fr worked example stays below the bar, so its chip is hidden at every difficulty setting while its questions keep serving "all categories" mixed play. Re-entry condition: when any language's course-materials pool reaches 20 questions, the chip reappears automatically, no further work and no doc-driven re-enable step.
 
 ## Custom deck paste/upload (shipped 2026-12-11)
 - Both halves shipped: `?bank=` URLs (remote, relative, inline base64) + the About quick-launch list, and the Starter paste/upload loader (file picker + paste box, readable error lines, category chips refresh). See CHANGELOG "Custom question banks" and issue #11.
