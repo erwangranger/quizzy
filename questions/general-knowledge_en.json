@@ -11379,5 +11379,1905 @@
     "as_of": null,
     "origin": "claude",
     "reviewed": true
+  },
+  {
+    "id": "food-0019",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Which Vietnamese soup of broth, rice noodles and herbs, usually made with beef, emerged in northern Vietnam in the early 20th century?",
+    "correct_answer": "Pho",
+    "incorrect_answers": [
+      "Laksa",
+      "Ramen",
+      "Udon",
+      "Soup with regrets"
+    ],
+    "explanation": "Pho is a Vietnamese soup of broth, rice noodles, herbs and meat, usually beef; it emerged in northern Vietnam in the early 20th century.",
+    "source_url": "https://en.wikipedia.org/wiki/Pho",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0020",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which Vietnamese street sandwich fills a short baguette with pickled vegetables, coriander and chilli?",
+    "correct_answer": "Banh mi",
+    "incorrect_answers": [
+      "Bocadillo",
+      "Banh cuon",
+      "Kaya toast",
+      "Baguette in disguise"
+    ],
+    "explanation": "Banh mi, Vietnamese for bread, names both the short baguette and the sandwich stuffed with pickled vegetables, coriander and chilli that took shape in mid-20th-century Saigon.",
+    "source_url": "https://en.wikipedia.org/wiki/B%C3%A1nh_m%C3%AC",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0021",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Which Mexican taco, cooked on a vertical spit, descends from shawarma brought to Mexico by Lebanese immigrants?",
+    "correct_answer": "Tacos al pastor",
+    "incorrect_answers": [
+      "Carnitas",
+      "Barbacoa",
+      "Carne asada",
+      "The trombone taco"
+    ],
+    "explanation": "Tacos al pastor grew out of the shawarma that Lebanese immigrants brought to Mexico; the achiote-marinated pork still cooks on a vertical spit called a trompo.",
+    "source_url": "https://en.wikipedia.org/wiki/Tacos_al_pastor",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0022",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which Japanese dish of battered, deep-fried seafood and vegetables arrived with Portuguese traders in the 16th century?",
+    "correct_answer": "Tempura",
+    "incorrect_answers": [
+      "Katsu",
+      "Yakitori",
+      "Korokke",
+      "Fish in a raincoat"
+    ],
+    "explanation": "Tempura, seafood and vegetables in a light batter that is deep fried, was introduced to Japan by Portuguese missionaries and traders in the 16th century.",
+    "source_url": "https://en.wikipedia.org/wiki/Tempura",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0023",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which stir-fried rice noodle dish was promoted as a national dish by Thailand's government in the late 1930s?",
+    "correct_answer": "Pad thai",
+    "incorrect_answers": [
+      "Pad see ew",
+      "Khao soi",
+      "Pad kra pao",
+      "Thai'd up noodles"
+    ],
+    "explanation": "Under prime minister Plaek Phibunsongkhram, Thailand's government promoted pad thai as a national dish in a campaign of the late 1930s and 1940s.",
+    "source_url": "https://en.wikipedia.org/wiki/Pad_thai",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0024",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "The döner kebab served in flatbread with salad and sauce was popularised in which European city in 1972?",
+    "correct_answer": "Berlin",
+    "incorrect_answers": [
+      "Istanbul",
+      "Ankara",
+      "Izmir",
+      "Kebabylon"
+    ],
+    "explanation": "The döner kebab in flatbread with salad and sauce was popularised in Berlin, where in 1972 the sandwich form has been associated with Kadir Nurman, a Turkish immigrant.",
+    "source_url": "https://en.wikipedia.org/wiki/Doner_kebab",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0025",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Which pizza, created for a queen in Naples in 1889, is topped with tomato, mozzarella and basil in the colours of the Italian flag?",
+    "correct_answer": "Pizza Margherita",
+    "incorrect_answers": [
+      "Pizza marinara",
+      "Pizza capricciosa",
+      "Pizza quattro formaggi",
+      "The Royal Hawaiian"
+    ],
+    "explanation": "Raffaele Esposito of Naples created the Margherita in 1889 for Queen Margherita of Savoy, its tomato, mozzarella and basil echoing the colours of the Italian flag.",
+    "source_url": "https://en.wikipedia.org/wiki/Pizza_Margherita",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0026",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Which crescent-shaped pastry descends from the Austrian kipferl and is folded from laminated, buttery dough?",
+    "correct_answer": "The croissant",
+    "incorrect_answers": [
+      "The baguette",
+      "The brioche",
+      "The éclair",
+      "A moon in flaky denial"
+    ],
+    "explanation": "The croissant is a descendant of the kipferl, a crescent-shaped roll of Austrian origin; the laminated, buttery version is a classic of French viennoiserie.",
+    "source_url": "https://en.wikipedia.org/wiki/Croissant",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0027",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which Peruvian dish marinates raw fish in citrus juice, most often lime, without applying heat?",
+    "correct_answer": "Ceviche",
+    "incorrect_answers": [
+      "Carpaccio",
+      "Sashimi",
+      "Kinilaw",
+      "Lime's revenge"
+    ],
+    "explanation": "Ceviche, the national dish of Peru, consists of fresh raw fish cured in citrus juice, most commonly lime; the acidity changes the fish's proteins without heat.",
+    "source_url": "https://en.wikipedia.org/wiki/Ceviche",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0028",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Which Québécois dish piles cheese curds and brown gravy over french fries?",
+    "correct_answer": "Poutine",
+    "incorrect_answers": [
+      "Tourtière",
+      "Cassoulet",
+      "Chowder",
+      "Gravy with commitment"
+    ],
+    "explanation": "Poutine pairs french fries with cheese curds and brown gravy; the dish grew out of rural Québec in the 1950s.",
+    "source_url": "https://en.wikipedia.org/wiki/Poutine",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0029",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which British dish of battered fried fish and chipped potatoes traces its fried fish to Jewish communities from Spain and Portugal?",
+    "correct_answer": "Fish and chips",
+    "incorrect_answers": [
+      "Bangers and mash",
+      "Toad in the hole",
+      "Beans on toast",
+      "Chips with a swimming licence"
+    ],
+    "explanation": "In Britain, fried fish cooked 'in the Jewish fashion' arrived with Spanish and Portuguese Jewish communities, and fish fried this way was later paired with chipped potatoes.",
+    "source_url": "https://en.wikipedia.org/wiki/Fish_and_chips",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0030",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which Scottish savoury pudding of sheep's pluck, oatmeal and suet, boiled in a stomach, is served at Burns Night suppers?",
+    "correct_answer": "Haggis",
+    "incorrect_answers": [
+      "Black pudding",
+      "Cullen skink",
+      "Stovies",
+      "A highland unicorn"
+    ],
+    "explanation": "Haggis is a savoury pudding containing sheep's pluck (heart, liver and lungs), minced with oatmeal and suet and boiled in the animal's stomach; Robert Burns's 'Address to a Haggis' makes it centrepiece of Burns Night.",
+    "source_url": "https://en.wikipedia.org/wiki/Haggis",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0031",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which Hungarian stew takes its name from the cattle herdsmen who cooked it over open fires?",
+    "correct_answer": "Goulash",
+    "incorrect_answers": [
+      "Stifado",
+      "Ragout",
+      "Stroganoff",
+      "Stew with a passport"
+    ],
+    "explanation": "Gulyás means herdsman in Hungarian: the cattle drivers who drove herds across the Great Hungarian Plain cooked meat seasoned with paprika in a cauldron over open fires.",
+    "source_url": "https://en.wikipedia.org/wiki/Goulash",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0032",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which sour soup whose key ingredient is beetroot was inscribed by UNESCO in 2022 as Ukrainian heritage in need of urgent safeguarding?",
+    "correct_answer": "Borscht",
+    "incorrect_answers": [
+      "Gazpacho",
+      "Minestrone",
+      "Shchi",
+      "Beetroot's revenge"
+    ],
+    "explanation": "Borscht is a sour soup with beetroot as its key ingredient; in 2022 UNESCO inscribed the culture of Ukrainian borscht cooking on its list of intangible heritage in need of urgent safeguarding.",
+    "source_url": "https://en.wikipedia.org/wiki/Borscht",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0033",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which steamed semolina dish did Algeria, Mauritania, Morocco and Tunisia jointly place on UNESCO's heritage list in 2020?",
+    "correct_answer": "Couscous",
+    "incorrect_answers": [
+      "Bulgur",
+      "Quinoa",
+      "Tabbouleh",
+      "Tiny pasta gossip"
+    ],
+    "explanation": "In 2020 Algeria, Mauritania, Morocco and Tunisia jointly won UNESCO inscription for the production and consumption of couscous, the steamed semolina granules of North African cooking.",
+    "source_url": "https://en.wikipedia.org/wiki/Couscous",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0034",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Which Polish dumplings are typically filled with potato, cheese or sauerkraut?",
+    "correct_answer": "Pierogi",
+    "incorrect_answers": [
+      "Gyoza",
+      "Ravioli",
+      "Momo",
+      "Dumpling in denial"
+    ],
+    "explanation": "Pierogi are filled dumplings of unleavened dough, boiled and then sometimes fried in butter, with potato, cheese and sauerkraut among the classic fillings in Polish cooking.",
+    "source_url": "https://en.wikipedia.org/wiki/Pierogi",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0035",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Which baked pastry with a thick crimped edge was carried as lunch by Cornish tin miners, who held it by the crusty handle with dirty hands?",
+    "correct_answer": "The Cornish pasty",
+    "incorrect_answers": [
+      "The empanada",
+      "The calzone",
+      "The samosa",
+      "A pocket of secrets"
+    ],
+    "explanation": "Cornish pasties were packed as lunch by tin miners, who held the thick crimped edge with dirt-darkened fingers and discarded it; the pasty's protected status was confirmed in 2011.",
+    "source_url": "https://en.wikipedia.org/wiki/Cornish_pasty",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0036",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Which dish of poached chicken and rice cooked in chicken fat, created by Hainanese immigrants, is a national dish of Singapore?",
+    "correct_answer": "Hainanese chicken rice",
+    "incorrect_answers": [
+      "Char siu rice",
+      "Hokkien mee",
+      "Nasi lemak",
+      "Chicken soup for the rice"
+    ],
+    "explanation": "Hainanese chicken rice descends from Wenchang chicken of Hainan island, adapted by Hainanese immigrants in Southeast Asia; the poached bird is served with rice cooked in chicken stock and fat, and it is a national dish of Singapore.",
+    "source_url": "https://en.wikipedia.org/wiki/Hainanese_chicken_rice",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0037",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which British curry of grilled chicken in a creamy tomato sauce has been credited to a Glasgow restaurant in the 1970s?",
+    "correct_answer": "Chicken tikka masala",
+    "incorrect_answers": [
+      "Korma",
+      "Vindaloo",
+      "Dhansak",
+      "A curry with a scarf"
+    ],
+    "explanation": "Chicken tikka masala's invention has been credited to Ali Ahmed Aslam of the Shish Mahal in Glasgow, who said he added a creamy tomato sauce to chicken tikka in the 1970s.",
+    "source_url": "https://en.wikipedia.org/wiki/Chicken_tikka_masala",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0038",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which Delhi restaurant dish simmers tandoori chicken in a tomato, butter and cream gravy?",
+    "correct_answer": "Butter chicken",
+    "incorrect_answers": [
+      "Chicken korma",
+      "Chicken 65",
+      "Tandoori chicken",
+      "A bird with butter dreams"
+    ],
+    "explanation": "Butter chicken is associated with Delhi's Moti Mahal restaurant in the 1950s, where leftover tandoori chicken was simmered in a gravy of tomato, butter and cream.",
+    "source_url": "https://en.wikipedia.org/wiki/Butter_chicken",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0039",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which thick corn tortilla stuffed with cheese, beans or chicharrón is the national dish of El Salvador?",
+    "correct_answer": "Pupusas",
+    "incorrect_answers": [
+      "Arepas",
+      "Gorditas",
+      "Tlacoyos",
+      "Tortilla pockets of hugs"
+    ],
+    "explanation": "Pupusas, thick corn tortillas stuffed with cheese, refried beans or chicharrón, are the national dish of El Salvador.",
+    "source_url": "https://en.wikipedia.org/wiki/Pupusa",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0040",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Which Indonesian fried rice is sweetened and darkened by kecap manis, a thick sweet soy sauce?",
+    "correct_answer": "Nasi goreng",
+    "incorrect_answers": [
+      "Chahan",
+      "Khao pad",
+      "Bibimbap",
+      "Rice with a tan"
+    ],
+    "explanation": "Nasi goreng is Indonesian fried rice flavoured above all with kecap manis, a thick, sweet soy sauce that darkens the grains; it is often called a national dish of Indonesia.",
+    "source_url": "https://en.wikipedia.org/wiki/Nasi_goreng",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0041",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which Japanese savoury pancake of batter and shredded cabbage takes its name from words meaning 'how you like' and 'grilled'?",
+    "correct_answer": "Okonomiyaki",
+    "incorrect_answers": [
+      "Takoyaki",
+      "Taiyaki",
+      "Tamagoyaki",
+      "Pancake with opinions"
+    ],
+    "explanation": "Okonomiyaki combines okonomi, 'how you like' or 'what you like', with yaki, 'grilled': a wheat-flour batter mixed with cabbage, cooked on a griddle, with Osaka as its best-known home.",
+    "source_url": "https://en.wikipedia.org/wiki/Okonomiyaki",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0042",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Which Cantonese tradition of small steamed dishes such as har gow is served alongside tea?",
+    "correct_answer": "Dim sum",
+    "incorrect_answers": [
+      "Tapas",
+      "Mezze",
+      "Zakuski",
+      "Little plates, big drama"
+    ],
+    "explanation": "Dim sum, Cantonese for 'touch the heart', are the small dishes served with tea in yum cha, the Cantonese tea-house tradition; har gow, shrimp dumplings, is a classic.",
+    "source_url": "https://en.wikipedia.org/wiki/Dim_sum",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0043",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Which steamed dumpling from Nanxiang near Shanghai holds soup that comes from gelled aspic melting during steaming?",
+    "correct_answer": "Xiaolongbao",
+    "incorrect_answers": [
+      "Jiaozi",
+      "Shumai",
+      "Wonton",
+      "A soup with walls"
+    ],
+    "explanation": "Xiaolongbao originated in Nanxiang, a suburb of Shanghai; solid aspic is wrapped inside the dough and melts into hot soup as the dumpling steams.",
+    "source_url": "https://en.wikipedia.org/wiki/Xiaolongbao",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0044",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which Brazilian stew of black beans simmered with pork is often called the country's national dish?",
+    "correct_answer": "Feijoada",
+    "incorrect_answers": [
+      "Moqueca",
+      "Vatapá",
+      "Bobó de camarão",
+      "Beans with attitude"
+    ],
+    "explanation": "Feijoada, a stew of black beans with pork, is often described as Brazil's national dish; restaurants traditionally serve it as a long, leisurely lunch.",
+    "source_url": "https://en.wikipedia.org/wiki/Feijoada",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0045",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which Jamaican cooking style marinates meat in allspice and Scotch bonnet peppers?",
+    "correct_answer": "Jerk",
+    "incorrect_answers": [
+      "Asado",
+      "Barbacoa",
+      "Lechon",
+      "A rude barbecue"
+    ],
+    "explanation": "Jerk is a Jamaican cooking style in which meat is dry-rubbed or marinated with allspice (pimento) and Scotch bonnet peppers, then smoked or grilled slowly.",
+    "source_url": "https://en.wikipedia.org/wiki/Jerk_(cooking)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0046",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which Austrian dish is a thin veal cutlet, pounded flat, breaded and fried until golden?",
+    "correct_answer": "Wiener schnitzel",
+    "incorrect_answers": [
+      "Cordon bleu",
+      "Chicken Kiev",
+      "Cotoletta",
+      "A sausage in a coat"
+    ],
+    "explanation": "The Wiener schnitzel, Vienna's signature dish, is a thin slice of veal pounded flat, breaded and pan fried until golden.",
+    "source_url": "https://en.wikipedia.org/wiki/Wiener_schnitzel",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0047",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Which Provençal fish stew from Marseille is traditionally served with rouille, a saffron-and-chilli sauce?",
+    "correct_answer": "Bouillabaisse",
+    "incorrect_answers": [
+      "Cioppino",
+      "Bisque",
+      "Caldo verde",
+      "A fishy meeting"
+    ],
+    "explanation": "Bouillabaisse is the traditional Provençal fish stew of Marseille, made with several kinds of rockfish and served with rouille, a saffron and chilli sauce spread on croutons.",
+    "source_url": "https://en.wikipedia.org/wiki/Bouillabaisse",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0048",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which coffee-soaked dessert of mascarpone cream and ladyfingers has been credited to the Le Beccherie restaurant in Treviso?",
+    "correct_answer": "Tiramisu",
+    "incorrect_answers": [
+      "Zabaglione",
+      "Cannoli",
+      "Panna cotta",
+      "Coffee with cloud dreams"
+    ],
+    "explanation": "Tiramisu layers coffee-dipped ladyfingers with mascarpone cream; the dessert's creation is credited to the Le Beccherie restaurant in Treviso around 1970.",
+    "source_url": "https://en.wikipedia.org/wiki/Tiramisu",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0049",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Which ridged fried dough, dusted in sugar, is a staple of Spanish breakfasts and street fairs?",
+    "correct_answer": "Churros",
+    "incorrect_answers": [
+      "Beignets",
+      "Doughnuts",
+      "Fritters",
+      "Dough in hoops"
+    ],
+    "explanation": "Churros are fried sticks of ridged dough dusted in sugar; one account traces them to Spanish shepherds who needed a substitute for fresh bread in the mountains.",
+    "source_url": "https://en.wikipedia.org/wiki/Churros",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0050",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Which Swedish delicacy is Baltic herring fermented so strongly that its tins keep bulging after packing?",
+    "correct_answer": "Surströmming",
+    "incorrect_answers": [
+      "Gravlax",
+      "Lutefisk",
+      "Rakfisk",
+      "Fish that skipped deodorant"
+    ],
+    "explanation": "Surströmming is Baltic herring fermented in tins; the fermentation continues after packing so the cans bulge, and tradition favours opening them outdoors.",
+    "source_url": "https://en.wikipedia.org/wiki/Surstr%C3%B6mming",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0051",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Which Japanese delicacy is a pufferfish whose flesh may be served only by licensed chefs because it carries a deadly toxin?",
+    "correct_answer": "Fugu",
+    "incorrect_answers": [
+      "Uni",
+      "Tako",
+      "Anago",
+      "An unlucky pufferfish"
+    ],
+    "explanation": "Fugu, the pufferfish, contains tetrodotoxin, a poison with no known antidote concentrated in its organs; in Japan only licensed chefs may prepare and serve it.",
+    "source_url": "https://en.wikipedia.org/wiki/Fugu",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0052",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Which Louisiana stew takes its name from a West African word for okra?",
+    "correct_answer": "Gumbo",
+    "incorrect_answers": [
+      "Jambalaya",
+      "Étouffée",
+      "Chowder",
+      "A pot of confusion"
+    ],
+    "explanation": "Gumbo's name comes from ki ngombo, a West African Bantu word for okra, one of the stew's traditional thickeners in Louisiana Creole cooking.",
+    "source_url": "https://en.wikipedia.org/wiki/Gumbo",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-0053",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which baked good is dipped in a lye solution before baking, giving its crust a deep brown colour?",
+    "correct_answer": "The pretzel",
+    "incorrect_answers": [
+      "The bagel",
+      "The brioche",
+      "The pita",
+      "A knot with plans"
+    ],
+    "explanation": "Pretzels are dipped in a lye (sodium hydroxide) solution before baking, which produces their deep brown crust; the lye-dipped family is called Laugengebäck in Germany.",
+    "source_url": "https://en.wikipedia.org/wiki/Pretzel",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-0108",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Which survival trick makes the small jellyfish Turritopsis dohrnii famous as the immortal jellyfish?",
+    "correct_answer": "It reverts to its polyp stage",
+    "incorrect_answers": [
+      "It freezes solid on the seabed",
+      "It sheds its bell and regrows it",
+      "It lays millions of backup eggs",
+      "It bribes the ocean's grim reaper"
+    ],
+    "explanation": "After reaching sexual maturity, Turritopsis dohrnii can revert completely to an immature colonial stage, starting its life cycle over again.",
+    "source_url": "https://en.wikipedia.org/wiki/Turritopsis_dohrnii",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-0109",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Which cold-climate amphibian can survive with 65 to 70 percent of its body water frozen solid each winter?",
+    "correct_answer": "The wood frog",
+    "incorrect_answers": [
+      "The common toad",
+      "The spring peeper",
+      "The bullfrog",
+      "The ice frog of Antarctica"
+    ],
+    "explanation": "The wood frog tolerates the freezing of 65 to 70 percent of its total body water each winter, thawing out alive in spring; it is the only North American frog found north of the Arctic Circle.",
+    "source_url": "https://en.wikipedia.org/wiki/Wood_frog",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-0110",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 3,
+    "question": "In Oregon's Malheur National Forest, what is the Humongous Fungus, one of the largest living organisms on Earth?",
+    "correct_answer": "A soil fungus",
+    "incorrect_answers": [
+      "A grove of aspen trees",
+      "A colony of carpenter ants",
+      "A floating mat of algae",
+      "A mushroom wearing a hard hat"
+    ],
+    "explanation": "An Armillaria ostoyae colony in Malheur National Forest covers 3.5 square miles and can weigh as much as 35,000 tons, making it one of the largest organisms on Earth.",
+    "source_url": "https://en.wikipedia.org/wiki/Armillaria_ostoyae",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-0111",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 2,
+    "question": "In botanical terms, which of these fruits is actually a berry?",
+    "correct_answer": "Bananas",
+    "incorrect_answers": [
+      "Strawberries",
+      "Raspberries",
+      "Cherries",
+      "Berry McBerryface"
+    ],
+    "explanation": "Botanically, the banana fruit is a berry, while strawberries and raspberries are not.",
+    "source_url": "https://en.wikipedia.org/wiki/Banana",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-0112",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Why is the popular cheetah top speed of 114 km/h no longer trusted?",
+    "correct_answer": "It came from a faulty measurement method",
+    "incorrect_answers": [
+      "The cheetah clocked was not fully grown",
+      "GPS collars slowed the cat down",
+      "It was measured on a downhill track",
+      "A cheat-ah fudged the stopwatch"
+    ],
+    "explanation": "The popular figure of 114 km/h has been discredited due to a faulty measurement method; a Cincinnati Zoo cheetah was measured at 98 km/h, and GPS-collared hunts peaked at 93 km/h.",
+    "source_url": "https://en.wikipedia.org/wiki/Cheetah",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-0113",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 1,
+    "question": "What gives honey its reputation for an essentially unlimited shelf life?",
+    "correct_answer": "Its low water content and high acidity",
+    "incorrect_answers": [
+      "The antibiotics bees inject into it",
+      "A wax seal beeswax forms on top",
+      "Preservatives from the honeycomb cells",
+      "The bees' contract with eternity"
+    ],
+    "explanation": "Honey's composition and chemical properties make it suitable for long-term storage; in its cured state its high sugar content inhibits fermentation.",
+    "source_url": "https://en.wikipedia.org/wiki/Honey",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-0114",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Which species has a total biomass estimated at around 379 million tonnes, among the largest of any animal?",
+    "correct_answer": "Antarctic krill",
+    "incorrect_answers": [
+      "Blue whales",
+      "Antarctic cod",
+      "Emperor penguins",
+      "A very full fish tank"
+    ],
+    "explanation": "In the Southern Ocean, Antarctic krill makes up an estimated biomass of around 379 million tonnes, among the species with the largest total biomass; over half is eaten each year by whales, seals, penguins, seabirds, squid and fish.",
+    "source_url": "https://en.wikipedia.org/wiki/Krill",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-0115",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Which marine mammal stays warm without blubber, thanks to the densest fur in the animal kingdom?",
+    "correct_answer": "The sea otter",
+    "incorrect_answers": [
+      "The polar bear",
+      "The arctic fox",
+      "The beaver",
+      "The bald eagle, thick where it counts"
+    ],
+    "explanation": "Unlike most marine mammals, the sea otter's primary form of insulation is an exceptionally thick coat of fur, the densest in the animal kingdom.",
+    "source_url": "https://en.wikipedia.org/wiki/Sea_otter",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-0116",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 2,
+    "question": "How many touches of its trigger hairs does a Venus flytrap need within about 20 seconds before it snaps shut?",
+    "correct_answer": "Two",
+    "incorrect_answers": [
+      "One",
+      "Five",
+      "Ten",
+      "As many as it feels like"
+    ],
+    "explanation": "The trap closes only after its trigger hairs are stimulated twice within about 20 seconds, a rule that screens out raindrops and debris.",
+    "source_url": "https://en.wikipedia.org/wiki/Venus_flytrap",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-0117",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 3,
+    "question": "The oldest fossilized scales of shark-like fish date back to which geological period?",
+    "correct_answer": "The Ordovician",
+    "incorrect_answers": [
+      "The Devonian",
+      "The Jurassic",
+      "The Triassic",
+      "The fashion period"
+    ],
+    "explanation": "Some fossilized chondrichthyan-like scales are as old as the Late Ordovician, 458 to 444 million years ago, while shark-like fish such as Cladoselache first appeared in the Devonian.",
+    "source_url": "https://en.wikipedia.org/wiki/Shark",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-0118",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 2,
+    "question": "How long can the naked mole-rat, which outlives every other rodent, live?",
+    "correct_answer": "Over 37 years",
+    "incorrect_answers": [
+      "About 2 years",
+      "About 6 years",
+      "About 12 years",
+      "Long enough to file complaints"
+    ],
+    "explanation": "Naked mole-rats live longer than any other rodent, with lifespans in excess of 37 years; the runner-up is the African porcupine at 28.",
+    "source_url": "https://en.wikipedia.org/wiki/Naked_mole-rat",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-0119",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 3,
+    "question": "What is Pando, the roughly 6,000-tonne Utah organism ranked among the heaviest known living things?",
+    "correct_answer": "One aspen tree clone on shared roots",
+    "incorrect_answers": [
+      "A stand of individually planted pines",
+      "A patch of connected desert shrubs",
+      "A single giant sequoia stump system",
+      "Several thousand trees in a trench coat"
+    ],
+    "explanation": "Pando is a quaking aspen clone: about 47,000 stems look like individual trees but are genetically identical parts of one organism on a shared root system, weighing around 6,000 tonnes.",
+    "source_url": "https://en.wikipedia.org/wiki/Pando_(tree)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-0120",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Which part of the human eye contains no blood vessels at all?",
+    "correct_answer": "The cornea",
+    "incorrect_answers": [
+      "The retina",
+      "The iris",
+      "The lens",
+      "The eye's built-in windshield"
+    ],
+    "explanation": "The cornea is the transparent front part of the eye; because it contains no blood vessels, donor cornea transplants face few rejection problems.",
+    "source_url": "https://en.wikipedia.org/wiki/Cornea",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-0121",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 2,
+    "question": "The human brain is only about 2 percent of body weight, but what share of the body's energy can it consume?",
+    "correct_answer": "Up to 20 percent",
+    "incorrect_answers": [
+      "Under 10 percent",
+      "About half",
+      "About 90 percent",
+      "Whatever's left after snacks"
+    ],
+    "explanation": "The brain consumes up to 20% of the energy used by the human body, more than any other organ, while representing only 2% of body weight.",
+    "source_url": "https://en.wikipedia.org/wiki/Human_brain",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-0122",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Which lung is slightly smaller to make room for the heart beside it?",
+    "correct_answer": "The left lung",
+    "incorrect_answers": [
+      "The right lung",
+      "Both lungs equally",
+      "It varies by person",
+      "The spare one"
+    ],
+    "explanation": "The left lung is smaller than the right and has an indentation, the cardiac notch, where the heart sits.",
+    "source_url": "https://en.wikipedia.org/wiki/Lung",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-0123",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Which nails grow faster on a healthy adult?",
+    "correct_answer": "Fingernails",
+    "incorrect_answers": [
+      "Toenails",
+      "They grow at the same rate",
+      "Only thumbnails grow faster",
+      "Nails you bite, for spite"
+    ],
+    "explanation": "Fingernails average about 3.5 millimetres a month, while toenails grow roughly half as fast.",
+    "source_url": "https://en.wikipedia.org/wiki/Nail_(anatomy)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-0124",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 3,
+    "question": "What physically produces the bumps when you get goosebumps?",
+    "correct_answer": "Small muscles tugging hairs upright",
+    "incorrect_answers": [
+      "Sweat glands puffing up the skin",
+      "Nerves swelling under the pores",
+      "Blood rushing to the skin's surface",
+      "A goose walking over your grave"
+    ],
+    "explanation": "Arrector pili muscles are small muscles attached to hair follicles; when they contract, the hairs stand on end, producing goose bumps.",
+    "source_url": "https://en.wikipedia.org/wiki/Arrector_pili_muscle",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-0125",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Which is the longest and widest single nerve in the human body?",
+    "correct_answer": "The sciatic nerve",
+    "incorrect_answers": [
+      "The optic nerve",
+      "The vagus nerve",
+      "The femoral nerve",
+      "The funny bone, twice over"
+    ],
+    "explanation": "The sciatic nerve runs from the lower spine down the back of each leg and is the longest and widest single nerve in the human body.",
+    "source_url": "https://en.wikipedia.org/wiki/Sciatic_nerve",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-0126",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 3,
+    "question": "The adult human kidney generates approximately how much filtrate per day, most of which is reabsorbed?",
+    "correct_answer": "About 180 litres",
+    "incorrect_answers": [
+      "About 5 litres",
+      "About 20 litres",
+      "About 1,000 litres",
+      "A coffee's worth, per coffee"
+    ],
+    "explanation": "The adult human kidney generates approximately 180 liters of filtrate a day, most of which is reabsorbed; normal urine output is just 800 to 2,000 millilitres.",
+    "source_url": "https://en.wikipedia.org/wiki/Kidney",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-0127",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 2,
+    "question": "What is the hardest substance in the human body?",
+    "correct_answer": "Tooth enamel",
+    "incorrect_answers": [
+      "Fingernails",
+      "Kneecap bone",
+      "The skull",
+      "Grandma's fruitcake"
+    ],
+    "explanation": "Tooth enamel is the hardest substance in the human body, built of tightly packed mineral crystals.",
+    "source_url": "https://en.wikipedia.org/wiki/Tooth_enamel",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-0128",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Do identical twins share the same fingerprints?",
+    "correct_answer": "No, their fingerprints differ",
+    "incorrect_answers": [
+      "Yes, the prints match exactly",
+      "Yes, except for the thumbs",
+      "No, one twin has none",
+      "Yes, and their library cards"
+    ],
+    "explanation": "Even identical twins, who share their DNA, do not have identical fingerprints; the ridge patterns are unique to each individual.",
+    "source_url": "https://en.wikipedia.org/wiki/Fingerprint",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-0129",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 2,
+    "question": "A newborn baby's skeleton contains about how many bones, which later fuse into the adult count?",
+    "correct_answer": "About 270",
+    "incorrect_answers": [
+      "About 206",
+      "About 150",
+      "About 350",
+      "One per bedtime story"
+    ],
+    "explanation": "A newborn has over 270 bones; many fuse during growth, leaving an adult with around 206.",
+    "source_url": "https://en.wikipedia.org/wiki/Human_skeleton",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-0130",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Where is the deepest known point in Earth's oceans?",
+    "correct_answer": "The Mariana Trench",
+    "incorrect_answers": [
+      "The Puerto Rico Trench",
+      "The Java Trench",
+      "The Tonga Trench",
+      "The deep end of the pool"
+    ],
+    "explanation": "The Challenger Deep, at the southern end of the Mariana Trench, reaches about 10,935 metres, the deepest known point of the oceans.",
+    "source_url": "https://en.wikipedia.org/wiki/Mariana_Trench",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-0131",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Why does Earth's inner core, nearly as hot as the Sun's surface, stay solid?",
+    "correct_answer": "Immense pressure keeps it solid",
+    "incorrect_answers": [
+      "It is slowly cooling",
+      "Gravity pushes the heat outward",
+      "Its iron content resists melting",
+      "It refuses to melt on principle"
+    ],
+    "explanation": "At about 5,700 K, near the Sun's surface temperature, the inner core is solid at high temperature because of its high pressure.",
+    "source_url": "https://en.wikipedia.org/wiki/Earth%27s_inner_core",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-0132",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Why can you float effortlessly while swimming in the Dead Sea?",
+    "correct_answer": "It is nearly ten times saltier than the ocean",
+    "incorrect_answers": [
+      "It is warmed by undersea hot springs",
+      "It is churned by strong surface currents",
+      "It is lined with natural salt deposits",
+      "It is legally required to hold you up"
+    ],
+    "explanation": "The Dead Sea is 9.6 times as salty as the ocean; its density of 1.24 kg/L makes swimming feel similar to floating.",
+    "source_url": "https://en.wikipedia.org/wiki/Dead_Sea",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-0133",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Which lake is the deepest in the world, holding roughly a fifth of the planet's unfrozen fresh water?",
+    "correct_answer": "Lake Baikal",
+    "incorrect_answers": [
+      "Lake Superior",
+      "Lake Tanganyika",
+      "The Caspian Sea",
+      "Loch Ness, obviously"
+    ],
+    "explanation": "Lake Baikal in Siberia is the world's deepest lake at about 1,642 metres and holds around 19% of the planet's unfrozen fresh water.",
+    "source_url": "https://en.wikipedia.org/wiki/Lake_Baikal",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-0134",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 1,
+    "question": "What was the name of the supercontinent that began breaking apart about 175 million years ago, splitting into today's continents?",
+    "correct_answer": "Pangaea",
+    "incorrect_answers": [
+      "Laurasia",
+      "Gondwana",
+      "Rodinia",
+      "Snackcasa"
+    ],
+    "explanation": "Pangaea assembled from nearly all of Earth's land around 335 million years ago and began to break apart about 175 million years ago.",
+    "source_url": "https://en.wikipedia.org/wiki/Pangaea",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-0135",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 1,
+    "question": "Which is the largest single structure on Earth built by living organisms, so big it can be seen from space?",
+    "correct_answer": "The Great Barrier Reef",
+    "incorrect_answers": [
+      "The Great Wall of China",
+      "The Amazon rainforest",
+      "The Sahara Desert",
+      "A beaver dam with ambition"
+    ],
+    "explanation": "The Great Barrier Reef can be seen from outer space and is the world's biggest single structure made by living organisms, built by billions of coral polyps.",
+    "source_url": "https://en.wikipedia.org/wiki/Great_Barrier_Reef",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-0136",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Which is the driest non-polar desert on Earth, where some weather stations have never recorded rain?",
+    "correct_answer": "The Atacama Desert",
+    "incorrect_answers": [
+      "The Sahara",
+      "The Gobi",
+      "The Kalahari",
+      "The desert of missed deadlines"
+    ],
+    "explanation": "Chile's Atacama Desert is the driest non-polar desert in the world; some of its weather stations have never recorded rainfall.",
+    "source_url": "https://en.wikipedia.org/wiki/Atacama_Desert",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-0137",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 1,
+    "question": "Roughly how much of a floating iceberg lies below the waterline?",
+    "correct_answer": "About 90 percent",
+    "incorrect_answers": [
+      "About 30 percent",
+      "About half",
+      "About 75 percent",
+      "Only what the tourists see"
+    ],
+    "explanation": "Ice is about 920 kilograms per cubic metre against seawater's 1,025, so roughly 90 percent of an iceberg's volume sits below the surface.",
+    "source_url": "https://en.wikipedia.org/wiki/Iceberg",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0054",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which Japanese high-speed rail line began service on 1 October 1964, days before the Tokyo Olympics opened?",
+    "correct_answer": "The Tōkaidō Shinkansen",
+    "incorrect_answers": [
+      "The Tōhoku Shinkansen",
+      "The Sanyō Shinkansen",
+      "The Jōetsu Shinkansen",
+      "The 4:42 to Nagoya, eventually"
+    ],
+    "explanation": "The Tōkaidō Shinkansen began service on 1 October 1964, shortly before the opening of the Tokyo Olympics on 10 October; the first trains ran at up to 210 km/h.",
+    "source_url": "https://en.wikipedia.org/wiki/Shinkansen",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0055",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which city runs the world's first commercial high-speed maglev line?",
+    "correct_answer": "Shanghai",
+    "incorrect_answers": [
+      "Tokyo",
+      "Paris",
+      "Munich",
+      "A puff of smoke, commuting"
+    ],
+    "explanation": "The Shanghai maglev is the world's first commercial high-speed maglev, built with German Transrapid technology; commercial service began on 1 January 2004.",
+    "source_url": "https://en.wikipedia.org/wiki/Shanghai_maglev_train",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0056",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Which rail tunnel, opened in 1994, connects Folkestone in England with Coquelles in France?",
+    "correct_answer": "The Channel Tunnel",
+    "incorrect_answers": [
+      "The Seikan Tunnel",
+      "The Gotthard Base Tunnel",
+      "The Øresund link",
+      "The mole's magnum opus"
+    ],
+    "explanation": "The Channel Tunnel runs beneath the English Channel between Folkestone and Coquelles; it is the third-longest railway tunnel in the world.",
+    "source_url": "https://en.wikipedia.org/wiki/Channel_Tunnel",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0057",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Which city opened the world's first underground passenger railway in January 1863?",
+    "correct_answer": "London",
+    "incorrect_answers": [
+      "Paris",
+      "New York",
+      "Berlin",
+      "The mole subway"
+    ],
+    "explanation": "The Metropolitan Railway opened in London on 10 January 1863 as the world's first underground passenger railway, hauled by steam.",
+    "source_url": "https://en.wikipedia.org/wiki/London_Underground",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0058",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which flammable lifting gas kept the Hindenburg airship aloft until its 1937 disaster at Lakehurst?",
+    "correct_answer": "Hydrogen",
+    "incorrect_answers": [
+      "Helium",
+      "Methane",
+      "Acetylene",
+      "Giggles, bottled"
+    ],
+    "explanation": "The LZ 129 Hindenburg flew on hydrogen and burst into flames 14 months later on 6 May 1937 while attempting to land at Lakehurst.",
+    "source_url": "https://en.wikipedia.org/wiki/LZ_129_Hindenburg",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0059",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which RAF officer took out a patent on his turbojet design in 1930?",
+    "correct_answer": "Frank Whittle",
+    "incorrect_answers": [
+      "Hans von Ohain",
+      "Frank Halford",
+      "Maxime Guillaume",
+      "A very jetlagged man"
+    ],
+    "explanation": "Frank Whittle patented his turbojet design in 1930; von Ohain applied for a similar patent in 1935, having earlier reviewed Whittle's.",
+    "source_url": "https://en.wikipedia.org/wiki/Frank_Whittle",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0060",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Whose VS-300, first flown in 1939, became the first successful helicopter to use a single tail rotor?",
+    "correct_answer": "Igor Sikorsky",
+    "incorrect_answers": [
+      "Orville Wright",
+      "Glenn Curtiss",
+      "Louis Blériot",
+      "A dizzy dragonfly"
+    ],
+    "explanation": "Igor Sikorsky test flew the VS-300 on 14 September 1939; it was the first successful helicopter to use a single vertical-plane tail rotor configuration.",
+    "source_url": "https://en.wikipedia.org/wiki/Vought-Sikorsky_VS-300",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0061",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which American entrepreneur converted a tanker into the Ideal X and sailed the first containerized cargo from Newark to Houston in 1956?",
+    "correct_answer": "Malcom McLean",
+    "incorrect_answers": [
+      "Aristotle Onassis",
+      "Daniel Ludwig",
+      "Samuel Cunard",
+      "Fifty-two thousand crated pigeons"
+    ],
+    "explanation": "McLean loaded 58 boxes, later called containers, aboard the refitted tanker Ideal X and sailed them from Newark, New Jersey, to Houston, Texas, in April 1956.",
+    "source_url": "https://en.wikipedia.org/wiki/Containerization",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0062",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which Swedish company introduced the first production three-point seat belt, in its modern form by Nils Bohlin, in 1959?",
+    "correct_answer": "Volvo",
+    "incorrect_answers": [
+      "Saab",
+      "Mercedes-Benz",
+      "Ford",
+      "The big hug harness"
+    ],
+    "explanation": "Swedish inventor Nils Bohlin brought the three-point belt to its modern form for Volvo, which introduced the first production three-point belt in 1959.",
+    "source_url": "https://en.wikipedia.org/wiki/Seat_belt",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0063",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which road-safety device did Percy Shaw patent in 1934, inspired by the eyeshine of a cat?",
+    "correct_answer": "The cat's eye",
+    "incorrect_answers": [
+      "The rumble strip",
+      "The speed bump",
+      "The traffic cone",
+      "A trained mouse with a torch"
+    ],
+    "explanation": "Percy Shaw patented the cat's eye in 1934, a raised pavement marker with retroreflectors inspired by the eyeshine reflecting from the eyes of a cat.",
+    "source_url": "https://en.wikipedia.org/wiki/Cat's_eye_(road)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0064",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Which craft, invented by Christopher Cockerell, crossed the English Channel on 25 July 1959?",
+    "correct_answer": "The hovercraft",
+    "incorrect_answers": [
+      "The hydrofoil",
+      "The ekranoplan",
+      "The airship",
+      "A very flat flying carpet"
+    ],
+    "explanation": "The SR.N1 made its famed successful crossing of the English Channel on 25 July 1959, using the peripheral air principle that Cockerell had patented.",
+    "source_url": "https://en.wikipedia.org/wiki/Hovercraft",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0065",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Which British steamship of 1839 was the first to be driven successfully by a screw propeller?",
+    "correct_answer": "The SS Archimedes",
+    "incorrect_answers": [
+      "The SS Great Britain",
+      "The RMS Britannia",
+      "The SS Sirius",
+      "A paddle-free paddler"
+    ],
+    "explanation": "The SS Archimedes, built in Britain in 1839, was the world's first steamship to be driven successfully by a screw propeller.",
+    "source_url": "https://en.wikipedia.org/wiki/SS_Archimedes",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0066",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which lab created the first commercially viable silicon solar cell in 1954?",
+    "correct_answer": "Bell Labs",
+    "incorrect_answers": [
+      "General Electric",
+      "RCA",
+      "Fairchild Semiconductor",
+      "A lemon, wired up"
+    ],
+    "explanation": "In 1954 this design was first used by Bell Labs to create the first commercially viable silicon solar cell, about 6% efficient.",
+    "source_url": "https://en.wikipedia.org/wiki/Solar_cell",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0067",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which Soviet plant, connected to the power grid in June 1954, was the first grid-connected nuclear power plant?",
+    "correct_answer": "Obninsk",
+    "incorrect_answers": [
+      "Chernobyl",
+      "Sellafield",
+      "Shippingport",
+      "The giant glowing kettle"
+    ],
+    "explanation": "Connected to the power grid in June 1954, the Obninsk Nuclear Power Plant was the first grid-connected nuclear power plant.",
+    "source_url": "https://en.wikipedia.org/wiki/Obninsk_Nuclear_Power_Plant",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0068",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which battery did Alessandro Volta build in 1800 from stacked discs of copper and zinc?",
+    "correct_answer": "The voltaic pile",
+    "incorrect_answers": [
+      "The Daniell cell",
+      "The Leyden jar",
+      "The dry cell",
+      "A potato with ambition"
+    ],
+    "explanation": "In 1800 Volta stacked several pairs of alternating copper and zinc discs; the voltaic pile was the first true battery, giving off a continuous charge.",
+    "source_url": "https://en.wikipedia.org/wiki/Voltaic_pile",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0069",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which rechargeable battery, first sold in 1991, earned its pioneers the 2019 Nobel Prize in Chemistry?",
+    "correct_answer": "The lithium-ion battery",
+    "incorrect_answers": [
+      "The nickel-metal hydride battery",
+      "The lead-acid battery",
+      "The alkaline battery",
+      "A lemon-powered flashback"
+    ],
+    "explanation": "Lithium-ion batteries were first sold in 1991, after Akira Yoshino's 1985 prototype; the development was recognized by the 2019 Nobel Prize in Chemistry.",
+    "source_url": "https://en.wikipedia.org/wiki/Lithium-ion_battery",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0070",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Edison's team found that a filament of which material could last more than 1,200 hours?",
+    "correct_answer": "Carbonized bamboo",
+    "incorrect_answers": [
+      "Carbonized cotton thread",
+      "Platinum wire",
+      "Tungsten",
+      "Spaghetti, al dente"
+    ],
+    "explanation": "Edison and his team later discovered that a carbonized Japanese bamboo filament could last more than 1,200 hours.",
+    "source_url": "https://en.wikipedia.org/wiki/Incandescent_light_bulb",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0071",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which colour of LED, developed in the early 1990s, completed the palette needed for white lighting and won the 2014 physics Nobel?",
+    "correct_answer": "Blue",
+    "incorrect_answers": [
+      "Red",
+      "Green",
+      "Yellow",
+      "Chartreuse at midnight"
+    ],
+    "explanation": "In the early 1990s Nakamura, Amano and Akasaki developed bright, efficient blue light-emitting diodes that, along with phosphors, brought white lighting into practical use, leading to the 2014 Nobel Prize in Physics.",
+    "source_url": "https://en.wikipedia.org/wiki/Light-emitting_diode",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0072",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Whose bid to power the 1893 Chicago World's Fair was a landmark win for alternating current?",
+    "correct_answer": "George Westinghouse",
+    "incorrect_answers": [
+      "Thomas Edison",
+      "Nikola Tesla",
+      "Lord Kelvin",
+      "Current affairs, the magazine"
+    ],
+    "explanation": "Westinghouse won the bid to supply electrical power for the World's Columbian Exposition in 1893.",
+    "source_url": "https://en.wikipedia.org/wiki/War_of_the_currents",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0073",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "For which Budapest company did the three ZBD engineers patent their shell-form transformer in 1885?",
+    "correct_answer": "The Ganz Works",
+    "incorrect_answers": [
+      "The Siemens Works",
+      "The AEG factory",
+      "The Oerlikon factory",
+      "A very coiled partnership"
+    ],
+    "explanation": "Zipernowsky, Bláthy and Déri, three Hungarian engineers associated with the Ganz Works, had determined that open-core devices were impracticable; their 1885 patents describe the shell-form transformer.",
+    "source_url": "https://en.wikipedia.org/wiki/Transformer",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0074",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Who demonstrated the photovoltaic effect, using an electrochemical cell, in 1839?",
+    "correct_answer": "Edmond Becquerel",
+    "incorrect_answers": [
+      "André-Marie Ampère",
+      "Michael Faraday",
+      "Georg Ohm",
+      "Sunbeams in a bottle"
+    ],
+    "explanation": "The first demonstration of the photovoltaic effect, by Edmond Becquerel in 1839, used an electrochemical cell.",
+    "source_url": "https://en.wikipedia.org/wiki/Photovoltaic_effect",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0075",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Whose 1904 experiment at Larderello lit five light bulbs with steam drawn from the ground?",
+    "correct_answer": "Prince Piero Ginori Conti",
+    "incorrect_answers": [
+      "Guglielmo Marconi",
+      "Luigi Galvani",
+      "Enrico Fermi",
+      "Five very bright Italians"
+    ],
+    "explanation": "Prince Piero Ginori Conti tested the first geothermal power generator at Larderello on 4 July 1904, when five light bulbs were lit by electricity produced through steam emerging from vents in the ground.",
+    "source_url": "https://en.wikipedia.org/wiki/Larderello",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0076",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Who invented the first fuel cells in 1838?",
+    "correct_answer": "Sir William Grove",
+    "incorrect_answers": [
+      "Alessandro Volta",
+      "Humphry Davy",
+      "Charles Steinmetz",
+      "A very damp campfire"
+    ],
+    "explanation": "The first fuel cells were invented by Sir William Grove in 1838.",
+    "source_url": "https://en.wikipedia.org/wiki/Fuel_cell",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0077",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Which Northumberland country house became the first house in the world lit by hydroelectric power?",
+    "correct_answer": "Cragside",
+    "incorrect_answers": [
+      "Chatsworth House",
+      "Blenheim Palace",
+      "Osborne House",
+      "The bright side of the moor"
+    ],
+    "explanation": "Cragside, William Armstrong's house in Northumberland, was the first house in the world to be lit using hydroelectric power.",
+    "source_url": "https://en.wikipedia.org/wiki/Cragside",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0078",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Who demonstrated the world's first mechanical television system in London in January 1926?",
+    "correct_answer": "John Logie Baird",
+    "incorrect_answers": [
+      "Philo Farnsworth",
+      "Vladimir Zworykin",
+      "Guglielmo Marconi",
+      "A puppet show on wheels"
+    ],
+    "explanation": "John Logie Baird demonstrated the world's first mechanical television system on 26 January 1926.",
+    "source_url": "https://en.wikipedia.org/wiki/John_Logie_Baird",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0079",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Who led the team at Philips that invented the Compact Cassette?",
+    "correct_answer": "Lou Ottens",
+    "incorrect_answers": [
+      "Ray Dolby",
+      "Peter Goldmark",
+      "Thomas Stockham",
+      "Two small spools in a trenchcoat"
+    ],
+    "explanation": "The Compact Cassette was invented by Lou Ottens and his team at the Dutch company Philips and introduced in August 1963.",
+    "source_url": "https://en.wikipedia.org/wiki/Cassette_tape",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0080",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Which digital audio format, created jointly by Sony and Philips, was first released in Japan in October 1982?",
+    "correct_answer": "The compact disc",
+    "incorrect_answers": [
+      "The MiniDisc",
+      "The DAT tape",
+      "The LaserDisc",
+      "Frisbees for audiophiles"
+    ],
+    "explanation": "The compact disc's Red Book standard came from its joint creators, Sony and Philips; the CD was first released in Japan in October 1982.",
+    "source_url": "https://en.wikipedia.org/wiki/Compact_disc",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0081",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Which company launched the Walkman portable cassette player in July 1979?",
+    "correct_answer": "Sony",
+    "incorrect_answers": [
+      "Panasonic",
+      "Philips",
+      "Aiwa",
+      "Music on a leash"
+    ],
+    "explanation": "Sony, under Akio Morita's leadership, launched the Walkman in July 1979 and positioned it for the youth market.",
+    "source_url": "https://en.wikipedia.org/wiki/Walkman",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0082",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which Kodak engineer built the first self-contained digital camera, using a Fairchild CCD, in 1975?",
+    "correct_answer": "Steven Sasson",
+    "incorrect_answers": [
+      "George Eastman",
+      "Willard Boyle",
+      "Charles Ginsburg",
+      "A very heavy Polaroid"
+    ],
+    "explanation": "Steven Sasson, an engineer at Eastman Kodak, built a self-contained electronic camera that used a monochrome Fairchild Semiconductor CCD image sensor in 1975.",
+    "source_url": "https://en.wikipedia.org/wiki/Digital_camera",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0083",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Which Raytheon engineer discovered microwave cooking when radar waves melted a candy bar in his pocket?",
+    "correct_answer": "Percy Spencer",
+    "incorrect_answers": [
+      "William Shockley",
+      "Edwin Armstrong",
+      "Robert Goddard",
+      "A very hot packed lunch"
+    ],
+    "explanation": "While employed at Raytheon, Percy Spencer noticed that microwaves from an active radar set started to melt the candy bar in his pocket.",
+    "source_url": "https://en.wikipedia.org/wiki/Microwave_oven",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0084",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Which German physicist invented the cathode-ray tube in 1897?",
+    "correct_answer": "Ferdinand Braun",
+    "incorrect_answers": [
+      "Heinrich Hertz",
+      "Wilhelm Röntgen",
+      "J. J. Thomson",
+      "A very bright glass wand"
+    ],
+    "explanation": "The Braun tube, invented by the German physicist Ferdinand Braun in 1897, was a cold-cathode tube.",
+    "source_url": "https://en.wikipedia.org/wiki/Cathode_ray_tube",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0085",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which console, designed by a team under Ralph Baer, was the first commercial home video game console?",
+    "correct_answer": "The Magnavox Odyssey",
+    "incorrect_answers": [
+      "The Fairchild Channel F",
+      "The Coleco Telstar",
+      "The Atari 2600",
+      "A TV with buttons glued on"
+    ],
+    "explanation": "A team led by Ralph H. Baer at Sanders Associates designed the Odyssey's hardware; Magnavox released it in the United States in September 1972.",
+    "source_url": "https://en.wikipedia.org/wiki/Magnavox_Odyssey",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0086",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which Polaroid co-founder saw his instant camera go on sale in 1948?",
+    "correct_answer": "Edwin Land",
+    "incorrect_answers": [
+      "Louis Daguerre",
+      "Oskar Barnack",
+      "Ansel Adams",
+      "A photograph of itself"
+    ],
+    "explanation": "Edwin H. Land, known for polarizing film and a practical system of in-camera instant photography, saw his Polaroid instant camera go on sale in 1948.",
+    "source_url": "https://en.wikipedia.org/wiki/Edwin_H._Land",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0087",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which company developed the Lazy Bones TV remote control in 1950?",
+    "correct_answer": "Zenith",
+    "incorrect_answers": [
+      "RCA",
+      "Motorola",
+      "Philco",
+      "A very lazy couch controller"
+    ],
+    "explanation": "One of the first remotes intended to control a television, Lazy Bones was developed by Zenith Radio Corporation in 1950 and connected to the TV by wire.",
+    "source_url": "https://en.wikipedia.org/wiki/Remote_control",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-0088",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which suction principle, borrowed from a sawmill, lets a bagless Dyson vacuum spin dust out of the air?",
+    "correct_answer": "Cyclonic separation",
+    "incorrect_answers": [
+      "Electrostatic precipitation",
+      "Water filtration",
+      "Paper pleating",
+      "A hamster on a wheel, fast"
+    ],
+    "explanation": "James Dyson's bagless vacuum cleaner works on the principle of cyclonic separation; the cyclone idea came from a sawmill, and about 5,127 prototypes preceded the 1983 launch.",
+    "source_url": "https://en.wikipedia.org/wiki/James_Dyson",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
   }
 ]
