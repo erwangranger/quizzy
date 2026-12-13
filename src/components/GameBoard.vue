@@ -41,13 +41,7 @@ const currentName = computed(() => store.players[store.answering]?.name ?? '')
 // Shown after a player answers and before the next one is ready; not in solo
 // play (one player, nothing to hide) and gone at the reveal.
 const showInterstitial = computed(() => {
-  return (
-    store.isPassAndPlay() &&
-    !store.solo &&
-    !store.revealed &&
-    store.isPaused &&
-    store.answering > 0
-  )
+  return store.isPassAndPlay() && !store.solo && !store.revealed && store.isPaused && store.answering > 0
 })
 
 // Ready pressed: clear the previous player's button feedback and hand the
@@ -106,14 +100,13 @@ onMounted(() => {
 })
 
 onBeforeUnmount(restoreInert)
-
 </script>
 
 <style lang="scss" scoped>
 @use '../styles/variables' as *;
 
 h2 {
-    font-weight: bold;
+  font-weight: bold;
 }
 
 .turnDisplay {
@@ -126,8 +119,8 @@ h2 {
 
 .modal {
   align-items: center;
-  animation: fade-in .75s ease forwards; // defined in main.scss
-  background-color: rgba(0, 0, 0, .5);
+  animation: fade-in 0.75s ease forwards; // defined in main.scss
+  background-color: rgba(0, 0, 0, 0.5);
   display: flex;
   flex-direction: column;
   position: fixed;
@@ -156,7 +149,7 @@ h2 {
 }
 
 .slide-in {
-  animation: slide-in .75s ease forwards;
+  animation: slide-in 0.75s ease forwards;
 }
 
 @keyframes slide-in {

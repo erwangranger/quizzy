@@ -49,6 +49,14 @@ jobs:
       - name: Run script tests
         run: npm run test:scripts
 
+      # Lint and formatting gate: any ESLint error or unformatted file fails
+      # this job (and so blocks the build lane), per the exit codes of the
+      # two commands. Warnings from lint do not fail the job.
+      - name: Lint and format check
+        run: |
+          npm run lint
+          npm run format:check
+
       - name: Build
         run: npm run build
 

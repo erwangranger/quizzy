@@ -5,6 +5,8 @@
       <button type="button" class="update-prompt-refresh" @click="refresh">
         {{ t('update.refresh') }}
       </button>
+      <!-- Label keeps its surrounding whitespace exactly as shipped. -->
+      <!-- prettier-ignore -->
       <button
         type="button"
         class="update-prompt-close"

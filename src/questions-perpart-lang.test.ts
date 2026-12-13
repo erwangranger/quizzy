@@ -12,7 +12,7 @@ import { afterEach, beforeEach, describe, expect, it } from 'vitest'
 import { enableAutoUnmount, mount } from '@vue/test-utils'
 import { createPinia, setActivePinia } from 'pinia'
 import Questions from './components/Questions.vue'
-import { useGameStore, type Choice, type GameQuestion } from './store/store'
+import { useGameStore, type GameQuestion } from './store/store'
 import { setLocale } from './locales'
 
 enableAutoUnmount(afterEach)

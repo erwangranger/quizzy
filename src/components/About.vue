@@ -1,14 +1,13 @@
 <template>
   <div id="about-panel" class="about-panel">
+    <!-- Version line stays flush against its tag: a leading newline would render as a space. -->
+    <!-- prettier-ignore -->
     <p class="version">v{{ version }} · {{ t('about.contentUpdated', { date: contentDate }) }}<template v-if="newsHorizonDate"> · {{ t('about.newsHorizon', { date: newsHorizonDate }) }}</template> · {{ t('about.questionCount', { n: bankSize }) }}</p>
     <ul class="links">
       <li>
-        <a
-          href="https://github.com/erwangranger/quizzy"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="link-light"
-        >{{ t('about.source') }}</a>
+        <a href="https://github.com/erwangranger/quizzy" target="_blank" rel="noopener noreferrer" class="link-light">{{
+          t('about.source')
+        }}</a>
       </li>
       <li>
         <a
@@ -16,7 +15,8 @@
           target="_blank"
           rel="noopener noreferrer"
           class="link-light"
-        >{{ t('about.issues') }}</a>
+          >{{ t('about.issues') }}</a
+        >
       </li>
       <li>
         <button type="button" class="link-light reset-seen" @click="resetSeen">{{ t('about.resetSeen') }}</button>
@@ -24,12 +24,7 @@
     </ul>
     <div class="schemes">
       <p class="schemes-lead">{{ t('about.schemeLead') }}</p>
-      <select
-        class="scheme-select"
-        :value="currentScheme"
-        :aria-label="t('about.schemeLead')"
-        @change="onSchemeChange"
-      >
+      <select class="scheme-select" :value="currentScheme" :aria-label="t('about.schemeLead')" @change="onSchemeChange">
         <option v-for="s in SCHEMES" :key="s.id" :value="s.id">{{ t(s.labelKey) }}</option>
       </select>
     </div>
@@ -55,7 +50,8 @@
         target="_blank"
         rel="noopener noreferrer"
         class="link-light"
-      >{{ t('about.creditName') }}</a>
+        >{{ t('about.creditName') }}</a
+      >
     </p>
   </div>
 </template>

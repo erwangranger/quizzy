@@ -69,9 +69,7 @@ async function openStarter(page: Page): Promise<void> {
 async function loadSampleBank(page: Page): Promise<void> {
   await openStarter(page)
   await page.locator('button.custom-fold').click()
-  await page
-    .locator('#custom-deck-panel .chips.shipped-banks button', { hasText: 'Canada sample' })
-    .click()
+  await page.locator('#custom-deck-panel .chips.shipped-banks button', { hasText: 'Canada sample' }).click()
   await expect(page.locator('p.custom-status')).toContainText(/Loaded 10 questions/)
   await page.locator('button.start').click()
   const question = page.locator('h2').first()
@@ -174,20 +172,16 @@ test('?bank= loads in place: no navigation, custom chip selected', async ({ page
 // 390x844 DPR 3): the #86-finding-1 element set measures PASS at 1280x800
 // and at 390x844. Opt a lane out with QUIZZY_SMOKE_TAP_TARGET=0.
 test('Sub-44px tap-target probe (opt out: QUIZZY_SMOKE_TAP_TARGET=0)', async ({ page }) => {
-  test.skip(
-    process.env.QUIZZY_SMOKE_TAP_TARGET === '0',
-    'tap-target probe disabled via QUIZZY_SMOKE_TAP_TARGET=0',
-  )
+  test.skip(process.env.QUIZZY_SMOKE_TAP_TARGET === '0', 'tap-target probe disabled via QUIZZY_SMOKE_TAP_TARGET=0')
   // Skip lives on the QUESTION screen only (v-if="!store.revealed"): measure
   // it before answering. Issue #86 measured it there too.
   await loadSampleBank(page)
   const skip = page.locator('.foot-actions button.text-btn', { hasText: 'Skip' })
   const skipBox = await skip.boundingBox()
   expect(skipBox, 'Skip is rendered on the question screen').not.toBeNull()
-  expect(
-    skipBox!.height,
-    `Skip tap-target height (iOS HIG minimum ${MIN_TAP_TARGET_PX}px)`,
-  ).toBeGreaterThanOrEqual(MIN_TAP_TARGET_PX)
+  expect(skipBox!.height, `Skip tap-target height (iOS HIG minimum ${MIN_TAP_TARGET_PX}px)`).toBeGreaterThanOrEqual(
+    MIN_TAP_TARGET_PX,
+  )
 
   await answerRound(page)
   const targets: Array<[string, Locator]> = [
@@ -198,10 +192,9 @@ test('Sub-44px tap-target probe (opt out: QUIZZY_SMOKE_TAP_TARGET=0)', async ({ 
   for (const [label, locator] of targets) {
     const box = await locator.boundingBox()
     expect(box, `${label} is rendered`).not.toBeNull()
-    expect(
-      box!.height,
-      `${label} tap-target height (iOS HIG minimum ${MIN_TAP_TARGET_PX}px)`,
-    ).toBeGreaterThanOrEqual(MIN_TAP_TARGET_PX)
+    expect(box!.height, `${label} tap-target height (iOS HIG minimum ${MIN_TAP_TARGET_PX}px)`).toBeGreaterThanOrEqual(
+      MIN_TAP_TARGET_PX,
+    )
   }
 
   // About text-link rows (the PR #92 tap-target pass made these 44px strips).

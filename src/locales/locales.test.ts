@@ -3,7 +3,18 @@
 // French dictionary spot checks. Only compile-time key parity existed before.
 import { afterEach, beforeEach, describe, expect, it } from 'vitest'
 import { watch } from 'vue'
-import { activeLocale, categoryLabel, en, fr, LANG_KEY, restoreLang, syncDocumentLocale, setLocale, storedLang, t } from './index'
+import {
+  activeLocale,
+  categoryLabel,
+  en,
+  fr,
+  LANG_KEY,
+  restoreLang,
+  syncDocumentLocale,
+  setLocale,
+  storedLang,
+  t,
+} from './index'
 import { setCustomBank } from '../customBank'
 import type { Question } from '../questions/schema'
 
@@ -41,9 +52,7 @@ describe('locales', () => {
     expect(t('gameover.night.champion', { names: 'Ada & Bob' })).toBe('Night champion: Ada & Bob')
     setLocale('fr')
     expect(t('gameover.night.after', { games: 3 })).toBe('Totaux après 3 parties')
-    expect(t('gameover.night.champion', { names: 'Ada & Bob' })).toBe(
-      'Champion de la soirée : Ada & Bob',
-    )
+    expect(t('gameover.night.champion', { names: 'Ada & Bob' })).toBe('Champion de la soirée : Ada & Bob')
     setLocale('en')
   })
 

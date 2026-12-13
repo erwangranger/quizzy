@@ -99,12 +99,13 @@ describe('buildQuestionReport', () => {
     }
     const report = buildQuestionReport(huge, 'Wrong answer')
     expect(report.body.length).toBeLessThanOrEqual(7000)
-    expect(report.body.endsWith(
-      '_(Question text truncated to keep the report URL within browser limits — the clipboard copy has the full text.)_',
-    )).toBe(true)
+    expect(
+      report.body.endsWith(
+        '_(Question text truncated to keep the report URL within browser limits — the clipboard copy has the full text.)_',
+      ),
+    ).toBe(true)
     // The URL itself round-trips the capped body unchanged.
     const parsed = new URL(report.url)
     expect(parsed.searchParams.get('body')).toBe(report.body)
   })
 })
-

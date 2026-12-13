@@ -1,0 +1,32 @@
+# Generated output and dependencies
+dist
+dev-dist
+coverage
+test-results
+playwright-report
+node_modules
+package-lock.json
+
+# Question bank data: generated and validated by the bank scripts, not hand-formatted
+questions
+public/*.json
+
+# Prose and agent tooling: not part of the code format gate
+docs
+README.md
+.agents
+.claude
+.omp
+.ci
+
+# Hand-maintained files whose literal text is asserted by the test suite
+# (theme.test.ts reads them raw and compares exact hex case and meta markup).
+# Formatting them would change those literals without changing the app.
+index.html
+src/styles/themes.css
+
+# Upstream gitleaks config: double-quoted YAML, unlike the rest of .github/ (single
+# quotes). Excluded so the format change does not restyle a security-scanning file
+# owned by another change. Remove these lines if that file is ever reformatted upstream.
+.github/workflows/secret-scan.yml
+.pre-commit-config.yaml

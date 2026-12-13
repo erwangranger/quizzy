@@ -59,7 +59,7 @@ describe('PWA precache invariant', () => {
   it('sets an explicit precache size ceiling instead of the 2 MiB workbox default', () => {
     expect(
       pwaOptions.workbox?.maximumFileSizeToCacheInBytes,
-      'maximumFileSizeToCacheInBytes must be set explicitly so the ceiling can never silently revert to the 2 MiB default'
+      'maximumFileSizeToCacheInBytes must be set explicitly so the ceiling can never silently revert to the 2 MiB default',
     ).toBe(FIVE_MIB)
   })
 
@@ -93,10 +93,13 @@ describe('PWA precache invariant', () => {
         [
           resolve(repoRoot, 'node_modules/vite/bin/vite.js'),
           'build',
-          '--config', resolve(repoRoot, 'config/vite.config.ts'),
-          '--outDir', outDir,
+          '--config',
+          resolve(repoRoot, 'config/vite.config.ts'),
+          '--outDir',
+          outDir,
           '--emptyOutDir',
-          '--logLevel', 'error',
+          '--logLevel',
+          'error',
         ],
         { cwd: repoRoot, stdio: 'pipe', timeout: 300_000, env: { ...process.env, NODE_ENV: 'production' } },
       )
@@ -116,7 +119,7 @@ describe('PWA precache invariant', () => {
 
       expect(
         urls,
-        `main chunk assets/${main.file} (${(main.bytes / 1024).toFixed(0)} KB) was dropped from the precache manifest — the offline shell would break. Check maximumFileSizeToCacheInBytes in config/vite.config.ts.`
+        `main chunk assets/${main.file} (${(main.bytes / 1024).toFixed(0)} KB) was dropped from the precache manifest — the offline shell would break. Check maximumFileSizeToCacheInBytes in config/vite.config.ts.`,
       ).toContain(`assets/${main.file}`)
 
       // The offline shell itself must be precached too

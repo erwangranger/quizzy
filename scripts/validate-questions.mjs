@@ -88,4 +88,6 @@ if (errors.length > 0) {
   process.exit(1)
 }
 
-console.log(`Validated ${questionCount} question(s) across ${files.length} file(s) + ${launcherQuestions} launched-bank question(s) across ${launcherBanks} file(s). All checks passed.`)
+console.log(
+  `Validated ${questionCount} question(s) across ${files.length} file(s) + ${launcherQuestions} launched-bank question(s) across ${launcherBanks} file(s). All checks passed.`,
+)

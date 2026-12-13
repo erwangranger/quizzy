@@ -11,13 +11,15 @@
       <span class="seg-label">{{ t('starter.language') }}</span>
       <div class="seg" role="group" :aria-label="t('starter.language')">
         <button
-        v-for="lang in languages"
-        :key="lang"
-        type="button"
-        :class="store.setup.lang === lang ? 'on' : null"
-        :aria-pressed="store.setup.lang === lang"
-        @click="chooseLang(lang)"
-        >{{ t(`starter.lang.${lang}`) }}</button>
+          v-for="lang in languages"
+          :key="lang"
+          type="button"
+          :class="store.setup.lang === lang ? 'on' : null"
+          :aria-pressed="store.setup.lang === lang"
+          @click="chooseLang(lang)"
+        >
+          {{ t(`starter.lang.${lang}`) }}
+        </button>
       </div>
     </div>
 
@@ -26,13 +28,15 @@
       <span class="seg-label">{{ t('starter.players') }}</span>
       <div class="seg seg-players" role="group" :aria-label="t('starter.players')">
         <button
-        v-for="n in maxPlayers"
-        :key="n"
-        type="button"
-        :class="store.setup.players === n ? 'on' : null"
-        :aria-pressed="store.setup.players === n"
-        @click="store.setSetup({ players: n })"
-        >{{ n }}</button>
+          v-for="n in maxPlayers"
+          :key="n"
+          type="button"
+          :class="store.setup.players === n ? 'on' : null"
+          :aria-pressed="store.setup.players === n"
+          @click="store.setSetup({ players: n })"
+        >
+          {{ n }}
+        </button>
       </div>
     </div>
 
@@ -53,19 +57,23 @@
       <span class="seg-label">{{ t('starter.mode') }}</span>
       <div class="seg" role="group" :aria-label="t('starter.mode')">
         <button
-        type="button"
-        :class="store.mode === 'quizmaster' ? 'on' : null"
-        :aria-pressed="store.mode === 'quizmaster'"
-        @click="store.setMultiplayerMode('quizmaster')"
-        >{{ t('starter.quizmaster') }}</button>
+          type="button"
+          :class="store.mode === 'quizmaster' ? 'on' : null"
+          :aria-pressed="store.mode === 'quizmaster'"
+          @click="store.setMultiplayerMode('quizmaster')"
+        >
+          {{ t('starter.quizmaster') }}
+        </button>
         <button
-        type="button"
-        :class="store.mode === 'pass-and-play' ? 'on' : null"
-        :aria-pressed="store.mode === 'pass-and-play'"
-        :disabled="store.setup.players > PASS_AND_PLAY_MAX"
-        :title="store.setup.players > PASS_AND_PLAY_MAX ? t('starter.passPlayCapped') : undefined"
-        @click="store.setMultiplayerMode('pass-and-play')"
-        >{{ t('starter.passPlay') }}</button>
+          type="button"
+          :class="store.mode === 'pass-and-play' ? 'on' : null"
+          :aria-pressed="store.mode === 'pass-and-play'"
+          :disabled="store.setup.players > PASS_AND_PLAY_MAX"
+          :title="store.setup.players > PASS_AND_PLAY_MAX ? t('starter.passPlayCapped') : undefined"
+          @click="store.setMultiplayerMode('pass-and-play')"
+        >
+          {{ t('starter.passPlay') }}
+        </button>
       </div>
     </div>
 
@@ -74,26 +82,36 @@
       <span class="seg-label">{{ t('starter.difficulty') }}</span>
       <div class="seg seg-difficulty" role="group" :aria-label="t('starter.difficulty')">
         <button
-        v-for="level in difficulties"
-        :key="level ?? 'any'"
-        type="button"
-        :class="diffOn(level) ? 'on' : null"
-        :aria-pressed="diffOn(level)"
-        @click="store.setSetup({ difficulty: level })"
-        >{{ t(level ? `difficulty.${level}` : 'difficulty.any') }}</button>
+          v-for="level in difficulties"
+          :key="level ?? 'any'"
+          type="button"
+          :class="diffOn(level) ? 'on' : null"
+          :aria-pressed="diffOn(level)"
+          @click="store.setSetup({ difficulty: level })"
+        >
+          {{ t(level ? `difficulty.${level}` : 'difficulty.any') }}
+        </button>
       </div>
     </div>
 
     <!-- Quizmaster open-answer toggle -->
     <label class="toggle" v-if="store.mode === 'quizmaster'">
-      <input type="checkbox" :checked="store.setup.hideChoices" @change="store.setSetup({ hideChoices: ($event.target as HTMLInputElement).checked })" />
+      <input
+        type="checkbox"
+        :checked="store.setup.hideChoices"
+        @change="store.setSetup({ hideChoices: ($event.target as HTMLInputElement).checked })"
+      />
       <span class="toggle-track" aria-hidden="true"><span class="toggle-knob"></span></span>
       <span class="toggle-label">{{ t('starter.hideChoices') }}</span>
     </label>
 
     <!-- Weighted scoring toggle (all modes) -->
     <label class="toggle">
-      <input type="checkbox" :checked="store.setup.weightByDifficulty" @change="store.setSetup({ weightByDifficulty: ($event.target as HTMLInputElement).checked })" />
+      <input
+        type="checkbox"
+        :checked="store.setup.weightByDifficulty"
+        @change="store.setSetup({ weightByDifficulty: ($event.target as HTMLInputElement).checked })"
+      />
       <span class="toggle-track" aria-hidden="true"><span class="toggle-knob"></span></span>
       <span class="toggle-label">{{ t('starter.weightByDifficulty') }}</span>
     </label>
@@ -109,20 +127,24 @@
              tapping it, or deselecting the last picked category, returns
              the row to this default. -->
         <button
-        type="button"
-        class="all-categories"
-        :class="store.setup.categories.length === 0 ? 'on' : null"
-        :aria-pressed="store.setup.categories.length === 0"
-        @click="chooseAllCategories"
-        >{{ allCategoriesLabel }}</button>
+          type="button"
+          class="all-categories"
+          :class="store.setup.categories.length === 0 ? 'on' : null"
+          :aria-pressed="store.setup.categories.length === 0"
+          @click="chooseAllCategories"
+        >
+          {{ allCategoriesLabel }}
+        </button>
         <button
-        v-for="category in visibleCategories"
-        :key="category"
-        type="button"
-        :class="store.setup.categories.includes(category) ? 'on' : null"
-        :aria-pressed="store.setup.categories.includes(category)"
-        @click="toggleCategory(category)"
-        >{{ categoryCountLabel(category) }}</button>
+          v-for="category in visibleCategories"
+          :key="category"
+          type="button"
+          :class="store.setup.categories.includes(category) ? 'on' : null"
+          :aria-pressed="store.setup.categories.includes(category)"
+          @click="toggleCategory(category)"
+        >
+          {{ categoryCountLabel(category) }}
+        </button>
       </div>
     </div>
 
@@ -131,13 +153,15 @@
       <span class="seg-label">{{ t('starter.questionCount') }}</span>
       <div class="seg seg-counts" role="group" :aria-label="t('starter.questionCount')">
         <button
-        v-for="n in questionCounts"
-        :key="n"
-        type="button"
-        :class="store.setup.count === n ? 'on' : null"
-        :aria-pressed="store.setup.count === n"
-        @click="store.setSetup({ count: n })"
-        >{{ n }}</button>
+          v-for="n in questionCounts"
+          :key="n"
+          type="button"
+          :class="store.setup.count === n ? 'on' : null"
+          :aria-pressed="store.setup.count === n"
+          @click="store.setSetup({ count: n })"
+        >
+          {{ n }}
+        </button>
       </div>
     </div>
     <!-- Zero-match filter: Start is disabled and this explains why -->
@@ -161,7 +185,9 @@
       :aria-expanded="customOpen"
       aria-controls="custom-deck-panel"
       @click="toggleCustomFold"
-    >{{ t('starter.customDeck') }}</button>
+    >
+      {{ t('starter.customDeck') }}
+    </button>
     <div v-if="customOpen" id="custom-deck-panel" class="chips-row custom-deck">
       <p class="custom-lead">{{ t('starter.customShipped') }}</p>
       <div class="chips shipped-banks" role="group" :aria-label="t('starter.customShipped')">
@@ -171,7 +197,9 @@
           type="button"
           :disabled="deckBusy"
           @click="loadShippedBank(quiz.file)"
-        >{{ bankCountLabel(quiz.name, quiz.file) }}</button>
+        >
+          {{ bankCountLabel(quiz.name, quiz.file) }}
+        </button>
       </div>
       <p class="custom-lead">{{ t('starter.customOwn') }}</p>
       <label class="custom-file">
@@ -185,12 +213,9 @@
         :placeholder="t('starter.customPaste')"
         :aria-label="t('starter.customOwn')"
       ></textarea>
-      <button
-        type="button"
-        class="custom-load"
-        :disabled="deckText.trim() === '' || deckBusy"
-        @click="loadPasted"
-      >{{ t('starter.customLoad') }}</button>
+      <button type="button" class="custom-load" :disabled="deckText.trim() === '' || deckBusy" @click="loadPasted">
+        {{ t('starter.customLoad') }}
+      </button>
       <p v-if="deckStatus" class="custom-status" :class="deckBusy ? null : deckOk ? 'ok' : 'bad'" role="status">
         {{ deckStatus }}
       </p>
@@ -205,7 +230,15 @@
 import { computed, ref, watch } from 'vue'
 import { useGameStore, MAX_PLAYERS, PASS_AND_PLAY_MAX, peekSavedGame, type GameSetup } from '../store/store'
 import { t, categoryLabel, customLoadedStatus } from '../locales'
-import { BANK_MAX_BYTES, bankLabel, loadCustomBankParam, loadCustomBankText, presetSetup, setCustomBank, type CustomBankResult } from '../customBank'
+import {
+  BANK_MAX_BYTES,
+  bankLabel,
+  loadCustomBankParam,
+  loadCustomBankText,
+  presetSetup,
+  setCustomBank,
+  type CustomBankResult,
+} from '../customBank'
 import { categoryCounts } from '../questions/questionBank'
 import { bankCountLabel, loadBankCounts } from '../bankCounts'
 import { customQuizzes } from '../shippedBanks'
@@ -290,8 +323,7 @@ function applyDeck(result: CustomBankResult) {
     // A valid but empty bank is not a parse failure: report its true count
     // ("Loaded 0 questions") instead of the generic failure message, so the
     // status line never misstates how many questions the bank holds.
-    deckStatus.value =
-      result.errors.length === 0 ? customLoadedStatus(0) : t('starter.customFailed')
+    deckStatus.value = result.errors.length === 0 ? customLoadedStatus(0) : t('starter.customFailed')
     return
   }
   // Snapshot the player's own setup once, before the first deck overwrites
@@ -362,7 +394,6 @@ function loadPasted() {
   applyDeck(loadCustomBankText(text))
 }
 
-
 // Category multi-select chips carry their live supply count ("Geography (12)"),
 // the same "name (N)" shape the shipped-bank chips show. The counts mirror the
 // draw filter (lang + selected difficulty) over the active pool, so the number
@@ -384,9 +415,10 @@ const catCounts = computed(() => {
 const questionCounts = computed<number[]>(() => {
   if (store.mode !== 'quizmaster') return BASE_COUNTS
   const selection = store.setup.categories
-  const supply = (selection.length === 0
-    ? Object.values(catCounts.value)
-    : selection.map((category) => catCounts.value[category] ?? 0)
+  const supply = (
+    selection.length === 0
+      ? Object.values(catCounts.value)
+      : selection.map((category) => catCounts.value[category] ?? 0)
   ).reduce((sum, n) => sum + n, 0)
   return [...BASE_COUNTS, ...QUIZMASTER_COUNTS.filter((n) => n <= supply)]
 })
@@ -396,11 +428,15 @@ const questionCounts = computed<number[]>(() => {
 // bank change. A count chip that vanished must not keep promising its
 // number silently (Start would draw a game the UI never offered), so the
 // setup count falls back to the largest still-offered count at or below it.
-watch(questionCounts, (counts) => {
-  if (counts.includes(store.setup.count)) return
-  const fallback = [...counts].reverse().find((n) => n <= store.setup.count)
-  store.setSetup({ count: fallback ?? counts[counts.length - 1] })
-}, { immediate: true })
+watch(
+  questionCounts,
+  (counts) => {
+    if (counts.includes(store.setup.count)) return
+    const fallback = [...counts].reverse().find((n) => n <= store.setup.count)
+    store.setSetup({ count: fallback ?? counts[counts.length - 1] })
+  },
+  { immediate: true },
+)
 
 // Visibility gate input: the category's FULL unfiltered per-language pool
 // (categoryCounts with no difficulty argument). Under a difficulty filter
@@ -419,8 +455,7 @@ const fullPoolCounts = computed(() => {
 
 const visibleCategories = computed(() =>
   store.categories.filter(
-    (category) =>
-      category === 'custom' || (fullPoolCounts.value[category] ?? 0) >= CHIP_MIN_POOL,
+    (category) => category === 'custom' || (fullPoolCounts.value[category] ?? 0) >= CHIP_MIN_POOL,
   ),
 )
 
@@ -452,9 +487,7 @@ function chooseAllCategories() {
 // by the All chip's .on state)
 function toggleCategory(category: Category) {
   const chosen = store.setup.categories
-  const next = chosen.includes(category)
-    ? chosen.filter((c) => c !== category)
-    : [...chosen, category]
+  const next = chosen.includes(category) ? chosen.filter((c) => c !== category) : [...chosen, category]
   store.setSetup({ categories: next })
 }
 
@@ -487,61 +520,60 @@ function closeAbout() {
 @use '../styles/variables' as *;
 
 @media (max-width: 600px) {
-    section {
-        padding: 0 2.5%;
-    }
+  section {
+    padding: 0 2.5%;
+  }
 }
-
 
 // Segmented settings rows: label left, all options always visible
 .seg-row {
-    align-items: center;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.75em;
-    justify-content: center;
-    max-width: 400px;
-    width: 100%;
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75em;
+  justify-content: center;
+  max-width: 400px;
+  width: 100%;
 }
 
 .seg-label {
-    background: var(--c-shade);
-    border-radius: 12px;
-    font-size: 1em;
-    min-width: 110px;
-    padding: 0.2em 0.5em;
-    text-align: right;
+  background: var(--c-shade);
+  border-radius: 12px;
+  font-size: 1em;
+  min-width: 110px;
+  padding: 0.2em 0.5em;
+  text-align: right;
 }
 
 .seg {
-    background: rgba(0, 0, 0, 0.2);
-    border-radius: 12px;
-    display: flex;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+  display: flex;
+  flex: 1;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 4px;
+
+  button {
+    background: transparent;
+    border: 2px solid transparent;
+    border-radius: 9px;
+    color: var(--c-ink);
     flex: 1;
-    flex-wrap: wrap;
-    gap: 4px;
-    padding: 4px;
+    font-size: 1em;
+    margin: 0;
+    max-width: none;
+    min-height: 44px;
+    padding: 0.4em 0.6em;
+    transition: background 0.2s ease;
+    width: auto;
 
-    button {
-        background: transparent;
-        border: 2px solid transparent;
-        border-radius: 9px;
-        color: var(--c-ink);
-        flex: 1;
-        font-size: 1em;
-        margin: 0;
-        max-width: none;
-        min-height: 44px;
-        padding: 0.4em 0.6em;
-        transition: background 0.2s ease;
-        width: auto;
-
-        &.on {
-            background: var(--c-correct);
-            color: var(--c-on-signal);
-            font-weight: bold;
-        }
+    &.on {
+      background: var(--c-correct);
+      color: var(--c-on-signal);
+      font-weight: bold;
     }
+  }
 }
 
 // Difficulty is the one seg whose option words (Any/Easy/Medium/Hard) cannot
@@ -550,8 +582,8 @@ function closeAbout() {
 // row (issue #86). A fixed 2x2 grid keeps all four options equal-width and
 // the block compact at every viewport.
 .seg-difficulty {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
 }
 
 // Players is the one seg with EIGHT options: at mobile widths eight chips
@@ -560,153 +592,153 @@ function closeAbout() {
 // full width). Same treatment as difficulty above: a fixed grid, 2x4 equal
 // chips beside the label at every viewport.
 .seg-players {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
 }
 
 // Question counts take the same grid: the base four stay one row of 4 in
 // every mode, and the quizmaster-only 30/40 land as two equal chips on a
 // second row instead of stretching a lone wrapped chip to full width.
 .seg-counts {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
 }
 
 // Category multi-select chips: tap toggles on/off
 .chips-row {
-    display: flex;
-    flex-direction: column;
-    gap: 0.5em;
-    max-width: 400px;
-    width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+  max-width: 400px;
+  width: 100%;
 
-    .seg-label {
-        text-align: center;
-    }
+  .seg-label {
+    text-align: center;
+  }
 }
 
 .chips {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5em;
-    justify-content: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  justify-content: center;
 
-    button {
-        // Functional text on the gradient rides the shade backing (policy in
-        // themes.css): bare, the ink measured 3.76:1/3.85:1 on the default
-        // stops; backed, 5.49:1/5.60:1 (F6, pinned in theme.test.ts).
-        background: var(--c-shade);
-        border: 2px solid var(--c-ink);
-        border-radius: 999px;
-        color: var(--c-ink);
-        font-size: 1em;
-        margin: 0;
-        max-width: none;
-        min-height: 44px;
-        padding: 0.4em 1.1em;
-        transition: all 0.2s ease;
-        width: auto;
+  button {
+    // Functional text on the gradient rides the shade backing (policy in
+    // themes.css): bare, the ink measured 3.76:1/3.85:1 on the default
+    // stops; backed, 5.49:1/5.60:1 (F6, pinned in theme.test.ts).
+    background: var(--c-shade);
+    border: 2px solid var(--c-ink);
+    border-radius: 999px;
+    color: var(--c-ink);
+    font-size: 1em;
+    margin: 0;
+    max-width: none;
+    min-height: 44px;
+    padding: 0.4em 1.1em;
+    transition: all 0.2s ease;
+    width: auto;
 
-        &.on {
-            background: var(--c-correct);
-            border-color: var(--c-correct);
-            color: var(--c-on-signal);
-            font-weight: bold;
-        }
+    &.on {
+      background: var(--c-correct);
+      border-color: var(--c-correct);
+      color: var(--c-on-signal);
+      font-weight: bold;
     }
+  }
 }
 
-@media (hover:hover) {
-    .seg button:hover {
-        background: var(--c-glass);
-        border-color: transparent;
-        color: var(--c-ink);
-    }
+@media (hover: hover) {
+  .seg button:hover {
+    background: var(--c-glass);
+    border-color: transparent;
+    color: var(--c-ink);
+  }
 
-    .chips button:hover {
-        background: var(--c-glass);
-        border-color: var(--c-ink);
-        color: var(--c-ink);
-    }
+  .chips button:hover {
+    background: var(--c-glass);
+    border-color: var(--c-ink);
+    color: var(--c-ink);
+  }
 
-    .seg button.on:hover {
-        background: var(--c-correct);
-        border-color: transparent;
-        color: var(--c-on-signal);
-    }
+  .seg button.on:hover {
+    background: var(--c-correct);
+    border-color: transparent;
+    color: var(--c-on-signal);
+  }
 
-    .chips button.on:hover {
-        background: var(--c-correct);
-        border-color: var(--c-correct);
-        color: var(--c-on-signal);
-    }
+  .chips button.on:hover {
+    background: var(--c-correct);
+    border-color: var(--c-correct);
+    color: var(--c-on-signal);
+  }
 }
 // Launch button: differentiated primary action
 .start {
-    background-color: var(--c-correct);
-    border: 2px solid var(--c-correct);
-    color: var(--c-on-signal);
-    font-size: 1.5em;
-    font-weight: bold;
-    max-width: none;
+  background-color: var(--c-correct);
+  border: 2px solid var(--c-correct);
+  color: var(--c-on-signal);
+  font-size: 1.5em;
+  font-weight: bold;
+  max-width: none;
 }
 
 .start:disabled {
-    opacity: 0.5;
-    cursor: not-allowed;
+  opacity: 0.5;
+  cursor: not-allowed;
 }
 
 // Zero-match explanation, shown above the disabled Start button
 .no-match {
-    color: var(--c-accent);
-    font-weight: bold;
-    margin: 0.5em 0;
-    text-align: center;
+  color: var(--c-accent);
+  font-weight: bold;
+  margin: 0.5em 0;
+  text-align: center;
 
-    small {
-        display: block;
-        font-weight: normal;
-    }
+  small {
+    display: block;
+    font-weight: normal;
+  }
 }
 
-@media (hover:hover) {
-    .start:hover,
-    .start:active {
-        background-color: var(--c-correct);
-        border: 2px solid var(--c-correct);
-        color: var(--c-on-signal);
-    }
+@media (hover: hover) {
+  .start:hover,
+  .start:active {
+    background-color: var(--c-correct);
+    border: 2px solid var(--c-correct);
+    color: var(--c-on-signal);
+  }
 }
 
 // Resume button: same primary look as Start, with a small hint line
 .resume {
-    margin-bottom: 0.5em;
+  margin-bottom: 0.5em;
 
-    small {
-        display: block;
-        font-size: 0.55em;
-        font-weight: normal;
-    }
+  small {
+    display: block;
+    font-size: 0.55em;
+    font-weight: normal;
+  }
 }
 
 // Editable player names
 .names {
-    display: flex;
-    flex-direction: column;
-    width: 90%;
-    max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  width: 90%;
+  max-width: 400px;
 
-    input {
-        border: 2px solid var(--c-ink);
-        border-radius: 12px;
-        background: var(--c-surface);
-        color: var(--c-on-surface);
-        font-family: 'Quicksand', sans-serif;
-        font-size: 1em;
-        margin: 0.25em 0;
-        padding: 0.6em 1em;
-        text-align: center;
-    }
+  input {
+    border: 2px solid var(--c-ink);
+    border-radius: 12px;
+    background: var(--c-surface);
+    color: var(--c-on-surface);
+    font-family: 'Quicksand', sans-serif;
+    font-size: 1em;
+    margin: 0.25em 0;
+    padding: 0.6em 1em;
+    text-align: center;
+  }
 }
 
 // Setup toggles (hide choices, weighted scoring)
@@ -717,96 +749,98 @@ function closeAbout() {
 // track, ink knob, correct/on-signal when checked. The tap target is the
 // whole label row (min-height 44px per the #86 policy), not the switch.
 .toggle {
-    align-items: center;
-    display: flex;
-    font-size: 1.1em;
-    gap: 0.5em;
-    margin: 0.25em 0;
-    min-height: 44px;
+  align-items: center;
+  display: flex;
+  font-size: 1.1em;
+  gap: 0.5em;
+  margin: 0.25em 0;
+  min-height: 44px;
+  position: relative;
+
+  // Label text rides the shade backing per the gradient-text policy
+  // (themes.css): bare, the ink measured 3.76:1/3.85:1 on the default
+  // stops (F6); backed, the per-scheme assertions in theme.test.ts
+  // guarantee >= 4.5:1. Same pill backing as .seg-label.
+  .toggle-label {
+    background: var(--c-shade);
+    border-radius: 12px;
+    padding: 0.2em 0.5em;
+  }
+
+  input {
+    // Keep the input focusable for keyboard/AT while invisible; without
+    // top/left it stays at its layout position, so focusing it never
+    // scrolls the page (same pattern as the custom-file input).
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+  }
+
+  .toggle-track {
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 999px;
+    box-sizing: border-box;
+    flex: none;
+    height: 26px;
     position: relative;
+    transition: background 0.2s ease;
+    width: 48px;
 
-    // Label text rides the shade backing per the gradient-text policy
-    // (themes.css): bare, the ink measured 3.76:1/3.85:1 on the default
-    // stops (F6); backed, the per-scheme assertions in theme.test.ts
-    // guarantee >= 4.5:1. Same pill backing as .seg-label.
-    .toggle-label {
-        background: var(--c-shade);
-        border-radius: 12px;
-        padding: 0.2em 0.5em;
+    .toggle-knob {
+      background: var(--c-ink);
+      border-radius: 100%;
+      height: 20px;
+      left: 3px;
+      position: absolute;
+      top: 3px;
+      transition:
+        left 0.2s ease,
+        background 0.2s ease;
+      width: 20px;
     }
+  }
 
-    input {
-        // Keep the input focusable for keyboard/AT while invisible; without
-        // top/left it stays at its layout position, so focusing it never
-        // scrolls the page (same pattern as the custom-file input).
-        position: absolute;
-        width: 1px;
-        height: 1px;
-        opacity: 0;
+  input:checked + .toggle-track {
+    background: var(--c-correct);
+
+    .toggle-knob {
+      background: var(--c-on-signal);
+      left: 25px;
     }
+  }
 
-    .toggle-track {
-        background: rgba(0, 0, 0, 0.2);
-        border-radius: 999px;
-        box-sizing: border-box;
-        flex: none;
-        height: 26px;
-        position: relative;
-        transition: background 0.2s ease;
-        width: 48px;
-
-        .toggle-knob {
-            background: var(--c-ink);
-            border-radius: 100%;
-            height: 20px;
-            left: 3px;
-            position: absolute;
-            top: 3px;
-            transition: left 0.2s ease, background 0.2s ease;
-            width: 20px;
-        }
-    }
-
-    input:checked + .toggle-track {
-        background: var(--c-correct);
-
-        .toggle-knob {
-            background: var(--c-on-signal);
-            left: 25px;
-        }
-    }
-
-    // Focus lands on the hidden 1px input, which cannot carry a visible ring:
-    // surface the keyboard focus state on the track instead.
-    input:focus-visible + .toggle-track {
-        outline: 3px solid var(--c-btn-accent);
-        outline-offset: 2px;
-    }
+  // Focus lands on the hidden 1px input, which cannot carry a visible ring:
+  // surface the keyboard focus state on the track instead.
+  input:focus-visible + .toggle-track {
+    outline: 3px solid var(--c-btn-accent);
+    outline-offset: 2px;
+  }
 }
 
 // Fold toggle: secondary control below the Start button, chevron via CSS
 .custom-fold {
-    background: rgba(0, 0, 0, 0.2);
-    border: 2px solid transparent;
-    border-radius: 9px;
-    color: var(--c-ink);
-    font-size: 1em;
-    margin: 0.5em 0 0;
-    max-width: none;
-    min-height: 44px;
-    padding: 0.4em 1.1em;
-    transition: background 0.2s ease;
+  background: rgba(0, 0, 0, 0.2);
+  border: 2px solid transparent;
+  border-radius: 9px;
+  color: var(--c-ink);
+  font-size: 1em;
+  margin: 0.5em 0 0;
+  max-width: none;
+  min-height: 44px;
+  padding: 0.4em 1.1em;
+  transition: background 0.2s ease;
 
-    &::after {
-        content: '▸';
-        display: inline-block;
-        margin-left: 0.5em;
-        transition: transform 0.2s ease;
-    }
+  &::after {
+    content: '▸';
+    display: inline-block;
+    margin-left: 0.5em;
+    transition: transform 0.2s ease;
+  }
 
-    &[aria-expanded='true']::after {
-        transform: rotate(90deg);
-    }
+  &[aria-expanded='true']::after {
+    transform: rotate(90deg);
+  }
 }
 
 // Custom deck loader: shipped-bank chips + file button + paste box + load
@@ -814,107 +848,107 @@ function closeAbout() {
 // but visually replaced by its styled label span (the label wraps the input,
 // so taps still work).
 .custom-deck {
-    margin-top: 0.4em;
+  margin-top: 0.4em;
 
-    // Sub-block leads mirror About's small accent lead styling
-    .custom-lead {
-        color: var(--c-accent);
-        font-size: 0.85em;
-        margin: 0.25em 0 0;
+  // Sub-block leads mirror About's small accent lead styling
+  .custom-lead {
+    color: var(--c-accent);
+    font-size: 0.85em;
+    margin: 0.25em 0 0;
+  }
+
+  // Shipped-bank chips reuse the pill styling; a fetch in flight disables
+  // them (and the load button below) so loads never run concurrently
+  .shipped-banks button:disabled {
+    opacity: 0.4;
+  }
+
+  textarea {
+    border: 2px solid var(--c-ink);
+    border-radius: 12px;
+    box-sizing: border-box;
+    background: var(--c-surface);
+    color: var(--c-on-surface);
+    font-family: 'Quicksand', sans-serif;
+    font-size: 0.9em;
+    margin: 0.25em 0;
+    padding: 0.6em 1em;
+    width: 100%;
+
+    &::placeholder {
+      color: var(--c-accent-strong);
+    }
+  }
+
+  .custom-file {
+    cursor: pointer;
+
+    input {
+      // Keep the input focusable for keyboard/AT while invisible
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      opacity: 0;
     }
 
-    // Shipped-bank chips reuse the pill styling; a fetch in flight disables
-    // them (and the load button below) so loads never run concurrently
-    .shipped-banks button:disabled {
-        opacity: 0.4;
+    span {
+      background: rgba(0, 0, 0, 0.2);
+      border: 2px solid transparent;
+      border-radius: 9px;
+      color: var(--c-ink);
+      display: inline-block;
+      font-size: 1em;
+      min-height: 44px;
+      padding: 0.4em 1.1em;
+      transition: background 0.2s ease;
+    }
+  }
+
+  .custom-load {
+    background: rgba(0, 0, 0, 0.2);
+    border: 2px solid transparent;
+    border-radius: 9px;
+    color: var(--c-ink);
+    font-size: 1em;
+    margin: 0;
+    max-width: none;
+    min-height: 44px;
+    padding: 0.4em 1.1em;
+    width: auto;
+
+    &:disabled {
+      opacity: 0.4;
+    }
+  }
+
+  .custom-status {
+    margin: 0.25em 0 0;
+    font-weight: bold;
+
+    &.ok {
+      color: var(--c-ink);
     }
 
-    textarea {
-        border: 2px solid var(--c-ink);
-        border-radius: 12px;
-        box-sizing: border-box;
-        background: var(--c-surface);
-        color: var(--c-on-surface);
-        font-family: 'Quicksand', sans-serif;
-        font-size: 0.9em;
-        margin: 0.25em 0;
-        padding: 0.6em 1em;
-        width: 100%;
-
-        &::placeholder {
-            color: var(--c-accent-strong);
-        }
+    &.bad {
+      color: var(--c-ink);
     }
+  }
 
-    .custom-file {
-        cursor: pointer;
-
-        input {
-            // Keep the input focusable for keyboard/AT while invisible
-            position: absolute;
-            width: 1px;
-            height: 1px;
-            opacity: 0;
-        }
-
-        span {
-            background: rgba(0, 0, 0, 0.2);
-            border: 2px solid transparent;
-            border-radius: 9px;
-            color: var(--c-ink);
-            display: inline-block;
-            font-size: 1em;
-            min-height: 44px;
-            padding: 0.4em 1.1em;
-            transition: background 0.2s ease;
-        }
-    }
-
-    .custom-load {
-        background: rgba(0, 0, 0, 0.2);
-        border: 2px solid transparent;
-        border-radius: 9px;
-        color: var(--c-ink);
-        font-size: 1em;
-        margin: 0;
-        max-width: none;
-        min-height: 44px;
-        padding: 0.4em 1.1em;
-        width: auto;
-
-        &:disabled {
-            opacity: 0.4;
-        }
-    }
-
-    .custom-status {
-        margin: 0.25em 0 0;
-        font-weight: bold;
-
-        &.ok {
-            color: var(--c-ink);
-        }
-
-        &.bad {
-            color: var(--c-ink);
-        }
-    }
-
-    .custom-errors {
-        color: var(--c-ink);
-        font-size: 0.85em;
-        margin: 0.25em 0 0;
-        padding-left: 1.2em;
-        text-align: left;
-    }
+  .custom-errors {
+    color: var(--c-ink);
+    font-size: 0.85em;
+    margin: 0.25em 0 0;
+    padding-left: 1.2em;
+    text-align: left;
+  }
 }
 
-@media (hover:hover) {
-    .custom-fold:hover,
-    .custom-deck .custom-file span:hover,
-    .custom-deck .custom-load:not(:disabled):hover {
-        background: var(--c-glass);
-        color: var(--c-ink);
-    }
+@media (hover: hover) {
+  .custom-fold:hover,
+  .custom-deck .custom-file span:hover,
+  .custom-deck .custom-load:not(:disabled):hover {
+    background: var(--c-glass);
+    color: var(--c-ink);
+  }
 }
 </style>

@@ -1,6 +1,6 @@
 @use './styles/variables' as *;
-@import url( 'https://fonts.googleapis.com/css?family=Quicksand:400,700&display=swap');
-@import url( 'https://fonts.googleapis.com/icon?family=Material+Icons&display=swap');
+@import url('https://fonts.googleapis.com/css?family=Quicksand:400,700&display=swap');
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons&display=swap');
 
 // The .material-icons ligature gate (size 0 until html.icons-ready) lives
 // INLINE in index.html, NOT here: this sheet's rules do not apply while its
@@ -36,15 +36,16 @@ body {
 
 body,
 ul {
-    margin: 0;
-    padding: 0;
+  margin: 0;
+  padding: 0;
 }
 
-a, a.link-light {
+a,
+a.link-light {
   color: inherit;
   position: relative;
   text-decoration: none;
-  transition: all .3s ease;
+  transition: all 0.3s ease;
 
   &::before {
     bottom: -2px;
@@ -52,7 +53,7 @@ a, a.link-light {
     content: '';
     position: absolute;
     transform: scale(1);
-    transition: all .3s ease;
+    transition: all 0.3s ease;
     width: 100%;
     height: 2px;
   }
@@ -80,12 +81,13 @@ button {
   cursor: pointer;
   font-family: 'Quicksand', sans-serif;
   font-size: 1.25em;
-  margin: .5em 0;
+  margin: 0.5em 0;
   padding: 1em;
   transition: all 0.25s ease;
   max-width: 400px;
   width: 100%;
-  &:disabled, &:disabled:hover {
+  &:disabled,
+  &:disabled:hover {
     cursor: auto;
     pointer-events: none;
   }
@@ -113,11 +115,12 @@ h2 {
 }
 
 ul {
-    list-style-type: none;
+  list-style-type: none;
 }
 
-@media (hover:hover) {
-  button:hover, button:active {
+@media (hover: hover) {
+  button:hover,
+  button:active {
     background-color: var(--c-btn-accent);
     border: 2px solid var(--c-btn-accent);
     color: var(--c-on-accent);
@@ -126,7 +129,7 @@ ul {
 
 @media (max-width: 600px) {
   body {
-    font-size: .85em;
+    font-size: 0.85em;
   }
 }
 
@@ -139,12 +142,12 @@ ul {
 
 .fade-enter-active,
 .fade-leave-active {
-    transition: all 0.3s ease;
+  transition: all 0.3s ease;
 }
 
 .fade-enter-from,
 .fade-leave-to {
-    opacity: 0;
+  opacity: 0;
 }
 
 // Styling for score displays
@@ -153,38 +156,38 @@ ul {
 }
 
 @keyframes fade-in {
-    from {
-        opacity: 0;
-    }
-    to {
-        opacity: 1;
-    }
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
 }
 
 @keyframes open {
-    from {
-        max-height: 0;
-        opacity: 0;
-        margin-bottom: 0;
-    }
-    to {
-        max-height: 1000px;
-        opacity: 1;
-        margin-bottom: 2em;
-    }
+  from {
+    max-height: 0;
+    opacity: 0;
+    margin-bottom: 0;
+  }
+  to {
+    max-height: 1000px;
+    opacity: 1;
+    margin-bottom: 2em;
+  }
 }
 
 @keyframes close {
-    from {
-        max-height: 1000px;
-        opacity: 1;
-        margin-bottom: 2em;
-    }
-    to {
-        max-height: 0;
-        opacity: 0;
-        margin-bottom: 0;
-    }
+  from {
+    max-height: 1000px;
+    opacity: 1;
+    margin-bottom: 2em;
+  }
+  to {
+    max-height: 0;
+    opacity: 0;
+    margin-bottom: 0;
+  }
 }
 
 // Reduced motion (issue #51): the Questions reveal mark has its own

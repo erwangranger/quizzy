@@ -62,8 +62,7 @@ const ICON_FAMILY_QUOTED = '"Material Icons"'
 
 function fakeDoc(state: FakeFontState | null) {
   const classes: string[] = []
-  const faceStatus = (s: FakeFontState) =>
-    s.loaded ? 'loaded' : s.failLoads ? 'error' : 'unloaded'
+  const faceStatus = (s: FakeFontState) => (s.loaded ? 'loaded' : s.failLoads ? 'error' : 'unloaded')
   const doc = {
     documentElement: { classList: { add: (name: string) => classes.push(name) } },
     fonts: state

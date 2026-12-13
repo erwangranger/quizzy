@@ -19,7 +19,11 @@ const SCRIPT = join(repoRoot, 'scripts', 'promote-pending.mjs')
 // Fixture texts must stay pairwise dissimilar: the validator's near-duplicate
 // gate (jaccard >= 0.8, error when a pending-origin question is involved)
 // runs over every sandbox universe. Give each fixture question its own text.
-const question = (id, text, { category = 'music', lang = 'en', reviewed = true, incorrect = null, source_url = null } = {}) => ({
+const question = (
+  id,
+  text,
+  { category = 'music', lang = 'en', reviewed = true, incorrect = null, source_url = null } = {},
+) => ({
   id,
   lang,
   category,
@@ -34,7 +38,8 @@ const question = (id, text, { category = 'music', lang = 'en', reviewed = true, 
   reviewed,
 })
 
-const LAUNCHER_TS = "const customQuizzes = [\n  { name: 'Test bank', file: 'test-bank.json' },\n]\nexport default customQuizzes\n"
+const LAUNCHER_TS =
+  "const customQuizzes = [\n  { name: 'Test bank', file: 'test-bank.json' },\n]\nexport default customQuizzes\n"
 const LAUNCHER_BANK = [
   question('publ-0001', 'A completely different launcher question about silent cinema history?', {
     category: 'entertainment',
@@ -47,7 +52,8 @@ function makeSandbox({ bank = [], pending = {} } = {}) {
   mkdirSync(join(dir, 'questions', 'pending'), { recursive: true })
   mkdirSync(join(dir, 'public'), { recursive: true })
   mkdirSync(join(dir, 'src'), { recursive: true })
-  if (bank.length > 0) writeFileSync(join(dir, 'questions', 'general-knowledge_en.json'), JSON.stringify(bank, null, 2) + '\n')
+  if (bank.length > 0)
+    writeFileSync(join(dir, 'questions', 'general-knowledge_en.json'), JSON.stringify(bank, null, 2) + '\n')
   for (const [name, qs] of Object.entries(pending)) {
     writeFileSync(join(dir, 'questions', 'pending', name), JSON.stringify(qs, null, 2) + '\n')
   }
@@ -80,7 +86,10 @@ test('promotes reviewed GK questions into the shared bank and deletes fully-prom
   const r = runPromote(dir)
   assert.equal(r.code, 0, `expected exit 0, stderr: ${r.stderr}`)
   const bank = readJSON(join(dir, 'questions', 'general-knowledge_en.json'))
-  assert.deepEqual(bank.map((q) => q.id), ['musi-0001', 'musi-0002', 'musi-0003'])
+  assert.deepEqual(
+    bank.map((q) => q.id),
+    ['musi-0001', 'musi-0002', 'musi-0003'],
+  )
   assert.equal(existsSync(join(dir, 'questions', 'pending')), false, 'empty pending dir is removed')
   assert.match(r.stdout, /Promoted 2 reviewed question\(s\), kept 0 unreviewed/)
   assert.match(r.stdout, /gk-music-en-b1\.json: 2\/2 promoted, file deleted/)
@@ -99,7 +108,11 @@ test('aborts pre-write when a reviewed question has no shipped bank', () => {
   assert.match(r.stderr, /1 reviewed question\(s\) have no shipped bank/)
   assert.match(r.stderr, /\[musi-0002\]: category "music" lang "de"/)
   assert.equal(readJSON(join(dir, 'questions', 'general-knowledge_en.json')).length, 1, 'bank untouched')
-  assert.equal(readFileSync(join(dir, 'questions', 'pending', 'gk-music-en-b1.json'), 'utf8'), before, 'pending file untouched')
+  assert.equal(
+    readFileSync(join(dir, 'questions', 'pending', 'gk-music-en-b1.json'), 'utf8'),
+    before,
+    'pending file untouched',
+  )
   rmSync(dir, { recursive: true, force: true })
 })
 
@@ -116,17 +129,31 @@ test('keeps a pending file with unreviewed leftovers and never re-promotes on a 
   const first = runPromote(dir)
   assert.equal(first.code, 0, first.stderr)
   let bank = readJSON(join(dir, 'questions', 'general-knowledge_en.json'))
-  assert.deepEqual(bank.map((q) => q.id), ['musi-0001', 'musi-0002'])
+  assert.deepEqual(
+    bank.map((q) => q.id),
+    ['musi-0001', 'musi-0002'],
+  )
   let leftover = readJSON(join(dir, 'questions', 'pending', 'gk-music-en-b1.json'))
-  assert.deepEqual(leftover.map((q) => q.id), ['musi-0003'], 'only the unreviewed question survives in pending')
+  assert.deepEqual(
+    leftover.map((q) => q.id),
+    ['musi-0003'],
+    'only the unreviewed question survives in pending',
+  )
   assert.match(first.stdout, /1\/2 promoted, 1 kept in questions\/pending\//)
 
   const second = runPromote(dir)
   assert.equal(second.code, 0, second.stderr)
   bank = readJSON(join(dir, 'questions', 'general-knowledge_en.json'))
-  assert.deepEqual(bank.map((q) => q.id), ['musi-0001', 'musi-0002'], 're-run must not duplicate promoted questions')
+  assert.deepEqual(
+    bank.map((q) => q.id),
+    ['musi-0001', 'musi-0002'],
+    're-run must not duplicate promoted questions',
+  )
   leftover = readJSON(join(dir, 'questions', 'pending', 'gk-music-en-b1.json'))
-  assert.deepEqual(leftover.map((q) => q.id), ['musi-0003'])
+  assert.deepEqual(
+    leftover.map((q) => q.id),
+    ['musi-0003'],
+  )
   assert.match(second.stdout, /Promoted 0 reviewed question\(s\), kept 1 unreviewed/)
   rmSync(dir, { recursive: true, force: true })
 })
@@ -143,7 +170,11 @@ test('malformed JSON aborts before any disk write', () => {
   assert.equal(r.code, 1)
   assert.match(r.stderr, /gk-broken-en-b9\.json is not valid JSON/)
   assert.equal(existsSync(join(dir, 'questions', 'general-knowledge_en.json')), false, 'no bank file created')
-  assert.equal(readFileSync(join(dir, 'questions', 'pending', 'gk-music-en-b1.json'), 'utf8'), goodBefore, 'sibling pending file untouched')
+  assert.equal(
+    readFileSync(join(dir, 'questions', 'pending', 'gk-music-en-b1.json'), 'utf8'),
+    goodBefore,
+    'sibling pending file untouched',
+  )
   assert.match(readdirSync(join(dir, 'questions', 'pending')).join(','), /gk-music-en-b1\.json/, 'nothing deleted')
   rmSync(dir, { recursive: true, force: true })
 })
@@ -151,7 +182,9 @@ test('malformed JSON aborts before any disk write', () => {
 test('a promoted question duplicating a bank id aborts before any disk write', () => {
   const dir = makeSandbox({
     bank: [question('musi-0001', 'Which instrument does a violinist play in a string quartet?')],
-    pending: { 'gk-music-en-b1.json': [question('musi-0001', 'A different question with the same id about accordions?')] },
+    pending: {
+      'gk-music-en-b1.json': [question('musi-0001', 'A different question with the same id about accordions?')],
+    },
   })
   const before = readFileSync(join(dir, 'questions', 'pending', 'gk-music-en-b1.json'), 'utf8')
   const r = runPromote(dir)
@@ -166,7 +199,13 @@ test('a promoted question duplicating a bank id aborts before any disk write', (
 test('a field-rule violation on a reviewed question aborts before any disk write', () => {
   const dir = makeSandbox({
     bank: [question('musi-0001', 'Which instrument does a violinist play in a string quartet?')],
-    pending: { 'gk-music-en-b1.json': [question('musi-0002', 'How many strings does a standard classical guitar have?', { incorrect: ['Lyon', 'Marseille', 'Nice'] })] },
+    pending: {
+      'gk-music-en-b1.json': [
+        question('musi-0002', 'How many strings does a standard classical guitar have?', {
+          incorrect: ['Lyon', 'Marseille', 'Nice'],
+        }),
+      ],
+    },
   })
   const before = readFileSync(join(dir, 'questions', 'pending', 'gk-music-en-b1.json'), 'utf8')
   const r = runPromote(dir)
@@ -180,7 +219,13 @@ test('a field-rule violation on a reviewed question aborts before any disk write
 test('duplicate distractors on a reviewed question abort before any disk write', () => {
   const dir = makeSandbox({
     bank: [question('musi-0001', 'Which instrument does a violinist play in a string quartet?')],
-    pending: { 'gk-music-en-b1.json': [question('musi-0002', 'How many strings does a standard classical guitar have?', { incorrect: ['Lyon', 'Lyon', 'Nice', 'Toulouse'] })] },
+    pending: {
+      'gk-music-en-b1.json': [
+        question('musi-0002', 'How many strings does a standard classical guitar have?', {
+          incorrect: ['Lyon', 'Lyon', 'Nice', 'Toulouse'],
+        }),
+      ],
+    },
   })
   const before = readFileSync(join(dir, 'questions', 'pending', 'gk-music-en-b1.json'), 'utf8')
   const r = runPromote(dir)
@@ -194,7 +239,9 @@ test('duplicate distractors on a reviewed question abort before any disk write',
 test('a near-duplicate of a shipped bank question blocks promotion pre-write', () => {
   const dir = makeSandbox({
     bank: [question('musi-0001', 'In which city is the Eiffel Tower located?')],
-    pending: { 'gk-music-en-b1.json': [question('musi-0002', 'In which city is the famous Eiffel Tower located today?')] },
+    pending: {
+      'gk-music-en-b1.json': [question('musi-0002', 'In which city is the famous Eiffel Tower located today?')],
+    },
   })
   const before = readFileSync(join(dir, 'questions', 'pending', 'gk-music-en-b1.json'), 'utf8')
   const r = runPromote(dir)

@@ -6,7 +6,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest'
 import { mount, flushPromises } from '@vue/test-utils'
 import { createPinia, setActivePinia } from 'pinia'
 import Questions from './components/Questions.vue'
-import { useGameStore, type Choice, type GameQuestion } from './store/store'
+import { useGameStore, type GameQuestion } from './store/store'
 import { t } from './locales'
 const storage = new Map<string, string>()
 

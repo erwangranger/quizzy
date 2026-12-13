@@ -8,7 +8,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { enableAutoUnmount, mount } from '@vue/test-utils'
 import { defineComponent } from 'vue'
-import { registerSW } from 'virtual:pwa-register'
 import { usePwaUpdate } from './usePwaUpdate'
 
 const { registerSWMock, pluginUpdateSW } = vi.hoisted(() => ({

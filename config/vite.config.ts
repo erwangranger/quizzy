@@ -39,27 +39,27 @@ export const pwaOptions: Partial<VitePWAOptions> = {
         src: 'icons/icon-192.png',
         sizes: '192x192',
         type: 'image/png',
-        purpose: 'any'
+        purpose: 'any',
       },
       {
         src: 'icons/icon-512.png',
         sizes: '512x512',
         type: 'image/png',
-        purpose: 'any'
+        purpose: 'any',
       },
       {
         src: 'icons/icon-maskable-192.png',
         sizes: '192x192',
         type: 'image/png',
-        purpose: 'maskable'
+        purpose: 'maskable',
       },
       {
         src: 'icons/icon-maskable-512.png',
         sizes: '512x512',
         type: 'image/png',
-        purpose: 'maskable'
-      }
-    ]
+        purpose: 'maskable',
+      },
+    ],
   },
   workbox: {
     // Explicit generous ceiling: the 2 MiB workbox default silently drops the
@@ -76,8 +76,8 @@ export const pwaOptions: Partial<VitePWAOptions> = {
         options: {
           cacheName: 'google-fonts-cache',
           expiration: { maxEntries: 10, maxAgeSeconds: 60 * 60 * 24 * 365 },
-          cacheableResponse: { statuses: [0, 200] }
-        }
+          cacheableResponse: { statuses: [0, 200] },
+        },
       },
       {
         // The woff2 binaries live on gstatic, not on the CSS origin:
@@ -90,15 +90,15 @@ export const pwaOptions: Partial<VitePWAOptions> = {
         options: {
           cacheName: 'google-fonts-webfonts',
           expiration: { maxEntries: 60, maxAgeSeconds: 60 * 60 * 24 * 365 },
-          cacheableResponse: { statuses: [0, 200] }
-        }
-      }
-    ]
+          cacheableResponse: { statuses: [0, 200] },
+        },
+      },
+    ],
   },
   devOptions: {
     enabled: true,
-    type: 'module'
-  }
+    type: 'module',
+  },
 }
 
 export default defineConfig({
@@ -107,10 +107,7 @@ export default defineConfig({
     __CONTENT_DATE__: JSON.stringify(contentDate),
   },
   base: './',
-  plugins: [
-    vue(),
-    VitePWA(pwaOptions),
-  ],
+  plugins: [vue(), VitePWA(pwaOptions)],
   test: {
     environment: 'jsdom',
     include: ['src/**/*.{test,spec}.ts'],

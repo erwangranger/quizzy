@@ -132,7 +132,11 @@ describe('Starter game length (host pack)', () => {
     expect(store.setup.count).toBe(40)
     // Back to a shared-phone mode at the 4-player cap: the count row loses
     // 30/40, so the silent 40-question promise must go too.
-    await wrapper.find('[aria-label="Players"]').findAll('button').find((b) => b.text() === '4')!.trigger('click')
+    await wrapper
+      .find('[aria-label="Players"]')
+      .findAll('button')
+      .find((b) => b.text() === '4')!
+      .trigger('click')
     const passPlay = wrapper
       .find('[aria-label="Multiplayer Mode"]')
       .findAll('button')
@@ -150,7 +154,11 @@ describe('Starter game length (host pack)', () => {
     expect(store.setup.count).toBe(40)
     // The bank is all difficulty 1: hard filters the supply to zero, so
     // 30/40 vanish and the count falls back to the largest base count.
-    await wrapper.find('[aria-label="Difficulty"]').findAll('button').find((b) => b.text() === 'Hard')!.trigger('click')
+    await wrapper
+      .find('[aria-label="Difficulty"]')
+      .findAll('button')
+      .find((b) => b.text() === 'Hard')!
+      .trigger('click')
     await nextTick()
     expect(countChipTexts(wrapper)).toEqual(['5', '10', '15', '20'])
     expect(store.setup.count).toBe(20)

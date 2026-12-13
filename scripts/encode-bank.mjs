@@ -48,22 +48,31 @@ for (const [index, q] of data.entries()) {
     issues.push(`question ${index}: not an object`)
     continue
   }
-  if (typeof q.question !== 'string' || q.question.trim().length === 0) issues.push(`question ${index}: question must be a non-empty string`)
-  if (typeof q.correct_answer !== 'string' || q.correct_answer.trim().length === 0) issues.push(`question ${index}: correct_answer must be a non-empty string`)
-  if (!Array.isArray(q.incorrect_answers) || q.incorrect_answers.length !== 4) issues.push(`question ${index}: incorrect_answers must have exactly 4 items`)
+  if (typeof q.question !== 'string' || q.question.trim().length === 0)
+    issues.push(`question ${index}: question must be a non-empty string`)
+  if (typeof q.correct_answer !== 'string' || q.correct_answer.trim().length === 0)
+    issues.push(`question ${index}: correct_answer must be a non-empty string`)
+  if (!Array.isArray(q.incorrect_answers) || q.incorrect_answers.length !== 4)
+    issues.push(`question ${index}: incorrect_answers must have exactly 4 items`)
   else {
-    if (q.incorrect_answers.some((a) => typeof a !== 'string' || a.trim().length === 0)) issues.push(`question ${index}: incorrect_answers items must be non-empty strings`)
+    if (q.incorrect_answers.some((a) => typeof a !== 'string' || a.trim().length === 0))
+      issues.push(`question ${index}: incorrect_answers items must be non-empty strings`)
     if (q.incorrect_answers.every((a) => typeof a === 'string')) {
       const distinct = new Set(q.incorrect_answers.map((a) => a.trim()))
-      if (distinct.size !== 4) issues.push(`question ${index}: incorrect_answers must be 4 distinct values (found ${distinct.size} distinct after trim)`)
+      if (distinct.size !== 4)
+        issues.push(
+          `question ${index}: incorrect_answers must be 4 distinct values (found ${distinct.size} distinct after trim)`,
+        )
     }
     if (typeof q.correct_answer === 'string') {
       for (const a of q.incorrect_answers) {
-        if (a === q.correct_answer) issues.push(`question ${index}: incorrect answer equals the correct answer ("${a}")`)
+        if (a === q.correct_answer)
+          issues.push(`question ${index}: incorrect answer equals the correct answer ("${a}")`)
       }
     }
   }
-  if (typeof q.explanation === 'string' && q.explanation.length > 400) issues.push(`question ${index}: explanation exceeds 400 characters (${q.explanation.length})`)
+  if (typeof q.explanation === 'string' && q.explanation.length > 400)
+    issues.push(`question ${index}: explanation exceeds 400 characters (${q.explanation.length})`)
 
   // normalizeCustomBank drops duplicate ids and duplicate question texts with
   // an error each; surface them at share time instead of silent runtime drops.
@@ -74,7 +83,8 @@ for (const [index, q] of data.entries()) {
   }
   if (typeof q.question === 'string') {
     const norm = q.question.trim().toLowerCase()
-    if (seenTexts.has(norm)) issues.push(`question ${index}: duplicate question text (also question ${seenTexts.get(norm)})`)
+    if (seenTexts.has(norm))
+      issues.push(`question ${index}: duplicate question text (also question ${seenTexts.get(norm)})`)
     else seenTexts.set(norm, index)
   }
 }
@@ -91,13 +101,21 @@ const CHUNK = 0x8000
 for (let i = 0; i < bytes.length; i += CHUNK) {
   binary += String.fromCharCode(...bytes.subarray(i, i + CHUNK))
 }
-const inline = Buffer.from(binary, 'binary').toString('base64').replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')
+const inline = Buffer.from(binary, 'binary')
+  .toString('base64')
+  .replace(/\+/g, '-')
+  .replace(/\//g, '_')
+  .replace(/=+$/, '')
 
 const origin = process.env.BANK_ORIGIN ?? 'http://localhost:5173'
 const inlineUrl = `${origin}/?bank=${inline}`
 console.log(`Questions: ${data.length}`)
 console.log(`\nInline bank URL (bank travels in the URL, works from any host):\n  ${inlineUrl}`)
-console.log(`\nRemote bank URL (host ${file} with CORS enabled, then share its address):\n  ${origin}/?bank=${encodeURIComponent(file)}`)
+console.log(
+  `\nRemote bank URL (host ${file} with CORS enabled, then share its address):\n  ${origin}/?bank=${encodeURIComponent(file)}`,
+)
 if (inlineUrl.length > 2000) {
-  console.warn(`\nWarning: the inline URL is ${inlineUrl.length} characters — browsers and chat apps often truncate around 2000. Prefer the remote form above, or split the bank.`)
+  console.warn(
+    `\nWarning: the inline URL is ${inlineUrl.length} characters — browsers and chat apps often truncate around 2000. Prefer the remote form above, or split the bank.`,
+  )
 }

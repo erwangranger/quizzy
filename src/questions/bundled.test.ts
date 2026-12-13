@@ -18,7 +18,7 @@ vi.mock('./schema', async (importOriginal) => {
 import { bundledPoolIndex, bundledQuestions, newsHorizon, poolCollision, resetBundledPool } from './bundled'
 import enNewsBank from '../../questions/recent-news.json'
 import frNewsBank from '../../questions/fr-recent-news.json'
-import type { Lang, Question } from './schema'
+import type { Question } from './schema'
 
 // The bundled pool memo (#135): the import.meta.glob input is static at
 // runtime, so the validated pool and its derived index must be built once

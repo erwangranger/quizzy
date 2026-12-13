@@ -73,12 +73,7 @@ describe('useGameStore', () => {
     const store = useGameStore()
     store.setSetup({ players: 4 })
     expect(store.players).toHaveLength(4)
-    expect(store.players.map((p) => p.name)).toEqual([
-      'Player 1',
-      'Player 2',
-      'Player 3',
-      'Player 4',
-    ])
+    expect(store.players.map((p) => p.name)).toEqual(['Player 1', 'Player 2', 'Player 3', 'Player 4'])
     store.setSetup({ players: 1 })
     expect(store.players).toHaveLength(1)
     expect(store.mode).toBe('solo')
@@ -133,10 +128,7 @@ describe('useGameStore', () => {
     const store = useGameStore()
     store.setSetup({ players: 2 })
     store.renamePlayer(0, 'Ada')
-    expect(JSON.parse(storage.get('quizzy.player-names') ?? '[]')).toEqual([
-      'Ada',
-      'Player 2',
-    ])
+    expect(JSON.parse(storage.get('quizzy.player-names') ?? '[]')).toEqual(['Ada', 'Player 2'])
     // A new game (new pinia instance) reloads the saved names
     setActivePinia(createPinia())
     const next = useGameStore()
@@ -182,9 +174,7 @@ describe('useGameStore', () => {
     for (const q of store.questions) {
       expect(q.choices).toHaveLength(5)
       expect(q.choices.filter((c) => c.answer)).toHaveLength(1)
-      expect(q.choices.map((c) => c.text).sort()).toEqual(
-        [q.correct_answer, ...q.incorrect_answers].sort(),
-      )
+      expect(q.choices.map((c) => c.text).sort()).toEqual([q.correct_answer, ...q.incorrect_answers].sort())
       // Choices carry stable A–E labels in draw order
       expect(q.choices.map((c) => c.letter)).toEqual(['A', 'B', 'C', 'D', 'E'])
     }
@@ -193,9 +183,7 @@ describe('useGameStore', () => {
   it('labels the correct answer with a deterministic, rotating letter', () => {
     const store = useGameStore()
     store.startGame()
-    const letters = store.questions.map(
-      (q) => q.choices.find((c) => c.answer)!.letter,
-    )
+    const letters = store.questions.map((q) => q.choices.find((c) => c.answer)!.letter)
     // Deterministic: a second store (another instance/device) playing the
     // same drawn questions gets the same letter for every question.
     const fresh = useGameStore()
@@ -203,9 +191,7 @@ describe('useGameStore', () => {
       ...q,
       choices: q.choices.map((c) => ({ ...c })),
     }))
-    expect(
-      fresh.questions.map((q) => q.choices.find((c) => c.answer)!.letter),
-    ).toEqual(letters)
+    expect(fresh.questions.map((q) => q.choices.find((c) => c.answer)!.letter)).toEqual(letters)
     // Rotating: a 10-question game must not put the right answer on one
     // letter throughout.
     expect(new Set(letters).size).toBeGreaterThan(2)
@@ -359,7 +345,12 @@ describe('useGameStore', () => {
 
   it('weights correct answers by difficulty when enabled', () => {
     const store = useGameStore()
-    store.setSetup({ players: 2, weightByDifficulty: true, count: 12, categories: ['geography', 'history', 'science', 'arts-literature', 'entertainment', 'sports-leisure'] })
+    store.setSetup({
+      players: 2,
+      weightByDifficulty: true,
+      count: 12,
+      categories: ['geography', 'history', 'science', 'arts-literature', 'entertainment', 'sports-leisure'],
+    })
     store.startGame()
     // Difficulty 1 and 2 questions exist in the sample pool
     const easy = store.questions.findIndex((q) => q.difficulty === 1)
@@ -433,7 +424,10 @@ describe('useGameStore', () => {
 
   it('breaks down correct answers per category', () => {
     const store = useGameStore()
-    store.setSetup({ count: 12, categories: ['geography', 'history', 'science', 'arts-literature', 'entertainment', 'sports-leisure'] })
+    store.setSetup({
+      count: 12,
+      categories: ['geography', 'history', 'science', 'arts-literature', 'entertainment', 'sports-leisure'],
+    })
     store.startGame()
     // Rows are stamped with the drawn question's category at score time
     store.players[0].score.history = store.questions.map((q) => ({
@@ -448,7 +442,10 @@ describe('useGameStore', () => {
 
   it('credits post-skip answers to their own category, not the skipped one', () => {
     const store = useGameStore()
-    store.setSetup({ count: 3, categories: ['geography', 'science', 'history', 'arts-literature', 'entertainment', 'sports-leisure'] })
+    store.setSetup({
+      count: 3,
+      categories: ['geography', 'science', 'history', 'arts-literature', 'entertainment', 'sports-leisure'],
+    })
     store.startGame()
     // Answer q1, skip q2, answer q3 — each answer must be credited to its
     // own question's category, never the skipped question's. The draw may
@@ -1334,7 +1331,11 @@ describe('useGameStore', () => {
       expect(store.isGameOver).toBe(true)
       expect(store.ranking.map((entry) => entry.rank)).toEqual([1, 1, 1, 1, 5])
       expect(store.ranking.map((entry) => entry.player.name)).toEqual([
-        'Player 1', 'Player 2', 'Player 3', 'Player 4', 'Player 5',
+        'Player 1',
+        'Player 2',
+        'Player 3',
+        'Player 4',
+        'Player 5',
       ])
     })
 
@@ -1421,5 +1422,4 @@ describe('useGameStore', () => {
       expect(store.tieBreak).toBeNull()
     })
   })
-
 })

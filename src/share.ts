@@ -103,10 +103,10 @@ export function buildShareText(p: SharePayload): string {
   } else {
     for (const row of p.standings) {
       lines.push(
-        `${row.rank}. ${row.name} · ${t('gameover.points', { points: row.points })} · ${t(
-          'gameover.correct',
-          { correct: row.correct, total: p.total },
-        )}`,
+        `${row.rank}. ${row.name} · ${t('gameover.points', { points: row.points })} · ${t('gameover.correct', {
+          correct: row.correct,
+          total: p.total,
+        })}`,
       )
     }
     if (p.tie) lines.push(p.tieBreakPending ? t('share.tiePending') : t('share.tieTied'))

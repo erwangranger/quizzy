@@ -27,8 +27,15 @@ const NAMED: Record<string, string> = { whitesmoke: '#f5f5f5', white: '#ffffff',
 
 function lum(raw: string): number {
   const h = (NAMED[raw] ?? raw).replace('#', '')
-  const n = h.length === 3 ? h.split('').map((c) => c + c).join('') : h
-  const [r, g, b] = [0, 2, 4].map((i) => parseInt(n.slice(i, i + 2), 16) / 255)
+  const n =
+    h.length === 3
+      ? h
+          .split('')
+          .map((c) => c + c)
+          .join('')
+      : h
+  const [r, g, b] = [0, 2, 4]
+    .map((i) => parseInt(n.slice(i, i + 2), 16) / 255)
     .map((v) => (v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4)))
   return 0.2126 * r + 0.7152 * g + 0.0722 * b
 }
@@ -40,15 +47,23 @@ function ratio(a: string, b: string): number {
 
 function hue(raw: string): number {
   const h = (NAMED[raw] ?? raw).replace('#', '')
-  const n = h.length === 3 ? h.split('').map((c) => c + c).join('') : h
+  const n =
+    h.length === 3
+      ? h
+          .split('')
+          .map((c) => c + c)
+          .join('')
+      : h
   const [r, g, b] = [0, 2, 4].map((i) => parseInt(n.slice(i, i + 2), 16) / 255)
-  const max = Math.max(r, g, b), min = Math.min(r, g, b), d = max - min
+  const max = Math.max(r, g, b),
+    min = Math.min(r, g, b),
+    d = max - min
   if (d === 0) return 0
   let deg: number
   if (max === r) deg = ((g - b) / d) % 6
   else if (max === g) deg = (b - r) / d + 2
   else deg = (r - g) / d + 4
-  return ((deg * 60) + 360) % 360
+  return (deg * 60 + 360) % 360
 }
 
 interface Palette {
@@ -88,11 +103,27 @@ const palettes = parseThemes()
 // Every scheme must declare the full token set (a scheme that forgets a token
 // would silently inherit the default value and could fail contrast).
 const REQUIRED_TOKENS = [
-  '--c-bg-start', '--c-bg-end', '--c-gradient', '--c-panel', '--c-reveal',
-  '--c-reveal-strong', '--c-ink', '--c-surface', '--c-on-surface', '--c-accent',
-  '--c-btn-accent', '--c-on-accent', '--c-focus', '--c-focus-edge',
-  '--c-accent-strong', '--c-correct',
-  '--c-incorrect', '--c-on-signal', '--c-hairline', '--c-glass', '--c-shade',
+  '--c-bg-start',
+  '--c-bg-end',
+  '--c-gradient',
+  '--c-panel',
+  '--c-reveal',
+  '--c-reveal-strong',
+  '--c-ink',
+  '--c-surface',
+  '--c-on-surface',
+  '--c-accent',
+  '--c-btn-accent',
+  '--c-on-accent',
+  '--c-focus',
+  '--c-focus-edge',
+  '--c-accent-strong',
+  '--c-correct',
+  '--c-incorrect',
+  '--c-on-signal',
+  '--c-hairline',
+  '--c-glass',
+  '--c-shade',
   '--c-star',
 ]
 
@@ -181,14 +212,20 @@ describe('shipped scheme palettes', () => {
         const stops = [t['--c-bg-start'], t['--c-bg-end']]
         for (const stop of stops) {
           const hex = (NAMED[stop] ?? stop).replace('#', '')
-          const n = hex.length === 3 ? hex.split('').map((c) => c + c).join('') : hex
+          const n =
+            hex.length === 3
+              ? hex
+                  .split('')
+                  .map((c) => c + c)
+                  .join('')
+              : hex
           const blended =
-            '#' + [0, 2, 4]
+            '#' +
+            [0, 2, 4]
               .map((i) => Math.round(alpha * 0 + (1 - alpha) * parseInt(n.slice(i, i + 2), 16)))
               .map((v) => v.toString(16).padStart(2, '0'))
               .join('')
-          expect(ratio(t['--c-ink'], blended), `ink on shade over ${stop}`)
-            .toBeGreaterThanOrEqual(4.5)
+          expect(ratio(t['--c-ink'], blended), `ink on shade over ${stop}`).toBeGreaterThanOrEqual(4.5)
         }
       })
 
@@ -233,8 +270,7 @@ describe('shipped scheme palettes', () => {
           ['reveal', t['--c-reveal']],
           ['surface', t['--c-surface']],
         ]
-        expect(ratio(t['--c-focus'], t['--c-focus-edge']), 'focus stroke vs edge stroke')
-          .toBeGreaterThanOrEqual(3.0)
+        expect(ratio(t['--c-focus'], t['--c-focus-edge']), 'focus stroke vs edge stroke').toBeGreaterThanOrEqual(3.0)
         for (const [name, surface] of surfaces) {
           const carrier = Math.max(ratio(t['--c-focus'], surface), ratio(t['--c-focus-edge'], surface))
           expect(carrier, `focus ring vs ${name}`).toBeGreaterThanOrEqual(3.0)
@@ -276,8 +312,7 @@ function blockOf(src: string, selector: RegExp): string {
 describe('category chips shade backing (F6)', () => {
   it('backs the unselected chips with the shade, never the bare gradient', () => {
     const buttonRule = blockOf(blockOf(starter, /^\.chips \{/m), /button \{/)
-    expect(buttonRule, 'unselected .chips button background')
-      .toMatch(/background:\s*var\(--c-shade\)/)
+    expect(buttonRule, 'unselected .chips button background').toMatch(/background:\s*var\(--c-shade\)/)
     expect(buttonRule).not.toMatch(/background:\s*(transparent|none)/)
   })
 
@@ -427,18 +462,18 @@ describe('scheme select tap target (#188)', () => {
 
   it('lifts the native select onto the 44px policy', () => {
     const rule = blockOf(about, /\.scheme-select \{/)
-    expect(rule, 'scheme select min-height (44px tap-target policy, #86)')
-      .toMatch(/min-height:\s*44px/)
-    expect(rule, 'border-box so the floor measures the real control')
-      .toMatch(/box-sizing:\s*border-box/)
+    expect(rule, 'scheme select min-height (44px tap-target policy, #86)').toMatch(/min-height:\s*44px/)
+    expect(rule, 'border-box so the floor measures the real control').toMatch(/box-sizing:\s*border-box/)
   })
 
   it('styles the select with the house tokens (border and ink)', () => {
     const rule = blockOf(about, /\.scheme-select \{/)
-    expect(rule, 'scheme select border token (house interactive border)')
-      .toMatch(/border:\s*2px solid var\(--c-btn-accent\)/)
-    expect(rule, 'the old self-colored (invisible) border must not return')
-      .not.toMatch(/border:\s*2px solid var\(--c-surface\)/)
+    expect(rule, 'scheme select border token (house interactive border)').toMatch(
+      /border:\s*2px solid var\(--c-btn-accent\)/,
+    )
+    expect(rule, 'the old self-colored (invisible) border must not return').not.toMatch(
+      /border:\s*2px solid var\(--c-surface\)/,
+    )
     expect(rule, 'scheme select ink token').toMatch(/color:\s*var\(--c-on-surface\)/)
   })
 })
@@ -482,7 +517,7 @@ describe('index.html pre-paint script', () => {
 // ---- chrome color drift guard ----------------------------------------------
 
 describe('THEME_COLORS vs the token file (#26)', () => {
-  it('equals each scheme\'s --c-bg-end (the gradient top, touching the chrome)', () => {
+  it("equals each scheme's --c-bg-end (the gradient top, touching the chrome)", () => {
     for (const p of palettes) {
       expect(THEME_COLORS[p.id]?.toLowerCase(), p.id).toBe(t_low(p))
     }

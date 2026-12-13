@@ -1,6 +1,5 @@
 <template>
   <div class="container">
-
     <button
       type="button"
       class="about-button"
@@ -28,10 +27,9 @@
       <transition name="fade" mode="out-in">
         <Intro v-if="store.currentView === 'app-intro'" />
         <GameBoard v-else-if="store.currentView === 'app-game-board' && !store.isGameOver" />
-
       </transition>
 
-    <GameOverModal v-if="store.isGameOver" />
+      <GameOverModal v-if="store.isGameOver" />
     </main>
     <UpdatePrompt v-if="promptShow" @dismiss="promptDismiss" @refresh="onRefresh" />
   </div>
@@ -89,7 +87,7 @@ function onRefresh() {
 <style lang="scss">
 @use './styles/variables' as *;
 
-$header-shrink-scale: .66;
+$header-shrink-scale: 0.66;
 
 header {
   color: var(--c-ink);
@@ -110,6 +108,8 @@ main {
   height: 100%;
 }
 
+/* pwa-safe-area.test.ts asserts the literal offsets (.25em) in this rule. */
+/* prettier-ignore */
 .about-button {
   align-items: center;
   background-color: var(--c-panel);
@@ -182,7 +182,7 @@ main {
 
 .icon-menu,
 .icon-close {
-  transition: all .3s ease;
+  transition: all 0.3s ease;
 
   &:hover {
     color: var(--c-ink);
@@ -220,12 +220,10 @@ main {
 }
 
 .expand-enter-active {
-  animation: open .75s ease forwards;
+  animation: open 0.75s ease forwards;
 }
 
 .expand-leave-active {
-  animation: close .5s ease forwards;
+  animation: close 0.5s ease forwards;
 }
-
-
 </style>

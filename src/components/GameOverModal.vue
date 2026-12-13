@@ -5,8 +5,12 @@
       <div v-if="store.solo">
         <h1>{{ t('gameover.title') }}</h1>
         <p class="player-name">{{ store.players[0]?.name }}</p>
-        <h2 v-if="store.setup.weightByDifficulty">{{ t('gameover.points', { points: store.players[0]?.score.total ?? 0 }) }}</h2>
-        <h2 v-else>{{ t('gameover.score', { score: store.players[0]?.score.total ?? 0, total: store.answeredTotal }) }}</h2>
+        <h2 v-if="store.setup.weightByDifficulty">
+          {{ t('gameover.points', { points: store.players[0]?.score.total ?? 0 }) }}
+        </h2>
+        <h2 v-else>
+          {{ t('gameover.score', { score: store.players[0]?.score.total ?? 0, total: store.answeredTotal }) }}
+        </h2>
         <p>{{ scoreMessage }}</p>
         <h3>{{ t('gameover.breakdown') }}</h3>
         <ul class="breakdown">
@@ -108,7 +112,8 @@
             <p v-for="(row, i) in shareStandings" :key="i" class="share-standing">
               <strong>{{ row.rank }}.</strong>
               {{ row.name }}
-              · <span :class="row.rank === 1 ? 'pts-high' : ''">{{ t('gameover.points', { points: row.points }) }}</span>
+              ·
+              <span :class="row.rank === 1 ? 'pts-high' : ''">{{ t('gameover.points', { points: row.points }) }}</span>
               · {{ t('gameover.correct', { correct: row.correct, total: store.answeredTotal }) }}
             </p>
             <p v-if="shareTie" class="share-standing share-tie">{{ shareTieLine }}</p>
@@ -123,14 +128,30 @@
           @click="onShare"
         >
           <span class="icon" aria-hidden="true">
-            <svg class="glyph-share" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <svg
+              class="glyph-share"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
               <circle cx="18" cy="5" r="3" />
               <circle cx="6" cy="12" r="3" />
               <circle cx="18" cy="19" r="3" />
               <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" />
               <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" />
             </svg>
-            <svg class="glyph-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <svg
+              class="glyph-check"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
               <polyline points="20 6 9 17 4 12" />
             </svg>
           </span>
@@ -260,9 +281,7 @@ const scoreMessage = computed(() => {
 const soloBreakdown = computed(() => {
   const counts = store.categoryBreakdown[0]
   if (!counts) return []
-  return (Object.keys(counts) as Category[]).map(
-    (category) => `${categoryLabel(category)}: ${counts[category]}`,
-  )
+  return (Object.keys(counts) as Category[]).map((category) => `${categoryLabel(category)}: ${counts[category]}`)
 })
 
 // Correct history entries per player (weighting can make total != count)
@@ -291,9 +310,7 @@ function breakdownText(player: Player): string[] {
   const index = store.players.indexOf(player)
   const counts = store.categoryBreakdown[index]
   if (!counts) return []
-  return (Object.keys(counts) as Category[]).map(
-    (category) => `${categoryLabel(category)}: ${counts[category]}`,
-  )
+  return (Object.keys(counts) as Category[]).map((category) => `${categoryLabel(category)}: ${counts[category]}`)
 }
 
 // Night standings rows, ranked by night total (ties share a rank). The live
@@ -486,7 +503,8 @@ button {
   }
 }
 
-h1, p {
+h1,
+p {
   color: var(--c-on-surface);
 }
 
@@ -587,8 +605,8 @@ h3 {
 
 .modal {
   align-items: center;
-  animation: fade-in .75s ease forwards; // defined in main.scss
-  background-color: rgba(0, 0, 0, .5);
+  animation: fade-in 0.75s ease forwards; // defined in main.scss
+  background-color: rgba(0, 0, 0, 0.5);
   display: flex;
   flex-direction: column;
   position: fixed;
@@ -598,7 +616,7 @@ h3 {
 }
 
 .slide-in {
-  animation: slide-in .75s ease forwards;
+  animation: slide-in 0.75s ease forwards;
 }
 
 @keyframes slide-in {
@@ -634,22 +652,22 @@ h3 {
 
 .share-summary {
   color: var(--c-on-surface);
-  font-size: .95em;
+  font-size: 0.95em;
 }
 
 .share-score {
   color: var(--c-accent-strong);
   font-size: 1.5em;
   font-weight: bold;
-  margin: .5em 0;
+  margin: 0.5em 0;
 }
 
 .share-grid {
   display: grid;
-  gap: .5em;
+  gap: 0.5em;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   list-style: none;
-  margin: .5em 0;
+  margin: 0.5em 0;
   padding: 0;
 }
 
@@ -659,12 +677,12 @@ h3 {
   border-radius: 12px;
   display: flex;
   flex-direction: column;
-  font-size: .9em;
-  gap: .15em;
+  font-size: 0.9em;
+  gap: 0.15em;
   justify-content: center;
   min-width: 0;
   overflow-wrap: anywhere;
-  padding: .6em .4em;
+  padding: 0.6em 0.4em;
 }
 
 .share-grid .emoji {
@@ -678,15 +696,15 @@ h3 {
 
 .share-grid .cat {
   color: var(--c-on-surface);
-  opacity: .85;
+  opacity: 0.85;
 }
 
 .share-message {
-  margin: .5em 0 0;
+  margin: 0.5em 0 0;
 }
 
 .share-standing {
-  margin: .35em 0;
+  margin: 0.35em 0;
 }
 
 .share-standing .pts-high {
@@ -702,7 +720,7 @@ h3 {
 .share-url {
   color: var(--c-accent-strong);
   font-weight: bold;
-  margin: .75em 0 0;
+  margin: 0.75em 0 0;
   overflow-wrap: anywhere;
 }
 
@@ -711,9 +729,9 @@ h3 {
   border-radius: 190px;
   display: inline-flex;
   font-size: 1.1em;
-  gap: .5em;
+  gap: 0.5em;
   justify-content: center;
-  margin: .75em 0 0;
+  margin: 0.75em 0 0;
   padding: 1em;
   width: 100%;
 }
@@ -753,24 +771,24 @@ h3 {
 // share text becomes selectable so the player can copy it by hand.
 .share-fallback-hint {
   color: var(--c-on-surface);
-  font-size: .9em;
-  margin: .75em 0 0;
+  font-size: 0.9em;
+  margin: 0.75em 0 0;
 }
 
 .share-fallback {
   background: var(--c-shade);
   border-radius: 8px;
   color: var(--c-on-surface);
-  font-size: .9em;
-  margin: .5em 0 0;
+  font-size: 0.9em;
+  margin: 0.5em 0 0;
   overflow-wrap: anywhere;
-  padding: .75em 1em;
+  padding: 0.75em 1em;
   text-align: left;
   user-select: text;
   white-space: pre-line;
 }
 
-@media (hover:hover) {
+@media (hover: hover) {
   button:hover {
     background-color: var(--c-surface);
     border: 2px solid var(--c-btn-accent);

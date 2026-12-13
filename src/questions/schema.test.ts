@@ -1,4 +1,4 @@
-import { beforeEach, describe, expect, it } from 'vitest'
+import { describe, expect, it } from 'vitest'
 import { validateQuestion, validateQuestionFile, type Question } from './schema'
 
 function validQuestion(overrides: Partial<Question> = {}): Question {

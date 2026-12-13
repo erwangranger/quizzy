@@ -50,10 +50,7 @@ describe('ScoreDots', () => {
   it('renders one dot slot per played round for every player', () => {
     const store = useGameStore()
     store.setSetup({ players: 3 })
-    store.players[0].score.history.push(
-      { correct: true, incorrect: false },
-      { correct: false, incorrect: true },
-    )
+    store.players[0].score.history.push({ correct: true, incorrect: false }, { correct: false, incorrect: true })
     store.players[1].score.history.push({ correct: true, incorrect: false })
     const wrapper = mount(ScoreDots)
     // answeredTotal is the longest history (2): every row carries 2 slots so

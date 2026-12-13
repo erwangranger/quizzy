@@ -122,10 +122,7 @@ export function normalizeCustomQuestion(
 // already exists in the bundled pool are dropped with an error line too (#44):
 // a bank question must never yield a second pool entry for one bundled
 // question, where drawQuestions could return both in one draw.
-export function normalizeCustomBank(
-  input: unknown,
-  pool?: PoolIndex,
-): { questions: Question[]; errors: string[] } {
+export function normalizeCustomBank(input: unknown, pool?: PoolIndex): { questions: Question[]; errors: string[] } {
   if (!Array.isArray(input)) {
     return { questions: [], errors: ['bank must be an array of question objects'] }
   }

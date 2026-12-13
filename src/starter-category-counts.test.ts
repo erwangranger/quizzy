@@ -61,7 +61,11 @@ function expectedCounts(lang: 'en' | 'fr', difficulty?: 1 | 2 | 3): Partial<Reco
 // deck, never a silent short game because the load presets the count).
 const CHIP_GATE = 20
 
-function expectChipsMatch(wrapper: ReturnType<typeof mount<typeof Starter>>, lang: 'en' | 'fr', difficulty?: 1 | 2 | 3) {
+function expectChipsMatch(
+  wrapper: ReturnType<typeof mount<typeof Starter>>,
+  lang: 'en' | 'fr',
+  difficulty?: 1 | 2 | 3,
+) {
   const fullPool = expectedCounts(lang)
   const filtered = expectedCounts(lang, difficulty)
   const gated = Object.keys(fullPool).filter(
@@ -188,9 +192,7 @@ describe('Starter chip pool gate', () => {
   // setLocale), so difficulty buttons are found through the active
   // dictionary, not hardcoded words.
   function difficultyButton(wrapper: ReturnType<typeof mount<typeof Starter>>, level: 1 | 2 | 3) {
-    return wrapper
-      .findAll('.seg-difficulty button')
-      .find((b) => b.text() === t(`difficulty.${level}`))
+    return wrapper.findAll('.seg-difficulty button').find((b) => b.text() === t(`difficulty.${level}`))
   }
 
   it('renders no chip for fr course-materials: full pool 6 cannot fill a 20-question game', async () => {
@@ -251,9 +253,7 @@ describe('Starter chip pool gate', () => {
     const filtered = expectedCounts('fr', 3)
     const straddler = (Object.keys(fullPool) as Category[]).find(
       (category) =>
-        category !== 'custom' &&
-        (fullPool[category] ?? 0) >= CHIP_GATE &&
-        (filtered[category] ?? 0) < CHIP_GATE,
+        category !== 'custom' && (fullPool[category] ?? 0) >= CHIP_GATE && (filtered[category] ?? 0) < CHIP_GATE,
     )
     if (!straddler) {
       // No category straddles the gate at hard in the shipped pool: the
@@ -263,9 +263,7 @@ describe('Starter chip pool gate', () => {
         (category) => category !== 'custom' && (fullPool[category] ?? 0) >= CHIP_GATE,
       )
       for (const category of gated) {
-        expect(categoryChipTexts(wrapper)).toContain(
-          `${categoryLabel(category)} (${filtered[category] ?? 0})`,
-        )
+        expect(categoryChipTexts(wrapper)).toContain(`${categoryLabel(category)} (${filtered[category] ?? 0})`)
       }
       return
     }
