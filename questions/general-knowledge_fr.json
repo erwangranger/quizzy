@@ -12063,5 +12063,670 @@
     "as_of": null,
     "origin": "claude",
     "reviewed": true
+  },
+  {
+    "id": "tech-fr-0052",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Quelle vitesse la rame d'essai V150 atteint-elle le 3 avril 2007, un record du monde sur rail ?",
+    "correct_answer": "574,8 km/h",
+    "incorrect_answers": [
+      "453,2 km/h",
+      "386,4 km/h",
+      "512,9 km/h",
+      "À peine plus vite qu'un escargot"
+    ],
+    "explanation": "Le 3 avril 2007, la rame d'essai V150 atteint 574,8 km/h sur la LGV Est européenne : un record du monde de vitesse sur rail homologué.",
+    "source_url": "https://fr.wikipedia.org/wiki/TGV",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0053",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Le Shinkansen, pionnier de la grande vitesse ferroviaire, inaugure sa première ligne en 1964 entre quelles deux villes ?",
+    "correct_answer": "Tokyo et Osaka",
+    "incorrect_answers": [
+      "Tokyo et Kyoto",
+      "Tokyo et Nagoya",
+      "Tokyo et Sapporo",
+      "Tokyo et Tokyo (aller simple)"
+    ],
+    "explanation": "La première ligne Shinkansen est inaugurée le 1er octobre 1964, à l'occasion des Jeux olympiques de Tokyo ; elle relie Tokyo à Osaka.",
+    "source_url": "https://fr.wikipedia.org/wiki/Shinkansen",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0054",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Que devient le dirigeable Hindenburg lors de son amarrage à Lakehurst, le 6 mai 1937 ?",
+    "correct_answer": "Il prend feu",
+    "incorrect_answers": [
+      "Il s'échoue",
+      "Il s'écrase en mer",
+      "Il se déchire en vol",
+      "Il rejoint le cirque"
+    ],
+    "explanation": "Le 6 mai 1937, le Hindenburg, dirigeable de passagers à l'hydrogène, prend feu lors de son amarrage à Lakehurst, provoquant la mort de 36 personnes.",
+    "source_url": "https://fr.wikipedia.org/wiki/Accident_du_Hindenburg",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0055",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Quel avion de ligne supersonique traverse l'Atlantique en environ trois heures trente ?",
+    "correct_answer": "Le Concorde",
+    "incorrect_answers": [
+      "Le Caravelle",
+      "Le Boeing 747",
+      "Le Mirage IV",
+      "Le lama pressé"
+    ],
+    "explanation": "En service de 1976 à 2003, le Concorde vole à plus de Mach 2 et traverse l'Atlantique en environ trois heures trente.",
+    "source_url": "https://fr.wikipedia.org/wiki/Concorde_(avion)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0056",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "En quelle année les frères Wright réalisent-ils leurs premiers vols motorisés ?",
+    "correct_answer": "En 1903",
+    "incorrect_answers": [
+      "En 1893",
+      "En 1913",
+      "En 1883",
+      "Après le petit déjeuner"
+    ],
+    "explanation": "Fin 1903, à Kitty Hawk, les frères Wright effectuent leurs premiers vols motorisés ; le 17 décembre, quatre vols de 30 à 260 mètres sont réalisés.",
+    "source_url": "https://fr.wikipedia.org/wiki/Orville_et_Wilbur_Wright",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0057",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Quel aviateur français traverse la Manche en avion pour la première fois, le 25 juillet 1909 ?",
+    "correct_answer": "Louis Blériot",
+    "incorrect_answers": [
+      "Henri Farman",
+      "Roland Garros",
+      "Hubert Latham",
+      "À la nage avec des ailes"
+    ],
+    "explanation": "Le 25 juillet 1909, Louis Blériot traverse la Manche de Calais à Douvres et remporte le prix du Daily Mail.",
+    "source_url": "https://fr.wikipedia.org/wiki/Louis_Bl%C3%A9riot",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0058",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Quel ingénieur allemand dépose en 1886 le brevet de la première automobile ?",
+    "correct_answer": "Carl Benz",
+    "incorrect_answers": [
+      "Gottlieb Daimler",
+      "Nikolaus Otto",
+      "Rudolf Diesel",
+      "Le maréchal-ferrant du village"
+    ],
+    "explanation": "Carl Benz dépose en 1886 le brevet de sa Patent-Motorwagen à moteur monocylindre, généralement considérée comme la première automobile.",
+    "source_url": "https://fr.wikipedia.org/wiki/Carl_Benz",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0059",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Quel ingénieur français effectue en 1890 le premier décollage motorisé d'un engin plus lourd que l'air ?",
+    "correct_answer": "Clément Ader",
+    "incorrect_answers": [
+      "Henri Giffard",
+      "Gabriel Voisin",
+      "Ernest Archdeacon",
+      "Un facteur à vélo"
+    ],
+    "explanation": "Le 9 octobre 1890, dans le parc du château de Gretz-Armainvilliers, l'Éole quitte le sol sur une cinquantaine de mètres : premier décollage motorisé d'un engin plus lourd que l'air.",
+    "source_url": "https://fr.wikipedia.org/wiki/Cl%C3%A9ment_Ader",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0060",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Quel mode de traction anime les premiers trains de la première ligne de métro londonienne, inaugurée le 10 janvier 1863 ?",
+    "correct_answer": "La vapeur",
+    "incorrect_answers": [
+      "L'électricité",
+      "L'air comprimé",
+      "Le câble",
+      "Des hamsters très musclés"
+    ],
+    "explanation": "La Metropolitan line, inaugurée le 10 janvier 1863, voit ses premiers trains tractés par des locomotives à vapeur, ce qui exige une aération efficace depuis la surface ; trente mille passagers sont transportés le premier jour.",
+    "source_url": "https://fr.wikipedia.org/wiki/M%C3%A9tro_de_Londres",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0061",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Quel entrepreneur américain lance au printemps 1956 les premiers voyages de porte-conteneurs ?",
+    "correct_answer": "Malcom McLean",
+    "incorrect_answers": [
+      "Aristote Onassis",
+      "Samuel Cunard",
+      "Stavros Niarchos",
+      "Un docker distrait"
+    ],
+    "explanation": "Au printemps 1956, les premiers voyages de porte-conteneurs lancés par Malcom McLean remplacent un déchargement manuel qui occupait 150 personnes au moins quatre jours.",
+    "source_url": "https://fr.wikipedia.org/wiki/Conteneur",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0062",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Qui conçoit l'aéroglisseur et lui donne en 1955 le nom d'hovercraft ?",
+    "correct_answer": "Christopher Cockerell",
+    "incorrect_answers": [
+      "Frank Whittle",
+      "Barnes Wallis",
+      "Sydney Camm",
+      "Une planche à roulettes gonflée"
+    ],
+    "explanation": "L'hovercraft doit son nom à son concepteur anglais Christopher Cockerell, qui le baptise ainsi en 1955 ; le premier modèle, le SR.N1, montait une plateforme rigide.",
+    "source_url": "https://fr.wikipedia.org/wiki/A%C3%A9roglisseur",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0063",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Quelle invention John Boyd Dunlop brevette-t-il le 7 décembre 1888 pour la bicyclette de son fils ?",
+    "correct_answer": "Le pneu à air",
+    "incorrect_answers": [
+      "Le dérailleur",
+      "La roue libre",
+      "Le cadre en acier",
+      "Une roue carrée"
+    ],
+    "explanation": "Pour améliorer la bicyclette de son fils, John Boyd Dunlop entoure ses roues en bois de tubes en caoutchouc remplis d'air et dépose le brevet du pneu à air le 7 décembre 1888.",
+    "source_url": "https://fr.wikipedia.org/wiki/John_Boyd_Dunlop",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0064",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Quelle locomotive remporte en octobre 1829 le concours de Rainhill, en Angleterre ?",
+    "correct_answer": "La Rocket",
+    "incorrect_answers": [
+      "La Sans Pareil",
+      "La Novelty",
+      "La Flying Scotsman",
+      "La fusée Ariane"
+    ],
+    "explanation": "Construite en 1829 pour le concours de Rainhill, la Rocket de Stephenson le remporte le 6 octobre en tractant une voiture de 30 voyageurs à 40 km/h ; sa chaudière tubulaire horizontale fait école.",
+    "source_url": "https://fr.wikipedia.org/wiki/Fus%C3%A9e_de_Stephenson",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0065",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Quel savant italien invente la première pile électrique, décrite dans un article de 1800 ?",
+    "correct_answer": "Alessandro Volta",
+    "incorrect_answers": [
+      "Luigi Galvani",
+      "Enrico Fermi",
+      "Guglielmo Marconi",
+      "Un citron percé de clous"
+    ],
+    "explanation": "La pile voltaïque, première pile électrique, est inventée par Alessandro Volta : un empilement de disques de zinc et de cuivre séparés par un tissu imbibé d'eau salée.",
+    "source_url": "https://fr.wikipedia.org/wiki/Pile_volta%C3%AFque",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0066",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Quel inventeur américain conçoit en 1879 une ampoule à incandescence et la met sur le marché ?",
+    "correct_answer": "Thomas Edison",
+    "incorrect_answers": [
+      "Nikola Tesla",
+      "Joseph Swan",
+      "George Westinghouse",
+      "Le ver luisant"
+    ],
+    "explanation": "En 1879, Thomas Edison conçoit et met sur le marché une ampoule dont le filament est une fibre de coton ; la même année, Joseph Swan présente une lampe à incandescence fonctionnelle à filament de carbone.",
+    "source_url": "https://fr.wikipedia.org/wiki/Lampe_%C3%A0_incandescence",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0067",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Quel barrage chinois est la plus grande centrale hydroélectrique du monde ?",
+    "correct_answer": "Le barrage des Trois-Gorges",
+    "incorrect_answers": [
+      "Le barrage d'Itaipu",
+      "Le barrage de Hoover",
+      "Le barrage d'Assouan",
+      "Un grand lac tranquille"
+    ],
+    "explanation": "Avec une capacité de 22 500 MW, le barrage des Trois-Gorges, sur le Yangzi, est la plus grande centrale hydroélectrique au monde par sa puissance installée, devant Itaipu.",
+    "source_url": "https://fr.wikipedia.org/wiki/Barrage_des_Trois-Gorges",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0068",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Quelle énergie renouvelable produit l'usine française de la Rance, près de Saint-Malo, en service depuis 1966 ?",
+    "correct_answer": "L'énergie marémotrice",
+    "incorrect_answers": [
+      "L'énergie éolienne",
+      "L'énergie géothermique",
+      "L'énergie solaire",
+      "Le jus des mouettes"
+    ],
+    "explanation": "L'usine marémotrice de la Rance, près de Saint-Malo, produit de l'électricité à partir des marées depuis 1966, avec une puissance de 240 mégawatts.",
+    "source_url": "https://fr.wikipedia.org/wiki/Usine_mar%C3%A9motrice_de_la_Rance",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0069",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Dans quel pays la première centrale nucléaire civile du monde est-elle entrée en service en 1954, à Obninsk ?",
+    "correct_answer": "En Union soviétique",
+    "incorrect_answers": [
+      "Aux États-Unis",
+      "Au Royaume-Uni",
+      "En France",
+      "Sur un iceberg"
+    ],
+    "explanation": "Entrée en service le 27 juin 1954 à Obninsk, la centrale APS-1 est la première station d'énergie nucléaire civile au monde, avec une puissance de 5 MW.",
+    "source_url": "https://fr.wikipedia.org/wiki/Centrale_nucl%C3%A9aire_d'Obninsk",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0070",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Dans quel lieu la première réaction nucléaire en chaîne contrôlée a-t-elle lieu, le 2 décembre 1942 ?",
+    "correct_answer": "Sous les gradins d'un stade",
+    "incorrect_answers": [
+      "Dans une mine de sel",
+      "Dans un fort abandonné",
+      "Sur une île du Pacifique",
+      "Dans une marmite d'or"
+    ],
+    "explanation": "Le 2 décembre 1942, l'équipe d'Enrico Fermi obtient la première réaction en chaîne auto-entretenue et contrôlée dans une salle de squash abandonnée, sous les gradins du stade de l'université de Chicago.",
+    "source_url": "https://fr.wikipedia.org/wiki/Chicago_Pile-1",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0071",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Quel laboratoire américain présente en 1954 la première cellule photovoltaïque pratique au silicium ?",
+    "correct_answer": "Les Bell Laboratories",
+    "incorrect_answers": [
+      "Les laboratoires RCA",
+      "Le MIT de Boston",
+      "Les ateliers Westinghouse",
+      "Un comptoir de café"
+    ],
+    "explanation": "En 1954, les travaux de Pearson, Chapin et Fuller pour les laboratoires Bell aboutissent à une cellule au silicium convertissant environ 6 % de la lumière en électricité.",
+    "source_url": "https://fr.wikipedia.org/wiki/Cellule_photovolta%C3%AFque",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0072",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Quel accumulateur, commercialisé à partir de 1991, équipe aujourd'hui téléphones et voitures électriques ?",
+    "correct_answer": "L'accumulateur lithium-ion",
+    "incorrect_answers": [
+      "L'accumulateur nickel-cadmium",
+      "L'accumulateur au plomb",
+      "L'accumulateur nickel-hydrure",
+      "Une batterie de cuistot"
+    ],
+    "explanation": "Commercialisée pour la première fois par Sony en 1991, la batterie lithium-ion vaut à Whittingham, Goodenough et Yoshino le prix Nobel de chimie 2019.",
+    "source_url": "https://fr.wikipedia.org/wiki/Accumulateur_lithium-ion",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0073",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Qui réalise le premier modèle de pile à combustible, après la découverte de son effet en 1839 ?",
+    "correct_answer": "William Grove",
+    "incorrect_answers": [
+      "Christian Schönbein",
+      "Michael Faraday",
+      "Ludwig Mond",
+      "Le capitaine Némo"
+    ],
+    "explanation": "L'effet pile à combustible est découvert par Christian Schönbein en 1839 ; William R. Grove réalise dans les trois années suivantes le premier modèle de laboratoire, et la pile reçoit son nom actuel en 1889.",
+    "source_url": "https://fr.wikipedia.org/wiki/Pile_%C3%A0_combustible",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0074",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "En quelle année la première usine géothermique du monde est-elle construite à Larderello, en Italie ?",
+    "correct_answer": "En 1911",
+    "incorrect_answers": [
+      "En 1901",
+      "En 1921",
+      "En 1931",
+      "L'année dernière"
+    ],
+    "explanation": "À Larderello, en Toscane, cinq ampoules s'allument en 1904 grâce à la vapeur des sources géothermales ; la première usine géothermique du monde est construite en 1911 dans la Valle del Diavolo.",
+    "source_url": "https://fr.wikipedia.org/wiki/Larderello",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0075",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Qui construit durant l'hiver 1887-1888 la première éolienne à fonctionnement automatique destinée à produire de l'électricité ?",
+    "correct_answer": "Charles F. Brush",
+    "incorrect_answers": [
+      "Poul la Cour",
+      "Charles Parsons",
+      "James Blyth",
+      "Un moulin à café"
+    ],
+    "explanation": "Durant l'hiver 1887-1888, Charles F. Brush construit la première éolienne à fonctionnement automatique destinée à la production d'électricité, d'une puissance de 12 kW.",
+    "source_url": "https://fr.wikipedia.org/wiki/Charles_Francis_Brush",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0076",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Dans quelle ville Edison met-il en service en 1882 la Pearl Street Station, la première centrale électrique qu'il construit ?",
+    "correct_answer": "À New York",
+    "incorrect_answers": [
+      "À Boston",
+      "À Philadelphie",
+      "À Washington",
+      "Au fond du port"
+    ],
+    "explanation": "Mise en service le 4 septembre 1882 au sud de Manhattan, la Pearl Street Station est la première centrale électrique construite par Thomas Edison ; elle alimente notamment les bureaux du New York Times.",
+    "source_url": "https://fr.wikipedia.org/wiki/Pearl_Street_Station",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0077",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Qui dépose en 1876 le premier brevet du téléphone ?",
+    "correct_answer": "Alexander Graham Bell",
+    "incorrect_answers": [
+      "Thomas Edison",
+      "Elisha Gray",
+      "Antonio Meucci",
+      "Deux boîtes de conserve"
+    ],
+    "explanation": "Le 10 mars 1876, à Boston, Alexander Graham Bell passe avec son assistant Watson la première conversation téléphonique de l'histoire, après avoir déposé le premier brevet de téléphone en 1876.",
+    "source_url": "https://fr.wikipedia.org/wiki/Alexander_Graham_Bell",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0078",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Qui réalise la première transmission radio transatlantique, en décembre 1901 ?",
+    "correct_answer": "Guglielmo Marconi",
+    "incorrect_answers": [
+      "Nikola Tesla",
+      "Édouard Branly",
+      "Heinrich Hertz",
+      "Un pigeon bilingue"
+    ],
+    "explanation": "Le 12 décembre 1901, Guglielmo Marconi réalise la première transmission radio transatlantique entre Poldhu, dans les Cornouailles, et Signal Hill, à Saint-Jean de Terre-Neuve.",
+    "source_url": "https://fr.wikipedia.org/wiki/Guglielmo_Marconi",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0079",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Quel appareil Edison invente-t-il en 1877 pour enregistrer et reproduire le son ?",
+    "correct_answer": "Le phonographe",
+    "incorrect_answers": [
+      "Le gramophone",
+      "Le magnétophone",
+      "Le photophone",
+      "Le violon à ressort"
+    ],
+    "explanation": "En 1877, Edison invente le phonographe, qui grave le son sur des cylindres d'étain puis de cire ; son succès commercial donne naissance à l'industrie du disque.",
+    "source_url": "https://fr.wikipedia.org/wiki/Phonographe",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0080",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Quelle marque japonaise lance le Walkman, baladeur à cassettes, en 1979 ?",
+    "correct_answer": "Sony",
+    "incorrect_answers": [
+      "Panasonic",
+      "Toshiba",
+      "Sharp",
+      "Un accordéon de poche"
+    ],
+    "explanation": "Le Walkman est une marque déposée par Sony pour les baladeurs à cassette vendus depuis 1979 ; sa commercialisation débute au Japon le 1er juillet 1979.",
+    "source_url": "https://fr.wikipedia.org/wiki/Walkman",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0081",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Quelles deux entreprises développent ensemble le disque compact ?",
+    "correct_answer": "Sony et Philips",
+    "incorrect_answers": [
+      "JVC et Panasonic",
+      "Thomson et Toshiba",
+      "Grundig et Siemens",
+      "Deux jumeaux suédois"
+    ],
+    "explanation": "Développé par Sony et Philips, le disque compact est commercialisé à partir de décembre 1982, mars 1983 en France ; la production industrielle démarre le 17 août 1982 à Langenhagen.",
+    "source_url": "https://fr.wikipedia.org/wiki/Disque_compact",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0082",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Qui passe le premier appel téléphonique depuis un téléphone portable, en 1973 ?",
+    "correct_answer": "Martin Cooper",
+    "incorrect_answers": [
+      "Joel Engel",
+      "Amos Joel",
+      "John Bardeen",
+      "Depuis sa baignoire"
+    ],
+    "explanation": "Le 3 avril 1973, Martin Cooper, de Motorola, effectue à New York le premier appel téléphonique en extérieur depuis un téléphone cellulaire portatif, un prototype surnommé « the brick ».",
+    "source_url": "https://fr.wikipedia.org/wiki/Martin_Cooper",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0083",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Quel ingénieur de Kodak invente en décembre 1975 l'appareil photographique numérique ?",
+    "correct_answer": "Steven Sasson",
+    "incorrect_answers": [
+      "George Eastman",
+      "Edwin Land",
+      "Oskar Barnack",
+      "Un Kodak jetable"
+    ],
+    "explanation": "Employé chez Eastman Kodak, Steven Sasson invente en décembre 1975 l'appareil photographique numérique : définition de 100 x 100 pixels, photo enregistrée sur cassette en 23 secondes.",
+    "source_url": "https://fr.wikipedia.org/wiki/Steven_Sasson",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0084",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Qui découvre la cuisson par micro-ondes en 1945, quand la barre de chocolat fond dans sa poche ?",
+    "correct_answer": "Percy Spencer",
+    "incorrect_answers": [
+      "Robert Watson-Watt",
+      "Albert Hull",
+      "Harry Boot",
+      "Un chocolatier vengeur"
+    ],
+    "explanation": "En 1945, Percy Spencer, qui dirige chez Raytheon une usine de magnétrons pour radars, découvre qu'une barre de chocolat a fondu dans sa poche : les micro-ondes peuvent cuire les aliments.",
+    "source_url": "https://fr.wikipedia.org/wiki/Four_%C3%A0_micro-ondes",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0085",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Qui a inventé en 1956 la première télécommande de téléviseur sans fil, à ultrasons ?",
+    "correct_answer": "Robert Adler",
+    "incorrect_answers": [
+      "John Logie Baird",
+      "Philo Farnsworth",
+      "Vladimir Zworykin",
+      "Un bâton enchanté"
+    ],
+    "explanation": "La télécommande de téléviseur naît chez Zenith Electronics dans les années 1950 ; la première télécommande sans fil, à ultrasons, est inventée en 1956 par Robert Adler, aidé d'Eugene Polley.",
+    "source_url": "https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9commande",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "tech-fr-0086",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Quelle marque japonaise commercialise en 1969 la première montre à quartz, l'Astron ?",
+    "correct_answer": "Seiko",
+    "incorrect_answers": [
+      "Casio",
+      "Citizen",
+      "Orient",
+      "Un coucou de la Forêt-Noire"
+    ],
+    "explanation": "Le premier mouvement à quartz commercialisé équipe la Seiko Astron, lancée en 1969.",
+    "source_url": "https://fr.wikipedia.org/wiki/Montre_%C3%A0_quartz",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
   }
 ]
