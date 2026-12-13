@@ -139,10 +139,20 @@ describe('recordGame', () => {
   })
 
   it('keeps a night exactly at the 12h boundary (strictly older is stale)', () => {
-    seedNight(NIGHT_STALE_MS, [{ name: 'Edge', games: [3] }])
-    const night = recordGame([{ name: 'Edge', total: 2 }])
-    expect(night.games).toBe(2)
-    expect(night.entries).toEqual([{ name: 'Edge', games: [3, 2] }])
+    // The boundary is exact (now - lastGameAt == NIGHT_STALE_MS must still
+    // absorb), so freeze the clock: real time advances between seedNight's
+    // and recordGame's Date.now() calls, and a single millisecond of drift
+    // flips the strict > comparison to stale (observed as a CI-only failure
+    // on the pull_request run while the local suite passed).
+    vi.useFakeTimers({ toFake: ['Date'] })
+    try {
+      seedNight(NIGHT_STALE_MS, [{ name: 'Edge', games: [3] }])
+      const night = recordGame([{ name: 'Edge', total: 2 }])
+      expect(night.games).toBe(2)
+      expect(night.entries).toEqual([{ name: 'Edge', games: [3, 2] }])
+    } finally {
+      vi.useRealTimers()
+    }
   })
 })
 
