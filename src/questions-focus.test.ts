@@ -7,6 +7,7 @@ import { afterEach, beforeEach, describe, expect, it } from 'vitest'
 import { enableAutoUnmount, flushPromises, mount, type VueWrapper } from '@vue/test-utils'
 import { createPinia, setActivePinia } from 'pinia'
 import App from './App.vue'
+import GameBoard from './components/GameBoard.vue'
 import Questions from './components/Questions.vue'
 import { useGameStore, type GameQuestion } from './store/store'
 
@@ -117,15 +118,19 @@ describe('F8 focus hand-off to the Next button', () => {
     ]
     store.questions = [makeQuestion('q-1'), makeQuestion('q-2')]
     store.round = 0
-    const wrapper = mountAttached(Questions)
+    // The interstitial lives in GameBoard (it wraps Questions).
+    const wrapper = mountAttached(GameBoard)
 
     // First player answers: the phone pauses for the pass-the-phone
-    // interstitial, no reveal yet, so nothing may take focus.
+    // interstitial, no reveal yet. Focus moves to its Ready button, the only
+    // control the next player needs.
     store.answer(wrongChoice(store.questions[0]))
     await flushPromises()
     expect(store.revealed).toBe(false)
     expect(nextButton(wrapper).exists()).toBe(false)
-    expect(document.activeElement).toBe(document.body)
+    const ready = wrapper.find('.interstitial-card button')
+    expect(ready.exists()).toBe(true)
+    expect(document.activeElement).toBe(ready.element)
 
     // Second (last) player answers: the reveal opens, focus lands on Next.
     store.answer(wrongChoice(store.questions[0]))
@@ -134,6 +139,46 @@ describe('F8 focus hand-off to the Next button', () => {
     const next = nextButton(wrapper)
     expect(next.exists()).toBe(true)
     expect(document.activeElement).toBe(next.element)
+  })
+
+  it('pass-and-play: interstitial takes focus on its Ready button and inerts the header Menu', async () => {
+    const store = useGameStore()
+    store.setSetup({ players: 2, count: 2 })
+    store.startGame()
+    const wrapper = mountAttached(App)
+    await flushPromises()
+
+    // Before the hand-off the header Menu is reachable.
+    const menu = wrapper.find('.about-button')
+    expect(menu.exists()).toBe(true)
+    expect(menu.element.closest('[inert]')).toBeNull()
+
+    // Player 1 answers: the interstitial shows.
+    store.answer(store.questions[0].choices.find((c) => !c.answer)!)
+    await flushPromises()
+    expect(wrapper.find('.interstitial-card').exists()).toBe(true)
+
+    // Focus is on the Ready button, inside the dialog.
+    const ready = wrapper.find('.interstitial-card button')
+    expect(document.activeElement).toBe(ready.element)
+    // The dialog is announced as a modal dialog labelled by its heading.
+    const card = wrapper.find('.modal[role="dialog"]')
+    expect(card.exists()).toBe(true)
+    expect(card.attributes('aria-modal')).toBe('true')
+    const heading = card.find('h1')
+    expect(card.attributes('aria-labelledby')).toBe(heading.attributes('id'))
+    expect(heading.attributes('id')).toBeTruthy()
+
+    // The header Menu sits outside the dialog and is inert while it shows:
+    // it cannot take focus or Tab presses.
+    expect(menu.element.closest('[inert]')).not.toBeNull()
+    expect(ready.element.closest('[inert]')).toBeNull()
+
+    // Ready: the hand-off is over, the header Menu is focusable again.
+    await ready.trigger('click')
+    await flushPromises()
+    expect(wrapper.find('.interstitial-card').exists()).toBe(false)
+    expect(menu.element.closest('[inert]')).toBeNull()
   })
 
   it('does not move focus when the reveal happens while the game is over', async () => {
