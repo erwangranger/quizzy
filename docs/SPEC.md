@@ -34,7 +34,7 @@ Facts about the upstream repo (verify them before relying on them):
 - No backend, accounts, database server or network multiplayer across devices.
 - No native iOS/Swift code.
 - No calls to any AI API from the client app, ever.
-- No ads or trackers. Client-side Google Analytics is permitted (amended 2026-10-19, owner approval): usage counts (including virtual page_view events on screen transitions), question IDs shown, and per-question correct/incorrect counts — client-side beacons, no backend, no accounts, no data beyond gameplay and screen-transition events.
+- No ads or trackers. Client-side Google Analytics is permitted (amended 2026-10-19, owner approval): usage counts (including virtual page_view events on screen transitions), question IDs shown, and per-question correct/incorrect counts — client-side beacons, no backend, no accounts, no data beyond gameplay and screen-transition events. Amended again 2026-12-13 (post-game share card): one `share_tapped` count per tap of the game-over Share button, with params `result_variant` (solo | multiplayer), `method` (share_sheet | clipboard | text_fallback) and `outcome` (completed | cancelled | fallback). A cancelled share sheet still counts the tap; the success bar reads `completed` shares. Player-typed names never travel as params — they exist only in the user-composed share text the player previews before sending, which is a different act from telemetry. Deploy note: register `result_variant`, `method` and `outcome` as custom dimensions in the GA4 property, or the method and outcome splits stay invisible in reports. The share rate is device-level (one shared device reports one player's taps), not per-human.
 - No Open Trivia DB data or API calls.
 
 ---
