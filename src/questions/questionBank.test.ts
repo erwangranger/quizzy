@@ -24,12 +24,12 @@ describe('questionBank', () => {
     resetSeenQuestions()
   })
 
-  it('loads 1389 reviewed questions from questions/*.json', () => {
+  it('loads 1524 reviewed questions from questions/*.json', () => {
     const all = loadAllQuestions()
-    expect(all).toHaveLength(1389)
+    expect(all).toHaveLength(1524)
     expect(all.every((q) => q.reviewed)).toBe(true)
-    expect(all.filter((q) => q.lang === 'en')).toHaveLength(674)
-    expect(all.filter((q) => q.lang === 'fr')).toHaveLength(715)
+    expect(all.filter((q) => q.lang === 'en')).toHaveLength(774)
+    expect(all.filter((q) => q.lang === 'fr')).toHaveLength(750)
   })
 
   it('derives categories from the data for the given language', () => {
@@ -170,6 +170,24 @@ describe('questionBank', () => {
     const third = drawQuestions({ lang: 'en', categories: [category], count: pool + 1 })
     expect(third.questions).toHaveLength(pool)
     expect(new Set(third.questions.map((q) => q.id)).size).toBe(pool)
+  })
+
+  it('persists the seen list without duplicate ids when a draw repeats (#139)', () => {
+    const category = 'recent-news'
+    const pool = loadAllQuestions().filter((q) => q.lang === 'en' && q.category === category).length
+    // First draw leaves one unseen; the second must blend and re-append an
+    // already-seen id, which used to duplicate it inside the stored list.
+    drawQuestions({ lang: 'en', categories: [category], count: pool - 1 })
+    const second = drawQuestions({ lang: 'en', categories: [category], count: 2 })
+    expect(second.poolReset).toBe(true)
+    const stored: string[] = JSON.parse(store.get('quizzy.seen-question-ids') ?? '[]')
+    // One slot per id: the SEEN_LIMIT invariant depends on it.
+    expect(new Set(stored).size).toBe(stored.length)
+    // Recency survives the dedupe: the redrawn ids sit at the end (most
+    // recent), not at their original older positions.
+    expect(stored.slice(-second.questions.length)).toEqual(second.questions.map((q) => q.id))
+    // The window now covers the whole category exactly once.
+    expect(stored).toHaveLength(pool)
   })
 
 
