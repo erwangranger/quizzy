@@ -21,9 +21,13 @@ body {
   color: var(--c-ink);
   display: flex;
   font-family: 'Quicksand', sans-serif;
-  // 100vh stays as the fallback for engines without dvh; the declaration
-  // after it tracks the real viewport (collapsed browser UI, installed PWA).
-  height: 100vh;
+  // Body tracks the dynamic viewport (collapsed browser UI, installed PWA).
+  // No vh fallback on purpose: esbuild's CSS minifier collapses duplicate
+  // plain declarations, so a 100vh fallback would silently vanish from the
+  // built CSS (triage t_1f9d41f2, PR #189 comment 1412). Pre-dvh engines
+  // (Safari < 15.4, Chrome < 108, Firefox < 101) get height: auto; the
+  // gradient then ends at content height. Accepted cosmetic cost, outside
+  // the installed-PWA surface (iOS 15.4+, modern Chrome).
   height: 100dvh;
   justify-content: center;
   text-align: center;
