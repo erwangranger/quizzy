@@ -152,6 +152,54 @@ describe('game-over modal focus trap', () => {
   })
 })
 
+// Host pack: the quizmaster tie-break. The modal renders one extra block when
+// the store drew a tie-break question (rank 1 shared in quizmaster mode); the
+// host reads it aloud, Reveal shows the answer, and the host calls the
+// winner. Scores and the shared rank stay untouched.
+describe('game-over modal tie-break', () => {
+  beforeEach(() => {
+    storage.clear()
+    setActivePinia(createPinia())
+  })
+
+  it('renders the tie-break block for a shared rank 1 with reveal handling', async () => {
+    const store = await gameOverStore(2)
+    // A tied quizmaster game-over with a drawn tie-break question.
+    store.mode = 'quizmaster'
+    store.tieBreak = {
+      ...store.questions[0],
+      id: 'tb-modal',
+      question: 'Who wins the hosted tie-break?',
+    }
+    const wrapper = mount(GameOverModal, { attachTo: document.body })
+    const section = wrapper.find('.tiebreak')
+    expect(section.exists()).toBe(true)
+    expect(section.text()).toContain('Tie-break!')
+    expect(section.text()).toContain('Who wins the hosted tie-break?')
+    // Both 0-point teams are named as tied on 0 points (ranking order).
+    expect(section.text()).toContain('Player 1, Player 2')
+    expect(section.text()).toContain('are tied on 0 points')
+    // Before the reveal the answer stays hidden; the Reveal button joins the
+    // focus trap's reachable set (generic selector, no opt-in needed).
+    expect(section.text()).not.toContain(store.tieBreak.correct_answer)
+    const dialogButtons = wrapper.find('[role="dialog"]').findAll('button')
+    expect(dialogButtons).toHaveLength(3)
+    await dialogButtons[0].trigger('click')
+    // After the reveal the button is gone and the correct answer shows.
+    const revealed = wrapper.find('.tiebreak')
+    expect(revealed.text()).toContain(store.tieBreak.correct_answer)
+    expect(wrapper.find('[role="dialog"]').findAll('button')).toHaveLength(2)
+  })
+
+  it('keeps the plain ranking for pass-and-play ties (no tie-break block)', async () => {
+    // gameOverStore(2) leaves the 2-player default (pass-and-play) and a
+    // 0-0 shared rank 1: the display must stay exactly as on main.
+    await gameOverStore(2)
+    const wrapper = mount(GameOverModal, { attachTo: document.body })
+    expect(wrapper.find('.tiebreak').exists()).toBe(false)
+  })
+})
+
 describe('game-over modal Escape', () => {
   beforeEach(() => {
     storage.clear()

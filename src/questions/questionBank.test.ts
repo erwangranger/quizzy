@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it } from 'vitest'
-import { drawQuestions, getCategories, isStale, resetSeenQuestions, loadAllQuestions, SEEN_LIMIT } from './questionBank'
+import { drawQuestions, drawTieBreakQuestion, getCategories, isStale, resetSeenQuestions, loadAllQuestions, SEEN_LIMIT } from './questionBank'
 import { setCustomBank } from '../customBank'
 import type { Lang, Question } from './schema'
 
@@ -281,5 +281,73 @@ describe('custom-bank merge collisions (#44)', () => {
     const all = loadAllQuestions()
     expect(all).toHaveLength(before + 2)
     expect(all.slice(-2).map((q) => q.id)).toEqual(['custom-clean-1', 'custom-clean-2'])
+  })
+})
+
+// Host pack: the game-over tie-break draws ONE question from OUTSIDE the
+// played pool. The pool filters match drawQuestions (lang, categories,
+// difficulty), the game's own questions are excluded, and the seen window is
+// only a preference (fresh first), never a hard wall.
+describe('drawTieBreakQuestion', () => {
+  beforeEach(() => {
+    setCustomBank([])
+    resetSeenQuestions()
+  })
+
+  // Clones a bundled question into a unique custom-bank entry, so every test
+  // controls its exact pool size and no bundled id/text collides. lang is
+  // pinned to 'en' because bundled[0] is a fr question.
+  const bankQ = (id: string, over: Partial<Question> = {}): Question => ({
+    ...loadAllQuestions()[0],
+    id,
+    lang: 'en',
+    category: 'custom',
+    question: `Tie-break ask ${id}?`,
+    ...over,
+  })
+
+  it('never draws a question the game already played', () => {
+    setCustomBank([bankQ('tb-1'), bankQ('tb-2'), bankQ('tb-3')])
+    const drawn = drawTieBreakQuestion({ lang: 'en', categories: ['custom'], excludeIds: ['tb-1', 'tb-2'] })
+    expect(drawn?.id).toBe('tb-3')
+  })
+
+  it('returns null when the played questions exhausted the filtered pool', () => {
+    setCustomBank([bankQ('tb-1'), bankQ('tb-2')])
+    const drawn = drawTieBreakQuestion({ lang: 'en', categories: ['custom'], excludeIds: ['tb-1', 'tb-2'] })
+    expect(drawn).toBeNull()
+  })
+
+  it('prefers never-seen questions over seen ones', () => {
+    setCustomBank([bankQ('tb-1'), bankQ('tb-2'), bankQ('tb-3')])
+    store.set('quizzy.seen-question-ids', JSON.stringify(['tb-1', 'tb-2']))
+    const drawn = drawTieBreakQuestion({ lang: 'en', categories: ['custom'], excludeIds: [] })
+    expect(drawn?.id).toBe('tb-3')
+  })
+
+  it('falls back to a seen question when nothing fresh remains', () => {
+    setCustomBank([bankQ('tb-1')])
+    store.set('quizzy.seen-question-ids', JSON.stringify(['tb-1']))
+    const drawn = drawTieBreakQuestion({ lang: 'en', categories: ['custom'], excludeIds: [] })
+    expect(drawn?.id).toBe('tb-1')
+  })
+
+  it('records the drawn id in the seen window like any other draw', () => {
+    setCustomBank([bankQ('tb-1'), bankQ('tb-2')])
+    const drawn = drawTieBreakQuestion({ lang: 'en', categories: ['custom'], excludeIds: [] })
+    expect(drawn).not.toBeNull()
+    const stored: string[] = JSON.parse(store.get('quizzy.seen-question-ids') ?? '[]')
+    expect(stored).toContain(drawn!.id)
+  })
+
+  it('applies the same pool filters as the game draw', () => {
+    setCustomBank([
+      bankQ('tb-easy'),
+      bankQ('tb-fr', { lang: 'fr', question: 'Demande de départage ?' }),
+      bankQ('tb-hard', { difficulty: 3 }),
+    ])
+    const drawn = drawTieBreakQuestion({ lang: 'en', categories: ['custom'], difficulty: 3, excludeIds: [] })
+    expect(drawn?.id).toBe('tb-hard')
+    expect(drawn?.lang).toBe('en')
   })
 })

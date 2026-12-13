@@ -42,6 +42,12 @@
       </ul>
       <p class="install-after">{{ t('about.installAfter') }}</p>
     </div>
+    <div class="howto">
+      <p class="howto-lead">{{ t('about.howtoLead') }}</p>
+      <p>{{ t('instructions.quizmaster') }}</p>
+      <p>{{ t('instructions.passPlay') }}</p>
+      <p>{{ t('instructions.hideChoices') }}</p>
+    </div>
     <p class="credit">
       {{ t('about.creditLead') }}
       <a
@@ -203,6 +209,26 @@ function resetSeen() {
     li {
       margin: 0.4em 0;
     }
+  }
+}
+
+// How to play (issue #209): the multiplayer-mode help left the start screen
+// for this panel. Styled like the sibling .install block so the panel reads
+// as one column of accent-tinted reference sections.
+.howto {
+  margin-bottom: 1.5em;
+
+  p {
+    color: var(--c-accent);
+    font-size: 0.85em;
+  }
+
+  .howto-lead {
+    margin-bottom: 0.75em;
+  }
+
+  p + p {
+    margin-top: 0.4em;
   }
 }
 
