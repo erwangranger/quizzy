@@ -169,13 +169,14 @@ test('?bank= loads in place: no navigation, custom chip selected', async ({ page
   errors.fatal()
 })
 
-// (d) Sub-44px tap-target probe — OPTIONAL, skipped by default. Enable only
-// once issue #86 finding 1 (pre-existing sub-44px targets) has landed, with
-// QUIZZY_SMOKE_TAP_TARGET=1: it fails on the pre-existing UI otherwise.
-test('Sub-44px tap-target probe (optional, gated)', async ({ page }) => {
+// (d) Sub-44px tap-target probe — ON by default since the 390x844 passes
+// (PR #121 #86-fix landing, then an independent QA pass on a97e8cbf at
+// 390x844 DPR 3): the #86-finding-1 element set measures PASS at 1280x800
+// and at 390x844. Opt a lane out with QUIZZY_SMOKE_TAP_TARGET=0.
+test('Sub-44px tap-target probe (opt out: QUIZZY_SMOKE_TAP_TARGET=0)', async ({ page }) => {
   test.skip(
-    process.env.QUIZZY_SMOKE_TAP_TARGET !== '1',
-    'gated probe; as of #163 the #86-finding-1 element set measures PASS at 1280x800, flip the default after a 390x844 check',
+    process.env.QUIZZY_SMOKE_TAP_TARGET === '0',
+    'tap-target probe disabled via QUIZZY_SMOKE_TAP_TARGET=0',
   )
   // Skip lives on the QUESTION screen only (v-if="!store.revealed"): measure
   // it before answering. Issue #86 measured it there too.
