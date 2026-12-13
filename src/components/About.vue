@@ -165,14 +165,21 @@ function resetSeen() {
     margin-bottom: 0.75em;
   }
 
+  // Tap-target pass (issue #188, residual of #86): the native select measured
+  // 37px, the last control under the 44px minimum. It keeps the free native
+  // dropdown behaviour but gets the house styling: the btn-accent border every
+  // other interactive control carries, the on-surface ink, and a 44px
+  // border-box floor so the control lands on the policy line.
   .scheme-select {
     background: var(--c-surface);
-    border: 2px solid var(--c-surface);
+    border: 2px solid var(--c-btn-accent);
     border-radius: 9px;
+    box-sizing: border-box;
     color: var(--c-on-surface);
     font-family: 'Quicksand', sans-serif;
     font-size: 1em;
     max-width: 280px;
+    min-height: 44px;
     padding: 0.5em 0.75em;
     width: 80%;
   }
