@@ -1082,6 +1082,24 @@ describe('useGameStore', () => {
   // reveals it in the game-over modal and calls the winner; scores and the
   // shared rank stay untouched. Pass-and-play keeps the shared-rank display.
   describe('quizmaster tie-break', () => {
+    it('ranks a 3+ way tie with competition ranking, no zero ranks', () => {
+      // Latent main bug the 8-team cap makes routine: the old tie resolution
+      // copied the previous entry's UNRESOLVED rank, so from the third tied
+      // team on the game-over board showed "1, 1, 0, 0...".
+      const store = useGameStore()
+      store.setSetup({ players: 5, count: 1 })
+      store.setMultiplayerMode('quizmaster')
+      store.startGame()
+      // Four teams correct, one wrong: rank 1 shared by four, rank 5 last.
+      store.marks = [true, true, true, true, false]
+      store.next()
+      expect(store.isGameOver).toBe(true)
+      expect(store.ranking.map((entry) => entry.rank)).toEqual([1, 1, 1, 1, 5])
+      expect(store.ranking.map((entry) => entry.player.name)).toEqual([
+        'Player 1', 'Player 2', 'Player 3', 'Player 4', 'Player 5',
+      ])
+    })
+
     it('draws a tie-break when the game ends with rank 1 shared', () => {
       const store = useGameStore()
       store.setSetup({ players: 2, count: 1 })
