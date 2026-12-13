@@ -1,6 +1,6 @@
 import { defineStore, getActivePinia, type Pinia } from 'pinia'
 import type { Category, Difficulty, Lang, Question } from '../questions/schema'
-import { drawQuestions, drawTieBreakQuestion, getCategories, resetSeenQuestions } from '../questions/questionBank'
+import { countDrawable, drawQuestions, drawTieBreakQuestion, getCategories, resetSeenQuestions } from '../questions/questionBank'
 import { analytics } from '../analytics'
 import { setLocale, t, restoreLang } from '../locales'
 import { clearNightStorage, recordGame, type NightSession } from '../night'
@@ -389,6 +389,20 @@ export const useGameStore = defineStore('game', {
     categories: (state) => {
       void state.bankEpoch
       return getCategories(state.setup.lang)
+    },
+    // Whether the current setup can supply at least one question (pure
+    // preview via countDrawable, no seen-pool writes). Drives the Starter's
+    // Start button and its no-match message. bankEpoch is read for the same
+    // reason as the categories getter: the custom bank is outside pinia.
+    hasQuestions: (state) => {
+      void state.bankEpoch
+      return (
+        countDrawable({
+          lang: state.setup.lang,
+          categories: state.setup.categories,
+          difficulty: state.setup.difficulty,
+        }) > 0
+      )
     },
   },
   actions: {
@@ -783,15 +797,23 @@ export const useGameStore = defineStore('game', {
     // Draws questions from the local bank (bundled at build time, offline-safe)
     // and applies them to the game state. Replaces the Open Trivia DB fetch.
     startGame() {
-      clearSavedGame()
       // The draw must never see categories the pool cannot supply (stale
-      // 'custom' after a rematch without the bank, an older category list):
-      // a zero-question draw silently lands back on the intro.
+      // 'custom' after a rematch without the bank, an older category list).
       sanitizeSetupCategories(this.setup)
+      // Zero questions match the setup: nothing to play, so no game starts.
+      // Show the Starter (app-intro hosts it) where the disabled Start and the
+      // no-match message explain why; this matters for the rematch path, which
+      // reaches here from a reset board. Keep any saved game and draw nothing,
+      // so the seen pool is untouched.
+      if (!this.hasQuestions) {
+        this.currentView = 'app-intro'
+        return
+      }
+      clearSavedGame()
       const { questions, poolReset } = drawQuestions(this.setup)
       this.poolReset = poolReset
       this.questions = questions.map(toGameQuestion)
-      this.currentView = this.questions.length > 0 ? 'app-game-board' : 'app-intro'
+      this.currentView = 'app-game-board'
       this.round = 0
       this.answering = 0
       this.playerChoices = []

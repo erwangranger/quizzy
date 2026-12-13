@@ -164,17 +164,38 @@ export interface DrawResult {
   poolReset: boolean
 }
 
-// Draws `count` random questions without repeats within a game, preferring
-// questions not seen recently. Takes every unseen question first, then fills
-// the remainder with the least-recently-seen repeats; reports poolReset when
-// the draw includes previously-seen questions.
-export function drawQuestions({ lang, categories, count, difficulty }: DrawOptions): DrawResult {
-  const pool = loadAllQuestions().filter(
+// The pool a draw runs over: lang, optional category list (empty = all), and
+// optional difficulty. Shared by drawQuestions and countDrawable so the
+// preview can never disagree with the draw.
+function poolFor(lang: Lang, categories: Category[], difficulty?: Difficulty): Question[] {
+  return loadAllQuestions().filter(
     (q) =>
       q.lang === lang &&
       (categories.length === 0 || categories.includes(q.category)) &&
       (difficulty === undefined || q.difficulty === difficulty),
   )
+}
+
+// Pure preview of drawQuestions: how many questions the setup can supply.
+// Mirrors startGame's category sanitization (categories the pool cannot
+// supply are dropped before the filter), but writes nothing: no seen-pool or
+// poolReset state is touched, so it is safe to call from a getter.
+export function countDrawable({
+  lang,
+  categories,
+  difficulty,
+}: Omit<DrawOptions, 'count'>): number {
+  const available = new Set(getCategories(lang))
+  const usable = categories.filter((c) => available.has(c))
+  return poolFor(lang, usable, difficulty).length
+}
+
+// Draws `count` random questions without repeats within a game, preferring
+// questions not seen recently. Takes every unseen question first, then fills
+// the remainder with the least-recently-seen repeats; reports poolReset when
+// the draw includes previously-seen questions.
+export function drawQuestions({ lang, categories, count, difficulty }: DrawOptions): DrawResult {
+  const pool = poolFor(lang, categories, difficulty)
 
   const seenIds = getSeenIds()
   const seen = new Set(seenIds)
