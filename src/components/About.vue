@@ -1,6 +1,6 @@
 <template>
   <div id="about-panel" class="about-panel">
-    <p class="version">v{{ version }} · {{ t('about.contentUpdated', { date: contentDate }) }} · {{ t('about.questionCount', { n: bankSize }) }}</p>
+    <p class="version">v{{ version }} · {{ t('about.contentUpdated', { date: contentDate }) }}<template v-if="newsHorizonDate"> · {{ t('about.newsHorizon', { date: newsHorizonDate }) }}</template> · {{ t('about.questionCount', { n: bankSize }) }}</p>
     <ul class="links">
       <li>
         <a
@@ -58,10 +58,11 @@
 declare const __APP_VERSION__: string
 declare const __CONTENT_DATE__: string
 
-import { t } from '../locales'
+import { computed } from 'vue'
+import { t, activeLocale } from '../locales'
 import { useGameStore } from '../store/store'
 import { SCHEMES, applyScheme, loadScheme } from '../theme'
-import { bundledQuestions } from '../questions/bundled'
+import { bundledQuestions, newsHorizon } from '../questions/bundled'
 
 const store = useGameStore()
 const version = __APP_VERSION__
@@ -71,6 +72,14 @@ const contentDate = __CONTENT_DATE__
 // reviewed, in-date set drawQuestions plays) at render time. Never hardcoded:
 // adding or removing questions changes this number on the next build.
 const bankSize = bundledQuestions().length
+
+// News horizon (#148): the as_of of the newest shipped news question, per
+// language. newsHorizon reads the raw reviewed pool (stale items included),
+// so the segment ages when coverage ages instead of freezing at the
+// staleness cutoff. Computed over activeLocale so the line re-renders in
+// the active language on switch, like every other t() segment; hidden
+// entirely for a language with no news questions.
+const newsHorizonDate = computed(() => newsHorizon(activeLocale.value))
 
 // Color scheme picker (issue #23): the value comes from the data-attribute
 // the pre-paint script set, so the select always shows the active scheme.

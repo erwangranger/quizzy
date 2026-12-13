@@ -4,10 +4,13 @@ import { customBankName } from '../customBank'
 export type Locale = 'en' | 'fr'
 export type LocaleKey = keyof typeof en
 
-const en = {
+// Exported for the runtime dictionary-parity test (locales.test.ts); the
+// app itself only ever reads through t()/categoryLabel().
+export const en = {
     'app.title': 'Quizzy 🥴',
     'about.menu': 'Menu',
     'about.contentUpdated': 'questions updated {date}',
+    'about.newsHorizon': 'news through {date}',
     'about.questionCount': '{n} questions',
     'about.source': 'Source on GitHub',
     'about.creditLead': 'Quizzy started life as a fork of',
@@ -112,10 +115,11 @@ const en = {
     'update.refresh': 'Refresh',
 } as const
 
-const fr: Record<keyof typeof en, string> = {
+export const fr: Record<keyof typeof en, string> = {
     'app.title': 'Quizzy 🥴',
     'about.menu': 'Menu',
     'about.contentUpdated': 'questions mises à jour le {date}',
+    'about.newsHorizon': "actualités jusqu'au {date}",
     'about.questionCount': '{n} questions',
     'about.source': 'Source sur GitHub',
     'about.issues': 'Signaler un problème',
