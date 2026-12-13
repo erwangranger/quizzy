@@ -24,12 +24,12 @@ describe('questionBank', () => {
     resetSeenQuestions()
   })
 
-  it('loads 2180 reviewed questions from questions/*.json', () => {
+  it('loads 2215 reviewed questions from questions/*.json', () => {
     const all = loadAllQuestions()
-    expect(all).toHaveLength(2180)
+    expect(all).toHaveLength(2215)
     expect(all.every((q) => q.reviewed)).toBe(true)
     expect(all.filter((q) => q.lang === 'en')).toHaveLength(1105)
-    expect(all.filter((q) => q.lang === 'fr')).toHaveLength(1075)
+    expect(all.filter((q) => q.lang === 'fr')).toHaveLength(1110)
   })
 
   it('derives categories from the data for the given language', () => {
