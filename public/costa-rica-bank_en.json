@@ -1,0 +1,1097 @@
+[
+  {
+    "question": "The name Costa Rica translates from Spanish as what?",
+    "correct_answer": "Rich Coast",
+    "incorrect_answers": [
+      "Gold Coast",
+      "Green Coast",
+      "Safe Harbor",
+      "The Discount Paradise Coast"
+    ],
+    "explanation": "La costa rica means 'rich coast'; in some accounts Columbus first applied the name after reporting natives wearing vast quantities of gold jewelry.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0001"
+  },
+  {
+    "question": "Which country lies on Costa Rica's northern border?",
+    "correct_answer": "Nicaragua",
+    "incorrect_answers": [
+      "Panama",
+      "Honduras",
+      "Belize",
+      "Texas"
+    ],
+    "explanation": "Nicaragua sits to the north and Panama to the southeast, with the Caribbean Sea to the northeast and the Pacific Ocean to the southwest.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0002"
+  },
+  {
+    "question": "Costa Rica's national territory is divided into how many provinces?",
+    "correct_answer": "Seven",
+    "incorrect_answers": [
+      "Five",
+      "Nine",
+      "Twelve",
+      "Forty-two"
+    ],
+    "explanation": "The Constitution divides the territory into seven provinces, which subdivide into 84 cantons and 489 districts.",
+    "source_url": "https://en.wikipedia.org/wiki/Provinces_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0003"
+  },
+  {
+    "question": "Which city is the capital of Costa Rica's Guanacaste province?",
+    "correct_answer": "Liberia",
+    "incorrect_answers": [
+      "Nicoya",
+      "Puntarenas",
+      "Heredia",
+      "Guanacaste City"
+    ],
+    "explanation": "Liberia is Guanacaste's provincial capital; Nicoya lends its name to the peninsula and to the largest pre-Columbian cacicazgo on the Pacific coast.",
+    "source_url": "https://en.wikipedia.org/wiki/Provinces_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0004"
+  },
+  {
+    "question": "Costa Rica's highest point is which summit?",
+    "correct_answer": "Cerro Chirripó",
+    "incorrect_answers": [
+      "Arenal Volcano",
+      "Irazú Volcano",
+      "Poás Volcano",
+      "The San José Parking Garage"
+    ],
+    "explanation": "Cerro Chirripó reaches 3,821 m; the Cordillera de Talamanca holds the country's highest peaks, including Cerro Kamuk.",
+    "source_url": "https://en.wikipedia.org/wiki/Geography_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0005"
+  },
+  {
+    "question": "Which island is the most remote territory of Costa Rica?",
+    "correct_answer": "Cocos Island",
+    "incorrect_answers": [
+      "Isla Calero",
+      "Isla Uvita",
+      "Isla del Caño",
+      "Australia (on a clear day)"
+    ],
+    "explanation": "Of Costa Rica's roughly 79 islands, Cocos Island is the most remote, a World Heritage Site and a prime ecotourism destination.",
+    "source_url": "https://en.wikipedia.org/wiki/Geography_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0006"
+  },
+  {
+    "question": "Roughly what share of the species estimated to exist worldwide live in Costa Rica?",
+    "correct_answer": "Nearly 5%",
+    "incorrect_answers": [
+      "Under 1%",
+      "About 15%",
+      "Almost 40%",
+      "All of them, it is very crowded"
+    ],
+    "explanation": "Costa Rica is home to more than 500,000 species, nearly 5% of the estimated world total, despite covering a tiny fraction of Earth's landmass.",
+    "source_url": "https://en.wikipedia.org/wiki/Wildlife_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0007"
+  },
+  {
+    "question": "Costa Rica has recorded more bird species than which pair of countries combined?",
+    "correct_answer": "The US and Canada",
+    "incorrect_answers": [
+      "Mexico and Guatemala",
+      "Brazil and Argentina",
+      "Spain and Portugal",
+      "Narnia and Oz"
+    ],
+    "explanation": "941 bird species have been recorded in Costa Rica, including Cocos Island, more than all of the United States and Canada combined.",
+    "source_url": "https://en.wikipedia.org/wiki/Wildlife_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0008"
+  },
+  {
+    "question": "Visitors to which park can spot all four of Costa Rica's monkey species?",
+    "correct_answer": "Corcovado National Park",
+    "incorrect_answers": [
+      "Manuel Antonio National Park",
+      "Tortuguero National Park",
+      "Braulio Carrillo National Park",
+      "Jurassic Park (the movie set)"
+    ],
+    "explanation": "Corcovado is the one park where all four monkey species live: the white-headed capuchin, mantled howler, Geoffroy's spider monkey and Central American squirrel monkey.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0009"
+  },
+  {
+    "question": "More than half of Costa Rica's mammal species belong to which group?",
+    "correct_answer": "Bats",
+    "incorrect_answers": [
+      "Rodents",
+      "Monkeys",
+      "Wild cats",
+      "House cats with tiny laptops"
+    ],
+    "explanation": "Bats comprise more than half of the country's mammal species, unusually outnumbering rodents twice over, from the tiny Honduran white bat to the huge spectral bat.",
+    "source_url": "https://en.wikipedia.org/wiki/Wildlife_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0010"
+  },
+  {
+    "question": "From which country did Costa Rica gain independence in 1821?",
+    "correct_answer": "Spain",
+    "incorrect_answers": [
+      "Mexico",
+      "Guatemala",
+      "Portugal",
+      "Belgium"
+    ],
+    "explanation": "Costa Rica never fought for independence: on 15 September 1821 the authorities in Guatemala declared the independence of all of Central America.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0011"
+  },
+  {
+    "question": "Costa Rica made which decision official on 1 December 1948?",
+    "correct_answer": "It abolished its military",
+    "incorrect_answers": [
+      "It adopted a new flag",
+      "It joined the United Nations",
+      "It moved its capital city",
+      "It banned Monday mornings"
+    ],
+    "explanation": "On 1 December 1948 Costa Rica abolished its military force; the 1949 Constitution wrote the abolition into Article 12, and the former military budget now funds health care and education.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0012"
+  },
+  {
+    "question": "Who led the 1948 armed uprising that preceded the abolition of the army?",
+    "correct_answer": "José Figueres Ferrer",
+    "incorrect_answers": [
+      "Juan Rafael Mora Porras",
+      "José María Castro Madriz",
+      "Federico Tinoco Granados",
+      "Colonel Mustard, in the library"
+    ],
+    "explanation": "José Figueres Ferrer led the uprising after a disputed election; his junta abolished the military, oversaw a new constitution, and he won the presidency in 1953.",
+    "source_url": "https://en.wikipedia.org/wiki/History_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 3,
+    "id": "costa-rica-0013"
+  },
+  {
+    "question": "Which city lost its status as Costa Rica's capital after the Battle of Ochomogo?",
+    "correct_answer": "Cartago",
+    "incorrect_answers": [
+      "Heredia",
+      "Alajuela",
+      "Puntarenas",
+      "New San José"
+    ],
+    "explanation": "Republicans beat the imperialists, who wanted to join the Mexican Empire, in the 1823 Battle of Ochomogo, and the capital moved from Cartago to San José.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0014"
+  },
+  {
+    "question": "Costa Rica's national hero Juan Santamaría is remembered as what?",
+    "correct_answer": "A drummer boy",
+    "incorrect_answers": [
+      "A Spanish governor",
+      "A coffee baron",
+      "A pirate captain",
+      "The inventor of the oxcart"
+    ],
+    "explanation": "Juan Santamaría, a drummer boy from Alajuela, died in 1856 torching William Walker's filibuster stronghold at Rivas, Nicaragua.",
+    "source_url": "https://en.wikipedia.org/wiki/History_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0015"
+  },
+  {
+    "question": "Costa Rica's national dish, gallo pinto, has a name that literally means what?",
+    "correct_answer": "Spotted rooster",
+    "incorrect_answers": [
+      "Painted hen",
+      "Rice rooster",
+      "Little rooster",
+      "Angry chicken"
+    ],
+    "explanation": "Gallo pinto ('spotted rooster') is rice and beans stir-fried to a speckled look, usually a breakfast dish, and it is also Nicaragua's national dish.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rican_cuisine",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0016"
+  },
+  {
+    "question": "The traditional Costa Rican lunch plate is called a casado, which means what in Spanish?",
+    "correct_answer": "Married man",
+    "incorrect_answers": [
+      "Wedding cake",
+      "Full plate",
+      "Big lunch",
+      "Divorced man"
+    ],
+    "explanation": "A casado ('married man') serves rice and beans side by side with meat and salad; the name comes from wives packing their husbands' lunches in banana leaves.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rican_cuisine",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0017"
+  },
+  {
+    "question": "Costa Rica's famous greeting 'pura vida' literally means what?",
+    "correct_answer": "Pure life",
+    "incorrect_answers": [
+      "Good times",
+      "Full life",
+      "Sweet life",
+      "Poolside forever"
+    ],
+    "explanation": "Pura vida ('pure life') serves as greeting, farewell, thanks or an all-purpose 'things are great'; Costa Ricans adopted it from a 1956 Mexican film.",
+    "source_url": "https://en.wikipedia.org/wiki/Culture_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0018"
+  },
+  {
+    "question": "Costa Rica's national bird, the yigüirro, is what kind of bird?",
+    "correct_answer": "A brown thrush",
+    "incorrect_answers": [
+      "A scarlet macaw",
+      "A hummingbird",
+      "A pelican",
+      "A very proud pigeon"
+    ],
+    "explanation": "The yigüirro (clay-colored thrush) has completely brown plumage and represents humility; its call traditionally announces the beginning of the rainy season.",
+    "source_url": "https://en.wikipedia.org/wiki/National_symbols_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0019"
+  },
+  {
+    "question": "Costa Rica's famous stone spheres were made by which indigenous people?",
+    "correct_answer": "The Diquis",
+    "incorrect_answers": [
+      "The Chorotega",
+      "The Bribri",
+      "The Nicoya",
+      "The Round Stones Union"
+    ],
+    "explanation": "The Diquis made the petrospheres from as early as 300 B.C. until the Spanish colonization; how they shaped such near-perfect spheres remains unknown.",
+    "source_url": "https://en.wikipedia.org/wiki/National_symbols_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0020"
+  },
+  {
+    "question": "Costa Rica's currency, the colón, is named after which person?",
+    "correct_answer": "Christopher Columbus",
+    "incorrect_answers": [
+      "Simón Bolívar",
+      "Ferdinand VII",
+      "Juan Santamaría",
+      "Mr. Colón of Scranton"
+    ],
+    "explanation": "The colón was introduced in 1896, replacing the peso at par, and is named after Christopher Columbus, known as Cristóbal Colón in Spanish.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rican_col%C3%B3n",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0021"
+  },
+  {
+    "question": "Costa Rica keeps its clocks on Central Standard Time; how many hours behind UTC does that put it?",
+    "correct_answer": "Six hours",
+    "incorrect_answers": [
+      "Three hours",
+      "Five hours",
+      "One hour",
+      "It has no time"
+    ],
+    "explanation": "Costa Rica's time zone is the Central Time Zone (CST) with a UTC offset of −6.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0022"
+  },
+  {
+    "question": "Costa Rica's capital and largest city is which one?",
+    "correct_answer": "San José",
+    "incorrect_answers": [
+      "Cartago",
+      "Alajuela",
+      "Heredia",
+      "Costa Rica City"
+    ],
+    "explanation": "San José is the capital and largest city, home to around 350,000 residents and two million people in the surrounding metropolitan area.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0023"
+  },
+  {
+    "question": "Which is Costa Rica's highest volcano?",
+    "correct_answer": "Irazú",
+    "incorrect_answers": [
+      "Poás",
+      "Arenal",
+      "Turrialba",
+      "Mount Baldy"
+    ],
+    "explanation": "Irazú is Costa Rica's highest volcano at 3,432 m, and a paved road reaches near the summit, from where both the Atlantic and Pacific coasts can be seen.",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0024"
+  },
+  {
+    "question": "Which Costa Rican volcano has been active almost continuously since 1968?",
+    "correct_answer": "Arenal",
+    "incorrect_answers": [
+      "Poás",
+      "Irazú",
+      "Rincón de la Vieja",
+      "Volcano Nacho"
+    ],
+    "explanation": "Arenal Volcano, 1,633 m in elevation, has been active almost continuously since 1968; its neighbor Chato has a lake in its crater.",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0025"
+  },
+  {
+    "question": "The sky-blue Río Celeste, a hugely popular sight with foreign and domestic tourists, lies in which national park?",
+    "correct_answer": "Tenorio Volcano",
+    "incorrect_answers": [
+      "Rincón de la Vieja",
+      "Juan Castro Blanco",
+      "Braulio Carrillo",
+      "Blue Lagoon National Park"
+    ],
+    "explanation": "Celeste River, located at Tenorio Volcano National Park, is among the most popular destinations for foreign and domestic tourists.",
+    "source_url": "https://en.wikipedia.org/wiki/Tourism_in_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0026"
+  },
+  {
+    "question": "Monteverde, one of Costa Rica's best-known ecotourism draws, protects which kind of high-elevation forest?",
+    "correct_answer": "Cloud forest",
+    "incorrect_answers": [
+      "Dry forest",
+      "Mangrove forest",
+      "Lowland rainforest",
+      "Indoor forest"
+    ],
+    "explanation": "Monteverde's Cloud Forest Preserve became an early symbol of Costa Rican ecotourism, and resplendent quetzals live there.",
+    "source_url": "https://en.wikipedia.org/wiki/Tourism_in_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0027"
+  },
+  {
+    "question": "Corcovado National Park, internationally renowned for its lowland rainforest, occupies which peninsula?",
+    "correct_answer": "The Osa Peninsula",
+    "incorrect_answers": [
+      "The Nicoya Peninsula",
+      "The Burica Peninsula",
+      "The Papagayo Peninsula",
+      "All of it, it's one big peninsula"
+    ],
+    "explanation": "On the southern Osa Peninsula sits the internationally renowned Corcovado National Park, preserving a remnant of sizeable lowland tropical rainforest unique in the world.",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0028"
+  },
+  {
+    "question": "Which park leads Costa Rica's list of most-visited national parks?",
+    "correct_answer": "Manuel Antonio",
+    "incorrect_answers": [
+      "Corcovado",
+      "Rincón de la Vieja",
+      "Poás Volcano",
+      "Your Backyard"
+    ],
+    "explanation": "The most visited parks are Manuel Antonio, Tortuguero, Cahuita, and the parks around the volcanoes Poás, Arenal and Irazú.",
+    "source_url": "https://en.wikipedia.org/wiki/Tourism_in_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0029"
+  },
+  {
+    "question": "Which is Costa Rica's largest lake?",
+    "correct_answer": "Lake Arenal",
+    "incorrect_answers": [
+      "Lake Nicaragua",
+      "Lake Cachí",
+      "Lake Hule",
+      "The Pacific Ocean (show-off)"
+    ],
+    "explanation": "Lake Arenal, at 85 km2, is the country's largest lake, sitting beneath Arenal Volcano in the northern highlands.",
+    "source_url": "https://en.wikipedia.org/wiki/Geography_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0030"
+  },
+  {
+    "question": "Which Caribbean-coast national park protects Costa Rica's largest coral reef?",
+    "correct_answer": "Cahuita",
+    "incorrect_answers": [
+      "Tortuguero",
+      "Barbilla",
+      "Chirripó",
+      "Coral City Park"
+    ],
+    "explanation": "Cahuita National Park, on the Atlantic coast, includes Costa Rica's largest coral reef and preserves marine life; most of its area is water.",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 3,
+    "id": "costa-rica-0031"
+  },
+  {
+    "question": "The Camino de Costa Rica, a 280-km cross-country hiking trail, runs from the Caribbean coast to where?",
+    "correct_answer": "The Pacific coast",
+    "incorrect_answers": [
+      "The Nicaraguan border",
+      "The capital, San José",
+      "Arenal's summit",
+      "The nearest gift shop"
+    ],
+    "explanation": "The 280-km Camino de Costa Rica starts at the Atlantic (Caribbean) coast at the southern Tortuguero Canals and ends at the Pacific coast in Quepos.",
+    "source_url": "https://en.wikipedia.org/wiki/Tourism_in_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0032"
+  },
+  {
+    "question": "Roughly how much of Costa Rica's national territory is protected?",
+    "correct_answer": "Over 25%",
+    "incorrect_answers": [
+      "Under 5%",
+      "About 10%",
+      "Over 70%",
+      "None, the sloths unionized"
+    ],
+    "explanation": "Over 25% of Costa Rica's national territory is protected by SINAC, the National System of Conservation Areas, which oversees all of the country's protected areas.",
+    "source_url": "https://en.wikipedia.org/wiki/Geography_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0033"
+  },
+  {
+    "question": "How many sloth species live in Costa Rica?",
+    "correct_answer": "Two",
+    "incorrect_answers": [
+      "Three",
+      "Four",
+      "One",
+      "Zero, they move too slow to count"
+    ],
+    "explanation": "Costa Rica's celebrated mammals include four monkey species, two sloth species and the opportunistic white-nosed coati.",
+    "source_url": "https://en.wikipedia.org/wiki/Wildlife_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0034"
+  },
+  {
+    "question": "The resplendent quetzal, with tail feathers stretching up to a meter long, lives in which Costa Rican habitat?",
+    "correct_answer": "Cloud forests",
+    "incorrect_answers": [
+      "Mangrove swamps",
+      "Dry lowland forests",
+      "Open grasslands",
+      "Cloud Nine, literally"
+    ],
+    "explanation": "Resplendent quetzals live in cloud forests and are most active in the canopy, appearing in parks and reserves including the Monteverde Cloud Forest.",
+    "source_url": "https://en.wikipedia.org/wiki/Wildlife_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0035"
+  },
+  {
+    "question": "Tortuguero National Park hosts the Americas' largest nesting beach for which turtle?",
+    "correct_answer": "The green sea turtle",
+    "incorrect_answers": [
+      "The leatherback turtle",
+      "The hawksbill turtle",
+      "The olive ridley turtle",
+      "The Teenage Mutant Ninja Turtle"
+    ],
+    "explanation": "Tortuguero National Park hosts the largest green turtle nesting beach in the Americas; two-thirds of the park is water.",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0036"
+  },
+  {
+    "question": "Costa Rica's largest reptile, reaching 500 kg and 150 cm, is which turtle?",
+    "correct_answer": "The leatherback turtle",
+    "incorrect_answers": [
+      "The green turtle",
+      "The loggerhead turtle",
+      "The hawksbill turtle",
+      "The inflatable pool turtle"
+    ],
+    "explanation": "Costa Rica's reptiles range from a delicate 15 cm snake to the hulking leatherback turtle at 500 kg and 150 cm; five of the world's seven sea turtle species nest on its beaches.",
+    "source_url": "https://en.wikipedia.org/wiki/Wildlife_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 3,
+    "id": "costa-rica-0037"
+  },
+  {
+    "question": "Which is the largest wild cat found in Costa Rica?",
+    "correct_answer": "The jaguar",
+    "incorrect_answers": [
+      "The puma",
+      "The ocelot",
+      "The margay",
+      "The neighbor's tabby"
+    ],
+    "explanation": "Costa Rica's wild cats include jaguars, ocelots, pumas, jaguarundis and margays; large fauna like the jaguar are rarely encountered, being elusive and tied to fragmented habitats.",
+    "source_url": "https://en.wikipedia.org/wiki/Wildlife_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0038"
+  },
+  {
+    "question": "Carara National Park, near the Central Pacific coast, is popular with bird watchers for its large population of which bird?",
+    "correct_answer": "The scarlet macaw",
+    "incorrect_answers": [
+      "The great green macaw",
+      "The keel-billed toucan",
+      "The roseate spoonbill",
+      "One very confident pigeon"
+    ],
+    "explanation": "Carara is the northernmost coastal rainforest in Costa Rica, popular with bird watchers and home to a large population of scarlet macaws.",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0039"
+  },
+  {
+    "question": "Which marine park on Costa Rica's Pacific coast gets seasonal visits from humpback whales?",
+    "correct_answer": "Ballena National Marine Park",
+    "incorrect_answers": [
+      "Las Baulas Marine National Park",
+      "Cocos Island National Park",
+      "Caño Island Biological Reserve",
+      "A very enthusiastic tide pool"
+    ],
+    "explanation": "Ballena National Marine Park on the Pacific Ocean is mostly water, with seasonal visits by humpback whales, dolphins and other marine life.",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_national_parks_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0040"
+  },
+  {
+    "question": "Which red-eyed amphibian is among Costa Rica's most famous frogs?",
+    "correct_answer": "The red-eyed tree frog",
+    "incorrect_answers": [
+      "The glass frog",
+      "The smoky jungle frog",
+      "The giant toad",
+      "The frog prince"
+    ],
+    "explanation": "Notable frog species include the red-eyed tree frog, a few species of poison dart frogs, the semitransparent glassfrogs and the large smoky jungle frog.",
+    "source_url": "https://en.wikipedia.org/wiki/Wildlife_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0041"
+  },
+  {
+    "question": "After independence in 1821, Costa Rica briefly joined which empire?",
+    "correct_answer": "The First Mexican Empire",
+    "incorrect_answers": [
+      "The Brazilian Empire",
+      "The French Empire",
+      "The Inca Empire",
+      "The Galactic Empire"
+    ],
+    "explanation": "Following the Mexican War of Independence, Costa Rica became part of the First Mexican Empire in 1821, then joined the Federal Republic of Central America in 1823.",
+    "source_url": "https://en.wikipedia.org/wiki/History_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 3,
+    "id": "costa-rica-0042"
+  },
+  {
+    "question": "In 1838 Costa Rica seceded from which union?",
+    "correct_answer": "The Federal Republic of Central America",
+    "incorrect_answers": [
+      "The Republic of Gran Colombia",
+      "The United Provinces of the Río de la Plata",
+      "The West Indies Federation",
+      "The Neighborhood Group Chat"
+    ],
+    "explanation": "Costa Rica joined the Federal Republic of Central America in 1823, but degrading relations with the other states caused it to secede in 1838.",
+    "source_url": "https://en.wikipedia.org/wiki/History_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 3,
+    "id": "costa-rica-0043"
+  },
+  {
+    "question": "Which US-born filibuster did Costa Rica fight against in the 1856 Filibuster War?",
+    "correct_answer": "William Walker",
+    "incorrect_answers": [
+      "Francisco Morazán",
+      "Narciso López",
+      "Henry Crabb",
+      "Walker, Texas Ranger"
+    ],
+    "explanation": "In 1856 Costa Rica joined several other Central American countries in the Filibuster War to prevent William Walker from mounting a take-over of the Nicaraguan government.",
+    "source_url": "https://en.wikipedia.org/wiki/History_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0044"
+  },
+  {
+    "question": "Which US businessman did Costa Rica contract in the 1870s to build its railroad to Limón?",
+    "correct_answer": "Minor C. Keith",
+    "incorrect_answers": [
+      "Cornelius Vanderbilt",
+      "Samuel Zemurray",
+      "Henry Flagler",
+      "Thomas the Tank Engine"
+    ],
+    "explanation": "Costa Rica contracted U.S. businessman Minor C. Keith to build the railroad from San José to the Caribbean port of Limón, completed in 1890; in exchange he received land he used to produce bananas.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 3,
+    "id": "costa-rica-0045"
+  },
+  {
+    "question": "Which US company became a symbol of Costa Rica's exploitative banana-export economy?",
+    "correct_answer": "The United Fruit Company",
+    "incorrect_answers": [
+      "The Standard Fruit Company",
+      "The Cuyamel Fruit Company",
+      "The Dole Food Company",
+      "The Banana Stand"
+    ],
+    "explanation": "Foreign-owned corporations including the United Fruit Company came to hold a major role in the national economy; the Great Banana Strike later became a landmark labor victory.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0046"
+  },
+  {
+    "question": "Which right did Costa Rica's post-1948 constitution establish for all adults?",
+    "correct_answer": "Universal suffrage",
+    "incorrect_answers": [
+      "The 8-hour workday",
+      "Free healthcare for all",
+      "Land reform grants",
+      "The right to nap"
+    ],
+    "explanation": "After the 1948 civil war, the new constitution established universal suffrage, strengthened civil liberties, and permanently abolished the military.",
+    "source_url": "https://en.wikipedia.org/wiki/History_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0047"
+  },
+  {
+    "question": "Which cornmeal dish, wrapped and steamed in plantain leaves, is served at nearly all Costa Rican celebrations, especially at Christmas?",
+    "correct_answer": "Tamales",
+    "incorrect_answers": [
+      "Empanadas",
+      "Burritos",
+      "Quesadillas",
+      "Corn-flavored wrapping paper"
+    ],
+    "explanation": "Tamales, originally introduced to Central America by the Aztecs, are served at nearly all celebratory events in Costa Rica and especially at Christmas.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rican_cuisine",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0048"
+  },
+  {
+    "question": "Patacones are made from which fruit, sliced, fried, smashed and then refried?",
+    "correct_answer": "Green plantains",
+    "incorrect_answers": [
+      "Ripe plantains",
+      "Breadfruit",
+      "Green mangoes",
+      "Plantain-flavored air"
+    ],
+    "explanation": "Green (unripe) plantains are sliced, fried, smashed and refried to make patacones, often served with a bean dip or guacamole.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rican_cuisine",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0049"
+  },
+  {
+    "question": "Olla de carne, literally 'pot of beef', is a traditional Costa Rican what?",
+    "correct_answer": "Beef and vegetable stew",
+    "incorrect_answers": [
+      "Grilled beef skewers",
+      "Spiced beef jerky",
+      "Beef blood sausage",
+      "A soup that lifts weights"
+    ],
+    "explanation": "Olla de carne, or 'pot of beef', is a stew from Spanish post-colonial influences, containing beef, cassava, potatoes, maize, green plantains and squash.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rican_cuisine",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0050"
+  },
+  {
+    "question": "The Costa Rican bar dish chifrijo takes its name from combining chicharrones with which food?",
+    "correct_answer": "Beans",
+    "incorrect_answers": [
+      "Rice",
+      "Plantains",
+      "Cheese",
+      "A pig in a beanbag"
+    ],
+    "explanation": "Chifrijo, a dish that has become popular since the 1990s, combines chicharrón (fried crispy pork) with frijoles (beans), served with rice, pico de gallo and tortilla chips.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rican_cuisine",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0051"
+  },
+  {
+    "question": "Which are the two most widely popular beer brands in Costa Rica?",
+    "correct_answer": "Imperial and Pilsen",
+    "incorrect_answers": [
+      "Corona and Modelo",
+      "Medalla and Presidente",
+      "Budweiser and Miller",
+      "Warm and Warmer"
+    ],
+    "explanation": "Imperial (founded 1924, known by the eagle on its label) and Pilsen (1888) are the two most widely popular beers in the country.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rican_cuisine",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0052"
+  },
+  {
+    "question": "Guaro, the popular Costa Rican hard liquor, is made from what?",
+    "correct_answer": "Sugarcane",
+    "incorrect_answers": [
+      "Corn",
+      "Agave",
+      "Grapes",
+      "Distilled sunshine"
+    ],
+    "explanation": "Guaro is a strong-tasting hard liquor made from sugarcane, similar to vodka, usually consumed as a guaro sour or by the shot.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rican_cuisine",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0053"
+  },
+  {
+    "question": "Costa Rica's traditional home drip coffee is brewed with a cloth filter called what?",
+    "correct_answer": "A chorreador",
+    "incorrect_answers": [
+      "A cafetera",
+      "A prensa",
+      "A colador",
+      "One very patient sock"
+    ],
+    "explanation": "Coffee in Costa Rica is traditionally drip coffee brewed in a chorreador, though commercial machines and espresso are increasingly popular outside the home.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rican_cuisine",
+    "as_of": "2026-12-13",
+    "difficulty": 3,
+    "id": "costa-rica-0054"
+  },
+  {
+    "question": "At family gatherings and special occasions, Costa Ricans commonly prepare which chicken dish?",
+    "correct_answer": "Arroz con pollo",
+    "incorrect_answers": [
+      "Pollo asado",
+      "Pollo guisado",
+      "Ajiaco",
+      "The chicken dance"
+    ],
+    "explanation": "Arroz con pollo is rice with chicken mixed with vegetables and mild spices, and of course Salsa Lizano, very common at family gatherings.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rican_cuisine",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0055"
+  },
+  {
+    "question": "What do Costa Ricans affectionately call themselves?",
+    "correct_answer": "Ticos",
+    "incorrect_answers": [
+      "Tucos",
+      "Ricos",
+      "Picos",
+      "Tucanes, obviously"
+    ],
+    "explanation": "The Costa Rican demonym is Tico(a), used affectionately at home and abroad.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0056"
+  },
+  {
+    "question": "Which English-based creole language is spoken in Limón province?",
+    "correct_answer": "Mekatelyu",
+    "incorrect_answers": [
+      "Papiamento",
+      "Haitian Creole",
+      "Sranan Tongo",
+      "Emoji"
+    ],
+    "explanation": "A creole language called Mekatelyu, related to Jamaican English, is also spoken in Limón province on the Caribbean coast.",
+    "source_url": "https://en.wikipedia.org/wiki/Culture_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 3,
+    "id": "costa-rica-0057"
+  },
+  {
+    "question": "Costa Rica's dry season, verano to locals, runs from which month to which month?",
+    "correct_answer": "December to April",
+    "incorrect_answers": [
+      "May to November",
+      "June to September",
+      "March to May",
+      "Whenever your flight lands"
+    ],
+    "explanation": "The year splits into the dry season, known locally as summer (verano), from December to April, and the rainy season, winter (invierno), from May to November.",
+    "source_url": "https://en.wikipedia.org/wiki/Geography_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0058"
+  },
+  {
+    "question": "What is generally true of Costa Rica's tap water?",
+    "correct_answer": "It is generally potable",
+    "incorrect_answers": [
+      "It is never drinkable",
+      "It is only for cooking",
+      "It must be boiled first",
+      "It plots against tourists"
+    ],
+    "explanation": "Water is generally potable in Costa Rica, though this is not guaranteed; a common restaurant term is agua con gas, meaning carbonated water.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rican_cuisine",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0059"
+  },
+  {
+    "question": "Which airport serves Costa Rica's capital, San José?",
+    "correct_answer": "Juan Santamaría International",
+    "incorrect_answers": [
+      "Tobías Bolaños International",
+      "Tamarindo Airport",
+      "Limón International",
+      "The one in California"
+    ],
+    "explanation": "San José is served by Juan Santamaría International Airport, sharing its name with the national hero remembered as the drummer boy.",
+    "source_url": "https://en.wikipedia.org/wiki/Geography_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0060"
+  },
+  {
+    "question": "Which airport is the main international gateway for Costa Rica's Guanacaste beach region?",
+    "correct_answer": "Daniel Oduber Quirós International",
+    "incorrect_answers": [
+      "Juan Santamaría International",
+      "Tobías Bolaños International",
+      "Tamarindo Airport",
+      "Whichever has the shortest line"
+    ],
+    "explanation": "Daniel Oduber Quirós International Airport in Liberia is the Guanacaste hub; it notched its strongest first quarter ever in 2026 with 793,075 passengers.",
+    "source_url": "https://ticotimes.net/2026/05/19/costa-ricas-tourism-comeback-as-record-high-season-follows-modest-2025-growth",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0061"
+  },
+  {
+    "question": "Which beach hazard does the US State Department flag as killing dozens of US citizens in Costa Rica every year?",
+    "correct_answer": "Rip currents",
+    "incorrect_answers": [
+      "Shark attacks",
+      "Jellyfish stings",
+      "Falling coconuts",
+      "Aggressive sunbathing"
+    ],
+    "explanation": "The State Department warns that rip currents kill dozens of US citizens every year in Costa Rica, and advises swimming only in designated areas with lifeguards on duty.",
+    "source_url": "https://travel.state.gov/en/international-travel/travel-advisories/costa-rica.html",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0062"
+  },
+  {
+    "question": "In a Costa Rican restaurant, ordering 'agua con gas' gets you what?",
+    "correct_answer": "Carbonated water",
+    "incorrect_answers": [
+      "Tap water",
+      "Fresh juice",
+      "Hot chocolate",
+      "Gas-station air"
+    ],
+    "explanation": "Agua con gas means water with gas, or carbonated water, a commonly used term in Costa Rican restaurants.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rican_cuisine",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0063"
+  },
+  {
+    "question": "Who won Costa Rica's presidential election held on 1 February 2026?",
+    "correct_answer": "Laura Fernández",
+    "incorrect_answers": [
+      "Álvaro Ramos",
+      "Rodrigo Chaves",
+      "José María Figueres",
+      "Doña Pura Vida"
+    ],
+    "explanation": "Laura Fernández of the Sovereign People's Party took 48.3% in the first round, well clear of the 40% needed to avoid a runoff, beating PLN economist Álvaro Ramos (33.4%).",
+    "source_url": "https://apnews.com/article/costa-rica-election-results-fernandez-chaves-f072f4e01cde74a2f037072cc03293d5",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0064"
+  },
+  {
+    "question": "Laura Fernández became Costa Rica's second female president in May 2026. Who was the first?",
+    "correct_answer": "Laura Chinchilla",
+    "incorrect_answers": [
+      "Epsy Campbell Barr",
+      "Elizabeth Odio",
+      "Sandra Piszk",
+      "The yigüirro"
+    ],
+    "explanation": "Fernández was sworn in on 8 May 2026 as the second female president of Costa Rica after Laura Chinchilla, taking the sash before Legislative Assembly president Yara Jiménez.",
+    "source_url": "https://en.wikipedia.org/wiki/Laura_Fern%C3%A1ndez",
+    "as_of": "2026-12-13",
+    "difficulty": 3,
+    "id": "costa-rica-0065"
+  },
+  {
+    "question": "Which party does President Laura Fernández lead?",
+    "correct_answer": "Sovereign People's Party",
+    "incorrect_answers": [
+      "National Liberation Party",
+      "Social Christian Unity Party",
+      "New Republic Party",
+      "The Sloth Slow Party"
+    ],
+    "explanation": "Fernández ran for the right-wing Sovereign People's Party (PPSO), the party of her political sponsor, outgoing president Rodrigo Chaves.",
+    "source_url": "https://www.aljazeera.com/news/2026/5/8/laura-fernandez-sworn-in-as-costa-ricas-new-president",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0066"
+  },
+  {
+    "question": "In 2026 Laura Fernández's party won an absolute majority in Costa Rica's 57-seat legislature. How many seats?",
+    "correct_answer": "31",
+    "incorrect_answers": [
+      "21",
+      "41",
+      "47",
+      "Enough seats to sit down"
+    ],
+    "explanation": "The Sovereign People's Party won 31 of 57 seats in the single-chamber legislature, giving Fernández's party an absolute majority as she took office.",
+    "source_url": "https://www.aljazeera.com/news/2026/5/8/laura-fernandez-sworn-in-as-costa-ricas-new-president",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0067"
+  },
+  {
+    "question": "As of December 2026, roughly how many colones does one US dollar buy in Costa Rica?",
+    "correct_answer": "About 440",
+    "incorrect_answers": [
+      "About 320",
+      "About 540",
+      "About 690",
+      "There is no rate, only vibes"
+    ],
+    "explanation": "The colón strengthened through 2026: the Central Bank's official selling rate fell to 444.44 colones on 5 December, a level not seen since 2004, with banks quoting roughly 434-449.",
+    "source_url": "https://ticotimes.net/2026/12/05/costa-rica-dollar-official-exchange-rate-lowest-since-2004",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0068"
+  },
+  {
+    "question": "During 2026, by roughly how much did the US dollar lose value against the colón?",
+    "correct_answer": "About 11%",
+    "incorrect_answers": [
+      "About 3%",
+      "About 25%",
+      "It rose, not fell",
+      "The dollar floats; it cannot fall"
+    ],
+    "explanation": "The dollar began 2026 at 497.07 colones on Monex and closed at 442.47 on 3 December, losing 54.60 colones or about 11%, even as the Central Bank bought a record $1.8 billion to slow the slide.",
+    "source_url": "https://ticotimes.net/2026/12/06/costa-rica-central-bank-record-dollar-purchases-2026",
+    "as_of": "2026-12-13",
+    "difficulty": 3,
+    "id": "costa-rica-0069"
+  },
+  {
+    "question": "How many international visitors arrived in Costa Rica by air in 2025, per the ICT tourism institute?",
+    "correct_answer": "About 2.7 million",
+    "incorrect_answers": [
+      "About 1.2 million",
+      "About 4.4 million",
+      "About 9.9 million",
+      "Two tourists and a sloth"
+    ],
+    "explanation": "Costa Rica closed 2025 with 2,689,278 international visitors arriving by air, a slim 1% gain over 2024, confirmed by the Costa Rican Tourism Institute (ICT).",
+    "source_url": "https://ticotimes.net/2026/05/19/costa-ricas-tourism-comeback-as-record-high-season-follows-modest-2025-growth",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0070"
+  },
+  {
+    "question": "At the end of 2025 Costa Rica finished widening which highway to four lanes from Río Frío all the way to the Caribbean coast?",
+    "correct_answer": "Route 32",
+    "incorrect_answers": [
+      "Route 27",
+      "Route 1",
+      "Route 34",
+      "Sesame Street"
+    ],
+    "explanation": "Route 32, the key Caribbean corridor, was fully expanded to four lanes on 28 December 2025, covering 107 km from Río Frío to Limón and cutting up to an hour off drives from San José.",
+    "source_url": "https://ticotimes.net/2025/12/29/costa-rica-completes-route-32-expansion-for-faster-caribbean-travel",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0071"
+  },
+  {
+    "question": "As of late 2026, what is the US State Department's travel advisory level for Costa Rica?",
+    "correct_answer": "Level 2: increased caution",
+    "incorrect_answers": [
+      "Level 1: normal precautions",
+      "Level 3: reconsider travel",
+      "Level 4: do not travel",
+      "Level 9: bring a lawyer"
+    ],
+    "explanation": "The advisory, issued 2 April 2026, is Level 2, exercise increased caution, due to crime: petty crime is common throughout Costa Rica and violent crime also affects tourists.",
+    "source_url": "https://travel.state.gov/en/international-travel/travel-advisories/costa-rica.html",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0072"
+  },
+  {
+    "question": "As of late 2026, US tourists may stay in Costa Rica without a visa for up to how long?",
+    "correct_answer": "Up to 180 days",
+    "incorrect_answers": [
+      "Up to 90 days",
+      "Up to 30 days",
+      "Up to 365 days",
+      "Until your tan fades"
+    ],
+    "explanation": "A visa is not required for stays under 180 days, but a return ticket is required, and immigration may allow up to 180 days without guaranteeing it.",
+    "source_url": "https://travel.state.gov/en/international-travel/travel-advisories/costa-rica.html",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0073"
+  }
+]

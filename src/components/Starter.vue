@@ -86,22 +86,35 @@
     <label class="toggle" v-if="store.mode === 'quizmaster'">
       <input type="checkbox" :checked="store.setup.hideChoices" @change="store.setSetup({ hideChoices: ($event.target as HTMLInputElement).checked })" />
       <span class="toggle-track" aria-hidden="true"><span class="toggle-knob"></span></span>
-      <span>{{ t('starter.hideChoices') }}</span>
+      <span class="toggle-label">{{ t('starter.hideChoices') }}</span>
     </label>
 
     <!-- Weighted scoring toggle (all modes) -->
     <label class="toggle">
       <input type="checkbox" :checked="store.setup.weightByDifficulty" @change="store.setSetup({ weightByDifficulty: ($event.target as HTMLInputElement).checked })" />
       <span class="toggle-track" aria-hidden="true"><span class="toggle-knob"></span></span>
-      <span>{{ t('starter.weightByDifficulty') }}</span>
+      <span class="toggle-label">{{ t('starter.weightByDifficulty') }}</span>
     </label>
 
     <!-- Category multi-select chips -->
     <div class="chips-row">
       <span class="seg-label">{{ t('starter.chooseCategory') }}</span>
       <div class="chips" role="group" :aria-label="t('starter.chooseCategory')">
+        <!-- The represented default (UX review t_d722a575): no category
+             picked (empty setup.categories) means every category plays, and
+             the row must show that value like every neighboring control
+             does. The All chip is .on exactly when the selection is empty;
+             tapping it, or deselecting the last picked category, returns
+             the row to this default. -->
         <button
-        v-for="category in store.categories"
+        type="button"
+        class="all-categories"
+        :class="store.setup.categories.length === 0 ? 'on' : null"
+        :aria-pressed="store.setup.categories.length === 0"
+        @click="chooseAllCategories"
+        >{{ allCategoriesLabel }}</button>
+        <button
+        v-for="category in visibleCategories"
         :key="category"
         type="button"
         :class="store.setup.categories.includes(category) ? 'on' : null"
@@ -206,6 +219,12 @@ function diffOn(level: Difficulty | undefined): boolean {
 }
 
 const questionCounts = [5, 10, 15, 20]
+// A chip is a surface that can fill the largest offered game from its full
+// pool (issue #147): the visibility gate below is the largest game length the
+// game offers, so every chip shown can serve every count promised. Derived
+// from questionCounts so the threshold and the offered counts stay one
+// source of truth.
+const CHIP_MIN_POOL = Math.max(...questionCounts)
 const maxPlayers = MAX_PLAYERS
 // Read once on mount; starting a new game discards the save
 const saved = ref(peekSavedGame())
@@ -343,13 +362,54 @@ const catCounts = computed(() => {
   return categoryCounts(store.setup.lang, store.setup.difficulty)
 })
 
+// Visibility gate input: the category's FULL unfiltered per-language pool
+// (categoryCounts with no difficulty argument). Under a difficulty filter
+// real categories legitimately dip below the threshold (music fr at hard is
+// 12, technology en at hard is 10) and must stay visible, while a small
+// worked example (fr course-materials, full pool 6) must disappear at every
+// difficulty setting. Only VISIBILITY is gated: the chip label keeps using
+// the difficulty-filtered catCounts. 'custom' is exempt: its chip exists
+// only because the player deliberately loaded that deck, and the load
+// presets the count to what the deck can actually draw (presetSetup), so a
+// short game there is never silent.
+const fullPoolCounts = computed(() => {
+  void store.bankEpoch
+  return categoryCounts(store.setup.lang)
+})
+
+const visibleCategories = computed(() =>
+  store.categories.filter(
+    (category) =>
+      category === 'custom' || (fullPoolCounts.value[category] ?? 0) >= CHIP_MIN_POOL,
+  ),
+)
+
 function categoryCountLabel(category: Category): string {
   const n = catCounts.value[category]
   const label = categoryLabel(category)
   return n === undefined ? label : `${label} (${n})`
 }
 
-// Toggle a category in the multi-select (empty list = all categories)
+// The All chip carries the same draw-filter count the category chips do,
+// summed over every category the pool holds: with an empty selection the
+// draw is not limited to the chips' visible categories (the #147 gate hides
+// small pools from the row but All still plays them), so the number is what
+// Start can actually draw. Countless pools fall back to the bare label, the
+// same way a zero-supply category chip renders without "(N)".
+const allCategoriesLabel = computed(() => {
+  const n = Object.values(catCounts.value).reduce((sum, count) => sum + count, 0)
+  const label = t('starter.allCategories')
+  return n === 0 ? label : `${label} (${n})`
+})
+
+// Back to the represented default: an empty selection draws every category
+// the pool holds, which the All chip now shows as the row's active value.
+function chooseAllCategories() {
+  store.setSetup({ categories: [] })
+}
+
+// Toggle a category in the multi-select (empty list = all categories, shown
+// by the All chip's .on state)
 function toggleCategory(category: Category) {
   const chosen = store.setup.categories
   const next = chosen.includes(category)
@@ -588,6 +648,16 @@ function closeAbout() {
     margin: 0.25em 0;
     min-height: 44px;
     position: relative;
+
+    // Label text rides the shade backing per the gradient-text policy
+    // (themes.css): bare, the ink measured 3.76:1/3.85:1 on the default
+    // stops (F6); backed, the per-scheme assertions in theme.test.ts
+    // guarantee >= 4.5:1. Same pill backing as .seg-label.
+    .toggle-label {
+        background: var(--c-shade);
+        border-radius: 12px;
+        padding: 0.2em 0.5em;
+    }
 
     input {
         // Keep the input focusable for keyboard/AT while invisible; without

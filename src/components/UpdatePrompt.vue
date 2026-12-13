@@ -43,6 +43,9 @@ function refresh() {
   align-items: center;
   gap: 0.75em;
   padding: 0.75em 1em;
+  // Keep the banner's controls above the home indicator in the installed
+  // standalone PWA; env() is 0 in the browser, where nothing changes.
+  padding-bottom: calc(0.75em + env(safe-area-inset-bottom));
   background: #1e1e1e;
   color: #fff;
   font-size: 0.9rem;
@@ -97,6 +100,7 @@ function refresh() {
     font-size: 0.8rem;
     gap: 0.5em;
     padding: 0.6em 0.75em;
+    padding-bottom: calc(0.6em + env(safe-area-inset-bottom));
   }
 }
 </style>
