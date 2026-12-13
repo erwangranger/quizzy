@@ -1,0 +1,667 @@
+[
+  {
+    "id": "food-fr-0052",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Quel vin de voile du Jura, exclusivement issu du cépage savagnin, est embouteillé dans une bouteille clavelin ?",
+    "correct_answer": "Le vin jaune",
+    "incorrect_answers": [
+      "Le vin de paille",
+      "Le sauternes",
+      "Le xérès",
+      "Le vin d'orage, servi après la pluie"
+    ],
+    "explanation": "Vin blanc sec du Jura, le vin jaune est un vin de voile exclusivement issu du savagnin, embouteillé dans le clavelin, sa bouteille caractéristique.",
+    "source_url": "https://fr.wikipedia.org/wiki/Vin_jaune",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0053",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle boisson alcoolisée anisée, distillée puis diluée, est typique de la Grèce ?",
+    "correct_answer": "L'ouzo",
+    "incorrect_answers": [
+      "Le pastis",
+      "Le raki",
+      "L'arak",
+      "L'eau-de-vie à la réglisse de mon voisin"
+    ],
+    "explanation": "L'ouzo est une boisson anisée grecque fabriquée à partir d'alcool neutre mêlé d'aromates, principalement l'anis, puis distillée et diluée.",
+    "source_url": "https://fr.wikipedia.org/wiki/Ouzo",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0054",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quel thé vert japonais se déguste en poudre très fine, issue de feuilles cultivées à l'ombre ?",
+    "correct_answer": "Le matcha",
+    "incorrect_answers": [
+      "Le sencha",
+      "Le gyokuro",
+      "Le hojicha",
+      "La poussière de théière, recyclée"
+    ],
+    "explanation": "Le matcha est une poudre très fine de thé vert moulu, produite à partir de feuilles d'ombre (le tencha) broyées entre meules de pierre.",
+    "source_url": "https://fr.wikipedia.org/wiki/Matcha",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0055",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle boisson traditionnelle sud-américaine se déguste dans une calebasse à l'aide d'une bombilla, une paille munie d'un filtre ?",
+    "correct_answer": "Le maté",
+    "incorrect_answers": [
+      "Le chicha",
+      "Le rooibos",
+      "Le guarana",
+      "Le jus de bombilla, très filtré"
+    ],
+    "explanation": "Le maté, boisson traditionnelle sud-américaine des cultures guaranies, s'infuse dans une calebasse et se boit à la bombilla, paille filtrante.",
+    "source_url": "https://fr.wikipedia.org/wiki/Maté",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0056",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle boisson fermentée d'origine chinoise naît d'une symbiose de levures et de bactéries plongée dans du thé sucré ?",
+    "correct_answer": "Le kombucha",
+    "incorrect_answers": [
+      "Le kéfir",
+      "Le kvass",
+      "Le cidre",
+      "Le kombu, une algue bien trop salée"
+    ],
+    "explanation": "Le kombucha, boisson légèrement acide d'origine chinoise, provient de la fermentation de thé et de sucre par une symbiose de levures et de bactéries.",
+    "source_url": "https://fr.wikipedia.org/wiki/Kombucha",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0057",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quel apéritif bourguignon mêle crème de cassis et vin blanc, et porte le nom d'un chanoine dijonnais ?",
+    "correct_answer": "Le kir",
+    "incorrect_answers": [
+      "Le picon",
+      "Le spritz",
+      "Le campari",
+      "Le cassis au vin, servi à l'envers"
+    ],
+    "explanation": "Le kir, apéritif bourguignon à base de crème de cassis et de vin blanc aligoté, a été baptisé du nom du chanoine Félix Kir, député-maire de Dijon.",
+    "source_url": "https://fr.wikipedia.org/wiki/Kir",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0058",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Quelle eau-de-vie d'armoise, d'anis vert et de fenouil est restée interdite en France de 1915 à 1988 ?",
+    "correct_answer": "L'absinthe",
+    "incorrect_answers": [
+      "Le pastis",
+      "La chartreuse",
+      "Le génépi",
+      "La fée verte en flacon plastique"
+    ],
+    "explanation": "L'absinthe, eau-de-vie d'armoise, d'anis vert et de fenouil, fut interdite en France par la loi du 16 mars 1915 et n'y fut réautorisée qu'à partir du décret de 1988.",
+    "source_url": "https://fr.wikipedia.org/wiki/Absinthe_(spiritueux)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0059",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle boisson effervescente, semblable au cidre, est obtenue par fermentation du jus de poire ?",
+    "correct_answer": "Le poiré",
+    "incorrect_answers": [
+      "Le cidre",
+      "Le pommeau",
+      "Le calvados",
+      "Le jus du poireau, bien mousseux"
+    ],
+    "explanation": "Le poiré est une boisson effervescente similaire au cidre, obtenue par fermentation du jus de poires à poiré.",
+    "source_url": "https://fr.wikipedia.org/wiki/Poiré",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0060",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Quelle eau-de-vie mexicaine est produite exclusivement à partir de l'agave bleu ?",
+    "correct_answer": "La tequila",
+    "incorrect_answers": [
+      "Le mezcal",
+      "Le pulque",
+      "La cachaça",
+      "Le jus d'agave servi tiède"
+    ],
+    "explanation": "La tequila est une eau-de-vie mexicaine produite exclusivement à partir de l'agave bleu (Agave tequilana), contrairement au mezcal qui accepte d'autres espèces.",
+    "source_url": "https://fr.wikipedia.org/wiki/Tequila",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0061",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quelle boisson chaude à base de rhum, de citron et de sucre fut popularisée par le vice-amiral Edward Vernon en 1740 ?",
+    "correct_answer": "Le grog",
+    "incorrect_answers": [
+      "Le punch",
+      "Le vin chaud",
+      "Le lait de poule",
+      "Le grognon, servi très froid"
+    ],
+    "explanation": "Le grog, fait de rhum allongé d'eau chaude, de citron et de sucre, doit son nom au vice-amiral Edward Vernon, qui le fit distribuer à ses marins en 1740.",
+    "source_url": "https://fr.wikipedia.org/wiki/Grog",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0062",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle céréale, maltée puis séchée au feu de tourbe, donne aux whiskies écossais leur goût fumé ?",
+    "correct_answer": "L'orge",
+    "incorrect_answers": [
+      "Le blé",
+      "Le seigle",
+      "Le maïs",
+      "La tourbe elle-même, bien croquante"
+    ],
+    "explanation": "Le whisky de malt écossais est élaboré à partir d'orge maltée, qui peut être séchée au feu de tourbe, d'où son goût fumé.",
+    "source_url": "https://fr.wikipedia.org/wiki/Whisky",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0063",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle eau-de-vie de Normandie est obtenue par distillation de cidre ?",
+    "correct_answer": "Le calvados",
+    "incorrect_answers": [
+      "L'armagnac",
+      "Le kirsch",
+      "Le framboisier",
+      "Le cidre qui a raté sa retraite"
+    ],
+    "explanation": "Le calvados, familièrement « calva », est une eau-de-vie de Normandie obtenue par distillation de cidre ou de poiré.",
+    "source_url": "https://fr.wikipedia.org/wiki/Calvados_(eau-de-vie)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0064",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle espèce de caféier originaire d'Éthiopie est généralement la plus appréciée des connaisseurs ?",
+    "correct_answer": "L'arabica",
+    "incorrect_answers": [
+      "Le robusta",
+      "Le liberica",
+      "L'excelsa",
+      "Le décaféiné triple, pour bien se réveiller"
+    ],
+    "explanation": "Originaire d'Afrique de l'Est (Éthiopie, Soudan du Sud, Kenya), le Coffea arabica est généralement le plus apprécié des connaisseurs parmi les caféiers.",
+    "source_url": "https://fr.wikipedia.org/wiki/Coffea_arabica",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0065",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quel traitement thermique, par immersion dans l'eau bouillante ou la vapeur, prépare les végétaux avant leur surgélation ?",
+    "correct_answer": "Le blanchiment",
+    "incorrect_answers": [
+      "La pasteurisation",
+      "Le rôtissage",
+      "Le braisage",
+      "Le bronzage, à la chaleur du soleil"
+    ],
+    "explanation": "Le blanchiment d'aliments expose le produit à la chaleur, dans l'eau bouillante ou la vapeur ; il inactive les enzymes d'altération et avive les couleurs des végétaux.",
+    "source_url": "https://fr.wikipedia.org/wiki/Blanchiment_(cuisine)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0066",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle technique de cuisson, créée par Georges Pralus en 1974 pour la maison Troisgros, cuit les aliments dans un bain d'eau à basse température ?",
+    "correct_answer": "La cuisson sous vide",
+    "incorrect_answers": [
+      "La cuisson à l'étouffée",
+      "La cuisson vapeur",
+      "La cuisson basse pression",
+      "La cuisson en apesanteur, pour les plats légers"
+    ],
+    "explanation": "La cuisine sous vide a été créée par le chef français Georges Pralus en 1974 pour le restaurant Troisgros ; elle cuit dans un bain d'eau chauffé avec précision.",
+    "source_url": "https://fr.wikipedia.org/wiki/Cuisine_sous_vide",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0067",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Quel geste du pâtissier, qui plie et abaisse la pâte à six reprises, lui donne 729 couches de beurre ?",
+    "correct_answer": "Le tourage",
+    "incorrect_answers": [
+      "La détrempe",
+      "Le fonçage",
+      "L'abaissage",
+      "Le tour de magie, réveillé à minuit"
+    ],
+    "explanation": "Le tourage plie la pâte en trois à chaque tour ; six tours successifs produisent 729 couches de beurre et 730 feuillets dans une pâte feuilletée classique.",
+    "source_url": "https://fr.wikipedia.org/wiki/Pâte_feuilletée",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0068",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quelle sauce froide est faite d'huile émulsionnée dans un mélange de jaune d'œuf et de vinaigre ou de citron ?",
+    "correct_answer": "La mayonnaise",
+    "incorrect_answers": [
+      "La rémoulade",
+      "La béarnaise",
+      "La hollandaise",
+      "La sauce qui monte, quand le fouet chante"
+    ],
+    "explanation": "La mayonnaise est une sauce froide à base d'huile émulsionnée dans un mélange de jaune d'œuf et de vinaigre ou de jus de citron.",
+    "source_url": "https://fr.wikipedia.org/wiki/Mayonnaise",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0069",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle technique saisit d'abord les aliments, puis les cuit longuement à feu doux dans un récipient fermé ?",
+    "correct_answer": "Le braisage",
+    "incorrect_answers": [
+      "Le pochage",
+      "Le rôtissage",
+      "Le sauté",
+      "La cuisson sous couette, bien calée au four"
+    ],
+    "explanation": "Braiser, c'est saisir les aliments sur toutes leurs faces dans un corps gras très chaud, puis les cuire longuement à feu doux dans un récipient fermé.",
+    "source_url": "https://fr.wikipedia.org/wiki/Braiser",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0070",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle spécialité du sud-ouest de la France cuit la viande lentement, immergée dans sa propre graisse fondue ?",
+    "correct_answer": "Le confit",
+    "incorrect_answers": [
+      "Les rillettes",
+      "La terrine",
+      "Le pâté",
+      "Le canard au parfum, macéré au cologne"
+    ],
+    "explanation": "Le confit, spécialité du sud-ouest de la France, est l'une des plus anciennes techniques de conservation : la viande cuit lentement, immergée dans sa propre graisse fondue.",
+    "source_url": "https://fr.wikipedia.org/wiki/Confit",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0071",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle culture de levures et de bactéries lactiques, née d'un mélange de farine et d'eau, fait lever le pain sans levure industrielle ?",
+    "correct_answer": "Le levain",
+    "incorrect_answers": [
+      "La poolish",
+      "La biga",
+      "La levure chimique",
+      "La pâte gonflée au souffle du boulanger"
+    ],
+    "explanation": "Le levain panaire naît d'une culture symbiotique de bactéries lactiques et de levures qui se développent dans un mélange de farine et d'eau.",
+    "source_url": "https://fr.wikipedia.org/wiki/Levain",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0072",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle technique de conservation expose les aliments à la fumée issue de la combustion du bois ?",
+    "correct_answer": "Le fumage",
+    "incorrect_answers": [
+      "Le grillage",
+      "La torréfaction",
+      "Le séchage",
+      "La fumée de cigarette, pour un goût rebelle"
+    ],
+    "explanation": "Le fumage conserve et aromatise les aliments en les exposant à la fumée ; celle du bois contient des substances fongistatiques qui inhibent moisissures et levures.",
+    "source_url": "https://fr.wikipedia.org/wiki/Fumage",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0073",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Quelle réaction chimique brunit le sucre de table chauffé à plus de 140 °C ?",
+    "correct_answer": "La caramélisation",
+    "incorrect_answers": [
+      "La réaction de Maillard",
+      "La cristallisation",
+      "La sublimation",
+      "Le sucre qui rougit de honte"
+    ],
+    "explanation": "La caramélisation est le brunissement du saccharose : il faut chauffer le sucre de table à plus de 140 °C pour former les produits de caramélisation.",
+    "source_url": "https://fr.wikipedia.org/wiki/Caramélisation",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0074",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quelle préparation fait macérer les aliments dans un liquide assaisonné avant la cuisson ?",
+    "correct_answer": "La marinade",
+    "incorrect_answers": [
+      "La saumure",
+      "Le court-bouillon",
+      "La vinaigrette",
+      "La trempette du poulet, avant sa sieste"
+    ],
+    "explanation": "La marinade fait macérer les aliments dans un liquide agrémenté de condiments, mêlant corps gras et acide, avant la cuisson.",
+    "source_url": "https://fr.wikipedia.org/wiki/Marinade",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0075",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle épice est le fruit d'une orchidée tropicale, dont la fleur est pollinisée à la main depuis le procédé d'Edmond Albius ?",
+    "correct_answer": "La vanille",
+    "incorrect_answers": [
+      "La fève tonka",
+      "La gousse de caroube",
+      "La fleur d'oranger",
+      "La glace à la vanille, cueillie en bâton"
+    ],
+    "explanation": "La vanille est le fruit d'orchidées lianescentes tropicales ; depuis 1841 et le procédé du jeune Edmond Albius, à l'île Bourbon, sa fleur est pollinisée à la main.",
+    "source_url": "https://fr.wikipedia.org/wiki/Vanille",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0076",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Quelle plante japonaise, dont la tige donne une pâte verte très piquante, est le plus souvent remplacée par du raifort bon marché ?",
+    "correct_answer": "Le wasabi",
+    "incorrect_answers": [
+      "La moutarde",
+      "Le gingembre",
+      "Le poivre",
+      "Le purin d'orties, du même vert tonique"
+    ],
+    "explanation": "Le wasabi, de la famille des Brassicacées comme le raifort, sert de condiment en pâte au Japon ; les produits de substitution bon marché sont le plus souvent au raifort.",
+    "source_url": "https://fr.wikipedia.org/wiki/Wasabi",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0077",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quelle pâte lisse de la cuisine orientale est préparée avec des graines de sésame broyées ?",
+    "correct_answer": "Le tahini",
+    "incorrect_answers": [
+      "Le houmous",
+      "La halva",
+      "Le gomasio",
+      "La pâte à modeler sésame, du rayon jouets"
+    ],
+    "explanation": "Le tahini est une crème de sésame, préparation orientale faite de graines de sésame broyées avec un peu d'eau jusqu'à obtenir une pâte lisse.",
+    "source_url": "https://fr.wikipedia.org/wiki/Tahini",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0078",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quel beurre clarifié, originaire du sous-continent indien, sert de matière grasse courante dans la cuisine indienne ?",
+    "correct_answer": "Le ghee",
+    "incorrect_answers": [
+      "Le beurre salé",
+      "Le saindoux",
+      "La margarine",
+      "Le beurre fondu par pure flemme"
+    ],
+    "explanation": "Le ghi, ou ghee, est un beurre clarifié originaire du sous-continent indien, présent également dans d'autres cuisines.",
+    "source_url": "https://fr.wikipedia.org/wiki/Ghi",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0079",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle pâte fermentée japonaise, préparée à partir de soja et de koji, sert de base à une soupe du petit déjeuner traditionnel ?",
+    "correct_answer": "Le miso",
+    "incorrect_answers": [
+      "Le natto",
+      "La shoyu",
+      "Le dashi",
+      "Le machin gris qui flotte, jamais identifié"
+    ],
+    "explanation": "Le miso, pâte fermentée japonaise à base de graines de soja, de riz ou d'orge et de koji, sert de base au miso-shiru du petit déjeuner traditionnel.",
+    "source_url": "https://fr.wikipedia.org/wiki/Miso",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0080",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quelle fécule au goût neutre est extraite des racines du manioc ?",
+    "correct_answer": "Le tapioca",
+    "incorrect_answers": [
+      "La fécule de maïs",
+      "Le sagou",
+      "La semoule",
+      "Les billes de verre, pour la mâche"
+    ],
+    "explanation": "Le tapioca est une fécule issue des racines du manioc amer, toxiques avant traitement ; constitué d'amidon, il a un goût neutre.",
+    "source_url": "https://fr.wikipedia.org/wiki/Tapioca",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0081",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quel fromage italien à pâte filée, protégé par une AOP depuis 1996, est élaboré en Campanie avec du lait de bufflonne ?",
+    "correct_answer": "La mozzarella di bufala",
+    "incorrect_answers": [
+      "La scamorza",
+      "La burrata",
+      "La caciocavallo",
+      "La mozzarella de bison, importée du Far West"
+    ],
+    "explanation": "La mozzarella di bufala campana, fromage à pâte filée élaboré en Campanie, bénéficie du label AOP de l'Union européenne depuis 1996 et est produite avec du lait de bufflonnes.",
+    "source_url": "https://fr.wikipedia.org/wiki/Mozzarella_di_bufala_campana",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0082",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quelle mince couche de cristaux blancs affleure la surface des marais salants, notamment à Guérande ?",
+    "correct_answer": "La fleur de sel",
+    "incorrect_answers": [
+      "Le gros sel",
+      "Le sel de table",
+      "La saumure",
+      "Le sel en fleur, cueilli au printemps"
+    ],
+    "explanation": "La fleur de sel est la mince couche de cristaux blancs qui se forme et affleure la surface des marais salants, comme à Guérande.",
+    "source_url": "https://fr.wikipedia.org/wiki/Fleur_de_sel",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0083",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Quelle épice est cultivée à l'origine dans les îles Banda, en Indonésie ?",
+    "correct_answer": "La muscade",
+    "incorrect_answers": [
+      "Le clou de girofle",
+      "La cannelle",
+      "La cardamome",
+      "La moussade, mélange à base de mousse"
+    ],
+    "explanation": "La noix de muscade est cultivée à l'origine dans les îles Banda, dans l'archipel des Moluques (aujourd'hui en Indonésie) ; son arille séché donne le macis.",
+    "source_url": "https://fr.wikipedia.org/wiki/Noix_de_muscade",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0084",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quelle graine sans gluten, riche en protéines, est une pseudo-céréale cultivée dans les Andes ?",
+    "correct_answer": "Le quinoa",
+    "incorrect_answers": [
+      "Le boulgour",
+      "Le fonio",
+      "Le sarrasin",
+      "La petite graine magique, plantée au hasard"
+    ],
+    "explanation": "Les graines de quinoa, dépourvues de gluten et riches en protéines, proviennent d'une pseudo-céréale cultivée dans les Andes, notamment au Pérou et en Bolivie.",
+    "source_url": "https://fr.wikipedia.org/wiki/Quinoa",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0085",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quel champignon souterrain, dit hypogé, est déniché traditionnellement à l'aide de truies et de mouches truffigènes ?",
+    "correct_answer": "La truffe",
+    "incorrect_answers": [
+      "La morille",
+      "La girolle",
+      "Le cèpe",
+      "La truffe au chocolat, déterrée du placard"
+    ],
+    "explanation": "La truffe est la fructification d'un champignon souterrain (hypogé) ; les caveurs la dénichent traditionnellement avec des truies et des mouches truffigènes.",
+    "source_url": "https://fr.wikipedia.org/wiki/Truffe_(champignon)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0086",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quel vinaigre italien, protégé par une IGP à Modène, est raffiné dans des fûts de tailles décroissantes ?",
+    "correct_answer": "Le vinaigre balsamique",
+    "incorrect_answers": [
+      "Le vinaigre de vin rouge",
+      "Le vinaigre de Xérès",
+      "Le vinaigre de cidre",
+      "Le vinaigre balsamique, vieilli trois minutes chrono"
+    ],
+    "explanation": "Le vinaigre balsamique de Modène, protégé par une IGP, est raffiné dans des fûts de tailles décroissantes et composé d'au moins 20 % de moût de raisin cuit.",
+    "source_url": "https://fr.wikipedia.org/wiki/Vinaigre_balsamique",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  }
+]
