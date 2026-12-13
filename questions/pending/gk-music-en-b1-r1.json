@@ -1,0 +1,21 @@
+[
+  {
+    "id": "musi-0053",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Who invented the glass harmonica, a musical instrument played on spinning glass bowls, in 1761?",
+    "correct_answer": "Benjamin Franklin",
+    "incorrect_answers": [
+      "Thomas Jefferson",
+      "Bartolomeo Cristofori",
+      "Antonio Stradivari",
+      "Whoever polished the chandelier"
+    ],
+    "explanation": "Benjamin Franklin invented the glass harmonica in 1761: an instrument using a series of glass bowls or goblets graduated in size to produce musical tones by friction.",
+    "source_url": "https://en.wikipedia.org/wiki/Glass_harmonica",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  }
+]
