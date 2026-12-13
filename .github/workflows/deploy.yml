@@ -43,6 +43,12 @@ jobs:
       - name: Run tests
         run: npm test
 
+      # The data-gate scripts' own harness (promote-pending sandbox runs +
+      # the question-validation ruleset unit tests): without this step the
+      # gate code only ever runs as an opaque integration step.
+      - name: Run script tests
+        run: npm run test:scripts
+
       - name: Build
         run: npm run build
 
