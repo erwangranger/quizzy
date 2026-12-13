@@ -10,15 +10,16 @@ Arguments (optional, `key=value`): `count` per language (default 10), `days` of 
 
 Let `DATE` be today's date (`YYYY-MM-DD`) and `STAMP` the same without dashes (`YYYYMMDD`).
 
-## 1. Preflight
-- `gh auth status`. If it fails, abort: "gh is not authenticated — run `gh auth login`."
+## 1. Setup checks
+- The task environment must export `GITEA_URL` (the Gitea instance base URL, e.g. `http://gitea.example:3000`) and `GITEA_TOKEN` (an access token with at least `write:repository`). Never print or log the token. Probe the API: `curl -fsS -H "Authorization: token $GITEA_TOKEN" "$GITEA_URL/api/v1/user" >/dev/null`. If either variable is unset or the probe fails, abort: "Gitea API not reachable — GITEA_URL and GITEA_TOKEN must be set in the environment and the token must be valid."
+- `git ls-remote --heads origin`. If it fails, abort: "no push access to origin — check the git credentials for the Gitea remote."
 - `git status --porcelain`. If there is any output, abort: "working tree is dirty — not touching it."
 - `git fetch origin main`, then `git switch -c news/DATE origin/main`. This works both in the main checkout and in a scheduled-task worktree, where `main` can't be checked out. Check `git branch --list news/DATE` and `git ls-remote --heads origin news/DATE`. If either prints anything, abort: "news/DATE already exists — this week's run already happened."
 
 ## 2. Context
 - Load the `quizzy-question-crafting` skill and follow it for every question.
 - Read the Phase 5 content rules in `docs/SPEC.md` §6.
-- Run `node scripts/news-context.mjs --days 90`. Every line is an existing news question. Do not write a question about the same event or fact as any of them. IDs `news-STAMP-<nn>` must not collide with any listed id (start `nn` after the highest used for `STAMP`, else at `01`). en and fr share one numbering sequence.
+- Run `node scripts/news-context.mjs --days 90`. Every line is an existing news question. Do not write a question about the same event or fact as any of them. IDs `news-STAMP-<nn>` must not collide with any listed id (start `nn` after the largest number already used for `STAMP`, else at `01`). en and fr share one numbering sequence.
 
 ## 3. Research and write
 - Use web search to find events from the last `days` days. Prefer science, space,
@@ -41,11 +42,15 @@ Let `DATE` be today's date (`YYYY-MM-DD`) and `STAMP` the same without dashes (`
 
 ## 6. Commit and open the PR
 - `git add questions/pending && git commit -m "chore(questions): pending news questions DATE"` and end the message with a blank line followed by `Co-Authored-By: Claude <noreply@anthropic.com>`.
-- `git push -u origin news/DATE`.
-- `gh pr create --base main --title "chore(questions): new current-events questions (DATE)" --body-file .git/news-pr-body.md` (write the body there first; `.git/` is never committed). The body has:
+- `git push -u origin news/DATE`. If the push fails, abort: "push to origin failed — no push access to origin."
+- Write `.git/news-pr-payload.json` (`.git/` is never committed): a JSON object with `"title"`, `"head"`, `"base"` and `"body"`. `"title"` is `chore(questions): new current-events questions (DATE)`, `"head"` is `news/DATE`, `"base"` is `main`, and `"body"` is the markdown PR body below as one JSON string. The body has:
   - One table per language: `id | question | answer | source`, with the source as a markdown link.
   - A "Dropped" list: each dropped question's id, text and the validator error.
   - The review steps: edit questions in the PR, set `reviewed: true` on the ones to keep, run `npm run promote:pending`, commit, merge.
+  - Shelf life: pending files unmerged after 4 weeks are dropped, not promoted.
+- Create the PR with the Gitea API (plain curl, no extra CLI; the token stays in the header and is never echoed):
+  `curl -fsS -X POST -H "Authorization: token $GITEA_TOKEN" -H "Content-Type: application/json" -d @.git/news-pr-payload.json "$GITEA_URL/api/v1/repos/hermes/quizzy/pulls"`
+  From the response, keep `number` and `html_url`. If the call fails, print the response body (it does not contain the token) and abort: "PR creation via the Gitea API failed."
 
 ## 7. Clean up
 - `git switch -` to return to the branch you started on. Final message: the PR URL, the counts per language and the dropped count.

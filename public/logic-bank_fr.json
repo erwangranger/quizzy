@@ -16,7 +16,7 @@
   {
     "id": "logic-fr-0002",
     "question": "Dans son village, la règle veut que chaque pluie mouille la grand-rue. Un visiteur voit la grand-rue mouillée. Que peut-on en conclure ?",
-    "correct_answer": "Rien sur la pluie ; la rue peut être mouillée pour d’autres raisons",
+    "correct_answer": "Rien ne permet de conclure qu’il a plu",
     "incorrect_answers": [
       "Il a nécessairement plu",
       "Il a probablement plu dans la nuit",
@@ -44,7 +44,7 @@
   {
     "id": "logic-fr-0004",
     "question": "Trois boîtes scellées sur une table : une rouge, une bleue, une verte. Une seule contient un prix. Indice 1 : le prix n’est pas dans la rouge. Indice 2 : le prix est dans la bleue ou dans la verte. Où est le prix ?",
-    "correct_answer": "Impossible à déterminer à partir des deux indices",
+    "correct_answer": "Impossible à déterminer",
     "incorrect_answers": [
       "Dans la boîte bleue",
       "Dans la boîte verte",
@@ -142,7 +142,7 @@
   {
     "id": "logic-fr-0011",
     "question": "Deux portes gardent une cour : l’une mène au refuge, l’autre non. Deux gardes savent laquelle ; l’un dit toujours la vérité, l’autre ment toujours. Vous pouvez poser une seule question à un seul garde. Laquelle révèle la bonne porte ?",
-    "correct_answer": "Demander à n’importe quel garde quelle porte l’autre désignerait comme sûre",
+    "correct_answer": "Demander à un garde quelle porte l’autre désignerait comme sûre",
     "incorrect_answers": [
       "Demander à un garde s’il dit la vérité",
       "Demander à un garde si la bonne porte est derrière lui",
@@ -170,7 +170,7 @@
   {
     "id": "logic-fr-0013",
     "question": "Une règle de planning dit : Ana et Ben ne sont jamais de service ensemble. Quelles combinaisons la règle autorise-t-elle un jour donné ?",
-    "correct_answer": "Ana seule, Ben seul, ou aucun des deux, mais jamais les deux",
+    "correct_answer": "Ana seule, Ben seul, ou aucun des deux, jamais les deux",
     "incorrect_answers": [
       "Exactement l’un des deux, toujours",
       "Les deux, s’ils restent à distance",
@@ -184,7 +184,7 @@
   {
     "id": "logic-fr-0014",
     "question": "Un village édicte une règle : le barbier rase tous les hommes du village qui ne se rasent pas eux-mêmes, et personne d’autre. Le barbier est un homme du village. Qu’en suit-il ?",
-    "correct_answer": "La règle se contredit, un tel barbier ne peut pas exister",
+    "correct_answer": "Un tel barbier ne peut pas exister",
     "incorrect_answers": [
       "Le barbier se rase lui-même",
       "Le barbier ne se rase pas lui-même",
@@ -240,7 +240,7 @@
   {
     "id": "logic-fr-0018",
     "question": "Un tribunal apprend qu’une empreinte partielle correspond à l’accusé, l’analyste chiffrant à 1 sur 1000000 la chance qu’un innocent quelconque corresponde. La ville compte 1000000 d’habitants, coupable inclus. Que prouve cette seule empreinte ?",
-    "correct_answer": "La correspondance est à peu près aussi probable sur un innocent que sur le coupable",
+    "correct_answer": "L’empreinte incrimine un innocent à peu près autant que le coupable",
     "incorrect_answers": [
       "L’accusé est coupable au-delà de tout doute raisonnable",
       "L’accusé est innocent, les coïncidences existent",
@@ -380,7 +380,7 @@
   {
     "id": "logic-fr-0028",
     "question": "Deux hôpitaux publient leurs taux de réussite. Globalement, l’hôpital A guérit une part plus élevée de ses patients. Mais dans chaque groupe de gravité, cas légers comme cas sévères, l’hôpital B fait mieux. Un patient dont le cas est sévère doit choisir quel hôpital ?",
-    "correct_answer": "L’hôpital B, les taux par groupe étant ceux qui s’appliquent au patient",
+    "correct_answer": "L’hôpital B ; les taux par groupe sont ceux qui s’appliquent",
     "incorrect_answers": [
       "L’hôpital A, son taux global étant plus élevé",
       "L’un ou l’autre, les chiffres s’annulant",
@@ -394,7 +394,7 @@
   {
     "id": "logic-fr-0029",
     "question": "Pendant la Seconde Guerre mondiale, des analystes cartographiaient les impacts de balles sur les bombardiers revenus de mission et proposaient de blinder les zones les plus touchées. Le statisticien Abraham Wald leur conseilla de blinder l’endroit opposé. Pourquoi ?",
-    "correct_answer": "Les avions touchés aux zones propres ne rentraient jamais, ces impacts étaient mortels",
+    "correct_answer": "Un impact sur ces zones abattait l’avion avant son retour",
     "incorrect_answers": [
       "Les impacts des zones denses étaient purement cosmétiques",
       "Les zones propres recevaient plus d’impacts en moyenne",
@@ -409,7 +409,7 @@
   {
     "id": "logic-fr-0030",
     "question": "Vingt ans dans une carrière qu’elle n’apprécie plus, Amara dit qu’elle ne peut pas partir maintenant, après être venue si loin. Que dit le raisonnement solide sur ces vingt années ?",
-    "correct_answer": "Elles sont dépensées quoi qu’il arrive et ne doivent pas guider le choix",
+    "correct_answer": "Perdues d’avance, elles ne doivent pas guider le choix",
     "incorrect_answers": [
       "Elles font du départ un gâchis",
       "Elles obligent à rester encore quelques années",
@@ -437,7 +437,7 @@
   {
     "id": "logic-fr-0032",
     "question": "Après une couverture médiatique saturée d’un crash d’avion, des voyageurs annulent leurs vols et conduisent à la place, alors que la route est bien plus risquée au kilomètre. Qu’est-ce qui a orienté leur choix ?",
-    "correct_answer": "Le crash récent et frappant venait facilement à l’esprit et gonflait le risque perçu",
+    "correct_answer": "La vivacité du crash donnait l’impression d’un vol plus risqué",
     "incorrect_answers": [
       "Ils ont mis à jour correctement sur données nouvelles",
       "Les routes deviennent plus sûres après un crash",
@@ -493,7 +493,7 @@
   {
     "id": "logic-fr-0036",
     "question": "On propose à une personne un gain certain de 500 pièces ou un pile ou face rapportant 1000 sur pile et rien sur face ; la plupart prennent le gain certain. On propose ensuite à une autre une perte certaine de 500 ou un pile ou face perdant 1000 sur pile et rien sur face ; la plupart tentent le pile ou face. Quelle tendance unique explique les deux choix ?",
-    "correct_answer": "Les pertes pèsent plus que les gains égaux, on risque donc la perte pour l’éviter",
+    "correct_answer": "La perte pèse plus que le gain égal, on joue pour l’éviter",
     "incorrect_answers": [
       "On préfère toujours le pari au certain",
       "Les deux choix se contredisent et relèvent du hasard",
@@ -522,7 +522,7 @@
   {
     "id": "logic-fr-0038",
     "question": "Une équipe planifie la rénovation d’une cuisine. La responsable promet sereinement six semaines, ignorant le chantier voisin qui a duré quatre mois. Quelle habitude de planification a produit cette promesse ?",
-    "correct_answer": "Bâtir le plan sur le meilleur des cas plutôt que sur les projets passés réels",
+    "correct_answer": "Bâtir le plan sur le meilleur des cas, pas sur le passé",
     "incorrect_answers": [
       "Surenchérir la durée par prudence",
       "Ignorer les pénalités de retard du client",
@@ -578,7 +578,7 @@
   {
     "id": "logic-fr-0042",
     "question": "Quatre fermiers partagent un pâturage. Chacun calcule qu’une vache de plus ne lui profite qu’à elle seule, tandis que le piétinement se répartit entre les quatre, et chacun ajoute des vaches jusqu’à épuisement de l’herbe. Qu’est-ce que cela illustre ?",
-    "correct_answer": "Des choix individuels rationnels peuvent détruire ensemble une ressource partagée",
+    "correct_answer": "Des choix individuellement rationnels ruinent une ressource partagée",
     "incorrect_answers": [
       "La propriété partagée surpasse toujours les parcelles privées",
       "Les fermiers devraient simplement acheter plus de terre",
@@ -620,7 +620,7 @@
   {
     "id": "logic-fr-0045",
     "question": "Un petit jeu offre trois options à un joueur, avec des gains dépendant de l’adversaire. Quoi que fasse l’adversaire, l’option C rapporte 2 pièces et l’option A en rapporte au moins 3. Que dire d’un joueur rationnel qui choisirait C ?",
-    "correct_answer": "Un joueur rationnel ne choisit jamais C, A étant meilleure quoi qu’il arrive",
+    "correct_answer": "Un joueur rationnel ne prend jamais C, A rapporte toujours plus",
     "incorrect_answers": [
       "C est le choix le plus sûr contre un adversaire malin",
       "C et A font égalité quand l’adversaire joue finement",
@@ -634,7 +634,7 @@
   {
     "id": "logic-fr-0046",
     "question": "Une urne contient exactement 50 boules rouges et 50 noires. Une seconde en contient 100 rouges ou noires dans une proportion inconnue. On paie typiquement plus pour tirer de l’urne connue, quelle que soit la couleur choisie. Que révèle ce comportement ?",
-    "correct_answer": "On tient des probabilités connues pour plus sûres que des inconnues, au-delà de ce que la logique autorise",
+    "correct_answer": "On fuit les cotes inconnues plus que la logique ne l’autorise",
     "incorrect_answers": [
       "On détecte à raison que la seconde urne est truquée",
       "L’urne connue rapporte mathématiquement mieux",
@@ -648,7 +648,7 @@
   {
     "id": "logic-fr-0047",
     "question": "Une ville côtière constate que les ventes de glaces et les noyades montent et descendent ensemble mois après mois. Quelle conclusion est solide ?",
-    "correct_answer": "Un troisième facteur, la chaleur estivale, gonfle les deux séries",
+    "correct_answer": "Un troisième facteur, la chaleur, gonfle les deux séries",
     "incorrect_answers": [
       "Les glaces causent les accidents de baignade",
       "Les noyades donnent envie de glaces",
@@ -676,7 +676,7 @@
   {
     "id": "logic-fr-0049",
     "question": "Une salle de sport affirme que ses membres sont bien plus en forme que les non-membres, donc s’inscrire remet en forme. Quelle lecture alternative la publicité escamote-t-elle ?",
-    "correct_answer": "Ceux qui valorisent déjà la santé sont ceux qui s’inscrivent",
+    "correct_answer": "Ceux qui valorisent déjà la santé s’inscrivent",
     "incorrect_answers": [
       "Les séances fonctionnent instantanément",
       "Les non-membres sont secrètement plus en forme",
@@ -690,7 +690,7 @@
   {
     "id": "logic-fr-0050",
     "question": "Un essai clinique donne le médicament à la moitié des patients et un placebo d’aspect identique à l’autre moitié, ni les patients ni le personnel ne sachant qui a reçu quoi. Que permet de conclure le bras placebo ?",
-    "correct_answer": "De combien l’amélioration dépasse ce que l’attente et le temps produisent seuls",
+    "correct_answer": "L’amélioration au-delà de l’attente et du cours naturel",
     "incorrect_answers": [
       "Que le médicament marche pour tous les participants",
       "Qu’il n’a pas d’effets secondaires",
@@ -700,5 +700,380 @@
     "explanation": "Le bras contrôle mesure la guérison due à l’attente et au cours naturel. Seul le dépassement de ce seuil s’attribue au médicament, et l’aveugle empêche les croyances de contaminer la mesure. Voilà ce qu’un bras placebo autorise réellement à inférer.",
     "lang": "fr",
     "difficulty": 2
+  },
+  {
+    "id": "logic-fr-0051",
+    "question": "En allant à Saint-Ives, je rencontre un homme ayant sept femmes, chaque femme portant sept sacs, chaque sac contenant sept chats, chaque chat ayant sept chatons : combien vont à Saint-Ives ?",
+    "correct_answer": "Un seul, le conteur qui s’y rend",
+    "incorrect_answers": [
+      "Tous, chatons et chats compris",
+      "L’homme et ses sept femmes ensemble",
+      "Tous ceux croisés sur la route",
+      "Celui qui porte tous les bagages"
+    ],
+    "explanation": "Seul le narrateur est dit aller à Saint-Ives ; tous les autres sont croisés en chemin. Additionner 2802 voyageurs, c’est tomber dans le piège de la comptine.",
+    "source_url": "https://en.wikipedia.org/wiki/As_I_was_going_to_St_Ives",
+    "lang": "fr",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-fr-0052",
+    "question": "Un tiroir ne contient que des chaussettes noires et blanches, et vous vous habillez dans le noir complet : combien de chaussettes faut-il sortir pour garantir une paire assortie ?",
+    "correct_answer": "Trois, deux couleurs imposent une paire",
+    "incorrect_answers": [
+      "Deux, en prenant une de chaque couleur",
+      "Quatre, pour garder une paire de secours",
+      "Cinq, pour garder une marge d’erreur",
+      "Une, si vous croyez en vous"
+    ],
+    "explanation": "Avec deux couleurs seulement, trois tirages contiennent forcément une paire : deux couleurs ne remplissent pas trois chaussettes sans doublon. Le principe des tiroirs garantit la paire.",
+    "source_url": "https://en.wikipedia.org/wiki/Pigeonhole_principle",
+    "lang": "fr",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-fr-0053",
+    "question": "Une plante de bureau morte pourrait être restée sans arrosage, attrapée par un champignon ou maudite par un jardinier rival, et les trois explications collent aux faits : quel principe préfère celle qui demande le moins d’hypothèses ?",
+    "correct_answer": "Le rasoir d’Occam, qui préfère peu d’hypothèses",
+    "incorrect_answers": [
+      "La loi de Murphy, qui attend le pire",
+      "Le rasoir de Hanlon, qui écarte la malveillance",
+      "Le pari de Pascal, qui couvre les deux cas",
+      "L’horticulture au ressenti, relue par les pairs"
+    ],
+    "explanation": "Le rasoir d’Occam préfère, à explication égale, celle qui exige le moins d’hypothèses. La malédiction ajoute toute une histoire sans preuve au-dessus des faits.",
+    "source_url": "https://en.wikipedia.org/wiki/Occam%27s_razor",
+    "lang": "fr",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-fr-0054",
+    "question": "Un conseiller juge le plan de circulation d’un collègue sans valeur parce que, dit-elle, il ne sait même pas conduire : où est le défaut de son argument ?",
+    "correct_answer": "Elle vise la personne, pas le plan",
+    "incorrect_answers": [
+      "Elle s’appuie sur une autorité célèbre",
+      "Elle mesure le plan à sa popularité",
+      "Elle suppose les conducteurs égoïstes",
+      "Les conseillers à vélo sont suspects"
+    ],
+    "explanation": "L’ad hominem rejette un argument en attaquant celui qui le porte plutôt que l’argument lui-même. Savoir conduire ou non ne dit rien de la qualité du plan.",
+    "source_url": "https://en.wikipedia.org/wiki/Ad_hominem",
+    "lang": "fr",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-fr-0055",
+    "question": "Un entraîneur affirme que quiconque n’est pas entièrement derrière la réforme est contre elle : quelle option ce cadre efface-t-il à tort ?",
+    "correct_answer": "Le soutien partiel, entre les deux camps",
+    "incorrect_answers": [
+      "Les membres loyaux derrière l’entraîneur",
+      "Les adversaires déclarés de la réforme",
+      "Les membres qui ne l’ont pas encore lue",
+      "Les sponsors, qui financent les deux camps"
+    ],
+    "explanation": "Présenter deux extrêmes comme seuls choix est un faux dilemme : ce cadre efface toutes les positions entre le soutien total et l’opposition.",
+    "source_url": "https://en.wikipedia.org/wiki/False_dilemma",
+    "lang": "fr",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-fr-0056",
+    "question": "Quand Mia propose de repeindre le bureau en vert, Ana répond que repeindre tout l’immeuble en vert chaque mois serait absurde, et enterre l’idée : quel coup a joué Ana ?",
+    "correct_answer": "Elle a réfuté une version que Mia n’a jamais faite",
+    "incorrect_answers": [
+      "Elle a prouvé que repeindre chaque mois coûte cher",
+      "Elle a pesé la peinture contre des réparations",
+      "Elle a testé le projet contre son vrai budget",
+      "Elle préfère l’odeur de la peinture fraîche"
+    ],
+    "explanation": "L’homme de paille réfute une version déformée de la vraie proposition. Mia parlait d’une fois en vert ; Ana a attaqué chaque mois, position que personne ne défendait.",
+    "source_url": "https://en.wikipedia.org/wiki/Straw_man",
+    "lang": "fr",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-fr-0057",
+    "question": "Une bouteille de shampooing vante une formule entièrement naturelle, donc douce et sûre : quelle hypothèse cette phrase fait-elle entrer en douceur ?",
+    "correct_answer": "Que ce qui est naturel est sans danger",
+    "incorrect_answers": [
+      "Que les mentions chimiques prédisent la qualité",
+      "Que les tests en laboratoire ont été sautés",
+      "Que les extraits de plantes coûtent moins cher",
+      "Que la bouteille sent la forêt"
+    ],
+    "explanation": "L’appel à la nature prend le naturel pour une preuve de sécurité ou de bonté. L’arsenic est entièrement naturel, et bien des composés de synthèse sont parfaitement doux.",
+    "source_url": "https://en.wikipedia.org/wiki/Appeal_to_nature",
+    "lang": "fr",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-fr-0058",
+    "question": "Le café écrit mal votre prénom sur la tasse pour le troisième jour d’affilée, et votre premier réflexe est d’y voir une pique volontaire : que suggère le rasoir de Hanlon à la place ?",
+    "correct_answer": "Y voir une erreur honnête, pas une pique",
+    "incorrect_answers": [
+      "Y voir une raison de changer de café",
+      "Y voir la preuve qu’on vous en veut aux aurores",
+      "Y voir un encouragement à commander noir",
+      "Y voir votre nouveau prénom, très chic"
+    ],
+    "explanation": "Le rasoir de Hanlon : n’attribuez jamais à la malveillance ce qu’une erreur honnête explique très bien. Un barista débordé reste une cause plus simple qu’une rancune de trois jours.",
+    "source_url": "https://en.wikipedia.org/wiki/Hanlon%27s_razor",
+    "lang": "fr",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-fr-0059",
+    "question": "Après un seul mauvais déjeuner dans une cantine nouvelle, Théo déclare que la cuisine y est toujours mauvaise : quelle erreur commet-il ?",
+    "correct_answer": "Juger tous les repas sur un seul",
+    "incorrect_answers": [
+      "Punir la cantine pour sa journée gâchée",
+      "Trop faire confiance à son propre goût",
+      "Ébruiter trop fort une opinion privée",
+      "Recommander le plat du jour quand même"
+    ],
+    "explanation": "Conclure sur tous les repas à partir d’un échantillon unique est une généralisation hâtive. Un repas est un point de données ; les cuisines et la chance varient chaque jour.",
+    "source_url": "https://en.wikipedia.org/wiki/Faulty_generalization",
+    "lang": "fr",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-fr-0060",
+    "question": "Un fermier doit faire traverser une rivière à un loup, une chèvre et un chou dans une barque qui ne porte que lui et un passager, le loup dévore la chèvre et la chèvre dévore le chou chaque fois qu’ils restent ensemble sans lui : quel est le nombre minimal de traversées ?",
+    "correct_answer": "Sept traversées",
+    "incorrect_answers": [
+      "Cinq traversées",
+      "Six traversées",
+      "Neuf traversées",
+      "Douze traversées et un laissez-passer"
+    ],
+    "explanation": "La chèvre traverse d’abord, et l’astuce que la plupart des solvants manquent consiste à la reprendre au retour. Sept traversées, quatre à l’aller et trois au retour, est le minimum connu.",
+    "source_url": "https://en.wikipedia.org/wiki/Wolf,_goat_and_cabbage_problem",
+    "lang": "fr",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-fr-0061",
+    "question": "Vous avez un bidon non gradué de 6 litres, un bidon non gradué de 9 litres et un robinet, et chaque verse doit remplir ou vider un bidon complètement : quelle quantité restera impossible à mesurer ?",
+    "correct_answer": "Exactement 4 litres",
+    "incorrect_answers": [
+      "Exactement 3 litres",
+      "Exactement 6 litres",
+      "Exactement 9 litres",
+      "De l’eau en bouteille, au magasin d’à côté"
+    ],
+    "explanation": "Les verses ne produisent que des multiples du plus grand commun diviseur des contenances, ici 3. Quatre n’en est pas un : aucune suite de verses ne l’atteindra.",
+    "source_url": "https://en.wikipedia.org/wiki/Water_pouring_puzzle",
+    "lang": "fr",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-fr-0062",
+    "question": "Trois clients paient 30 pièces pour une chambre, le gérant rend 5 pièces via le groom, qui rend 1 pièce à chacun et en garde 2, donc les clients ont payé 27 et le groom garde 2, or 27 plus 2 font 29 : où est passée la pièce manquante ?",
+    "correct_answer": "Nulle part, les deux sommes sont mélangées",
+    "incorrect_answers": [
+      "Dans la poche arrière du gérant",
+      "Dans un deuxième pourboire du groom",
+      "Dans une erreur d’arrondi de l’hôtel",
+      "Dans des frais de change, évidemment"
+    ],
+    "explanation": "Les 27 incluent déjà les 2 du groom ; les additionner encore, c’est compter deux fois. Le vrai registre : 25 à la caisse, 3 rendus et 2 gardés, soit 30.",
+    "source_url": "https://en.wikipedia.org/wiki/Missing_dollar_riddle",
+    "lang": "fr",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-fr-0063",
+    "question": "Neuf points forment un carré de trois par trois, et le défi est de les relier tous au stylo sans le lever ni revenir sur un trait : combien de traits au minimum ?",
+    "correct_answer": "Quatre traits",
+    "incorrect_answers": [
+      "Cinq traits",
+      "Six traits",
+      "Huit traits",
+      "Zéro trait, les points sont déjà amis"
+    ],
+    "explanation": "Les traits doivent sortir du carré pour attraper les rangées extérieures en quatre coups : c’est de là que vient l’expression penser hors du cadre.",
+    "source_url": "https://en.wikipedia.org/wiki/Nine_dots_puzzle",
+    "lang": "fr",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-fr-0064",
+    "question": "Un navire de musée est restauré planche par planche pendant des décennies jusqu’à ne garder aucune planche d’origine, pendant qu’un collectionneur recompose en secret les vieilles planches en une seconde coque : quelle question ce dispositif pose-t-il ?",
+    "correct_answer": "Laquelle des deux coques est le navire d’origine",
+    "incorrect_answers": [
+      "Laquelle des deux coques fait le meilleur musée",
+      "Laquelle des deux coques coûte moins à garder",
+      "Laquelle des deux coques appartient au collectionneur",
+      "Laquelle des deux flotte mieux en tempête"
+    ],
+    "explanation": "Le navire de Thésée demande si l’identité survit au remplacement intégral des pièces, et la coque recomposée rend la question aiguë : deux candidates ne peuvent pas être toutes deux le navire d’origine.",
+    "source_url": "https://en.wikipedia.org/wiki/Ship_of_Theseus",
+    "lang": "fr",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-fr-0065",
+    "question": "Dans le paradoxe de la course de Zénon, Achille ne peut jamais rattraper une tortue partie avec de l’avance : que dit l’argument au sujet de la distance qui les sépare ?",
+    "correct_answer": "Elle se coupe en une infinité de petits écarts",
+    "incorrect_answers": [
+      "Elle grandit d’une quantité fixe à chaque pas",
+      "Elle reste constante tant qu’il court",
+      "Elle ne rétrécit que si la tortue s’arrête",
+      "Elle se mesure en longueurs de tortue"
+    ],
+    "explanation": "Le paradoxe découpe l’avance en une infinité d’étapes : quand Achille atteint l’endroit où la tortue était, elle a déjà rampé plus loin. Chaque écart rétrécit, mais l’argument prétend que la course ne se termine jamais.",
+    "source_url": "https://en.wikipedia.org/wiki/Zeno%27s_paradoxes",
+    "lang": "fr",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-fr-0066",
+    "question": "Un magazine met une équipe championne en couverture, l’équipe décroche la saison suivante, et les fans accusent la couverture : quelle explication tient mieux ?",
+    "correct_answer": "Une chance extrême se répète rarement deux saisons",
+    "incorrect_answers": [
+      "La photo de couverture a distrait les joueurs",
+      "Les rivaux ont étudié les champions de près",
+      "L’argent des sponsors a nui à l’esprit d’équipe",
+      "Le magazine a gardé les chaussettes chanceuses"
+    ],
+    "explanation": "Un titre mixe le talent et la chance, et la part de chance ne se répète pas : les résultats reviennent vers la moyenne. La couverture est passée entre les deux, sans les causer.",
+    "source_url": "https://en.wikipedia.org/wiki/Regression_toward_the_mean",
+    "lang": "fr",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-fr-0067",
+    "question": "Une gérante de café passe en revue quarante plats, retient les trois mieux vendus les mardis de pluie, et vante son menu éprouvé des mardis de pluie : qu’y a-t-il de faux dans éprouvé ?",
+    "correct_answer": "Le motif a été trouvé après coup, dans les données",
+    "incorrect_answers": [
+      "Quarante plats, c’est trop peu pour juger",
+      "Les meilleures ventes perdent rarement leur avance",
+      "La pluie change ce que les gens commandent",
+      "Le menu est imprimé à l’encre invisible"
+    ],
+    "explanation": "Tracer la cible autour des impacts après avoir tiré, c’est le tireur d’élite texan : avec assez de découpes des données, un motif surgit par hasard. Le sous-ensemble éprouvé a été choisi après coup.",
+    "source_url": "https://en.wikipedia.org/wiki/Texas_sharpshooter_fallacy",
+    "lang": "fr",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-fr-0068",
+    "question": "Un golfeur déclare que personne de son club ne triche jamais, un membre est pris à falsifier sa carte de score, et le golfeur répond qu’aucun vrai membre ne tricherait jamais : qu’a fait cette réponse ?",
+    "correct_answer": "Redéfini le groupe pour esquiver le contre-exemple",
+    "incorrect_answers": [
+      "Prouvé que le membre pris s’était inscrit récemment",
+      "Montré que la plupart des membres jouent loyaux",
+      "Distingué la triche des tours de crayon",
+      "Confisqué le crayon porte-bonheur du membre"
+    ],
+    "explanation": "Ajouter vrai au groupe est un sauvetage ad hoc : le contre-exemple est exclu par définition au lieu d’être affronté. La prétention devient une tautologie qu’aucun fait ne peut toucher.",
+    "source_url": "https://en.wikipedia.org/wiki/No_true_Scotsman",
+    "lang": "fr",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-fr-0069",
+    "question": "Un libraire recommande un almanach digne de foi parce que l’almanach lui-même le déclare : où est le vice du raisonnement ?",
+    "correct_answer": "Il conclut de lui-même ce qu’il prétend prouver",
+    "incorrect_answers": [
+      "Les pages peuvent partager la même erreur",
+      "La vérification a été faite trop vite",
+      "Le manuel n’a pas été relu par un tiers",
+      "Le manuel réclame une police plus grande"
+    ],
+    "explanation": "La pétition de principe utilise la conclusion comme sa propre preuve : l’almanach garantit l’almanach. Un raisonnement circulaire peut être parfaitement cohérent et ne rien prouver.",
+    "source_url": "https://en.wikipedia.org/wiki/Begging_the_question",
+    "lang": "fr",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-fr-0070",
+    "question": "Chaque fois que l’équipe de vente atteint son objectif, la direction le relève et déclare l’effort toujours inachevé : quel est ce schéma ?",
+    "correct_answer": "Le critère de réussite s’éloigne sans cesse",
+    "incorrect_answers": [
+      "Les objectifs étaient mal fixés dès le départ",
+      "L’équipe gonflait ses prévisions initiales",
+      "Le marché récompense des buts toujours plus hauts",
+      "La direction aime les sifflets, pas les buts"
+    ],
+    "explanation": "Déplacer les buts consiste à écarter chaque exigence satisfaite en en exigeant une autre. Jugée sur une cible qui bouge après chaque atteinte, l’équipe ne peut jamais finir.",
+    "source_url": "https://en.wikipedia.org/wiki/Moving_the_goalposts",
+    "lang": "fr",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-fr-0071",
+    "question": "Quatre voyageurs franchissent de nuit un pont qui porte au plus deux personnes à la fois et exige la torche unique, mettant respectivement 1, 2, 5 et 10 minutes, chaque paire allant au rythme du plus lent : quel est le temps total minimal ?",
+    "correct_answer": "17 minutes",
+    "incorrect_answers": [
+      "19 minutes",
+      "21 minutes",
+      "15 minutes",
+      "42 minutes, plus une longue dispute"
+    ],
+    "explanation": "Les deux plus lents doivent traverser ensemble pour superposer leurs temps : 2 à l’aller, 1 au retour, 10 avec 5, 2 au retour, 2 à l’aller, soit 17. Faire passer chaque lent séparément coûte 19.",
+    "source_url": "https://en.wikipedia.org/wiki/Bridge_and_torch_problem",
+    "lang": "fr",
+    "difficulty": 3
+  },
+  {
+    "id": "logic-fr-0072",
+    "question": "Trois enfants barbouillés de boue voient tous les visages sauf le leur, la maîtresse annonce qu’au moins un visage est sale, et à chaque compte tout enfant certain de son propre visage doit avancer : exactement deux visages sont sales, à quel compte avancent-ils ?",
+    "correct_answer": "Au deuxième compte",
+    "incorrect_answers": [
+      "Au premier compte",
+      "Au troisième compte",
+      "Au quatrième compte",
+      "Quand la boue aura séché"
+    ],
+    "explanation": "Chaque enfant sale voit un visage sale et attend : si elle était propre, l’autre aurait avancé au premier compte. Personne n’avance, donc chacune sait son visage sale, et les deux avancent au deuxième.",
+    "source_url": "https://en.wikipedia.org/wiki/Induction_puzzles",
+    "lang": "fr",
+    "difficulty": 3
+  },
+  {
+    "id": "logic-fr-0073",
+    "question": "Un juge promet à un prisonnier une pendaison surprenante un jour de semaine la semaine prochaine, et le prisonnier élimine vendredi, puis jeudi, puis tous les jours restants l’un après l’autre, concluant qu’aucune pendaison ne peut le surprendre : quand elle vient mercredi, qu’a manqué sa preuve ?",
+    "correct_answer": "Sa propre déduction faisait partie du décor",
+    "incorrect_answers": [
+      "Le juge ne comptait pas tenir sa promesse",
+      "Les surprises en semaine sont nulles de droit",
+      "Le gardien a oublié d’afficher le planning",
+      "Mercredi n’est pas juridiquement un jour de semaine"
+    ],
+    "explanation": "L’induction à rebours n’efface les jours que si l’annonce reste fiable, et c’est justement la déduction du prisonnier qui rend la pendaison de mercredi surprenante. Les prédictions autoréférentes se grippent exactement ainsi.",
+    "source_url": "https://en.wikipedia.org/wiki/Unexpected_hanging_paradox",
+    "lang": "fr",
+    "difficulty": 3
+  },
+  {
+    "id": "logic-fr-0074",
+    "question": "Deux généraux campés sur deux collines ne peuvent coordonner une attaque qu’en envoyant des cavaliers à travers une vallée où ils risquent d’être capturés, et les deux armées doivent frapper ensemble ou périr seules : pourquoi aucun protocole ne peut-il garantir une attaque commune ?",
+    "correct_answer": "La dernière confirmation peut toujours se perdre",
+    "incorrect_answers": [
+      "Les cavaliers sont plus lents que l’heure d’attaque",
+      "Chaque général doute du courage de l’autre",
+      "Les défenseurs brouillent chaque signal",
+      "Un général dort jusqu’à l’après-midi"
+    ],
+    "explanation": "Tout échange fini a un dernier message dont la livraison reste incertaine pour les deux côtés : la certitude ne boucle jamais. Ce fut le premier problème prouvé insoluble en communication informatique.",
+    "source_url": "https://en.wikipedia.org/wiki/Two_Generals_Problem",
+    "lang": "fr",
+    "difficulty": 3
+  },
+  {
+    "id": "logic-fr-0075",
+    "question": "Une ville ouvre une route de liaison pour offrir aux conducteurs un raccourci par le centre, et après l’inauguration chaque trajet rallonge : qu’est-ce qui s’est allumé le jour de l’ouverture ?",
+    "correct_answer": "Chacun traquant son trajet le plus rapide",
+    "incorrect_answers": [
+      "Des feux mal réglés sur la route neuve",
+      "Une vague soudaine de nouveaux conducteurs",
+      "Des voies fermées sur les anciennes routes",
+      "Le ruban a coupé la ville en deux"
+    ],
+    "explanation": "Quand chaque conducteur prend le raccourci qui le sert, l’équilibre glisse et toutes les routes ralentissent. Le paradoxe de Braess : ajouter de la capacité peut gêner le flux qu’elle devait aider.",
+    "source_url": "https://en.wikipedia.org/wiki/Braess%27s_paradox",
+    "lang": "fr",
+    "difficulty": 3
   }
 ]

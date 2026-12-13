@@ -1,6 +1,9 @@
 import { beforeEach, describe, expect, it } from 'vitest'
 import { createPinia, setActivePinia } from 'pinia'
 import { loadAllQuestions } from '../questions/questionBank'
+import { setCustomBank } from '../customBank'
+import type { Question } from '../questions/schema'
+import { activeLocale, LANG_KEY, setLocale, t } from '../locales'
 import { peekSavedGame, useGameStore } from './store'
 
 // jsdom localStorage needs --localstorage-file; in-memory mock so the
@@ -22,6 +25,9 @@ Object.defineProperty(window, 'localStorage', {
 describe('useGameStore', () => {
   beforeEach(() => {
     storage.clear()
+    // Custom-bank module state is process-wide: never leak a bank set by one
+    // test into the pool the next test validates against.
+    setCustomBank([])
     setActivePinia(createPinia())
   })
 
@@ -91,6 +97,36 @@ describe('useGameStore', () => {
     const next = useGameStore()
     next.setSetup({ players: 2 })
     expect(next.players.map((p) => p.name)).toEqual(['Ada', 'Player 2'])
+  })
+
+  it('persists the language choice on setSetup — store and key move together (UX F13)', () => {
+    setLocale('en')
+    storage.clear()
+    const store = useGameStore()
+    // The Starter language buttons go through setSetup({ lang }): the store
+    // and the persisted key must never drift apart. Only lang persists —
+    // players, categories and count stay session state.
+    store.setSetup({ lang: 'fr', categories: [] })
+    expect(store.setup.lang).toBe('fr')
+    expect(activeLocale.value).toBe('fr')
+    expect(storage.get(LANG_KEY)).toBe('fr')
+
+    store.setSetup({ lang: 'en' })
+    expect(store.setup.lang).toBe('en')
+    expect(activeLocale.value).toBe('en')
+    expect(storage.get(LANG_KEY)).toBe('en')
+  })
+
+  it('writes nothing to the lang key when setup changes without a language (UX F13)', () => {
+    setLocale('en')
+    storage.clear()
+    const store = useGameStore()
+    // Players/categories/count are session state: touching them alone must
+    // not persist anything under the lang key.
+    store.setSetup({ players: 2, categories: ['geography'], count: 5 })
+    expect(store.setup.players).toBe(2)
+    expect(store.setup.count).toBe(5)
+    expect(storage.has(LANG_KEY)).toBe(false)
   })
 
   it('draws from the local bank with shuffled 5-way choices', () => {
@@ -421,6 +457,70 @@ describe('useGameStore', () => {
     expect(store.isGameOver).toBe(true)
   })
 
+  it('ignores Next after game over: the hidden Next cannot re-score the final round', () => {
+    const store = useGameStore()
+    store.setSetup({ players: 2 })
+    store.setMultiplayerMode('quizmaster')
+    store.setSetup({ players: 2, count: 2 })
+    store.startGame()
+    store.revealAnswer()
+    store.toggleMark(0)
+    store.toggleMark(1)
+    store.next()
+    expect(store.isGameOver).toBe(false)
+    // Final round: reveal, mark, Next. The last round ends the game without
+    // advancing: marks, revealed and playerChoices survive under the modal.
+    store.revealAnswer()
+    store.toggleMark(0)
+    store.next()
+    expect(store.isGameOver).toBe(true)
+    expect(store.round).toBe(1)
+    expect(store.revealed).toBe(true)
+    const totals = store.players.map((p) => p.score.total)
+    const historyLengths = store.players.map((p) => p.score.history.length)
+    expect(totals).not.toEqual([0, 0])
+    // A second Enter on the (hidden, still-rendered) Next button must be a
+    // no-op: no re-scored round, no doubled totals, no duplicate rows.
+    store.next()
+    expect(store.isGameOver).toBe(true)
+    expect(store.round).toBe(1)
+    expect(store.players.map((p) => p.score.total)).toEqual(totals)
+    expect(store.players.map((p) => p.score.history.length)).toEqual(historyLengths)
+  })
+
+  it('ignores Skip after game over', () => {
+    const store = useGameStore()
+    store.setSetup({ count: 2 })
+    store.startGame()
+    store.skipRound()
+    store.skipRound()
+    expect(store.isGameOver).toBe(true)
+    store.skipRound()
+    expect(store.isGameOver).toBe(true)
+    expect(store.round).toBe(1)
+  })
+
+  it('resets isGameOver in startGame and newGame', () => {
+    const store = useGameStore()
+    store.setSetup({ count: 2 })
+    store.startGame()
+    store.next()
+    store.next()
+    expect(store.isGameOver).toBe(true)
+    // Rematch (game-over modal, New Game button): a bare startGame() must
+    // not render the game-over modal over the fresh game.
+    store.startGame()
+    expect(store.isGameOver).toBe(false)
+    expect(store.currentView).toBe('app-game-board')
+    store.next()
+    store.next()
+    expect(store.isGameOver).toBe(true)
+    // Menu / New Game from the modal returns to the Starter, game over off.
+    store.newGame()
+    expect(store.isGameOver).toBe(false)
+    expect(store.currentView).toBe('app-intro')
+  })
+
   it('skips a round in pass-and-play and quizmaster modes', () => {
     const store = useGameStore()
     store.setSetup({ players: 2 })
@@ -607,6 +707,32 @@ describe('useGameStore', () => {
       expect(useGameStore().resumeGame()).toBe(false)
     })
 
+    it('resumes a save with an unknown setup.lang instead of crashing t()', () => {
+      const store = useGameStore()
+      store.startGame()
+      const raw = JSON.parse(storage.get(KEY)!)
+      raw.setup.lang = 'banana'
+      storage.set(KEY, JSON.stringify(raw))
+      // Valid in every field peekSavedGame() checks, so the save survives the
+      // peek: only the lang is coerced, the game is not discarded.
+      expect(peekSavedGame()).not.toBeNull()
+
+      setActivePinia(createPinia())
+      const fresh = useGameStore()
+      expect(fresh.resumeGame()).toBe(true)
+      // The store keeps its own lang; the unknown value never reaches
+      // setLocale, so t() keeps working (before the guard, t() crashed on
+      // messages['banana'] being undefined).
+      expect(fresh.setup.lang).toBe('en')
+      expect(['en', 'fr']).toContain(activeLocale.value)
+      expect(() => t('app.title')).not.toThrow()
+      // setLocale persists the locale under LANG_KEY (PR #107): an invalid
+      // value must never land there, and the coerced 'en' is what the resume
+      // actually persisted.
+      expect(storage.get(LANG_KEY)).toBe('en')
+      setLocale('en') // leave the shared locale as other tests found it
+    })
+
     it('keeps working when storage throws', () => {
       const ls = window.localStorage
       const boom = () => {
@@ -630,6 +756,164 @@ describe('useGameStore', () => {
           removeItem: (key: string) => void storage.delete(key),
         })
       }
+    })
+
+    it('pins every saved-game field through a write and a restore', () => {
+      const store = useGameStore()
+      // Every optional field set to a non-default value: quizmaster
+      // open-answer play, weighted scoring, a language switch, a category
+      // selection and a difficulty cap. A field dropped from writeSavedGame
+      // or resumeGame fails here; without this pin, a resumed quizmaster
+      // game leaks answers on screen and a resumed fr game renders English
+      // (BACKLOG.md P2).
+      store.setSetup({
+        lang: 'fr',
+        categories: ['geography'],
+        count: 5,
+        difficulty: 2,
+        players: 2,
+        hideChoices: true,
+        weightByDifficulty: true,
+      })
+      store.setMultiplayerMode('quizmaster')
+      store.startGame()
+
+      // Quizmaster open-answer play saves hidden choices on the draw
+      const initial = JSON.parse(storage.get(KEY)!)
+      expect(initial.hiddenChoices).toBe(true)
+
+      store.revealAnswer()
+      store.toggleMark(1)
+      // Flag rides the save; the end-to-end pool exhaustion trigger is
+      // pinned by the 'flags poolReset when the seen pool is exhausted' test
+      store.poolReset = true
+      store.saveGame()
+
+      const raw = JSON.parse(storage.get(KEY)!)
+      // Exact key set: dropping a field from writeSavedGame fails here
+      expect(Object.keys(raw).sort()).toEqual(
+        [
+          'version',
+          'questions',
+          'round',
+          'players',
+          'mode',
+          'setup',
+          'answering',
+          'playerChoices',
+          'revealed',
+          'marks',
+          'hiddenChoices',
+          'isPaused',
+          'poolReset',
+        ].sort(),
+      )
+      expect(raw.hiddenChoices).toBe(false) // revealAnswer opened the choices back up
+      expect(raw.poolReset).toBe(true)
+      expect(raw.marks).toEqual([false, true])
+      expect(raw.isPaused).toBe(true)
+      expect(raw.setup).toEqual({
+        lang: 'fr',
+        categories: ['geography'],
+        count: 5,
+        difficulty: 2,
+        players: 2,
+        hideChoices: true,
+        weightByDifficulty: true,
+      })
+
+      // Restore in a fresh store: every field lands back where it was
+      setActivePinia(createPinia())
+      const fresh = useGameStore()
+      expect(fresh.resumeGame()).toBe(true)
+      expect(fresh.currentView).toBe('app-game-board')
+      expect(fresh.setup).toEqual({
+        lang: 'fr',
+        categories: ['geography'],
+        count: 5,
+        difficulty: 2,
+        players: 2,
+        hideChoices: true,
+        weightByDifficulty: true,
+      })
+      expect(fresh.mode).toBe('quizmaster')
+      expect(fresh.hiddenChoices).toBe(false)
+      expect(fresh.poolReset).toBe(true)
+      expect(fresh.marks).toEqual([false, true])
+      expect(fresh.isPaused).toBe(true)
+      // A resumed fr game renders fr, not English
+      expect(activeLocale.value).toBe('fr')
+      setLocale('en') // leave the shared locale as other tests found it
+    })
+  })
+
+  describe('stale setup categories (#39)', () => {
+    const KEY = 'quizzy.saved-game'
+
+    const customQuestion = (n: number): Question => ({
+      id: `custom-${String(n).padStart(4, '0')}`,
+      lang: 'en',
+      category: 'custom',
+      difficulty: 1,
+      question: 'Which river flows through the Gaspé Peninsula?',
+      correct_answer: 'Saint Lawrence River',
+      incorrect_answers: ['Ottawa River', 'Hudson River', 'Richelieu River', 'A very wide creek'],
+      explanation: 'Montreal sits on an island at the confluence of the Saint Lawrence and Ottawa rivers.',
+      source_url: null,
+      as_of: null,
+      origin: 'human',
+      reviewed: true,
+    })
+
+    it('drops categories the current pool cannot supply on resumeGame', () => {
+      // A save from a custom-bank session, reopened without the bank (the
+      // installed PWA launches on start_url './' with no ?bank=): 'custom'
+      // must not survive in the setup, or Start filters to zero questions.
+      const store = useGameStore()
+      store.setSetup({ count: 2 })
+      store.startGame()
+      const raw = JSON.parse(storage.get(KEY)!)
+      raw.setup.categories = ['custom', 'science']
+      storage.set(KEY, JSON.stringify(raw))
+
+      setActivePinia(createPinia())
+      const fresh = useGameStore()
+      expect(fresh.resumeGame()).toBe(true)
+      // The resumed game still plays its saved questions...
+      expect(fresh.currentView).toBe('app-game-board')
+      expect(fresh.questions).toHaveLength(2)
+      // ...but the next draw is no longer filtered to an empty category.
+      expect(fresh.setup.categories).toEqual(['science'])
+    })
+
+    it('keeps custom when the bank is loaded in this visit', () => {
+      setCustomBank([customQuestion(1), customQuestion(2)])
+      const store = useGameStore()
+      store.setSetup({ count: 2 })
+      store.startGame()
+      const raw = JSON.parse(storage.get(KEY)!)
+      raw.setup.categories = ['custom']
+      storage.set(KEY, JSON.stringify(raw))
+
+      setActivePinia(createPinia())
+      const fresh = useGameStore()
+      expect(fresh.resumeGame()).toBe(true)
+      expect(fresh.setup.categories).toEqual(['custom'])
+    })
+
+    it('drops stale custom on newGame and startGame (rematch path)', () => {
+      const store = useGameStore()
+      store.setSetup({ categories: ['custom', 'science'] })
+      store.newGame()
+      expect(store.setup.categories).toEqual(['science'])
+
+      // Rematch from the game-over modal (resetGame + startGame): the draw
+      // must not filter to the empty custom category and die on the intro.
+      store.setSetup({ categories: ['custom'] })
+      store.startGame()
+      expect(store.currentView).toBe('app-game-board')
+      expect(store.questions.length).toBeGreaterThan(0)
+      expect(store.setup.categories).toEqual([])
     })
   })
 

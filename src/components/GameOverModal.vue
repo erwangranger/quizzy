@@ -1,5 +1,5 @@
 <template>
-  <div class="modal fade-in">
+  <div ref="dialog" class="modal fade-in" role="dialog" aria-modal="true" tabindex="-1" @keydown="onKeydown">
     <div class="container slide-in">
       <!-- Single player scores -->
       <div v-if="store.solo">
@@ -41,12 +41,88 @@
 </template>
 
 <script setup lang="ts">
-import { computed } from 'vue'
+import { computed, onMounted, ref } from 'vue'
 import { useGameStore, type Player } from '../store/store'
 import { t, categoryLabel } from '../locales'
 import type { Category } from '../questions/schema'
 
 const store = useGameStore()
+
+// Focus lands in the modal when it opens: keyboard and assistive-tech users
+// start inside the dialog instead of on the (inert) board behind it. The
+// keydown handler below keeps them in: Tab and Shift+Tab are trapped inside
+// the dialog (they wrap at its focusable ends) and Escape dismisses the
+// finished game back to the Starter, like the board's Main Menu button.
+const dialog = ref<HTMLElement | null>(null)
+onMounted(() => {
+  dialog.value?.focus()
+})
+
+// Focusable elements inside the dialog, DOM order. The New Game and Rematch
+// buttons are the only ones today; the selector stays generic so a future
+// link or field added to the modal is trapped too. Disabled buttons are
+// skipped; there are no hidden focusables (the v-if'd buttons unmount).
+const FOCUSABLE_SELECTOR =
+  'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])'
+
+function focusableElements(): HTMLElement[] {
+  const root = dialog.value
+  if (!root) return []
+  return Array.from(root.querySelectorAll<HTMLElement>(FOCUSABLE_SELECTOR))
+}
+
+// Keydown lives on the dialog root: focus starts here on mount and the trap
+// keeps it inside, so every keystroke in the modal bubbles up to it.
+function onKeydown(event: KeyboardEvent) {
+  if (event.key === 'Escape') {
+    toMenu()
+    return
+  }
+  if (event.key !== 'Tab') return
+  const focusables = focusableElements()
+  const first = focusables[0]
+  const last = focusables[focusables.length - 1]
+  if (!first || !last) {
+    // Nothing to cycle (modal without focusables): park focus on the dialog.
+    event.preventDefault()
+    return
+  }
+  const root = dialog.value
+  const active = document.activeElement
+  const inside = root !== null && active !== null && root.contains(active)
+  if (event.shiftKey) {
+    // Wrap when leaving through the top: Shift+Tab on the first focusable
+    // moves to the last. Focus on the dialog itself or escaped outside is
+    // pulled back onto the last focusable too.
+    if (active === first || active === root || !inside) {
+      event.preventDefault()
+      last.focus()
+    }
+  } else if (active === last || active === root || !inside) {
+    // Wrap when leaving through the bottom: Tab on the last focusable moves
+    // to the first. Tab on the dialog itself goes to the first focusable.
+    event.preventDefault()
+    first.focus()
+  }
+}
+
+// Escape dismisses the finished game back to the Starter, the same store
+// transition as the board's Main Menu button (Questions.vue toMenu, minus
+// that component's flag tray): resetGame + newGame, and close the About menu
+// if open. It is a dismiss, never New Game / Rematch (those draw a fresh
+// game with startGame). The isGameOver guard makes the transition
+// idempotent: a key repeat or a second Escape before the v-if'd modal
+// unmounts cannot re-run it, and this path fires no game-over handling of
+// its own (resetGame/newGame only ever clear isGameOver, never set it).
+function toMenu() {
+  if (!store.isGameOver) return
+  store.resetGame()
+  store.newGame()
+  // Close About menu if open (same as the Main Menu button's handler)
+  if (store.aboutShow) {
+    store.aboutToggle()
+  }
+}
 
 // Award message for solo mode, by correct-answer ratio (not weighted points)
 const scoreMessage = computed(() => {
@@ -106,9 +182,9 @@ function newGame(payload: boolean) {
 @use '../styles/variables' as *;
 
 button {
-  background-color: $color-med;
-  border: 2px solid $color-med;
-  color: $color-white;
+  background-color: var(--c-btn-accent);
+  border: 2px solid var(--c-btn-accent);
+  color: var(--c-on-accent);
   width: 90%;
   &:first-child {
     margin-top: 2em;
@@ -116,22 +192,22 @@ button {
 }
 
 h1, p {
-  color: $color-darkest;
+  color: var(--c-on-surface);
 }
 
 .player-name {
-  color: $color-dark;
+  color: var(--c-accent-strong);
   font-size: 1.2em;
   font-weight: bold;
   margin: 0;
 }
 
 h2 {
-  color: $color-dark;
+  color: var(--c-accent-strong);
 }
 
 h3 {
-  color: $color-darkest;
+  color: var(--c-on-surface);
   margin-top: 1em;
 }
 
@@ -149,14 +225,14 @@ h3 {
   font-size: 0.9em;
 
   li {
-    color: $color-dark;
+    color: var(--c-on-surface);
   }
 }
 
 .container {
-  background-color: $color-white;
+  background-color: var(--c-surface);
   border-radius: 25px;
-  color: $color-med;
+  color: var(--c-on-surface);
   margin-top: 4em;
   max-height: 80vh;
   overflow-y: auto;
@@ -197,9 +273,9 @@ h3 {
 
 @media (hover:hover) {
   button:hover {
-    background-color: $color-white;
-    border: 2px solid $color-med;
-    color: $color-med;
+    background-color: var(--c-surface);
+    border: 2px solid var(--c-btn-accent);
+    color: var(--c-accent-strong);
   }
 }
 

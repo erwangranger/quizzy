@@ -10,7 +10,10 @@ import { t } from '../locales'
 
 <style lang="scss" scoped>
 div {
+  background: var(--c-shade);
+  border-radius: 12px;
   margin: 0 0 1em 0;
+  padding: 0.4em 0.8em;
 }
 
 p {

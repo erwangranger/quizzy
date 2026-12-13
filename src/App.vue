@@ -1,12 +1,19 @@
 <template>
   <div class="container">
 
-    <div class="about-button" @click="store.aboutToggle()">
+    <button
+      type="button"
+      class="about-button"
+      :aria-label="t('about.menu')"
+      :aria-expanded="store.aboutShow"
+      aria-controls="about-panel"
+      @click="store.aboutToggle()"
+    >
       <transition name="fade" mode="out-in">
-        <i class="material-icons icon-menu" v-if="!store.aboutShow" key="menu">menu</i>
-        <i class="material-icons icon-close" v-else key="close">close</i>
+        <i class="material-icons icon-menu" v-if="!store.aboutShow" key="menu" aria-hidden="true">menu</i>
+        <i class="material-icons icon-close" v-else key="close" aria-hidden="true">close</i>
       </transition>
-    </div>
+    </button>
 
     <main>
       <header :class="store.currentView === 'app-intro' ? 'grow' : 'small'">
@@ -85,8 +92,7 @@ function onRefresh() {
 $header-shrink-scale: .66;
 
 header {
-  //background-color: $color-darkest;
-  color: $color-white;
+  color: var(--c-ink);
   transform: scale(1); //width: 100%;
 }
 
@@ -106,22 +112,57 @@ main {
 
 .about-button {
   align-items: center;
-  background-color: $color-darkest;
-  border: 2px solid $color-med;
+  background-color: var(--c-panel);
+  border: 2px solid var(--c-btn-accent);
   border-radius: 100%;
+  color: inherit;
   cursor: pointer;
   display: flex;
+  font: inherit;
   justify-content: center;
+  margin: 0;
+  padding: 0;
   position: fixed;
   right: .5em;
   top: .25em;
+  // The global `button` rule transitions all properties; the old div snapped
+  // instantly (e.g. theme switches recoloring var(--c-panel)). Keep that snap.
+  transition: none;
   width: 40px;
   height: 40px;
   z-index: 1000;
+
+  // The trigger was a plain div until the F4 a11y fix (real button with
+  // aria-label/aria-expanded/aria-controls). The global `button` pill rule in
+  // main.scss (padding 1em, margin .5em 0, on-surface ink, :hover recolor)
+  // would reshape and recolor the 40px circle: re-assert the div's resting
+  // look on hover/active so the visible styling does not change.
+  //
+  // Chrome's UA stylesheet boxes <button> as border-box, which would render
+  // the 40px width/height INCLUDING the 2px borders (40px circle instead of
+  // the div's 40px content + borders = 44px box). Pin the div-era sizing.
+  box-sizing: content-box;
+  appearance: none;
+  &:hover,
+  &:active {
+    background-color: var(--c-panel);
+    border: 2px solid var(--c-btn-accent);
+    color: inherit;
+  }
 }
 
 .container {
   width: 100%;
+
+  // F10 (UX review 0398a05): the page used to end flush with the viewport's
+  // bottom edge when scrolled to its end at 1280x800 — the reviewer measured
+  // a trailing empty tail with zero bottom breathing room. A bottom inset on
+  // the container gives the scrolled-to-end state visible padding below the
+  // last control (the custom-banks fold) instead of content glued to the
+  // edge. The inset cannot move the Start button (it only adds trailing
+  // space) and must stay small so it does not create a scrollbar at heights
+  // where the page fit without one.
+  padding-bottom: 2em;
 }
 
 .icon-menu,
@@ -129,16 +170,16 @@ main {
   transition: all .3s ease;
 
   &:hover {
-    color: $color-med;
+    color: var(--c-ink);
   }
 }
 
 .grow {
-  animation: grow 0.5s ease forwards; //background-color: $color-dark;
+  animation: grow 0.5s ease forwards;
 }
 
 .small {
-  animation: squeeze 0.5s ease forwards; //background-color: $color-darkest;
+  animation: squeeze 0.5s ease forwards;
 }
 
 @keyframes grow {

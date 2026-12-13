@@ -2,15 +2,25 @@ import { ref } from 'vue'
 import { customBankName } from '../customBank'
 
 export type Locale = 'en' | 'fr'
+export type LocaleKey = keyof typeof en
 
 const en = {
     'app.title': 'Quizzy 🥴',
+    'about.menu': 'Menu',
     'about.contentUpdated': 'questions updated {date}',
+    'about.questionCount': '{n} questions',
     'about.source': 'Source on GitHub',
     'about.customQuizzes': 'Custom quizzes',
     'about.creditLead': 'Quizzy started life as a fork of',
     'about.issues': 'Report an issue',
     'about.resetSeen': 'Reset question history',
+    'about.schemeLead': 'Colour scheme',
+    'scheme.default': 'Quizzy classic',
+    'scheme.dark': 'Dark',
+    'scheme.contrast': 'High contrast',
+    'scheme.ocean': 'Ocean',
+    'scheme.sunset': 'Sunset',
+    'scheme.grape': 'Grape',
     'about.creditName': "Christopher Murphy's open-source quiz app",
     'about.installLead': 'Quizzy is a progressive web app: add it to your home screen or desktop for full-screen play, even offline. How to install it:',
     'about.installChrome': 'Chrome/Edge (Android/Desktop): a banner appears when you visit the site — tap "Add to Quizzy".',
@@ -27,6 +37,16 @@ const en = {
     'starter.difficulty': 'Difficulty',
     'difficulty.any': 'Any',
     'starter.questionCount': 'Number of Questions',
+    'starter.customDeck': 'Custom banks',
+    'starter.customFile': 'Choose a .json file',
+    'starter.customPaste': '…or paste deck JSON here',
+    'starter.customLoad': 'Load deck',
+    'starter.customShipped': 'Pre-made banks',
+    'starter.customOwn': 'Your own deck',
+    'starter.customLoading': 'Loading bank…',
+    'starter.customLoaded': 'Loaded {n} questions',
+    'starter.customLoadedOne': 'Loaded 1 question',
+    'starter.customFailed': 'No questions loaded',
     'starter.chooseCategory': 'Choose Category',
     'starter.allCategories': 'All Categories',
     'starter.categoriesSelected': 'selected',
@@ -40,6 +60,7 @@ const en = {
     'category.food-drink': 'Food & Drink',
     'category.technology': 'Technology',
     'category.recent-news': 'Recent News',
+    'category.course-materials': 'Course materials',
     'category.custom': 'Custom',
     'questions.next': 'Next',
     'questions.reveal': 'Reveal',
@@ -94,11 +115,20 @@ const en = {
 
 const fr: Record<keyof typeof en, string> = {
     'app.title': 'Quizzy 🥴',
+    'about.menu': 'Menu',
     'about.contentUpdated': 'questions mises à jour le {date}',
+    'about.questionCount': '{n} questions',
     'about.source': 'Source sur GitHub',
     'about.customQuizzes': 'Quiz personnalisés',
     'about.issues': 'Signaler un problème',
     'about.resetSeen': "Réinitialiser l'historique des questions",
+    'about.schemeLead': 'Thème de couleurs',
+    'scheme.default': 'Quizzy classique',
+    'scheme.dark': 'Sombre',
+    'scheme.contrast': 'Contraste élevé',
+    'scheme.ocean': 'Océan',
+    'scheme.sunset': 'Coucher de soleil',
+    'scheme.grape': 'Raisin',
     'about.creditLead': 'Quizzy a commencé comme un fork de',
     'about.creditName': "l'app quiz open source de Christopher Murphy",
     'about.installLead': "Quizzy est une application web progressive (PWA) : ajoutez-la à votre écran d'accueil ou à votre bureau pour jouer en plein écran, même hors ligne. Voici comment l'installer :",
@@ -116,6 +146,16 @@ const fr: Record<keyof typeof en, string> = {
     'starter.difficulty': 'Difficulté',
     'difficulty.any': 'Toutes',
     'starter.questionCount': 'Nombre de questions',
+    'starter.customDeck': 'Quiz personnalisés',
+    'starter.customFile': 'Choisir un fichier .json',
+    'starter.customPaste': '… ou collez le JSON du quiz ici',
+    'starter.customLoad': 'Charger le quiz',
+    'starter.customShipped': 'Quiz prêts à l\'emploi',
+    'starter.customOwn': 'Votre propre quiz',
+    'starter.customLoading': 'Chargement du quiz…',
+    'starter.customLoaded': '{n} questions chargées',
+    'starter.customLoadedOne': '1 question chargée',
+    'starter.customFailed': 'Aucune question chargée',
     'starter.chooseCategory': 'Choisir une catégorie',
     'starter.allCategories': 'Toutes les catégories',
     'starter.categoriesSelected': 'sélectionnées',
@@ -129,6 +169,7 @@ const fr: Record<keyof typeof en, string> = {
     'category.food-drink': 'Cuisine et boissons',
     'category.technology': 'Technologie',
     'category.recent-news': 'Actualités récentes',
+    'category.course-materials': 'Supports de cours',
     'questions.next': 'Suivant',
     'questions.reveal': 'Révéler',
     'questions.skip': 'Passer',
@@ -187,10 +228,54 @@ const messages: Record<Locale, Record<keyof typeof en, string>> = { en, fr }
 // The store sets it when the language selection changes; defaults to 'en'.
 export const activeLocale = ref<Locale>('en')
 
+// A11y (UX review F2): keep the document's language metadata in step with the
+// active locale. Screen readers switch pronunciation rules on <html lang>, so
+// a French session must never keep lang="en", and the tab title must carry
+// the localized app title. main.ts wires this onto activeLocale with an
+// immediate, sync watch: immediate applies the boot locale before first
+// render, sync lands every later switch in the same tick as the click.
+// index.html keeps lang="en" as the static pre-JS default.
+export function syncDocumentLocale(): void {
+  document.documentElement.lang = activeLocale.value
+  document.title = t('app.title')
+}
+
 export function setLocale(locale: Locale): void {
   activeLocale.value = locale
-  // Screen readers pick pronunciation from <html lang>
-  if (typeof document !== 'undefined') document.documentElement.lang = locale
+  try {
+    window.localStorage.setItem(LANG_KEY, locale)
+  } catch {
+    // Storage unavailable (private mode, quota): the choice just won't
+    // survive a reload. The game keeps working in the chosen language.
+  }
+}
+
+// Language persistence (UX review F13): the chosen language survives a
+// reload. Same pattern as the colour scheme in theme.ts: one localStorage
+// key, guarded writes, validated reads that fall back to 'en'. Only the
+// language persists — players, categories and count stay session state.
+export const LANG_KEY = 'quizzy.lang'
+
+// The persisted language, or 'en' when storage is unavailable, empty, or
+// holds anything that is not a shipped locale. Corrupt values are ignored,
+// never thrown on: the game must always boot.
+export function storedLang(): Locale {
+  try {
+    const raw = window.localStorage.getItem(LANG_KEY)
+    return raw === 'en' || raw === 'fr' ? raw : 'en'
+  } catch {
+    return 'en'
+  }
+}
+
+// Boot restore (main.ts, before any store state is built): reactivate the
+// persisted locale so localized defaults (player names) and the first render
+// use it. Read-only by design: the persisted key is written by setLocale,
+// never here. Returns the restored locale; 'en' means nothing to restore.
+export function restoreLang(): Locale {
+  const lang = storedLang()
+  if (lang !== 'en') activeLocale.value = lang
+  return lang
 }
 
 export function t(key: keyof typeof en, params?: Record<string, string | number>): string {
@@ -201,6 +286,13 @@ export function t(key: keyof typeof en, params?: Record<string, string | number>
     }
   }
   return text
+}
+
+// starter.customLoaded has a singular form ("Loaded 1 question" / "1 question
+// chargée"); t() does plain placeholder substitution with no plural support,
+// so the count check lives here (issue #51).
+export function customLoadedStatus(n: number): string {
+  return n === 1 ? t('starter.customLoadedOne') : t('starter.customLoaded', { n })
 }
 
 // Category display name: localized when a key exists, raw slug otherwise

@@ -3695,7 +3695,7 @@
     "incorrect_answers": [
       "Billie Jean",
       "Thriller",
-      "Sweet Dreams",
+      "Sweet Dreams (Are Made of This)",
       "The channel's dial-up modem tone"
     ],
     "explanation": "The Buggles opened MTV's first broadcast on August 1, 1981. The song, written in 1979 by Trevor Horn and Geoff Downes with Bruce Woolley, had already topped the UK chart two years earlier.",
@@ -3713,7 +3713,7 @@
     "correct_answer": "Dilwale Dulhania Le Jayenge",
     "incorrect_answers": [
       "Mother India",
-      "Sholay",
+      "Lagaan: Once Upon a Time in India",
       "Mughal-e-Azam",
       "A soap opera about the ticket booth"
     ],
@@ -3804,7 +3804,7 @@
     "lang": "en",
     "category": "geography",
     "difficulty": 1,
-    "question": "Which is the largest lake in Africa by surface area?",
+    "question": "Which is the largest lake in Africa?",
     "correct_answer": "Lake Victoria",
     "incorrect_answers": [
       "Lake Tanganyika",
@@ -4852,8 +4852,8 @@
     "question": "Which 1920 silent horror film, famous for its distorted painted sets and a twist ending inside an asylum, is a landmark of German Expressionist cinema?",
     "correct_answer": "The Cabinet of Dr. Caligari",
     "incorrect_answers": [
-      "Nosferatu",
-      "The Golem",
+      "Nosferatu: A Symphony of Horror",
+      "The Golem: How He Came into the World",
       "Waxworks",
       "A crooked town drawing"
     ],
@@ -8517,7 +8517,7 @@
     "category": "technology",
     "difficulty": 1,
     "question": "What does a firewall do in a computer network?",
-    "correct_answer": "Filters traffic between networks",
+    "correct_answer": "Filters network traffic",
     "incorrect_answers": [
       "Cools the processors",
       "Stores backup copies",
@@ -8643,5 +8643,1430 @@
     "as_of": null,
     "origin": "claude",
     "reviewed": true
+  },
+  {
+    "as_of": null,
+    "category": "geography",
+    "correct_answer": "Istanbul",
+    "difficulty": 1,
+    "explanation": "Istanbul sits on both sides of the Bosporus, so the city lies partly in Europe and partly in Asia.",
+    "id": "geo-0084",
+    "incorrect_answers": [
+      "Cairo",
+      "Athens",
+      "Lisbon",
+      "The land bridge to Narnia"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which major city straddles the Bosporus strait, giving it a foothold on two continents?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Istanbul"
+  },
+  {
+    "as_of": null,
+    "category": "geography",
+    "correct_answer": "The Arctic Ocean",
+    "difficulty": 1,
+    "explanation": "The Arctic Ocean covers roughly 14 million square kilometres around the North Pole, less than any of the other four.",
+    "id": "geo-0085",
+    "incorrect_answers": [
+      "The Indian Ocean",
+      "The Southern Ocean",
+      "The Atlantic Ocean",
+      "The ocean in my cereal bowl"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which of the world's five oceans is the smallest?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Arctic_Ocean"
+  },
+  {
+    "as_of": null,
+    "category": "geography",
+    "correct_answer": "K2",
+    "difficulty": 2,
+    "explanation": "K2, on the Pakistan-China border, rises 8,611 metres, second only to Everest among the world's fourteen 8,000-metre peaks.",
+    "id": "geo-0086",
+    "incorrect_answers": [
+      "Kangchenjunga",
+      "Lhotse",
+      "Makalu",
+      "Second Base"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Mount Everest is the highest mountain on Earth; which peak ranks second?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/K2"
+  },
+  {
+    "as_of": null,
+    "category": "geography",
+    "correct_answer": "The Antarctic Desert",
+    "difficulty": 2,
+    "explanation": "The Antarctic Desert, mostly polar ice and tundra, covers about 14.2 million square kilometres, ahead of the Arctic Desert.",
+    "id": "geo-0087",
+    "incorrect_answers": [
+      "The Arctic Desert",
+      "The Arabian Desert",
+      "The Gobi Desert",
+      "The sandpit behind my primary school"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "The Sahara is the largest hot desert, but which desert is the largest on Earth?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/List_of_deserts_by_area"
+  },
+  {
+    "as_of": null,
+    "category": "geography",
+    "correct_answer": "The Vistula",
+    "difficulty": 2,
+    "explanation": "The Vistula rises in southern Poland, flows through Krakow and Warsaw, and empties into the Baltic near Gdansk.",
+    "id": "geo-0088",
+    "incorrect_answers": [
+      "The Oder",
+      "The Elbe",
+      "The Dnieper",
+      "The world's longest garden moat"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which river, the longest in Poland, flows through Warsaw on its way to the Baltic Sea?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Vistula"
+  },
+  {
+    "as_of": null,
+    "category": "geography",
+    "correct_answer": "The Tigris",
+    "difficulty": 2,
+    "explanation": "Baghdad grew up on the Tigris, the eastern of Mesopotamia's two great rivers, while the Euphrates passes farther west.",
+    "id": "geo-0089",
+    "incorrect_answers": [
+      "The Euphrates",
+      "The Jordan",
+      "The Orontes",
+      "The mighty kitchen faucet"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Baghdad, the capital of Iraq, sits on the banks of which river?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Tigris"
+  },
+  {
+    "as_of": null,
+    "category": "geography",
+    "correct_answer": "The International Date Line",
+    "difficulty": 2,
+    "explanation": "The International Date Line zigzags along roughly the 180th meridian, so ships crossing it skip or repeat a calendar day.",
+    "id": "geo-0090",
+    "incorrect_answers": [
+      "The Prime Meridian",
+      "The Tropic of Cancer",
+      "The Equator",
+      "The line at the DMV"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Crossing which imaginary line in the Pacific Ocean changes the calendar date by a day?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/International_Date_Line"
+  },
+  {
+    "as_of": null,
+    "category": "geography",
+    "correct_answer": "South Africa",
+    "difficulty": 3,
+    "explanation": "South Africa splits its government between Pretoria (executive), Cape Town (legislative) and Bloemfontein (judicial).",
+    "id": "geo-0091",
+    "incorrect_answers": [
+      "Nigeria",
+      "Kenya",
+      "Ethiopia",
+      "The Republic of My Backyard"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which country runs its government from three official capital cities, one each for executive, legislative and judicial power?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/South_Africa"
+  },
+  {
+    "as_of": null,
+    "category": "geography",
+    "correct_answer": "Sweden",
+    "difficulty": 3,
+    "explanation": "Sweden tops the count with about 267,570 islands, most of them small and uninhabited, ahead of Norway and Finland.",
+    "id": "geo-0092",
+    "incorrect_answers": [
+      "Norway",
+      "Finland",
+      "Indonesia",
+      "The Netherlands (they counted twice)"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which European country claims the most islands of any nation on Earth, over a quarter of a million of them?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/List_of_countries_by_number_of_islands"
+  },
+  {
+    "as_of": null,
+    "category": "geography",
+    "correct_answer": "La Paz",
+    "difficulty": 3,
+    "explanation": "La Paz, the seat of Bolivia's government, stands about 3,650 metres above sea level in an Andean valley.",
+    "id": "geo-0093",
+    "incorrect_answers": [
+      "Quito",
+      "Kathmandu",
+      "Lhasa",
+      "The top bunk of the Andes"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Bolivia's government sits in which city, the world's highest administrative capital at roughly 3,650 metres?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/La_Paz"
+  },
+  {
+    "as_of": null,
+    "category": "history",
+    "correct_answer": "Hadrian's Wall",
+    "difficulty": 1,
+    "explanation": "Hadrian's Wall marked the northern frontier of Roman Britain; the shorter Antonine Wall in Scotland was occupied only briefly.",
+    "id": "hist-0084",
+    "incorrect_answers": [
+      "The Antonine Wall",
+      "Offa's Dyke",
+      "Great Wall of China",
+      "A very ambitious picket fence"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Construction of which fortified wall across northern England began in AD 122 under the Roman emperor Hadrian?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Hadrian%27s_Wall"
+  },
+  {
+    "as_of": null,
+    "category": "history",
+    "correct_answer": "The Inca",
+    "difficulty": 1,
+    "explanation": "Machu Picchu was built around 1450 for the Inca emperor Pachacuti and was brought to world attention by Hiram Bingham in 1911.",
+    "id": "hist-0085",
+    "incorrect_answers": [
+      "The Aztec",
+      "The Maya",
+      "The Olmec",
+      "A very motivated llama collective"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "The stone citadel of Machu Picchu, perched high in the Peruvian Andes, was built by which civilization?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Machu_Picchu"
+  },
+  {
+    "as_of": null,
+    "category": "history",
+    "correct_answer": "China",
+    "difficulty": 1,
+    "explanation": "Court official Cai Lun refined papermaking from bark and rags around AD 105 in Han China, centuries before the craft reached Europe.",
+    "id": "hist-0086",
+    "incorrect_answers": [
+      "Egypt",
+      "Greece",
+      "India",
+      "Papyrus Industries"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Paper, as we know it today, was first made during the Han dynasty in which country?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/History_of_paper"
+  },
+  {
+    "as_of": null,
+    "category": "history",
+    "correct_answer": "1620",
+    "difficulty": 2,
+    "explanation": "The Mayflower carried 102 passengers across the Atlantic in 1620; the settlers founded Plymouth Colony on the New England coast.",
+    "id": "hist-0087",
+    "incorrect_answers": [
+      "1588",
+      "1607",
+      "1666",
+      "At half past four"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "In which year did the Mayflower reach North America, anchoring near what became Plymouth, Massachusetts?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Mayflower"
+  },
+  {
+    "as_of": null,
+    "category": "history",
+    "correct_answer": "Elizabeth I",
+    "difficulty": 2,
+    "explanation": "Elizabeth I hesitated for months before ordering Mary's execution at Fotheringhay Castle, removing a rallying figure for Catholic plots.",
+    "id": "hist-0088",
+    "incorrect_answers": [
+      "Mary I",
+      "Anne",
+      "Victoria",
+      "The queen who said no comment"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which English queen signed the death warrant that sent her cousin Mary, Queen of Scots, to the scaffold in 1587?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Mary,_Queen_of_Scots"
+  },
+  {
+    "as_of": null,
+    "category": "history",
+    "correct_answer": "HMS Beagle",
+    "difficulty": 2,
+    "explanation": "Darwin spent nearly five years aboard HMS Beagle on its second voyage, and the specimens he gathered shaped On the Origin of Species.",
+    "id": "hist-0089",
+    "incorrect_answers": [
+      "HMS Victory",
+      "HMS Endeavour",
+      "HMS Bounty",
+      "The Love Boat"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Charles Darwin developed his theory of evolution after serving as naturalist on which survey ship?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/HMS_Beagle"
+  },
+  {
+    "as_of": null,
+    "category": "history",
+    "correct_answer": "Joseph Stalin",
+    "difficulty": 2,
+    "explanation": "Stalin outmanoeuvred Trotsky and other rivals after Lenin's death, turning the post of General Secretary into total control by the late 1920s.",
+    "id": "hist-0090",
+    "incorrect_answers": [
+      "Leon Trotsky",
+      "Nikita Khrushchev",
+      "Vyacheslav Molotov",
+      "Lenin's vengeful ghost"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which Soviet leader consolidated power after Lenin's death in 1924 and ruled until 1953?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Joseph_Stalin"
+  },
+  {
+    "as_of": null,
+    "category": "history",
+    "correct_answer": "The Ottoman Empire",
+    "difficulty": 2,
+    "explanation": "Suleiman led the Ottoman Empire to its peak, pushing its borders from Hungary to Persia while codifying its laws.",
+    "id": "hist-0091",
+    "incorrect_answers": [
+      "The Persian Empire",
+      "The Mughal Empire",
+      "The Byzantine Empire",
+      "The Ottoman footstool kingdom"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Suleiman the Magnificent, who reigned from 1520 to 1566, led which empire to the height of its power?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Suleiman_the_Magnificent"
+  },
+  {
+    "as_of": null,
+    "category": "history",
+    "correct_answer": "Richard III",
+    "difficulty": 3,
+    "explanation": "Richard III died in combat at Bosworth, the last English king killed in battle, as Henry Tudor seized the throne.",
+    "id": "hist-0092",
+    "incorrect_answers": [
+      "Henry VI",
+      "Edward IV",
+      "Richard II",
+      "King Kong"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which English king was killed at the Battle of Bosworth Field in 1485, ending the Plantagenet dynasty?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Richard_III_of_England"
+  },
+  {
+    "as_of": null,
+    "category": "history",
+    "correct_answer": "The American Revolutionary War",
+    "difficulty": 3,
+    "explanation": "In the 1783 Treaty of Paris, Britain recognized the United States of America as an independent nation.",
+    "id": "hist-0093",
+    "incorrect_answers": [
+      "The French and Indian War",
+      "The Seven Years' War",
+      "The War of 1812",
+      "The war on homework"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which conflict did the 1783 Treaty of Paris formally bring to an end?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Treaty_of_Paris_(1783)"
+  },
+  {
+    "as_of": null,
+    "category": "science",
+    "correct_answer": "Jupiter",
+    "difficulty": 1,
+    "explanation": "Jupiter's mass is more than twice that of all the other planets combined, about 318 Earth masses.",
+    "id": "scie-0068",
+    "incorrect_answers": [
+      "Saturn",
+      "Neptune",
+      "Uranus",
+      "Jupyter, its cousin"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which is the biggest planet in orbit around the sun?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Jupiter"
+  },
+  {
+    "as_of": null,
+    "category": "science",
+    "correct_answer": "Isaac Newton",
+    "difficulty": 1,
+    "explanation": "Newton's Principia set out the laws of motion and universal gravitation, founding classical mechanics.",
+    "id": "scie-0069",
+    "incorrect_answers": [
+      "Galileo Galilei",
+      "Johannes Kepler",
+      "Nikola Tesla",
+      "Sir Mix-a-Lot"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which scientist laid out the three laws of motion in his 1687 Principia Mathematica?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion"
+  },
+  {
+    "as_of": null,
+    "category": "science",
+    "correct_answer": "Earthquakes",
+    "difficulty": 1,
+    "explanation": "Richter's logarithmic scale, presented in his landmark 1935 paper, compares the amplitude of seismic waves recorded during earthquakes.",
+    "id": "scie-0070",
+    "incorrect_answers": [
+      "Hurricanes",
+      "Tornadoes",
+      "Volcanic eruptions",
+      "How strongly the ground disagrees with you"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "The Richter scale, developed in 1935, measures the magnitude of what?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Richter_scale"
+  },
+  {
+    "as_of": null,
+    "category": "science",
+    "correct_answer": "118",
+    "difficulty": 2,
+    "explanation": "The four newest elements, named by 2016, completed the table's seventh row with oganesson, a superheavy noble gas.",
+    "id": "scie-0071",
+    "incorrect_answers": [
+      "92",
+      "104",
+      "112",
+      "All of them, and then some"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "How many chemical elements does the periodic table currently contain?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Periodic_table"
+  },
+  {
+    "as_of": null,
+    "category": "science",
+    "correct_answer": "The cerebellum",
+    "difficulty": 2,
+    "explanation": "The cerebellum, tucked under the cerebrum, fine-tunes motor control, posture and balance.",
+    "id": "scie-0072",
+    "incorrect_answers": [
+      "The cerebrum",
+      "The hippocampus",
+      "The hypothalamus",
+      "The thinking squishy part"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which part of the brain coordinates balance and fine movement?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Cerebellum"
+  },
+  {
+    "as_of": null,
+    "category": "science",
+    "correct_answer": "The chloroplast",
+    "difficulty": 2,
+    "explanation": "Chloroplasts hold the green pigment chlorophyll, which captures sunlight to turn water and carbon dioxide into sugars.",
+    "id": "scie-0073",
+    "incorrect_answers": [
+      "The mitochondrion",
+      "The nucleus",
+      "The ribosome",
+      "The photosynthetic shredder"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Photosynthesis in plant cells takes place inside which organelle?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Chloroplast"
+  },
+  {
+    "as_of": null,
+    "category": "science",
+    "correct_answer": "Deoxyribonucleic acid",
+    "difficulty": 2,
+    "explanation": "The name describes DNA's sugar, deoxyribose, and its home in the cell nucleus, where it stores genetic instructions.",
+    "id": "scie-0074",
+    "incorrect_answers": [
+      "Dinucleic oxyribose acid",
+      "Deoxyribose nuclear acid",
+      "Diribonucleic acid",
+      "Definitely Not Acid"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "The acronym DNA is short for which full name?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/DNA"
+  },
+  {
+    "as_of": null,
+    "category": "science",
+    "correct_answer": "Sirius",
+    "difficulty": 2,
+    "explanation": "Sirius, the Dog Star in Canis Major, shines brightest at about 8.6 light-years away; Polaris leads only the navigational stars.",
+    "id": "scie-0075",
+    "incorrect_answers": [
+      "Polaris",
+      "Betelgeuse",
+      "Vega",
+      "The one from Harry Potter"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which star is the brightest in Earth's night sky?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Sirius"
+  },
+  {
+    "as_of": null,
+    "category": "science",
+    "correct_answer": "Zero",
+    "difficulty": 3,
+    "explanation": "A shark's skeleton is made entirely of cartilage, the flexible material that also shapes your ears and nose.",
+    "id": "scie-0076",
+    "incorrect_answers": [
+      "One",
+      "Three",
+      "Four",
+      "A skeleton crew"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "How many bones are in a shark's skeleton?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Shark"
+  },
+  {
+    "as_of": null,
+    "category": "science",
+    "correct_answer": "The elephant",
+    "difficulty": 3,
+    "explanation": "Elephant calves develop for about 22 months, the longest gestation of any land mammal.",
+    "id": "scie-0077",
+    "incorrect_answers": [
+      "The blue whale",
+      "The giraffe",
+      "The orangutan",
+      "The one who is just running late"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which land mammal has the longest pregnancy, at around 22 months?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Elephant"
+  },
+  {
+    "as_of": null,
+    "category": "arts-literature",
+    "correct_answer": "The Louvre",
+    "difficulty": 1,
+    "explanation": "The Mona Lisa has hung in the Louvre since 1797 and now greets millions of visitors a year behind protective glass.",
+    "id": "arts-0068",
+    "incorrect_answers": [
+      "The Prado",
+      "The Uffizi",
+      "The Hermitage",
+      "The Louvre 2 in Las Vegas"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which Paris museum displays the Mona Lisa?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Louvre"
+  },
+  {
+    "as_of": null,
+    "category": "arts-literature",
+    "correct_answer": "Homer",
+    "difficulty": 1,
+    "explanation": "Homer's two epics anchored Greek education; whether a single poet named Homer actually existed is still debated.",
+    "id": "arts-0069",
+    "incorrect_answers": [
+      "Virgil",
+      "Sophocles",
+      "Hesiod",
+      "Homer Simpson"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Ancient Greek tradition credits which poet with composing both the Iliad and the Odyssey?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Homer"
+  },
+  {
+    "as_of": null,
+    "category": "arts-literature",
+    "correct_answer": "Charlotte Brontë",
+    "difficulty": 1,
+    "explanation": "Charlotte Brontë hid behind Currer Bell; her sisters Emily and Anne published as Ellis and Acton Bell.",
+    "id": "arts-0070",
+    "incorrect_answers": [
+      "Emily Brontë",
+      "Anne Brontë",
+      "Mary Shelley",
+      "Brontë-saurus"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Who wrote the 1847 novel Jane Eyre, published under the pen name Currer Bell?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Jane_Eyre"
+  },
+  {
+    "as_of": null,
+    "category": "arts-literature",
+    "correct_answer": "Leo Tolstoy",
+    "difficulty": 2,
+    "explanation": "Tolstoy wove fictional families into Napoleon's 1812 invasion of Russia across roughly 1,200 pages.",
+    "id": "arts-0071",
+    "incorrect_answers": [
+      "Fyodor Dostoevsky",
+      "Anton Chekhov",
+      "Ivan Turgenev",
+      "War, what is it good for"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Who wrote the sprawling Russian epic War and Peace, published in the 1860s?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/War_and_Peace"
+  },
+  {
+    "as_of": null,
+    "category": "arts-literature",
+    "correct_answer": "Hans Christian Andersen",
+    "difficulty": 2,
+    "explanation": "Andersen's melancholy mermaid appeared in 1837; Grimm and Perrault collected other tales, and Lindgren later created Pippi Longstocking.",
+    "id": "arts-0072",
+    "incorrect_answers": [
+      "The Brothers Grimm",
+      "Charles Perrault",
+      "Astrid Lindgren",
+      "Ariel's ghostwriter"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which Danish author wrote the fairy tale The Little Mermaid, published in 1837?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/The_Little_Mermaid"
+  },
+  {
+    "as_of": null,
+    "category": "arts-literature",
+    "correct_answer": "Sandro Botticelli",
+    "difficulty": 2,
+    "explanation": "Botticelli painted The Birth of Venus around 1485; it now hangs in the Uffizi in Florence.",
+    "id": "arts-0073",
+    "incorrect_answers": [
+      "Raphael",
+      "Titian",
+      "Donatello",
+      "Venus Williams"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Who painted The Birth of Venus, the Renaissance canvas of the goddess arriving ashore on a shell?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/The_Birth_of_Venus"
+  },
+  {
+    "as_of": null,
+    "category": "arts-literature",
+    "correct_answer": "Fyodor Dostoevsky",
+    "difficulty": 2,
+    "explanation": "Dostoevsky serialized Crime and Punishment in 1866, following Raskolnikov's guilt after killing a pawnbroker.",
+    "id": "arts-0074",
+    "incorrect_answers": [
+      "Leo Tolstoy",
+      "Vladimir Nabokov",
+      "Boris Pasternak",
+      "The punishment and crime, reversed"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which Russian author opened Crime and Punishment with the student Raskolnikov plotting a murder?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Crime_and_Punishment"
+  },
+  {
+    "as_of": null,
+    "category": "arts-literature",
+    "correct_answer": "M. C. Escher",
+    "difficulty": 3,
+    "explanation": "Escher's mathematically playful prints, such as Relativity and Ascending and Descending, bend perspective into impossible loops.",
+    "id": "arts-0075",
+    "incorrect_answers": [
+      "Piet Mondrian",
+      "Rembrandt",
+      "Johannes Vermeer",
+      "Escherichia coli"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which Dutch graphic artist became famous for staircases that climb in circles and birds that tessellate into tiles?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/M._C._Escher"
+  },
+  {
+    "as_of": null,
+    "category": "arts-literature",
+    "correct_answer": "Chinua Achebe",
+    "difficulty": 3,
+    "explanation": "Achebe's Things Fall Apart, set in a fictional Igbo village, became the most widely read work of African literature.",
+    "id": "arts-0076",
+    "incorrect_answers": [
+      "Wole Soyinka",
+      "Ngugi wa Thiong'o",
+      "J. M. Coetzee",
+      "Okonkwo himself"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which Nigerian novelist's 1958 debut, Things Fall Apart, follows Okonkwo through the arrival of colonial rule?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Things_Fall_Apart"
+  },
+  {
+    "as_of": null,
+    "category": "entertainment",
+    "correct_answer": "The Matrix",
+    "difficulty": 1,
+    "explanation": "The Matrix, directed by the Wachowskis, made the red pill shorthand for choosing uncomfortable truth over comfortable illusion.",
+    "id": "ente-0064",
+    "incorrect_answers": [
+      "Inception",
+      "Blade Runner",
+      "Total Recall",
+      "The Mattress"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "In which 1999 film does hacker Neo choose between the red pill and the blue pill?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/The_Matrix"
+  },
+  {
+    "as_of": null,
+    "category": "entertainment",
+    "correct_answer": "James Bond",
+    "difficulty": 1,
+    "explanation": "Ian Fleming introduced Commander James Bond in the 1953 novel Casino Royale.",
+    "id": "ente-0065",
+    "incorrect_answers": [
+      "Jason Bourne",
+      "Jack Ryan",
+      "Austin Powers",
+      "Agent 008, the disapproved one"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which fictional British secret agent carries the code number 007?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/James_Bond"
+  },
+  {
+    "as_of": null,
+    "category": "entertainment",
+    "correct_answer": "Finding Nemo",
+    "difficulty": 1,
+    "explanation": "Finding Nemo won the Oscar for Best Animated Feature and sent Marlin and Dory across the ocean in search of one small clownfish.",
+    "id": "ente-0066",
+    "incorrect_answers": [
+      "Shark Tale",
+      "The Little Mermaid",
+      "Moana",
+      "Finding WiFi"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "In which 2003 Pixar film does a clownfish father cross the ocean to find his lost son?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo"
+  },
+  {
+    "as_of": null,
+    "category": "entertainment",
+    "correct_answer": "With thousands of balloons",
+    "difficulty": 2,
+    "explanation": "Carl ties thousands of balloons to the chimney and floats south, with Wilderness Explorer Russell stowed away on the porch.",
+    "id": "ente-0067",
+    "incorrect_answers": [
+      "With a homemade airship",
+      "By hiring a helicopter",
+      "On a giant kite",
+      "He walks, dragging it behind him"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "In the 2009 film Up, how does Carl get his house to Paradise Falls?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Up_(2009_film)"
+  },
+  {
+    "as_of": null,
+    "category": "entertainment",
+    "correct_answer": "Breaking Bad",
+    "difficulty": 2,
+    "explanation": "Breaking Bad ran from 2008 to 2013 and turned the line \"I am the one who knocks\" into a television catchphrase.",
+    "id": "ente-0068",
+    "incorrect_answers": [
+      "Better Call Saul",
+      "The Wire",
+      "Ozark",
+      "Cooking Show Bad"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Walter White, a chemistry teacher who starts cooking methamphetamine, is the antihero of which series?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Breaking_Bad"
+  },
+  {
+    "as_of": null,
+    "category": "entertainment",
+    "correct_answer": "John Williams",
+    "difficulty": 2,
+    "explanation": "Williams's 1977 Star Wars theme and Jaws's two-note shark motif are among the most recognized film music ever written.",
+    "id": "ente-0069",
+    "incorrect_answers": [
+      "Hans Zimmer",
+      "Ennio Morricone",
+      "Danny Elfman",
+      "The London Symphony Orchestra's unpaid intern"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Who composed the iconic film scores for both Star Wars and Jaws?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/John_Williams"
+  },
+  {
+    "as_of": null,
+    "category": "entertainment",
+    "correct_answer": "Lady Gaga",
+    "difficulty": 2,
+    "explanation": "Gaga played singer Ally in Cooper's 2018 remake and won the Best Original Song Oscar for Shallow.",
+    "id": "ente-0070",
+    "incorrect_answers": [
+      "Ariana Grande",
+      "Katy Perry",
+      "Taylor Swift",
+      "Mother Monster's understudy"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which pop star made her acting debut opposite Bradley Cooper in the 2018 film A Star Is Born?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/A_Star_Is_Born_(2018_film)"
+  },
+  {
+    "as_of": null,
+    "category": "entertainment",
+    "correct_answer": "One Piece",
+    "difficulty": 3,
+    "explanation": "Eiichiro Oda's One Piece has run since 1997 and holds the record for the best-selling manga of all time.",
+    "id": "ente-0071",
+    "incorrect_answers": [
+      "Naruto",
+      "Bleach",
+      "Dragon Ball",
+      "A missing sock"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which record-breaking Japanese manga and anime series follows Monkey D. Luffy's quest to become king of the pirates?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/One_Piece"
+  },
+  {
+    "as_of": null,
+    "category": "entertainment",
+    "correct_answer": "The Shining",
+    "difficulty": 3,
+    "explanation": "Stanley Kubrick's The Shining, adapted from Stephen King's novel, gave cinema both the axe through the door and the twin Grady girls.",
+    "id": "ente-0072",
+    "incorrect_answers": [
+      "Psycho",
+      "Hereditary",
+      "Misery",
+      "A bad Airbnb review"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "In which 1980 horror film does writer Jack Torrance slowly lose his mind at the snowbound Overlook Hotel?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/The_Shining_(film)"
+  },
+  {
+    "as_of": null,
+    "category": "sports-leisure",
+    "correct_answer": "Zero",
+    "difficulty": 1,
+    "explanation": "Points run 15, 30, 40, game; a tied 40-40 is called deuce and must be won by two clear points.",
+    "id": "spor-0064",
+    "incorrect_answers": [
+      "One",
+      "Fifteen",
+      "Forty",
+      "Love means never having to serve"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "In tennis scoring, what does the term \"love\" mean?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Tennis_scoring_system"
+  },
+  {
+    "as_of": null,
+    "category": "sports-leisure",
+    "correct_answer": "5",
+    "difficulty": 1,
+    "explanation": "Basketball is played five a side, with substitutions rolling players on and off throughout the game.",
+    "id": "spor-0065",
+    "incorrect_answers": [
+      "6",
+      "4",
+      "7",
+      "All of them, on a good day"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "How many players from one basketball team are on the court at a time?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Basketball"
+  },
+  {
+    "as_of": null,
+    "category": "sports-leisure",
+    "correct_answer": "The checkered flag",
+    "difficulty": 1,
+    "explanation": "The black-and-white checkered flag waves as the winner crosses the line; red stops a race and yellow warns of danger.",
+    "id": "spor-0066",
+    "incorrect_answers": [
+      "The red flag",
+      "The yellow flag",
+      "The blue flag",
+      "A white flag of surrender"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which flag signals the end of a Formula 1 motor race?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Racing_flags"
+  },
+  {
+    "as_of": null,
+    "category": "sports-leisure",
+    "correct_answer": "A hat-trick",
+    "difficulty": 1,
+    "explanation": "The term hat-trick began in cricket in 1858 and crossed over to football; players often keep the match ball as a trophy.",
+    "id": "spor-0067",
+    "incorrect_answers": [
+      "A brace",
+      "A golden goal",
+      "A bicycle kick",
+      "A hat-tip"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "In soccer, what is it called when one player scores three goals in a single match?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Hat-trick"
+  },
+  {
+    "as_of": null,
+    "category": "sports-leisure",
+    "correct_answer": "A birdie",
+    "difficulty": 2,
+    "explanation": "A birdie is one under par, an eagle two under, while a bogey is one stroke over.",
+    "id": "spor-0068",
+    "incorrect_answers": [
+      "An eagle",
+      "A bogey",
+      "A double bogey",
+      "A parrot (worse than a bogey)"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "In golf, what is the term for finishing a hole one stroke under par?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Golf"
+  },
+  {
+    "as_of": null,
+    "category": "sports-leisure",
+    "correct_answer": "50 metres",
+    "difficulty": 2,
+    "explanation": "Olympic pools are 50 metres long with ten lanes; the shorter 25-metre format is called short course.",
+    "id": "spor-0069",
+    "incorrect_answers": [
+      "25 metres",
+      "100 metres",
+      "33 metres",
+      "Long enough to lose your goggles in"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "How long is an Olympic-size swimming pool, the standard for international racing?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool"
+  },
+  {
+    "as_of": null,
+    "category": "sports-leisure",
+    "correct_answer": "6",
+    "difficulty": 2,
+    "explanation": "A touchdown scores six, with an optional conversion kick or two-point try adding more.",
+    "id": "spor-0070",
+    "incorrect_answers": [
+      "7",
+      "3",
+      "2",
+      "Touchdowns are priceless"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "In American football, how many points is a touchdown worth before the extra point?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Touchdown"
+  },
+  {
+    "as_of": null,
+    "category": "sports-leisure",
+    "correct_answer": "9",
+    "difficulty": 2,
+    "explanation": "A regulation baseball game runs nine innings; the visiting team bats in the top half and the home team in the bottom.",
+    "id": "spor-0071",
+    "incorrect_answers": [
+      "7",
+      "12",
+      "6",
+      "Innings end when everyone gets bored"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "How many innings make up a standard game of baseball?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Baseball"
+  },
+  {
+    "as_of": null,
+    "category": "sports-leisure",
+    "correct_answer": "A stalemate",
+    "difficulty": 3,
+    "explanation": "Stalemate immediately ends the game in a draw, a rule that has rescued many losing positions over the centuries.",
+    "id": "spor-0072",
+    "incorrect_answers": [
+      "A checkmate",
+      "A gambit",
+      "A fork",
+      "A chess-powered nap"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "In chess, what is the position called where the player to move has no legal move but is not in check?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Stalemate"
+  },
+  {
+    "as_of": null,
+    "category": "music",
+    "correct_answer": "4",
+    "difficulty": 1,
+    "explanation": "The violin's four strings are tuned G, D, A and E, a fifth apart from neighbour to neighbour.",
+    "id": "musi-0013",
+    "incorrect_answers": [
+      "5",
+      "6",
+      "3",
+      "One for each day it takes to tune"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "A standard violin has how many strings?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Violin"
+  },
+  {
+    "as_of": null,
+    "category": "music",
+    "correct_answer": "The brass family",
+    "difficulty": 1,
+    "explanation": "Brass players buzz their lips into a mouthpiece to vibrate the instrument's coiled tubing.",
+    "id": "musi-0014",
+    "incorrect_answers": [
+      "The woodwind family",
+      "The string family",
+      "The percussion family",
+      "The loud family at reunions"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "The trumpet belongs to which family of musical instruments?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Brass_instrument"
+  },
+  {
+    "as_of": null,
+    "category": "music",
+    "correct_answer": "Tempo",
+    "difficulty": 1,
+    "explanation": "Tempo is measured in beats per minute; timbre is tone color, and pitch is how high or low a note sits.",
+    "id": "musi-0015",
+    "incorrect_answers": [
+      "Timbre",
+      "Rhythm",
+      "Pitch",
+      "Whatever the drummer feels like"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "What is the musical term for the speed of a piece of music?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Tempo"
+  },
+  {
+    "as_of": null,
+    "category": "music",
+    "correct_answer": "Led Zeppelin",
+    "difficulty": 2,
+    "explanation": "The track closes Led Zeppelin's untitled fourth album and stands among the most celebrated songs in rock history.",
+    "id": "musi-0016",
+    "incorrect_answers": [
+      "Deep Purple",
+      "Black Sabbath",
+      "Pink Floyd",
+      "The hot air balloon shop"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which British band released the eight-minute epic Stairway to Heaven in 1971?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Stairway_to_Heaven"
+  },
+  {
+    "as_of": null,
+    "category": "music",
+    "correct_answer": "Play loudly",
+    "difficulty": 2,
+    "explanation": "Forte means loud and piano means soft; composers grade the range from ppp to fff.",
+    "id": "musi-0017",
+    "incorrect_answers": [
+      "Play softly",
+      "Play quickly",
+      "Play slowly",
+      "Play in a fort"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "In musical dynamics, what does the marking forte instruct the player to do?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Dynamics_(music)"
+  },
+  {
+    "as_of": null,
+    "category": "music",
+    "correct_answer": "Dublin",
+    "difficulty": 3,
+    "explanation": "Handel's Messiah was first performed in Dublin in April 1742, at a charity benefit.",
+    "id": "musi-0018",
+    "incorrect_answers": [
+      "London",
+      "Vienna",
+      "Salzburg",
+      "Messiah-chusetts"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which city hosted the 1742 premiere of Handel's oratorio Messiah?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Messiah_(Handel)"
+  },
+  {
+    "as_of": null,
+    "category": "food-drink",
+    "correct_answer": "Chickpeas",
+    "difficulty": 1,
+    "explanation": "Hummus blends cooked chickpeas with tahini, lemon and garlic; the word means \"chickpea\" in Arabic.",
+    "id": "food-0013",
+    "incorrect_answers": [
+      "Lentils",
+      "White beans",
+      "Peanuts",
+      "The chickpea's ego"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "What is the main ingredient of the Middle Eastern dip hummus?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Hummus"
+  },
+  {
+    "as_of": null,
+    "category": "food-drink",
+    "correct_answer": "Basil",
+    "difficulty": 1,
+    "explanation": "Pesto alla genovese pounds basil with pine nuts, garlic, cheese and olive oil.",
+    "id": "food-0014",
+    "incorrect_answers": [
+      "Parsley",
+      "Cilantro",
+      "Mint",
+      "Slimy green paint"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which herb gives traditional Italian pesto its green colour?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Pesto"
+  },
+  {
+    "as_of": null,
+    "category": "food-drink",
+    "correct_answer": "Fermented grapes",
+    "difficulty": 1,
+    "explanation": "Yeast turns grape sugars into alcohol; mead comes from honey and beer from barley.",
+    "id": "food-0015",
+    "incorrect_answers": [
+      "Distilled grain",
+      "Fermented honey",
+      "Brewed barley",
+      "Grape juice that lied on its resume"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Wine is an alcoholic drink made from what?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Wine"
+  },
+  {
+    "as_of": null,
+    "category": "food-drink",
+    "correct_answer": "Brazil",
+    "difficulty": 2,
+    "explanation": "Brazil has led world coffee production for more than a century; Vietnam ranks second, powered mostly by robusta beans.",
+    "id": "food-0016",
+    "incorrect_answers": [
+      "Colombia",
+      "Vietnam",
+      "Ethiopia",
+      "The land of decaf"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which country grows and exports the most coffee in the world?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/List_of_countries_by_coffee_production"
+  },
+  {
+    "as_of": null,
+    "category": "food-drink",
+    "correct_answer": "Sushi",
+    "difficulty": 2,
+    "explanation": "Real wasabi comes from a plant grown in mountain streams; most wasabi served outside Japan is horseradish dyed green.",
+    "id": "food-0017",
+    "incorrect_answers": [
+      "Ramen",
+      "Tempura",
+      "Miso soup",
+      "The airport toothpaste people dare you to try"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Wasabi, the fiery green paste, is traditionally served alongside which vinegared-rice dish?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Wasabi"
+  },
+  {
+    "as_of": null,
+    "category": "food-drink",
+    "correct_answer": "Tequila",
+    "difficulty": 2,
+    "explanation": "A margarita mixes tequila with orange liqueur and lime juice, served with or without salt on the rim.",
+    "id": "food-0018",
+    "incorrect_answers": [
+      "Vodka",
+      "Rum",
+      "Gin",
+      "Grandma's cough syrup"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which spirit forms the base of a margarita cocktail?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Margarita"
+  },
+  {
+    "as_of": null,
+    "category": "technology",
+    "correct_answer": "Apple",
+    "difficulty": 1,
+    "explanation": "Steve Jobs unveiled the original iPhone in January 2007 as a phone, an iPod and an internet communicator in one device.",
+    "id": "tech-0013",
+    "incorrect_answers": [
+      "Samsung",
+      "Google",
+      "Nokia",
+      "The banana phone company"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which company launched the iPhone in 2007?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/IPhone"
+  },
+  {
+    "as_of": null,
+    "category": "technology",
+    "correct_answer": "An error in the code",
+    "difficulty": 1,
+    "explanation": "Engineers trace the word to early computing: a real moth found in a Harvard relay in 1947 was taped into the logbook as the first actual case of bug being found.",
+    "id": "tech-0014",
+    "incorrect_answers": [
+      "A computer virus",
+      "A power cut",
+      "A hardware crash",
+      "The intern's fault, always"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "In software, what is a \"bug\"?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Software_bug"
+  },
+  {
+    "as_of": null,
+    "category": "technology",
+    "correct_answer": "Paul Allen",
+    "difficulty": 1,
+    "explanation": "Gates and Allen started Microsoft to write software for the Altair 8800; Ballmer joined years later, in 1980.",
+    "id": "tech-0015",
+    "incorrect_answers": [
+      "Steve Ballmer",
+      "Steve Jobs",
+      "Paul McCartney",
+      "Bill's accountant"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Bill Gates co-founded Microsoft in 1975 with which childhood friend?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+  {
+    "as_of": null,
+    "category": "technology",
+    "correct_answer": "HyperText Transfer Protocol",
+    "difficulty": 2,
+    "explanation": "HTTP is the request-and-response protocol browsers use to fetch web pages from servers.",
+    "id": "tech-0016",
+    "incorrect_answers": [
+      "HighText Transfer Protocol",
+      "HyperText Transit Program",
+      "HyperTransfer Text Process",
+      "Help, This Thing Please"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "What does the internet protocol HTTP stand for?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol"
+  },
+  {
+    "as_of": null,
+    "category": "technology",
+    "correct_answer": "Linux",
+    "difficulty": 2,
+    "explanation": "Linus Torvalds released Linux in 1991, and Tux the penguin became its mascot a few years later.",
+    "id": "tech-0017",
+    "incorrect_answers": [
+      "Unix",
+      "Windows",
+      "macOS",
+      "Antarctica OS"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which operating system's mascot is a penguin named Tux?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Linux"
+  },
+  {
+    "as_of": null,
+    "category": "technology",
+    "correct_answer": "Ada Lovelace",
+    "difficulty": 3,
+    "explanation": "Ada Lovelace wrote an algorithm for Babbage's Analytical Engine in 1843 and foresaw machines that could manipulate symbols, not just numbers.",
+    "id": "tech-0018",
+    "incorrect_answers": [
+      "Grace Hopper",
+      "Mary Somerville",
+      "Hedy Lamarr",
+      "The Analytical Engine's HR department"
+    ],
+    "lang": "en",
+    "origin": "claude",
+    "question": "Which 19th-century mathematician, working from Charles Babbage's designs, is often called the first computer programmer?",
+    "reviewed": true,
+    "source_url": "https://en.wikipedia.org/wiki/Ada_Lovelace"
   }
 ]

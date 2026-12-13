@@ -2,7 +2,7 @@ import { defineStore, type Pinia } from 'pinia'
 import type { Category, Difficulty, Lang, Question } from '../questions/schema'
 import { drawQuestions, getCategories, resetSeenQuestions } from '../questions/questionBank'
 import { analytics } from '../analytics'
-import { setLocale, t } from '../locales'
+import { setLocale, t, restoreLang } from '../locales'
 
 export interface Choice {
   text: string
@@ -68,13 +68,16 @@ interface State {
   setup: GameSetup
   poolReset: boolean
   wakeLockSentinel: WakeLockSentinel | null
+  // Bumped when a custom bank loads at runtime (Starter paste/upload): the
+  // bank lives outside pinia's reactivity, so derived getters that read it
+  // (categories) need a reactive nudge to recompute.
+  bankEpoch: number
 }
 
 export const MAX_PLAYERS = 4
 
 const PLAYERS_KEY = 'quizzy.player-names'
 const SAVED_GAME_KEY = 'quizzy.saved-game'
-const LANG_KEY = 'quizzy.lang'
 // Bump when the saved shape changes: an older save is discarded, not migrated.
 const SAVED_GAME_VERSION = 1
 
@@ -127,25 +130,15 @@ function seededShuffle<T>(items: T[], seedText: string): T[] {
 }
 const LETTERS = ['A', 'B', 'C', 'D', 'E'] as const
 
-// The chosen language survives reloads. Storage failures are ignored: the app
-// simply starts in English again.
-function saveLanguage(lang: Lang): void {
-  try {
-    window.localStorage.setItem(LANG_KEY, lang)
-  } catch {
-    // storage unavailable
-  }
-}
-
-// Restore the stored language into the store (and the locale) at startup.
-// A resumed game overrides this with its own language in resumeGame.
+// Boot restore as a store-level API (kept from the github-side #23 fix; the
+// absorbed ui-issues regression pins it). Thin wrapper over the locales
+// boot-restore: validation and the persisted key live there (storedLang /
+// LANG_KEY in src/locales), persistence happens in setLocale. The app boot
+// path in main.ts uses restoreLang() + setSetup directly; A resumed game
+// overrides the restored language with its own in resumeGame.
 export function restoreLanguage(pinia?: Pinia): void {
-  try {
-    const lang = window.localStorage.getItem(LANG_KEY)
-    if (lang === 'en' || lang === 'fr') useGameStore(pinia).setSetup({ lang })
-  } catch {
-    // storage unavailable
-  }
+  const lang = restoreLang()
+  if (lang !== 'en') useGameStore(pinia).setSetup({ lang })
 }
 
 // Saved player names from localStorage, wrapped so the game still works when
@@ -229,6 +222,27 @@ function clearSavedGame(): void {
   }
 }
 
+// Saved games are parsed JSON: every field can hold any value at runtime no
+// matter what the SavedGame types say. A hand-edited or corrupt lang would
+// reach setLocale verbatim and crash the next t() call (there is no message
+// dictionary for an unknown locale), so the restore accepts only the shipped
+// locales and keeps the store's current lang otherwise: a lang typo must not
+// cost the player their saved game.
+function isLang(value: unknown): value is Lang {
+  return value === 'en' || value === 'fr'
+}
+
+// Drop setup categories the current pool cannot supply. A save restored on a
+// later visit (resumeGame) or a rematch after a custom-bank game (newGame,
+// startGame) can carry 'custom' — or any category absent from the pool as it
+// exists now — into a session where the bank module is empty: the Starter
+// then shows nothing selected while setup.categories still filters the draw
+// to a zero-question category, and Start silently bounces back to the intro.
+function sanitizeSetupCategories(setup: GameSetup): void {
+  const available = new Set(getCategories(setup.lang))
+  setup.categories = setup.categories.filter((c) => available.has(c))
+}
+
 export const useGameStore = defineStore('game', {
   state: (): State => ({
     aboutShow: false, // Show or hide About menu
@@ -256,6 +270,7 @@ export const useGameStore = defineStore('game', {
     },
     poolReset: false, // seen-question pool was exhausted on the last draw
     wakeLockSentinel: null,
+    bankEpoch: 0,
   }),
   getters: {
     // Solo when exactly one player is on the roster; the mode follows the
@@ -292,9 +307,19 @@ export const useGameStore = defineStore('game', {
       if (state.players.length === 0) return state.questions.length
       return Math.max(...state.players.map((p) => p.score.history.length))
     },
-    categories: (state) => getCategories(state.setup.lang),
+    // Reads the bank-derived category list. bankEpoch is touched only to
+    // register the reactive dep: getCategories() also reads the custom bank,
+    // which changes at runtime (Starter paste/upload) without pinia knowing.
+    categories: (state) => {
+      void state.bankEpoch
+      return getCategories(state.setup.lang)
+    },
   },
   actions: {
+    // Call after setCustomBank() at runtime: recomputes bank-derived getters.
+    noteBankChanged() {
+      this.bankEpoch += 1
+    },
     // Points the current round will add for one player, so the reveal screen
     // can show the score including the answer just given. Scoring itself
     // still happens in next(), since quizmaster marks stay editable until then.
@@ -315,10 +340,7 @@ export const useGameStore = defineStore('game', {
     setSetup(payload: Partial<GameSetup>) {
       const playersChanged = payload.players !== undefined && payload.players !== this.setup.players
       Object.assign(this.setup, payload)
-      if (payload.lang) {
-        setLocale(payload.lang)
-        saveLanguage(payload.lang)
-      }
+      if (payload.lang) setLocale(payload.lang)
       if (playersChanged) {
         const count = this.setup.players
         // Mode follows the player count: one player is solo, two or more
@@ -434,6 +456,8 @@ export const useGameStore = defineStore('game', {
     // is recorded — skipped questions are excluded from the game-over total
     // ("7/10" means 7 of the questions actually played) and from the dots.
     skipRound() {
+      // The game-over modal is up: there is no round left to skip.
+      if (this.isGameOver) return
       if (this.round === this.questions.length - 1) {
         this.isGameOver = true
         clearSavedGame()
@@ -445,6 +469,12 @@ export const useGameStore = defineStore('game', {
     // Score the round and move on. The game ends after the last question's
     // reveal, so game-over handling lives here and in skipRound.
     next() {
+      // The game-over modal is up: this round was already scored. next() set
+      // isGameOver without advancing, so marks, revealed and playerChoices
+      // survive on the covered board; a second Enter on the (hidden) Next
+      // button would re-score the final round (doubled totals, duplicate
+      // history rows and duplicate question_answered events).
+      if (this.isGameOver) return
       this.scoreRound()
       if (this.mode === 'quizmaster' && this.marks.some((marked) => marked)) {
         this.starPowerOn()
@@ -498,8 +528,16 @@ export const useGameStore = defineStore('game', {
       this.round = saved.round
       this.players = saved.players
       this.mode = saved.mode
+      const currentLang = this.setup.lang
       this.setup = { ...this.setup, ...saved.setup }
+      if (!isLang(saved.setup.lang)) {
+        this.setup.lang = currentLang
+      }
       setLocale(this.setup.lang)
+      // The save can carry categories the current pool no longer has (a
+      // custom bank that is not loaded in this visit, an older category
+      // list): drop them so the next Start draws real questions.
+      sanitizeSetupCategories(this.setup)
       this.answering = saved.answering
       this.playerChoices = saved.playerChoices.map((c) => c ?? undefined)
       this.revealed = saved.revealed
@@ -534,10 +572,15 @@ export const useGameStore = defineStore('game', {
       this.wakeLockSentinel = null
     },
     newGame() {
+      this.isGameOver = false
       this.currentView = 'app-intro'
       // Keep the play-mode setup (mode, player count) so "Main Menu" / "New
       // Game" returns to the Starter as configured; names persist in storage.
       this.players = loadPlayerNames(this.setup.players)
+      // A finished custom-bank game leaves 'custom' in the setup; without
+      // the bank loaded again (installed PWA opens without ?bank=), that
+      // selection filters every draw to zero questions.
+      sanitizeSetupCategories(this.setup)
     },
     pauseGame(payload?: 'pause') {
       if (payload === 'pause') {
@@ -582,6 +625,10 @@ export const useGameStore = defineStore('game', {
     // and applies them to the game state. Replaces the Open Trivia DB fetch.
     startGame() {
       clearSavedGame()
+      // The draw must never see categories the pool cannot supply (stale
+      // 'custom' after a rematch without the bank, an older category list):
+      // a zero-question draw silently lands back on the intro.
+      sanitizeSetupCategories(this.setup)
       const { questions, poolReset } = drawQuestions(this.setup)
       this.poolReset = poolReset
       this.questions = questions.map((q) => {
@@ -608,6 +655,9 @@ export const useGameStore = defineStore('game', {
       this.marks = []
       this.hiddenChoices = this.setup.hideChoices && this.mode === 'quizmaster'
       this.isPaused = false
+      // A bare startGame() (rematch from the game-over modal) must not
+      // resurrect the modal over the new game.
+      this.isGameOver = false
       this.requestWakeLock()
       analytics.gameStart(this.mode, this.players.length, this.questions.length)
       this.trackQuestionShown()

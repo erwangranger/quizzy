@@ -65,11 +65,41 @@ function event(name: string, params: GtagParams = {}): void {
   }
 }
 
+// Canonical GA4 event and param names (SPEC section 3 telemetry list), kept
+// as constants so a rename or a typo at a call site is a compile error and a
+// test failure instead of silent data loss in the reports.
+// analytics.test.ts pins both the constant values and what the functions
+// actually emit.
+export const EVENTS = {
+  gameStart: 'game_start',
+  gameResume: 'game_resume',
+  pageView: 'page_view',
+  questionShown: 'question_shown',
+  questionAnswered: 'question_answered',
+} as const
+
+export const PARAMS = {
+  mode: 'mode',
+  players: 'players',
+  questionCount: 'question_count',
+  round: 'round',
+  pageTitle: 'page_title',
+  pageLocation: 'page_location',
+  questionId: 'question_id',
+  category: 'category',
+  correct: 'correct',
+  playerSeat: 'player_seat',
+} as const
+
 // A game started (Starter "Start" or game-over rematch): the basic usage
 // count the owner asked for. Params tell which mode and how many players.
 function gameStart(mode: string, players: number, count: number): void {
   load()
-  event('game_start', { mode, players, question_count: count })
+  event(EVENTS.gameStart, {
+    [PARAMS.mode]: mode,
+    [PARAMS.players]: players,
+    [PARAMS.questionCount]: count,
+  })
 }
 
 // An interrupted game was resumed from the Starter. Loads gtag like
@@ -77,7 +107,11 @@ function gameStart(mode: string, players: number, count: number): void {
 // would be dropped) without counting a second game_start.
 function gameResume(mode: string, players: number, round: number): void {
   load()
-  event('game_resume', { mode, players, round })
+  event(EVENTS.gameResume, {
+    [PARAMS.mode]: mode,
+    [PARAMS.players]: players,
+    [PARAMS.round]: round,
+  })
 }
 
 // Virtual page_view on a screen transition (intro → game board → game over,
@@ -90,16 +124,38 @@ function gameResume(mode: string, players: number, round: number): void {
 // every screen to one path in the report. The browser URL is untouched —
 // only the event parameter differs.
 function pageView(screen: string): void {
-  event('page_view', {
-    page_title: screen,
-    page_location: `${window.location.origin}${window.location.pathname}${screen}`,
+  event(EVENTS.pageView, {
+    [PARAMS.pageTitle]: screen,
+    [PARAMS.pageLocation]: `${window.location.origin}${window.location.pathname}${screen}`,
   })
+}
+
+// GA4 silently truncates event parameter values at 100 characters. Long
+// custom-bank question ids would therefore all collapse onto their shared
+// 100-character prefix and mis-bucket the per-question counts (issue #51).
+// Clamped at this boundary: keep a recognizable prefix of the id and append
+// a short deterministic hash of the FULL id, so distinct long ids stay
+// distinct buckets and the total stays within the limit.
+const MAX_QUESTION_ID_LENGTH = 100
+
+function clampQuestionId(id: string): string {
+  if (id.length <= MAX_QUESTION_ID_LENGTH) return id
+  // 31-bit djb2-style hash; deterministic across reloads and devices.
+  let hash = 5381
+  for (let i = 0; i < id.length; i++) {
+    hash = (Math.imul(hash, 33) + id.charCodeAt(i)) | 0
+  }
+  const suffix = (hash >>> 0).toString(36)
+  return `${id.slice(0, MAX_QUESTION_ID_LENGTH - suffix.length - 1)}-${suffix}`
 }
 
 // A question was shown to players (question IDs, per the backlog telemetry
 // list). Skipped questions never get this event — they are not played.
 function questionShown(questionId: string, category: string): void {
-  event('question_shown', { question_id: questionId, category })
+  event(EVENTS.questionShown, {
+    [PARAMS.questionId]: clampQuestionId(questionId),
+    [PARAMS.category]: category,
+  })
 }
 
 // A player's answer was scored (per-question correct/incorrect counts).
@@ -113,11 +169,11 @@ function questionAnswered(
   mode: string,
   playerSeat?: number,
 ): void {
-  event('question_answered', {
-    question_id: questionId,
-    correct,
-    mode,
-    player_seat: playerSeat,
+  event(EVENTS.questionAnswered, {
+    [PARAMS.questionId]: clampQuestionId(questionId),
+    [PARAMS.correct]: correct,
+    [PARAMS.mode]: mode,
+    [PARAMS.playerSeat]: playerSeat,
   })
 }
 

@@ -1,11 +1,18 @@
 <template>
-  <div>
+  <div :inert="overlayUp">
     <p v-if="store.poolReset" class="pool-reset">{{ t('questions.poolReset') }}</p>
     <h3>
       {{ categoryLabel(currentQuestion.category) }}
       <span class="difficulty" :data-level="currentQuestion.difficulty">{{ t(`difficulty.${currentQuestion.difficulty}`) }}</span>
     </h3>
-    <h2>{{ currentQuestion.question }}</h2>
+    <!-- WCAG 3.1.2 Language of Parts: a drawn question carries its own lang
+         ('en'/'fr', normalized at custom-bank load), which can differ from the
+         page language (persisted locale restored over a bank preset after a
+         manual switch, or a mixed-language bank). Binding it on the bank-item
+         text lets the screen reader switch pronunciation for that part only;
+         the surrounding UI chrome already matches the page language by
+         construction, so it stays unmarked. -->
+    <h2 :lang="currentQuestion.lang">{{ currentQuestion.question }}</h2>
     <ul v-if="choicesVisible" :class="{ revealed: store.revealed }">
       <li v-for="(choice, i) in choices" :key="i">
         <button
@@ -35,13 +42,28 @@
          hairline, so no action resembles the answer buttons above -->
     <div class="foot">
       <div v-if="store.revealed" class="reveal">
-        <p class="reveal-answer">
-          <strong>{{ t('reveal.correctAnswer', { answer: currentQuestion.correct_answer }) }}</strong>
-        </p>
-        <p class="reveal-explanation-label">{{ t('reveal.explanation') }}</p>
-        <p class="reveal-explanation">{{ currentQuestion.explanation }}</p>
-        <span v-if="currentQuestion.as_of" class="as-of-badge">{{ t('reveal.asOf', { date: formatDate(currentQuestion.as_of) }) }}</span>
-        <a v-if="currentQuestion.source_url" :href="currentQuestion.source_url" target="_blank" rel="noopener noreferrer" class="source-link">{{ t('reveal.source') }}</a>
+        <!-- F3: the reveal announces itself. This wrapper is ONE polite live
+             region carrying the result plus the per-player score (a visually
+             hidden mirror of the tally below, same store expressions, kept
+             in lockstep by a test), so a screen reader hears "Correct
+             answer: X" and the score together, exactly once per reveal. The
+             flag tray's own status messages stay separate regions: they sit
+             outside this wrapper, so a flag action can never re-announce or
+             nest inside the reveal region. aria-atomic="false" keeps mark
+             toggles from re-reading everything: a change reads only the
+             changed line. -->
+        <div class="reveal-result" role="status" aria-atomic="false">
+          <p class="reveal-answer">
+            <strong :lang="currentQuestion.lang">{{ t('reveal.correctAnswer', { answer: currentQuestion.correct_answer }) }}</strong>
+          </p>
+          <p class="reveal-explanation-label">{{ t('reveal.explanation') }}</p>
+          <p class="reveal-explanation" :lang="currentQuestion.lang">{{ currentQuestion.explanation }}</p>
+          <span v-if="currentQuestion.as_of" class="as-of-badge">{{ t('reveal.asOf', { date: formatDate(currentQuestion.as_of) }) }}</span>
+          <a v-if="currentQuestion.source_url" :href="currentQuestion.source_url" target="_blank" rel="noopener noreferrer" class="source-link">{{ t('reveal.source') }}</a>
+          <p v-for="(player, i) in store.players" :key="i" class="sr-only">
+            <strong>{{ player.name }}</strong>: {{ t('gameover.points', { points: player.score.total + store.pendingPoints(i) }) }}
+          </p>
+        </div>
         <!-- Flag this question: reason chips open a prefilled GitHub issue;
              the tap that opens the tray also copies the report to the
              clipboard as a fallback for players without a GitHub account -->
@@ -66,6 +88,7 @@
             v-for="(player, i) in store.players"
             :key="i"
             :class="store.marks[i] ? 'mark-active' : null"
+            :aria-pressed="store.marks[i]"
             @click="store.toggleMark(i)"
           >{{ player.name }}</button>
         </div>
@@ -87,8 +110,11 @@
           {{ t('questions.reveal') }}
         </button>
         <!-- Next: scores and advances (quizmaster after marking, pass-and-play
-             and solo after the reveal) -->
-        <button v-if="showNext" class="primary" @click="advance">
+             and solo after the reveal). Receives keyboard focus at the reveal:
+             the disabled answer buttons just dropped focus to the page
+             wrapper, and this hand-off saves keyboard users the re-Tab
+             (see the revealed watch in the script). -->
+        <button v-if="showNext" ref="nextButton" class="primary" @click="advance">
           {{ t('questions.next') }}
         </button>
       </div>
@@ -97,7 +123,7 @@
 </template>
 
 <script setup lang="ts">
-import { computed, ref } from 'vue'
+import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
 import { t, categoryLabel, activeLocale } from '../locales'
 import { useGameStore, type Choice } from '../store/store'
 import { buildQuestionReport, clipboardText } from '../questionReport'
@@ -147,6 +173,80 @@ function pickedWrong(choice: Choice) {
 // Next appears at the reveal in every mode: quizmaster after marking,
 // pass-and-play and solo after every player has answered.
 const showNext = computed(() => store.revealed)
+
+// F8 focus hand-off: the answer buttons bind :disabled="store.isPaused", so
+// at the reveal the clicked button disables and focus drops to the page
+// wrapper. Keyboard users had to re-Tab from the top of the page every
+// question. Instead, when the reveal opens, focus lands on the Next button:
+// answer -> Enter (focus on Next) -> Enter advances. nextTick first because
+// the button is v-if'd and only exists in the DOM after this re-render.
+// Guard: at the last question next() sets isGameOver and the game-over modal
+// mounts separately, focusing its own dialog; revealed stays true there so
+// this watch does not fire, but if a store path ever sets revealed while the
+// modal is up, the guard keeps the hidden board from stealing focus back out
+// of the dialog.
+const nextButton = ref<HTMLButtonElement | null>(null)
+watch(
+  () => store.revealed,
+  async (revealed) => {
+    if (!revealed || store.isGameOver) return
+    await nextTick()
+    nextButton.value?.focus()
+  },
+)
+
+// While an overlay covers the board (pass-and-play handoff interstitial or
+// the game-over modal), the board must leave the tab order too: inert keeps
+// keyboard and assistive-tech focus away from the hidden Skip / Next / Menu
+// buttons, where Enter re-scored the final round (doubled totals, duplicate
+// history rows and duplicate question_answered events). Condition mirrors
+// GameBoard's showInterstitial; at game over the modal is always up.
+const overlayUp = computed(() => {
+  if (store.isGameOver) return true
+  return (
+    store.isPassAndPlay() &&
+    !store.solo &&
+    !store.revealed &&
+    store.isPaused &&
+    store.answering > 0
+  )
+})
+
+// F9 keyboard answer shortcuts: digits 1-5 and letters A-E pick the matching
+// answer button (the on-screen A-E labels), as the current player, identical
+// to a tap on it. Guarded exactly like the buttons: inert at the reveal,
+// while paused, when the choices are hidden (quizmaster open-answer play
+// hides them until the reveal) and while an overlay covers the board (the
+// game-over modal or the pass-and-play handoff interstitial: the board
+// wrapper is inert there and shortcuts must not act on the hidden board).
+// Modifier chords, key auto-repeat and events rising from form fields are
+// ignored. Listener rides on window because focus may sit on the page body
+// (the component root is not focusable); removed with the component so the
+// Starter and menu screens never shortcut.
+function shortcutIndex(key: string): number {
+  if (key.length !== 1) return -1
+  const digit = '12345'.indexOf(key)
+  if (digit >= 0) return digit
+  return 'abcde'.indexOf(key.toLowerCase())
+}
+
+function onShortcutKey(event: KeyboardEvent) {
+  if (event.repeat) return
+  if (event.shiftKey || event.altKey || event.ctrlKey || event.metaKey) return
+  const target = event.target
+  if (
+    target instanceof HTMLElement &&
+    target.closest('input, textarea, select, [contenteditable="true"], [contenteditable=""]')
+  ) {
+    return
+  }
+  if (overlayUp.value || store.isPaused || store.revealed || !choicesVisible.value) return
+  const choice = choices.value[shortcutIndex(event.key)]
+  if (choice) answer(choice)
+}
+
+onMounted(() => window.addEventListener('keydown', onShortcutKey))
+onUnmounted(() => window.removeEventListener('keydown', onShortcutKey))
 
 // Flag-this-question: the first tap copies the prefilled report to the
 // clipboard (fallback for players without GitHub) and opens the reason tray;
@@ -229,7 +329,7 @@ function toMenu() {
 @use '../styles/variables' as *;
 
 div {
-    background-color: #0277BD;
+    background-color: var(--c-panel);
     border-radius: 25px;
     margin-bottom: 2em;
     padding: 1em 1em .5em;
@@ -237,7 +337,7 @@ div {
 }
 
 h3 {
-    color: $color-med;
+    color: var(--c-accent);
 }
 
 .difficulty {
@@ -252,22 +352,22 @@ h3 {
     margin-left: 0.5em;
 
     &[data-level='1'] {
-        color: $color-green;
+        color: var(--c-accent);
     }
 
     &[data-level='2'] {
-        color: $color-white;
+        color: var(--c-accent);
     }
 
     &[data-level='3'] {
-        color: $color-red;
+        color: var(--c-accent);
     }
 }
 
 .pool-reset {
-    background-color: $color-alt-med;
+    background-color: var(--c-reveal);
     border-radius: 12px;
-    color: $color-white;
+    color: var(--c-ink);
     font-size: 0.9em;
     margin: 0 0 1em;
     padding: 0.4em 1em;
@@ -286,7 +386,7 @@ h3 {
     letter-spacing: 0.08em;
     text-transform: uppercase;
     margin: 1em 0 0.25em;
-    color: $color-med;
+    color: var(--c-accent);
 }
 
 
@@ -304,7 +404,7 @@ h3 {
 .flag-lead {
     font-size: 0.8em;
     margin: 0.5em 0 0.25em;
-    color: $color-med;
+    color: var(--c-accent);
 }
 
 .flag {
@@ -315,15 +415,18 @@ h3 {
     background: transparent;
     border: 0;
     border-radius: 0;
-    color: $color-white;
+    color: var(--c-ink);
     opacity: 0.6;
     font-size: 0.7em;
     font-family: 'Quicksand', sans-serif;
-    padding: 0.2em 0.4em;
+    // Tap-target pass (issue #86): measured 85x24; the 44px box-sizing strip
+    // brings the height to the iOS HIG minimum without raising the type size
+    box-sizing: border-box;
+    min-height: 44px;
+    padding: 0.2em 0.9em;
     cursor: pointer;
     width: auto;
     max-width: none;
-    min-height: 24px;
 }
 
 .flag-btn:hover {
@@ -343,10 +446,10 @@ h3 {
 
 // Small pill options in the vein of the quizmaster marks pills
 .flag-chip {
-    background-color: $color-alt-dark;
-    border: 1px solid $color-alt-med;
+    background-color: var(--c-reveal);
+    border: 1px solid var(--c-reveal-strong);
     border-radius: 10px;
-    color: $color-white;
+    color: var(--c-ink);
     font-size: 0.8em;
     margin: 0;
     min-height: 44px;
@@ -356,13 +459,13 @@ h3 {
 }
 
 .flag-chip:hover {
-    background-color: $color-alt-med;
+    background-color: var(--c-reveal);
 }
 
 .flag-sent,
 .flag-copied {
     font-size: 0.75em;
-    color: $color-med;
+    color: var(--c-accent);
     margin: 0.5em 0 0;
 }
 
@@ -370,14 +473,21 @@ h3 {
 .as-of-badge {
     display: block;
     font-size: 0.75em;
-    color: $color-med;
+    color: var(--c-accent);
     margin-top: 0.15em;
 }
 
 .source-link {
     display: inline-block;
-    margin-top: 0.5em;
-    color: $color-green;
+    margin-top: 0.25em;
+    // Tap-target pass (issue #86): the bare text link measured 39x15, under
+    // the 44px iOS HIG minimum on both axes. The padding widens the strip
+    // and line-height centers the label inside it.
+    box-sizing: border-box;
+    min-height: 44px;
+    line-height: 44px;
+    padding: 0 0.75em;
+    color: var(--c-ink);
     text-decoration: underline;
     font-size: 0.9em;
 }
@@ -410,9 +520,9 @@ h3 {
 }
 
 .mark-active {
-    background-color: $color-green;
-    border: 2px solid $color-green;
-    color: $color-white;
+    background-color: var(--c-correct);
+    border: 2px solid var(--c-correct);
+    color: var(--c-on-signal);
 }
 
 // Verdict marks beside the answers (scheme 3, answer-marks mockup):
@@ -446,8 +556,8 @@ ul.revealed {
     width: 1.9em;
     height: 1.9em;
     border-radius: 50%;
-    background-color: $color-darkest;
-    color: $color-white;
+    background-color: var(--c-panel);
+    color: var(--c-ink);
     font-size: 0.65em;
     font-weight: bold;
 }
@@ -457,6 +567,17 @@ ul.revealed {
     display: block;
     margin-left: 3em;
     margin-right: 0.2em;
+}
+
+// At the reveal the player-tag stack is absolutely pinned to the pill's
+// right edge while the text reserves no room for it: on the demo bank the
+// "Player 1" tag ran to within 0-2px of the answer text, and longer answers
+// slide straight under it (issue #86). Reserve the tag zone in the text
+// flow and cap the stack to the same width, so text and tags keep a
+// constant gap for any player-name length; longer names ellipsize instead
+// of colliding (full names stay visible in the score tally).
+ul.revealed .choice-text {
+    margin-right: 5em;
 }
 
 @keyframes mark-in {
@@ -510,13 +631,13 @@ button {
     }
 
     &.ok {
-        circle { stroke: $color-green; }
-        path { stroke: $color-green; }
+        circle { stroke: var(--c-correct); }
+        path { stroke: var(--c-correct); }
     }
 
     &.bad {
-        circle { stroke: $color-red; }
-        path { stroke: $color-red; }
+        circle { stroke: var(--c-incorrect); }
+        path { stroke: var(--c-incorrect); }
         path:nth-child(2) { animation-delay: 0.45s; }
         path:nth-child(3) { animation-delay: 0.65s; }
     }
@@ -531,21 +652,27 @@ button {
     flex-direction: column;
     align-items: flex-end;
     gap: 4px;
+    // Paired with the ul.revealed .choice-text margin-right above: the tag
+    // column can never grow wider than the zone the text reserves
+    max-width: 5em;
 
     .ptag {
         font-size: 0.7em;
         font-weight: bold;
-        background: $color-red;
-        color: $color-white;
-        border: 2px solid $color-white;
+        background: var(--c-incorrect);
+        color: var(--c-on-signal);
+        border: 2px solid var(--c-ink);
         border-radius: 190px;
         padding: 0.2em 0.7em;
         white-space: nowrap;
+        max-width: 100%;
+        overflow: hidden;
+        text-overflow: ellipsis;
         opacity: 0;
         animation: tag-in 0.3s ease-out 1.1s forwards;
 
         &.ok {
-            background: $color-green;
+            background: var(--c-correct);
         }
 
         &:nth-child(2) {
@@ -617,15 +744,15 @@ button.correct {
 }
 
 .correct {
-    background-color: $color-green;
-    border: 2px solid $color-green;
-    color: $color-white;
+    background-color: var(--c-correct);
+    border: 2px solid var(--c-correct);
+    color: var(--c-on-signal);
 }
 
 .incorrect {
-    background-color: $color-red;
-    border: 2px solid $color-red;
-    color: $color-white;
+    background-color: var(--c-incorrect);
+    border: 2px solid var(--c-incorrect);
+    color: var(--c-on-signal);
 }
 // Footer strip: everything that is not an answer sits below a hairline,
 // separated from the answer buttons' visual zone
@@ -638,12 +765,39 @@ button.correct {
 }
 
 .reveal {
-    background-color: $color-alt-dark;
+    background-color: var(--c-reveal);
     border-radius: 12px;
-    color: $color-white;
+    color: var(--c-ink);
     margin: 0.8em 0;
     padding: 1em;
     text-align: left;
+}
+
+// F3 status wrapper: the scoped bare-div card rule above leaks onto every
+// child div (the reason .flag/.tally carry explicit resets); the live region
+// must stay invisible on the reveal panel and let the result block's own
+// elements lay out exactly as before the wrapper existed.
+.reveal-result {
+    margin: 0;
+    padding: 0;
+    min-width: 0;
+    border-radius: 0;
+    background: transparent;
+}
+
+// Visually hidden, exposed to assistive tech: the score half of the reveal
+// announcement (see .reveal-result). Clipped to nothing so it cannot shift
+// the panel layout; the visible tally stays the sighted players' copy.
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
 }
 
 .foot-actions {
@@ -661,15 +815,19 @@ button.correct {
     background: transparent;
     border: 0;
     border-radius: 0;
-    color: $color-white;
+    color: var(--c-ink);
     opacity: 0.75;
     font-size: 0.85em;
     font-family: 'Quicksand', sans-serif;
-    padding: 0.4em 0.6em;
+    // Tap-target pass (issue #86): height was already 44 but Skip measured
+    // only 36 wide; min-width plus a wider strip clears the 44px minimum
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px;
+    padding: 0.4em 1em;
     cursor: pointer;
     width: auto;
     max-width: none;
-    min-height: 44px;
 }
 
 .text-btn:hover {
@@ -678,13 +836,17 @@ button.correct {
 
 // Compact primary action: reveal the answer, next question
 .primary {
-    background-color: $color-green;
-    border: 2px solid $color-green;
+    background-color: var(--c-correct);
+    border: 2px solid var(--c-correct);
     border-radius: 10px;
-    color: $color-darkest;
+    color: var(--c-on-signal);
     font-size: 0.95em;
     font-weight: bold;
     margin: 0 0 0 auto;
+    // Tap-target pass (issue #86): Next measured 69x33; the 44px strip lifts
+    // the height to the iOS HIG minimum (button content centers itself)
+    box-sizing: border-box;
+    min-height: 44px;
     padding: 0.5em 1.4em;
     width: auto;
 }
@@ -692,9 +854,9 @@ button.correct {
 @media (hover:hover) {
     .primary:hover,
     .primary:active {
-        background-color: $color-green;
-        border-color: $color-green;
-        color: $color-darkest;
+        background-color: var(--c-correct);
+        border-color: var(--c-correct);
+        color: var(--c-on-signal);
     }
 }
 </style>

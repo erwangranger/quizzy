@@ -1,0 +1,380 @@
+[
+  {
+    "question": "In Red Hat AI 3.6, what does OpenShell provide for organizations running autonomous agents?",
+    "correct_answer": "A technology preview sandbox runtime that isolates agent execution",
+    "incorrect_answers": [
+      "A general availability gateway that screens enterprise tool traffic",
+      "A general availability registry that indexes enterprise data artifacts",
+      "A technology preview runtime that translates provider API dialects",
+      "A screensaver that keeps idle agents visually entertained"
+    ],
+    "explanation": "The press release introduces OpenShell as a technology preview that runs existing agent frameworks inside isolated execution environments, keeping autonomous actions within administrative boundaries.",
+    "source_url": "https://www.redhat.com/en/about/press-releases/red-hat-brings-autonomous-ai-agents-under-enterprise-control-red-hat-ai-36",
+    "difficulty": 1,
+    "lang": "en"
+  },
+  {
+    "question": "According to Red Hat, what makes autonomous agents a fundamentally different security challenge from traditional applications?",
+    "correct_answer": "They hold live credentials and take live action across business systems",
+    "incorrect_answers": [
+      "They generate far longer responses than earlier chatbots ever did",
+      "They consume more GPU capacity than traditional model serving",
+      "They depend on proprietary stacks that enterprises cannot inspect",
+      "They keep filing expense reports for unlimited cloud credits"
+    ],
+    "explanation": "Red Hat notes agents don't just generate text: they hold credentials, execute code and take live action across core business systems, which is why Red Hat AI 3.6 embeds boundaries at the platform layer.",
+    "source_url": "https://www.redhat.com/en/about/press-releases/red-hat-brings-autonomous-ai-agents-under-enterprise-control-red-hat-ai-36",
+    "difficulty": 2,
+    "lang": "en"
+  },
+  {
+    "question": "What does Red Hat say about moving an existing agent into an OpenShell sandbox?",
+    "correct_answer": "It can run as-is, including in fully disconnected environments",
+    "incorrect_answers": [
+      "It must be rewritten against a vendor SDK before onboarding",
+      "It must be migrated to a public cloud region before onboarding",
+      "It must be retrained on enterprise data before onboarding",
+      "It has to sign a pledge promising to behave itself"
+    ],
+    "explanation": "The announcement states teams can run existing agents in OpenShell without code or SDK rewrites, including in fully disconnected environments.",
+    "source_url": "https://www.redhat.com/en/blog/ai-agents-are-reshaping-enterprise-applications-red-hat-ai-evolving-them",
+    "difficulty": 2,
+    "lang": "en"
+  },
+  {
+    "question": "What role does MCP Gateway, which reaches general availability in Red Hat AI 3.6, play for agent tool calls?",
+    "correct_answer": "It screens routed tool traffic and validates caller identity",
+    "incorrect_answers": [
+      "It caches routed tool traffic to reduce serving latency",
+      "It benchmarks routed tool traffic across model providers",
+      "It archives routed tool traffic for quarterly cost reviews",
+      "It rings a small bell every time somebody uses a tool"
+    ],
+    "explanation": "MCP Gateway reaches general availability to screen traffic and validate access, applying tool-level validation, identity checks, and content guardrails to routed tool calls.",
+    "source_url": "https://www.redhat.com/en/about/press-releases/red-hat-brings-autonomous-ai-agents-under-enterprise-control-red-hat-ai-36",
+    "difficulty": 1,
+    "lang": "en"
+  },
+  {
+    "question": "How does MCP lifecycle management, generally available in Red Hat AI 3.6, treat MCP servers over time?",
+    "correct_answer": "As governed assets with owners, versions, and retirement dates",
+    "incorrect_answers": [
+      "As disposable utilities replaced wholesale at every release",
+      "As external services needing no internal accountability",
+      "As static components frozen after their initial deployment",
+      "As temperamental houseplants that wilt when versioned"
+    ],
+    "explanation": "MCP lifecycle reaches general availability in 3.6, making MCP servers governed assets with owners, versions, and retirement dates so access can be changed or withdrawn as requirements evolve.",
+    "source_url": "https://www.redhat.com/en/blog/ai-agents-are-reshaping-enterprise-applications-red-hat-ai-evolving-them",
+    "difficulty": 2,
+    "lang": "en"
+  },
+  {
+    "question": "What problem do the technology preview AI gateway capabilities in Red Hat AI 3.6 primarily address?",
+    "correct_answer": "Developers maintaining bespoke integrations for each model provider",
+    "incorrect_answers": [
+      "Teams retraining a dedicated model for every application",
+      "Operators scaling GPU clusters independently at every site",
+      "Agents lacking memory between consecutive conversation turns",
+      "The sticky-note pile documenting how the old integrations worked"
+    ],
+    "explanation": "The technology preview AI gateway capabilities standardize API request and response translation across supported providers, freeing developers from maintaining bespoke integrations.",
+    "source_url": "https://www.redhat.com/en/about/press-releases/red-hat-brings-autonomous-ai-agents-under-enterprise-control-red-hat-ai-36",
+    "difficulty": 2,
+    "lang": "en"
+  },
+  {
+    "question": "In the Red Hat AI 3.6 AI gateway, what distinguishes body-aware routing from traditional API routing?",
+    "correct_answer": "Decisions come from the request's content, not just headers and URLs",
+    "incorrect_answers": [
+      "Decisions come from the client's geography, not just its IP address",
+      "Decisions come from the account tier, not just the request rate",
+      "Decisions come from the response payload, not just the status code",
+      "Decisions come from vibes, coin flips, and the phase of the moon"
+    ],
+    "explanation": "The gateway blog defines body-aware routing as enabling model and provider decisions based on AI-specific request content rather than only HTTP headers or URLs.",
+    "source_url": "https://www.redhat.com/en/blog/ai-gateway-36-laying-foundation-ai-native-gateway-capabilities",
+    "difficulty": 3,
+    "lang": "en"
+  },
+  {
+    "question": "Which control does the Red Hat AI 3.6 AI gateway gain by integrating NeMo Guardrails?",
+    "correct_answer": "Applying safety, jailbreak, PII, and content-control policies",
+    "incorrect_answers": [
+      "Compressing streaming responses to save network bandwidth",
+      "Scheduling inference jobs onto spare overnight capacity",
+      "Annotating logs with sentiment scores for later auditing",
+      "Teaching the gateway to say please and thank you"
+    ],
+    "explanation": "AI gateway in Red Hat AI 3.6 integrates NeMo Guardrails to apply safety, jailbreak, personally identifiable information (PII), and content-control policies to requests and responses.",
+    "source_url": "https://www.redhat.com/en/blog/ai-gateway-36-laying-foundation-ai-native-gateway-capabilities",
+    "difficulty": 2,
+    "lang": "en"
+  },
+  {
+    "question": "What does external model and provider registration in MaaS, generally available in Red Hat AI 3.6, let IT teams do?",
+    "correct_answer": "Register external services alongside self-hosted models",
+    "incorrect_answers": [
+      "Register external services only after moving them fully on-site",
+      "Register external services directly onto raw GPU hardware",
+      "Register external services as replacements for internal MaaS",
+      "Register external services under the office plant's name"
+    ],
+    "explanation": "External model and provider registration in MaaS reaches general availability, letting IT teams register external providers alongside self-hosted models and route requests through a shared gateway where authentication, rate limits, and guardrails apply.",
+    "source_url": "https://www.redhat.com/en/blog/ai-agents-are-reshaping-enterprise-applications-red-hat-ai-evolving-them",
+    "difficulty": 2,
+    "lang": "en"
+  },
+  {
+    "question": "Across an entire model estate, what does Model-as-a-Service apply consistently?",
+    "correct_answer": "Access controls, usage tracking, and rate limits",
+    "incorrect_answers": [
+      "Fine-tuning runs, data labeling, and annotation queues",
+      "Model training, checkpoint saves, and rollback points",
+      "Build pipelines, release tags, and deployment windows",
+      "Snack budgets, ping-pong rankings, and meeting-length limits"
+    ],
+    "explanation": "MaaS applies consistent access controls, usage tracking and rate limits across an entire model estate, spanning self-hosted and external models.",
+    "source_url": "https://www.redhat.com/en/about/press-releases/red-hat-brings-autonomous-ai-agents-under-enterprise-control-red-hat-ai-36",
+    "difficulty": 1,
+    "lang": "en"
+  },
+  {
+    "question": "What does generally available batch inference through llm-d let platform teams do with spare GPU capacity?",
+    "correct_answer": "Run non-urgent background workloads alongside live traffic",
+    "incorrect_answers": [
+      "Reserve it exclusively for the largest frontier models",
+      "Return it to the cloud provider for account credit",
+      "Power it down nightly to reduce the energy bill",
+      "Rent it out to other people's cat-video rendering pipelines"
+    ],
+    "explanation": "Batch inference through llm-d reached general availability, allowing non-urgent workloads to share a GPU pool with live traffic using OpenAI-compatible APIs and priority-aware scheduling.",
+    "source_url": "https://www.redhat.com/en/blog/ai-agents-are-reshaping-enterprise-applications-red-hat-ai-evolving-them",
+    "difficulty": 2,
+    "lang": "en"
+  },
+  {
+    "question": "Why does generally available prefill-decode disaggregation in llm-d split inference into separate GPU pools?",
+    "correct_answer": "To keep long-prompt processing from delaying response generation",
+    "incorrect_answers": [
+      "To let each pool train a different model in parallel",
+      "To keep each pool inside a separate cloud region",
+      "To let each pool run without shared networking hardware",
+      "Because the two GPU pools asked for separate desks"
+    ],
+    "explanation": "Disaggregated inference in llm-d separates prompt processing and response generation into different GPU pools to reduce interference; it is generally available for OpenShift deployments using NVIDIA GPUs and InfiniBand networking.",
+    "source_url": "https://www.redhat.com/en/blog/ai-agents-are-reshaping-enterprise-applications-red-hat-ai-evolving-them",
+    "difficulty": 3,
+    "lang": "en"
+  },
+  {
+    "question": "Which platform does intelligent inference scheduling extend to in Red Hat AI 3.6, alongside Red Hat OpenShift and other supported Kubernetes platforms?",
+    "correct_answer": "Amazon Elastic Kubernetes Service",
+    "incorrect_answers": [
+      "Microsoft Azure Container Apps",
+      "Google Kubernetes Engine Autopilot",
+      "IBM Cloud Code Engine",
+      "That one Raspberry Pi gathering dust in the server closet"
+    ],
+    "explanation": "Intelligent inference scheduling, already generally available on Red Hat OpenShift and supported Kubernetes platforms, now extends to Amazon EKS.",
+    "source_url": "https://www.redhat.com/en/about/press-releases/red-hat-brings-autonomous-ai-agents-under-enterprise-control-red-hat-ai-36",
+    "difficulty": 2,
+    "lang": "en"
+  },
+  {
+    "question": "As a technology preview, what do the AI service provider enhancements in Red Hat AI 3.6 let providers build on distributed OpenShift infrastructure?",
+    "correct_answer": "A single multicluster Model-as-a-Service behind common endpoints",
+    "incorrect_answers": [
+      "A separate training cluster for every business unit",
+      "A public model marketplace open to anonymous consumers",
+      "A dedicated mainframe partition for legacy AI workloads",
+      "A group chat where all the clusters argue about routing"
+    ],
+    "explanation": "The technology preview AI service provider enhancements turn distributed Red Hat OpenShift infrastructure into a single multi-cluster MaaS behind common model endpoints.",
+    "source_url": "https://www.redhat.com/en/about/press-releases/red-hat-brings-autonomous-ai-agents-under-enterprise-control-red-hat-ai-36",
+    "difficulty": 2,
+    "lang": "en"
+  },
+  {
+    "question": "How does technology preview multicluster inference routing behave when no eligible destination cluster is available?",
+    "correct_answer": "It fails closed, keeping requests inside permitted regions",
+    "incorrect_answers": [
+      "It fails open, sending requests to the nearest cluster",
+      "It queues requests until an eligible cluster recovers",
+      "It retries indefinitely against the original target cluster",
+      "It shrugs and forwards the request to whoever answers first"
+    ],
+    "explanation": "Multicluster routing considers health, load, and latency while residency policies restrict requests to permitted destinations; if no eligible destination is available, routing fails closed.",
+    "source_url": "https://www.redhat.com/en/blog/ai-agents-are-reshaping-enterprise-applications-red-hat-ai-evolving-them",
+    "difficulty": 3,
+    "lang": "en"
+  },
+  {
+    "question": "In the multicluster MaaS technology preview, how is user onboarding divided between providers and tenants?",
+    "correct_answer": "Providers issue subscriptions, and tenant admins onboard their own users",
+    "incorrect_answers": [
+      "Tenants publish models, and the provider onboards all end users",
+      "End users subscribe directly, bypassing both administrator layers",
+      "Red Hat onboards every user automatically across all tenants",
+      "Whoever loses the coin toss onboards the users by hand"
+    ],
+    "explanation": "The provider administrator operates the multicluster MaaS, publishes models, and issues subscriptions to tenant organizations, whose administrators then manage access for users in their own organization.",
+    "source_url": "https://www.redhat.com/en/blog/red-hat-ai-36-introduces-ai-service-provider-enhancements-multicluster-model-services",
+    "difficulty": 3,
+    "lang": "en"
+  },
+  {
+    "question": "What does the multicluster MaaS technology preview record so providers can export usage into existing billing systems?",
+    "correct_answer": "Gateway usage by tenant, model, token, and serving cluster",
+    "incorrect_answers": [
+      "Cluster uptime by region, rack, and power supply",
+      "Developer activity by team, sprint, and code commit",
+      "Network traffic by protocol, port, and packet size",
+      "Usage totals scribbled on napkins and scanned each Friday"
+    ],
+    "explanation": "The preview records gateway usage by tenant, model, token, and serving cluster; providers export these records to existing reporting or billing systems, which keep pricing and invoicing.",
+    "source_url": "https://www.redhat.com/en/blog/red-hat-ai-36-introduces-ai-service-provider-enhancements-multicluster-model-services",
+    "difficulty": 3,
+    "lang": "en"
+  },
+  {
+    "question": "What does the generally available evaluation gallery in Red Hat AI 3.6 offer teams as starting points for test plans?",
+    "correct_answer": "Curated, opinionated evaluation collections in the evaluation hub",
+    "incorrect_answers": [
+      "Randomly generated test cases with no fixed theme",
+      "One universal benchmark every model must pass",
+      "Crowd-sourced evaluations harvested from public forums",
+      "A magic eight ball that rates every model 'outlook good'"
+    ],
+    "explanation": "Operating within the evaluation hub, the evaluation gallery provides curated, opinionated evaluation collections that serve as starting points for test plans teams can customize, automate, and compare across iterations.",
+    "source_url": "https://www.redhat.com/en/blog/evaluation-gallery-curated-repeatable-model-evaluation",
+    "difficulty": 1,
+    "lang": "en"
+  },
+  {
+    "question": "What does generally available adversarial red-team testing in the evaluation hub give organizations ahead of a release?",
+    "correct_answer": "Dated, reproducible records from scheduled stress tests",
+    "incorrect_answers": [
+      "Signed compliance certificates from external regulators",
+      "Live public scoreboards ranking enterprise models",
+      "Automated legal briefs filed with government agencies",
+      "A compliance form filled out in crayon by the model itself"
+    ],
+    "explanation": "Adversarial red-team testing is generally available in the evaluation hub, where organizations schedule stress tests and generate dated, reproducible records to support compliance and security audits prior to release.",
+    "source_url": "https://www.redhat.com/en/about/press-releases/red-hat-brings-autonomous-ai-agents-under-enterprise-control-red-hat-ai-36",
+    "difficulty": 2,
+    "lang": "en"
+  },
+  {
+    "question": "What does vLLM-Omni, entering technology preview in Red Hat AI 3.6, serve through a single unified runtime?",
+    "correct_answer": "Text, speech, and images with reduced latency",
+    "incorrect_answers": [
+      "Text, tables, and SQL with batch throughput",
+      "Video, PDFs, and spreadsheets with queued delivery",
+      "Audio, emails, and calendars with scheduled dispatch",
+      "Text, speech, and interpretive dance performances"
+    ],
+    "explanation": "vLLM-Omni enters technology preview to serve text, speech, and images through a single unified runtime, significantly reducing latency for real-time multimodal interactions.",
+    "source_url": "https://www.redhat.com/en/about/press-releases/red-hat-brings-autonomous-ai-agents-under-enterprise-control-red-hat-ai-36",
+    "difficulty": 2,
+    "lang": "en"
+  },
+  {
+    "question": "What is data registry, available as a technology preview in Red Hat AI 3.6?",
+    "correct_answer": "A searchable index of data artifacts for people and agents",
+    "incorrect_answers": [
+      "A warehouse that hosts every enterprise dataset in place",
+      "A replacement for enterprise catalogs and data platforms",
+      "A billing meter that charges users per dataset download",
+      "A dusty card catalog with a coffee stain and a fax number"
+    ],
+    "explanation": "Data registry is a lightweight, built-in discovery layer that acts as a searchable index so people and AI agents can find, understand, and access data; it complements rather than replaces enterprise catalogs.",
+    "source_url": "https://www.redhat.com/en/blog/data-registry-red-hat-ai-36-efficient-data-discovery-humans-and-agents",
+    "difficulty": 2,
+    "lang": "en"
+  },
+  {
+    "question": "Which components now emit OpenTelemetry-standard metrics, logs, and traces under generally available inference observability?",
+    "correct_answer": "vLLM, the llm-d scheduler, MaaS, and KServe",
+    "incorrect_answers": [
+      "OpenShift Router, etcd, the image registry, and DNS",
+      "Ansible, Satellite, Puppet, and the container runtime",
+      "Kafka, Elasticsearch, Redis, and the message broker",
+      "The coffee machine, the printer, and the door badge reader"
+    ],
+    "explanation": "With inference-stack observability generally available, every major inference component including vLLM, the llm-d scheduler, MaaS, and KServe automatically emits consistent, OpenTelemetry-standard metrics, logs, and distributed traces.",
+    "source_url": "https://www.redhat.com/en/blog/full-inference-stack-observability-now-ga-red-hat-ai-36-monitor-llm-inference-latency-and-gpu-utilization-production",
+    "difficulty": 2,
+    "lang": "en"
+  },
+  {
+    "question": "How precisely can the new llm-d dashboard panels in Red Hat AI 3.6 localize an inference bottleneck?",
+    "correct_answer": "To the specific serving pod and model causing it",
+    "incorrect_answers": [
+      "To the cluster region and availability zone",
+      "To the client browser and its rendering engine",
+      "To the budget line and its owning cost center",
+      "To whichever engineer last touched a config, purely emotionally"
+    ],
+    "explanation": "New llm-d dashboard panels surface queue depth, KV cache utilization, error rates, time-to-first-token, and the prefill/decode split, letting operators identify exactly which pod and model is causing the bottleneck.",
+    "source_url": "https://www.redhat.com/en/blog/full-inference-stack-observability-now-ga-red-hat-ai-36-monitor-llm-inference-latency-and-gpu-utilization-production",
+    "difficulty": 3,
+    "lang": "en"
+  },
+  {
+    "question": "What does generally available AutoRAG automate for AI developers in Red Hat AI 3.6?",
+    "correct_answer": "Retrieval-augmented generation tuning over enterprise documents",
+    "incorrect_answers": [
+      "Reinforcement learning reward tuning for game agents",
+      "Database index tuning for high-transaction applications",
+      "Compiler optimization tuning for native builds",
+      "Tuning the office thermostat from document humidity readings"
+    ],
+    "explanation": "AutoRAG reaches general availability, automating retrieval-augmented generation tuning using enterprise documents, adding optical character recognition for scanned files, and supporting one-step deployment of the tuned application.",
+    "source_url": "https://www.redhat.com/en/blog/ai-agents-are-reshaping-enterprise-applications-red-hat-ai-evolving-them",
+    "difficulty": 1,
+    "lang": "en"
+  },
+  {
+    "question": "What can developers do with an agent prototype built in the generally available Gen AI studio?",
+    "correct_answer": "Export its Configuration as Code for staging and production",
+    "incorrect_answers": [
+      "Compile it into a desktop installer for end users",
+      "Publish it straight to a public app store listing",
+      "Print it as a QR code for conference attendees",
+      "Fax it to the model so it can admire itself"
+    ],
+    "explanation": "Gen AI studio reaches general availability in 3.6 with a playground for prototyping agent applications; developers can export the Configuration as Code to deploy and run the agent in staging and production.",
+    "source_url": "https://www.redhat.com/en/blog/ai-agents-are-reshaping-enterprise-applications-red-hat-ai-evolving-them",
+    "difficulty": 2,
+    "lang": "en"
+  },
+  {
+    "question": "What does Red Hat's Day 0 support for the NVIDIA Vera Rubin platform mean for customers?",
+    "correct_answer": "Support spans RHEL, OpenShift, and Red Hat AI from launch day",
+    "incorrect_answers": [
+      "Support arrives only after the first quarterly patch cycle",
+      "Support covers just the operating system, not the AI stack",
+      "Support applies retroactively to earlier hardware generations",
+      "Support means a webcam video of an engineer nodding encouragingly"
+    ],
+    "explanation": "With NVIDIA's software stack generally available for the Vera and Vera Rubin platforms, Red Hat enables Day 0 support from Red Hat Enterprise Linux and Red Hat OpenShift to Red Hat AI.",
+    "source_url": "https://www.redhat.com/en/blog/red-hat-delivers-day-0-support-nvidia-vera-rubin-platform",
+    "difficulty": 1,
+    "lang": "en"
+  },
+  {
+    "question": "Why does Airbus Helicopters run its AI projects on Red Hat AI, according to its AI innovation manager?",
+    "correct_answer": "On-premise control of sensitive data without sacrificing speed",
+    "incorrect_answers": [
+      "The lowest achievable price on public cloud GPU rentals",
+      "Exclusive early access to unreleased foundation models",
+      "Fully managed model training performed by Red Hat staff",
+      "Because the helicopters demanded an AI copilot in writing"
+    ],
+    "explanation": "Airbus Helicopters' AI innovation manager cites strict on-premise control for sensitive aerospace data without sacrificing speed, running 160 AI projects on a secure-by-design open source foundation while avoiding vendor lock-in.",
+    "source_url": "https://www.redhat.com/en/about/press-releases/red-hat-brings-autonomous-ai-agents-under-enterprise-control-red-hat-ai-36",
+    "difficulty": 2,
+    "lang": "en"
+  }
+]

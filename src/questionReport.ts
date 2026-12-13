@@ -13,6 +13,14 @@ declare const __APP_VERSION__: string
 
 const ISSUES_URL = 'https://github.com/erwangranger/quizzy/issues/new'
 
+// Browsers and GitHub refuse issues/new URLs past roughly 8K characters;
+// long custom-deck questions can exceed that and land on an error page
+// (issue #51). Cap the body near 7K — the clipboard copy still carries the
+// full text.
+const MAX_URL_BODY_LENGTH = 7000
+const TRUNCATION_NOTICE =
+  '\n\n_(Question text truncated to keep the report URL within browser limits — the clipboard copy has the full text.)_'
+
 export interface QuestionReport {
   title: string
   body: string
@@ -44,7 +52,10 @@ export function buildQuestionReport(q: Question, reason?: string): QuestionRepor
     '',
     `_Reported from Quizzy v${__APP_VERSION__}._`,
   )
-  const body = lines.join('\n')
+  let body = lines.join('\n')
+  if (body.length > MAX_URL_BODY_LENGTH) {
+    body = body.slice(0, MAX_URL_BODY_LENGTH - TRUNCATION_NOTICE.length) + TRUNCATION_NOTICE
+  }
 
   // URLSearchParams percent-encodes newlines, ?, quotes and accents correctly.
   const url = `${ISSUES_URL}?${new URLSearchParams({ title, body }).toString()}`
