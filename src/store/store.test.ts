@@ -84,6 +84,51 @@ describe('useGameStore', () => {
     expect(store.mode).toBe('solo')
   })
 
+  // Host pack: the quizmaster roster cap is lifted to 8 teams (answers on
+  // paper), while pass-and-play stays capped at 4 (answers on this phone).
+  it('lifts the quizmaster roster cap to 8 teams with localized default names', () => {
+    const store = useGameStore()
+    store.setSetup({ players: 8 })
+    expect(store.players).toHaveLength(8)
+    expect(store.players.map((p) => p.name)).toEqual([
+      'Player 1',
+      'Player 2',
+      'Player 3',
+      'Player 4',
+      'Player 5',
+      'Player 6',
+      'Player 7',
+      'Player 8',
+    ])
+    // Solo grew past the shared-phone cap: the mode lands on quizmaster,
+    // never on pass-and-play.
+    expect(store.mode).toBe('quizmaster')
+  })
+
+  it('keeps pass-and-play capped at 4 players', () => {
+    const store = useGameStore()
+    store.setSetup({ players: 4 })
+    expect(store.mode).toBe('pass-and-play')
+    // Growing the roster past the cap lifts the mode to quizmaster (also
+    // when the explicit choice was pass-and-play, not the solo default).
+    store.setSetup({ players: 6 })
+    expect(store.mode).toBe('quizmaster')
+    // The Starter disables the button there; the store refuses too instead
+    // of silently trimming the 6-team roster.
+    store.setMultiplayerMode('pass-and-play')
+    expect(store.mode).toBe('quizmaster')
+    expect(store.players).toHaveLength(6)
+    // Back at the cap, the switch works again.
+    store.setSetup({ players: 4 })
+    store.setMultiplayerMode('pass-and-play')
+    expect(store.mode).toBe('pass-and-play')
+    // And an explicit quizmaster choice survives going back above the cap.
+    store.setMultiplayerMode('quizmaster')
+    store.setSetup({ players: 8 })
+    expect(store.mode).toBe('quizmaster')
+    expect(store.players).toHaveLength(8)
+  })
+
   it('remembers edited player names in localStorage and reuses them', () => {
     const store = useGameStore()
     store.setSetup({ players: 2 })
@@ -1267,6 +1312,113 @@ describe('useGameStore', () => {
       // The 2-entry night cannot absorb a 3-player game: fresh night.
       expect(fresh.night!.games).toBe(1)
       expect(fresh.night!.entries).toHaveLength(3)
+    })
+  })
+
+  // Host pack: a quizmaster game that ends with several teams sharing rank 1
+  // draws one tie-break question from OUTSIDE the played pool. The host
+  // reveals it in the game-over modal and calls the winner; scores and the
+  // shared rank stay untouched. Pass-and-play keeps the shared-rank display.
+  describe('quizmaster tie-break', () => {
+    it('ranks a 3+ way tie with competition ranking, no zero ranks', () => {
+      // Latent main bug the 8-team cap makes routine: the old tie resolution
+      // copied the previous entry's UNRESOLVED rank, so from the third tied
+      // team on the game-over board showed "1, 1, 0, 0...".
+      const store = useGameStore()
+      store.setSetup({ players: 5, count: 1 })
+      store.setMultiplayerMode('quizmaster')
+      store.startGame()
+      // Four teams correct, one wrong: rank 1 shared by four, rank 5 last.
+      store.marks = [true, true, true, true, false]
+      store.next()
+      expect(store.isGameOver).toBe(true)
+      expect(store.ranking.map((entry) => entry.rank)).toEqual([1, 1, 1, 1, 5])
+      expect(store.ranking.map((entry) => entry.player.name)).toEqual([
+        'Player 1', 'Player 2', 'Player 3', 'Player 4', 'Player 5',
+      ])
+    })
+
+    it('draws a tie-break when the game ends with rank 1 shared', () => {
+      const store = useGameStore()
+      store.setSetup({ players: 2, count: 1 })
+      store.setMultiplayerMode('quizmaster')
+      store.startGame()
+      expect(store.questions).toHaveLength(1)
+      // Both teams marked correct: they share rank 1 at game over.
+      store.marks = [true, true]
+      store.next()
+      expect(store.isGameOver).toBe(true)
+      expect(store.tieBreak).not.toBeNull()
+      // Outside the played pool: never one of the game's questions.
+      expect(store.questions.map((q) => q.id)).not.toContain(store.tieBreak!.id)
+      // Shaped like any game question: exactly one correct choice.
+      expect(store.tieBreak!.choices.filter((c) => c.answer)).toHaveLength(1)
+    })
+
+    it('draws no tie-break for an untied quizmaster game', () => {
+      const store = useGameStore()
+      store.setSetup({ players: 2, count: 1 })
+      store.setMultiplayerMode('quizmaster')
+      store.startGame()
+      store.marks = [true, false]
+      store.next()
+      expect(store.isGameOver).toBe(true)
+      expect(store.tieBreak).toBeNull()
+    })
+
+    it('keeps the shared-rank display in pass-and-play (no tie-break)', () => {
+      const store = useGameStore()
+      store.setSetup({ players: 2, count: 1 })
+      store.startGame()
+      expect(store.mode).toBe('pass-and-play')
+      // Nobody answers the last round: 0-0, rank 1 shared, and the modal
+      // must stay the plain ranking.
+      store.next()
+      expect(store.isGameOver).toBe(true)
+      expect(store.tieBreak).toBeNull()
+    })
+
+    it('skips the tie-break when the pool has nothing left to draw', () => {
+      // A two-question custom bank fully played: the tie-break draw has
+      // nothing outside the played pool, so the modal keeps the tie as-is.
+      const bundled = loadAllQuestions()[0]
+      setCustomBank([
+        { ...bundled, id: 'tb-only-1', lang: 'en', category: 'custom', question: 'Bank ask one?' },
+        { ...bundled, id: 'tb-only-2', lang: 'en', category: 'custom', question: 'Bank ask two?' },
+      ])
+      const store = useGameStore()
+      store.setSetup({ players: 2, count: 2, categories: ['custom'] })
+      store.setMultiplayerMode('quizmaster')
+      store.startGame()
+      expect(store.questions).toHaveLength(2)
+      // Both rounds played, both teams correct on each: 2-2, rank 1 shared.
+      store.marks = [true, true]
+      store.next()
+      expect(store.isGameOver).toBe(false)
+      store.next()
+      expect(store.isGameOver).toBe(true)
+      expect(store.tieBreak).toBeNull()
+    })
+
+    it('clears the tie-break on resetGame and on a fresh startGame', () => {
+      const store = useGameStore()
+      store.setSetup({ players: 2, count: 1 })
+      store.setMultiplayerMode('quizmaster')
+      store.startGame()
+      store.marks = [true, true]
+      store.next()
+      expect(store.tieBreak).not.toBeNull()
+      // New Game from the modal: resetGame runs first and must not leave the
+      // tie-break where a later untied game-over could render it.
+      store.resetGame()
+      expect(store.tieBreak).toBeNull()
+      store.newGame()
+      store.setMultiplayerMode('quizmaster')
+      store.startGame()
+      store.marks = [true, false]
+      store.next()
+      expect(store.isGameOver).toBe(true)
+      expect(store.tieBreak).toBeNull()
     })
   })
 

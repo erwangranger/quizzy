@@ -211,6 +211,40 @@ export function drawQuestions({ lang, categories, count, difficulty }: DrawOptio
   return { questions: picked, poolReset }
 }
 
+// Draws ONE tie-break question from outside an ongoing game: same pool
+// filters as drawQuestions (lang, categories, difficulty), but never a
+// question the game already played (excludeIds), and never one currently in
+// the seen window when anything fresh remains, so the tie-break feels new.
+// The drawn id is recorded as seen like any other draw. Returns null when
+// the filtered pool has nothing left to draw (e.g. a tiny custom bank fully
+// played): the caller then keeps the shared-rank display.
+export function drawTieBreakQuestion({
+  lang,
+  categories,
+  difficulty,
+  excludeIds,
+}: {
+  lang: Lang
+  categories: Category[]
+  difficulty?: Difficulty
+  excludeIds: string[]
+}): Question | null {
+  const exclude = new Set(excludeIds)
+  const pool = loadAllQuestions().filter(
+    (q) =>
+      q.lang === lang &&
+      !exclude.has(q.id) &&
+      (categories.length === 0 || categories.includes(q.category)) &&
+      (difficulty === undefined || q.difficulty === difficulty),
+  )
+  if (pool.length === 0) return null
+  const seen = new Set(getSeenIds())
+  const fresh = pool.filter((q) => !seen.has(q.id))
+  const picked = shuffle(fresh.length > 0 ? fresh : pool)[0]
+  saveSeenIds([...getSeenIds(), picked.id])
+  return picked
+}
+
 // Fisher-Yates shuffle (same helper the store used upstream)
 function shuffle<T>(items: T[]): T[] {
   const arr = [...items]
