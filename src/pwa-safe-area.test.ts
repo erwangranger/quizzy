@@ -37,12 +37,10 @@ describe('PWA safe-area handling (installed standalone surface)', () => {
     expect(viewport).toContain('viewport-fit=cover')
   })
 
-  it('sizes body to the dynamic viewport, keeping the 100vh fallback ahead of it', () => {
-    const scss = read('src/main.scss')
-    const vh = scss.indexOf('height: 100vh;')
-    const dvh = scss.indexOf('height: 100dvh;')
-    expect(vh).toBeGreaterThanOrEqual(0)
-    expect(dvh).toBeGreaterThan(vh)
+  it('sizes body to the dynamic viewport, with no fallback the minifier would drop', () => {
+    const body = blockOf(read('src/main.scss'), 'body {')
+    expect(body).toContain('height: 100dvh;')
+    expect(body).not.toContain('height: 100vh;')
   })
 
   it('keeps the fixed About button clear of the status bar and the notch', () => {
