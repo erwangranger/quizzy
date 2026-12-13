@@ -1,0 +1,952 @@
+[
+  {
+    "id": "ente-0073",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "In the 1942 film Casablanca, what is the name of the nightclub run by Rick Blaine?",
+    "correct_answer": "Rick's Café Américain",
+    "incorrect_answers": [
+      "The Blue Parrot",
+      "La Belle Aurore",
+      "Café de Paris",
+      "A Burger King drive-thru"
+    ],
+    "explanation": "Refugees in Casablanca scheme for exit visas at Rick's Café Américain, where Ugarte's stolen letters of transit promise safe passage to Lisbon.",
+    "source_url": "https://en.wikipedia.org/wiki/Casablanca_(film)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0074",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which single word, spoken by Charles Foster Kane on his deathbed, drives the investigation in Citizen Kane?",
+    "correct_answer": "Rosebud",
+    "incorrect_answers": [
+      "Buttercup",
+      "Snowflake",
+      "Dandelion",
+      "His Wi-Fi password"
+    ],
+    "explanation": "'Rosebud' is the brand name of the sled from Kane's childhood; no character in the film ever learns what the dying man meant.",
+    "source_url": "https://en.wikipedia.org/wiki/Citizen_Kane",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0075",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 3,
+    "question": "Gone with the Wind was the first Best Picture winner to hold which of these distinctions?",
+    "correct_answer": "Filmed in color",
+    "incorrect_answers": [
+      "Based on a bestseller",
+      "Directed by a woman",
+      "Over three hours long",
+      "Shot on an iPhone"
+    ],
+    "explanation": "Gone with the Wind became the first color film to win Best Picture, and also received two further honorary awards for its use of equipment and color.",
+    "source_url": "https://en.wikipedia.org/wiki/Gone_with_the_Wind_(film)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0076",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Which 1975 Steven Spielberg shark thriller was the prototypical summer blockbuster, holding the all-time gross record until Star Wars?",
+    "correct_answer": "Jaws",
+    "incorrect_answers": [
+      "Deep Blue Sea",
+      "Open Water",
+      "The Deep",
+      "Finding Nemo"
+    ],
+    "explanation": "Jaws was the prototypical summer blockbuster; the film's three mechanical sharks were all nicknamed Bruce, after Spielberg's lawyer.",
+    "source_url": "https://en.wikipedia.org/wiki/Jaws_(film)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0077",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Which candy did Elliott use to lure E.T. home in the 1982 film, after Mars refused to lend M&M's to the movie?",
+    "correct_answer": "Reese's Pieces",
+    "incorrect_answers": [
+      "Jelly Belly",
+      "Nerds",
+      "Milk Duds",
+      "A jar of caviar"
+    ],
+    "explanation": "Mars, Incorporated refused the placement fearing E.T. would frighten children; Hershey's stepped in, and Reese's Pieces sales rose sharply.",
+    "source_url": "https://en.wikipedia.org/wiki/E.T._the_Extra-Terrestrial",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0078",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Vincent and Mia enter a twist contest at Jack Rabbit Slim's in which 1994 film?",
+    "correct_answer": "Pulp Fiction",
+    "incorrect_answers": [
+      "Reservoir Dogs",
+      "Jackie Brown",
+      "Kill Bill",
+      "Saturday Night Fever 2"
+    ],
+    "explanation": "In Pulp Fiction the pair eat at the 1950s-themed diner Jack Rabbit Slim's and join its twist contest, where Steve Buscemi cameos as a Buddy Holly waiter.",
+    "source_url": "https://en.wikipedia.org/wiki/Pulp_Fiction",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0079",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which 1991 film about FBI trainee Clarice Starling and Hannibal Lecter remains the only horror film to have won Best Picture?",
+    "correct_answer": "The Silence of the Lambs",
+    "incorrect_answers": [
+      "Rosemary's Baby",
+      "The Exorcist",
+      "Psycho",
+      "Home Alone 4"
+    ],
+    "explanation": "At the 64th Academy Awards it became the third film to sweep the Big Five: Best Picture, Director, Actor, Actress and Adapted Screenplay.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Silence_of_the_Lambs_(film)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0080",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "In Schindler's List, which color coat marks the little girl whose fate crystallizes Oskar Schindler's horror?",
+    "correct_answer": "Red",
+    "incorrect_answers": [
+      "Blue",
+      "Yellow",
+      "Green",
+      "Plaid with sequins"
+    ],
+    "explanation": "Schindler's List is shot almost entirely in black and white; the little girl in the red coat is among its few images of color.",
+    "source_url": "https://en.wikipedia.org/wiki/Schindler%27s_List",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0081",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "In Rocky, which building's steps does the boxer sprint up during his famous training run?",
+    "correct_answer": "The Philadelphia Museum of Art",
+    "incorrect_answers": [
+      "The Lincoln Memorial",
+      "Philadelphia City Hall",
+      "The Metropolitan Museum of Art",
+      "The mall food court"
+    ],
+    "explanation": "Rocky's triumphant run up the Philadelphia Museum of Art steps gave the 'Rocky Steps' their name, and a statue of the boxer stands nearby.",
+    "source_url": "https://en.wikipedia.org/wiki/Rocky",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0082",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "In the 1933 stop-motion classic King Kong, the giant ape makes his last stand atop which New York skyscraper?",
+    "correct_answer": "The Empire State Building",
+    "incorrect_answers": [
+      "The Chrysler Building",
+      "The Woolworth Building",
+      "30 Rockefeller Plaza",
+      "The Eiffel Tower"
+    ],
+    "explanation": "King Kong climbs the Empire State Building and swats at biplanes in the 1933 finale, animated by special-effects pioneer Willis H. O'Brien.",
+    "source_url": "https://en.wikipedia.org/wiki/King_Kong_(1933_film)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0083",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 3,
+    "question": "Which Alfred Hitchcock film replaced Citizen Kane as the greatest film ever made in the 2012 Sight and Sound poll?",
+    "correct_answer": "Vertigo",
+    "incorrect_answers": [
+      "Rear Window",
+      "North by Northwest",
+      "Psycho",
+      "The Birds 2: Migration"
+    ],
+    "explanation": "In the 2012 Sight & Sound Greatest Films of All Time poll, Vertigo replaced Citizen Kane at the top.",
+    "source_url": "https://en.wikipedia.org/wiki/Vertigo_(film)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0084",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "As Dave disconnects its memory in 2001: A Space Odyssey, which song does the computer HAL 9000 sing?",
+    "correct_answer": "Daisy Bell",
+    "incorrect_answers": [
+      "Auld Lang Syne",
+      "Pack Up Your Troubles",
+      "It's a Long Way to Tipperary",
+      "Never Gonna Give You Up"
+    ],
+    "explanation": "HAL sings 'Daisy Bell', the first song ever sung by a computer, recreated from John Kelly's speech-synthesis demonstration on an IBM 704.",
+    "source_url": "https://en.wikipedia.org/wiki/HAL_9000",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0085",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "A 1974 copyright lapse made Frank Capra's 1946 film free for anyone to broadcast, turning it into what?",
+    "correct_answer": "A Christmas classic",
+    "incorrect_answers": [
+      "A Broadway revival",
+      "A cult midnight film",
+      "A studio re-release",
+      "A doorstop classic"
+    ],
+    "explanation": "It's a Wonderful Life's U.S. copyright expired in 1974 for lack of renewal, and royalty-free broadcasts made it a Christmas classic.",
+    "source_url": "https://en.wikipedia.org/wiki/It%27s_a_Wonderful_Life",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0086",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which 1959 farce about two musicians fleeing the mob in drag topped AFI's 100 Years...100 Laughs list?",
+    "correct_answer": "Some Like It Hot",
+    "incorrect_answers": [
+      "Dr. Strangelove",
+      "Duck Soup",
+      "Annie Hall",
+      "The Room"
+    ],
+    "explanation": "The American Film Institute's 2000 '100 Years...100 Laughs' poll ranked Some Like It Hot the top American comedy; 253 critics in 52 countries later agreed.",
+    "source_url": "https://en.wikipedia.org/wiki/Some_Like_It_Hot",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0087",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 3,
+    "question": "Gene Kelly filmed Singin' in the Rain's drenched title number despite being sick with what?",
+    "correct_answer": "A 103-degree fever",
+    "incorrect_answers": [
+      "A sprained ankle",
+      "A broken toe",
+      "Food poisoning",
+      "Rain allergies"
+    ],
+    "explanation": "Kelly was sick with a 103-degree fever while splashing through the puddles of the title dance number.",
+    "source_url": "https://en.wikipedia.org/wiki/Singin%27_in_the_Rain",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0088",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "The Nightmare Before Christmas carries Tim Burton's name, but which animator actually directed the 1993 stop-motion film?",
+    "correct_answer": "Henry Selick",
+    "incorrect_answers": [
+      "Robert Zemeckis",
+      "Tim Burton",
+      "Joe Dante",
+      "Walt Disney himself"
+    ],
+    "explanation": "Henry Selick directed the 1993 stop-motion film from Tim Burton's story and characters, with Burton producing.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Nightmare_Before_Christmas",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0089",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Pixar modeled the eyes of its robot hero WALL-E on what object Andrew Stanton toyed with at a baseball game?",
+    "correct_answer": "Binoculars",
+    "incorrect_answers": [
+      "Opera glasses",
+      "A telescope",
+      "A pair of dice",
+      "Two soup cans"
+    ],
+    "explanation": "WALL-E's eyes were inspired by a pair of binoculars director Andrew Stanton fiddled with at an Oakland Athletics game, missing the entire inning.",
+    "source_url": "https://en.wikipedia.org/wiki/WALL-E",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0090",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which 2015 post-apocalyptic chase film won six awards at the 88th Academy Awards, from ten nominations?",
+    "correct_answer": "Mad Max: Fury Road",
+    "incorrect_answers": [
+      "The Revenant",
+      "La La Land",
+      "Dunkirk",
+      "Furiosa's Nail Salon"
+    ],
+    "explanation": "Mad Max: Fury Road drew ten nominations at the 88th Academy Awards, including Best Picture, and won six of them.",
+    "source_url": "https://en.wikipedia.org/wiki/Mad_Max:_Fury_Road",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0091",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Ricky Gervais's David Brent manages a Slough paper firm in which original mockumentary sitcom?",
+    "correct_answer": "The Office",
+    "incorrect_answers": [
+      "Peep Show",
+      "The Thick of It",
+      "Parks and Recreation",
+      "Dunder Mifflin: The Musical"
+    ],
+    "explanation": "The Office (2001), created by Ricky Gervais and Stephen Merchant for the BBC, made David Brent of the Slough paper firm a comedy icon.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Office_(British_TV_series)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0092",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Jerry Seinfeld and Larry David pitched which NBC sitcom as 'a show about nothing'?",
+    "correct_answer": "Seinfeld",
+    "incorrect_answers": [
+      "Friends",
+      "Frasier",
+      "Curb Your Enthusiasm",
+      "NewsRadio"
+    ],
+    "explanation": "Co-created by Jerry Seinfeld and Larry David for NBC, Seinfeld is famously described as 'a show about nothing'.",
+    "source_url": "https://en.wikipedia.org/wiki/Seinfeld",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0093",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "The TARDIS in Doctor Who is stuck disguised as what object, because its chameleon circuit is broken?",
+    "correct_answer": "A blue police telephone box",
+    "incorrect_answers": [
+      "A red telephone kiosk",
+      "A public call office",
+      "A garden shed",
+      "A phone-shaped cake"
+    ],
+    "explanation": "The TARDIS is bigger on the inside than out; its faulty chameleon circuit leaves it fixed as a 1960s British police telephone box.",
+    "source_url": "https://en.wikipedia.org/wiki/TARDIS",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0094",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which 1950s sitcom starring Lucille Ball and Desi Arnaz filmed with three 35 mm cameras before a live audience?",
+    "correct_answer": "I Love Lucy",
+    "incorrect_answers": [
+      "The Honeymooners",
+      "Our Miss Brooks",
+      "The Dick Van Dyke Show",
+      "The Kardashians"
+    ],
+    "explanation": "I Love Lucy's use of three 35 mm film cameras before a live studio audience became the standard sitcom production model.",
+    "source_url": "https://en.wikipedia.org/wiki/I_Love_Lucy",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0095",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 3,
+    "question": "John Cleese's irate hotelier Basil Fawlty terrorizes Torquay guests in which BBC sitcom that ran for just twelve episodes?",
+    "correct_answer": "Fawlty Towers",
+    "incorrect_answers": [
+      "Only Fools and Horses",
+      "Blackadder",
+      "'Allo 'Allo!",
+      "Basil's Budget Inn"
+    ],
+    "explanation": "Fawlty Towers ran two series of six episodes (1975 and 1979); Cleese conceived it after the Monty Python group stayed at Torquay's Gleneagles Hotel in 1970.",
+    "source_url": "https://en.wikipedia.org/wiki/Fawlty_Towers",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0096",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Which 2021 South Korean survival drama became Netflix's most-watched series?",
+    "correct_answer": "Squid Game",
+    "incorrect_answers": [
+      "Sweet Home",
+      "Kingdom",
+      "Hellbound",
+      "Bingo Night"
+    ],
+    "explanation": "Squid Game, Hwang Dong-hyuk's deadly children's-games drama, became Netflix's most-watched series after its September 2021 debut and won six Primetime Emmy Awards.",
+    "source_url": "https://en.wikipedia.org/wiki/Squid_Game",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0097",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Netflix's Stranger Things, with its Upside Down dimension, is set in the fictional town of Hawkins in which US state?",
+    "correct_answer": "Indiana",
+    "incorrect_answers": [
+      "Michigan",
+      "Ohio",
+      "Wisconsin",
+      "The Upside Down"
+    ],
+    "explanation": "The Netflix hit is set in Hawkins, Indiana, where Will Byers' disappearance opens the search into the Upside Down.",
+    "source_url": "https://en.wikipedia.org/wiki/Stranger_Things",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0098",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "The 'Dead Parrot' sketch, in which John Cleese argues over a deceased 'Norwegian Blue', debuted on which troupe's BBC series?",
+    "correct_answer": "Monty Python",
+    "incorrect_answers": [
+      "Beyond the Fringe",
+      "Morecambe and Wise",
+      "The Goon Show",
+      "Parrots Anonymous"
+    ],
+    "explanation": "The Dead Parrot sketch aired on Monty Python's Flying Circus in 1969; the shop insists the 'Norwegian Blue' is resting, even pining for the fjords.",
+    "source_url": "https://en.wikipedia.org/wiki/Dead_Parrot_sketch",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0099",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 3,
+    "question": "The murder of which homecoming queen drives the mystery of David Lynch's Twin Peaks?",
+    "correct_answer": "Laura Palmer",
+    "incorrect_answers": [
+      "Audrey Horne",
+      "Donna Hayward",
+      "Shelly Johnson",
+      "The Log Lady"
+    ],
+    "explanation": "Twin Peaks opens with the murder of homecoming queen Laura Palmer, and 'Who killed Laura Palmer?' became the show's driving question.",
+    "source_url": "https://en.wikipedia.org/wiki/Twin_Peaks",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0100",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "The theme song of which sitcom, set in a Boston bar, promises a place 'where everybody knows your name'?",
+    "correct_answer": "Cheers",
+    "incorrect_answers": [
+      "Taxi",
+      "Frasier",
+      "It's Always Sunny in Philadelphia",
+      "Cheers 2: Last Call"
+    ],
+    "explanation": "The Bull & Finch Pub in Boston inspired Cheers; Gary Portnoy's theme 'Where Everybody Knows Your Name' became its signature.",
+    "source_url": "https://en.wikipedia.org/wiki/Cheers",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0101",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which 1988 anime film, with biker Kaneda racing through Neo-Tokyo, helped carry Japanese animation to Western audiences?",
+    "correct_answer": "Akira",
+    "incorrect_answers": [
+      "Ghost in the Shell",
+      "Ninja Scroll",
+      "Perfect Blue",
+      "Speed Racer"
+    ],
+    "explanation": "Katsuhiro Otomo adapted Akira from his manga, setting its biker gang loose in the 2019 metropolis of Neo-Tokyo.",
+    "source_url": "https://en.wikipedia.org/wiki/Akira_(1988_film)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0102",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which 1991 Disney musical was the first animated feature nominated for the Best Picture Oscar?",
+    "correct_answer": "Beauty and the Beast",
+    "incorrect_answers": [
+      "The Little Mermaid",
+      "The Lion King",
+      "Aladdin",
+      "Bambi on Ice"
+    ],
+    "explanation": "At the 64th Academy Awards, Beauty and the Beast became the first animated film nominated for Best Picture.",
+    "source_url": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(1991_film)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0103",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Before creating SpongeBob SquarePants, Stephen Hillenburg taught which school subject?",
+    "correct_answer": "Marine biology",
+    "incorrect_answers": [
+      "Cartooning",
+      "Chemistry",
+      "Geology",
+      "Advanced fry cooking"
+    ],
+    "explanation": "Hillenburg taught marine biology and drew 'The Intertidal Zone', a comic of tide-pool creatures that later became SpongeBob SquarePants.",
+    "source_url": "https://en.wikipedia.org/wiki/Stephen_Hillenburg",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0104",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which animated series about a Stone Age family was the first animated series with a prime-time slot on American television?",
+    "correct_answer": "The Flintstones",
+    "incorrect_answers": [
+      "The Jetsons",
+      "Yogi Bear",
+      "Top Cat",
+      "The Honeymooners, but caves"
+    ],
+    "explanation": "The Flintstones ran on ABC from 1960 to 1966 as the first animated series with a prime-time slot and the first animated sitcom.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Flintstones",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0105",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Which mustachioed plumber, created by Shigeru Miyamoto, debuted in the 1981 arcade game Donkey Kong?",
+    "correct_answer": "Mario",
+    "incorrect_answers": [
+      "Luigi",
+      "Sonic",
+      "Kirby",
+      "A sentient mushroom"
+    ],
+    "explanation": "Miyamoto's character first appeared in Donkey Kong (1981) under the name Jumpman; Nintendo later named him after its American landlord, Mario Segale.",
+    "source_url": "https://en.wikipedia.org/wiki/Mario",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0106",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which falling-block puzzle game did a Soviet Academy of Sciences engineer create in 1984?",
+    "correct_answer": "Tetris",
+    "incorrect_answers": [
+      "Columns",
+      "Dr. Mario",
+      "Pipe Mania",
+      "Kremlin Bricks"
+    ],
+    "explanation": "Alexey Pajitnov created Tetris at the Soviet Academy of Sciences in 1984.",
+    "source_url": "https://en.wikipedia.org/wiki/Tetris",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0107",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Which dot-munching arcade hero, created by Toru Iwatani, flees the ghosts Blinky, Pinky, Inky and Clyde?",
+    "correct_answer": "Pac-Man",
+    "incorrect_answers": [
+      "Dig Dug",
+      "Frogger",
+      "Donkey Kong",
+      "Ghostbusters"
+    ],
+    "explanation": "Toru Iwatani designed Pac-Man in 1980 to draw players beyond the era's space shooters.",
+    "source_url": "https://en.wikipedia.org/wiki/Pac-Man",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0108",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Which block-building sandbox game is the best-selling video game of all time?",
+    "correct_answer": "Minecraft",
+    "incorrect_answers": [
+      "Grand Theft Auto V",
+      "Fortnite",
+      "Tetris",
+      "Excel"
+    ],
+    "explanation": "Minecraft has sold over 425 million copies worldwide, making it the best-selling video game of all time.",
+    "source_url": "https://en.wikipedia.org/wiki/Minecraft",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0109",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 3,
+    "question": "Which 1993 id Software game popularized the first-person shooter and gave multiplayer its 'deathmatch' name?",
+    "correct_answer": "Doom",
+    "incorrect_answers": [
+      "Wolfenstein 3D",
+      "Duke Nukem 3D",
+      "Quake",
+      "FarmVille"
+    ],
+    "explanation": "Doom's four-player network mode was termed 'deathmatch' by John Romero; Kevin Cloud named the act of killing opponents 'fragging'.",
+    "source_url": "https://en.wikipedia.org/wiki/Doom_(1993_video_game)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0110",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which media franchise spanning games, trading cards and anime is the highest-grossing media franchise of all time?",
+    "correct_answer": "Pokémon",
+    "incorrect_answers": [
+      "Star Wars",
+      "Hello Kitty",
+      "Marvel Cinematic Universe",
+      "Tamagotchi"
+    ],
+    "explanation": "Pokémon tops the tally of highest-grossing media franchises, its combined revenue spanning games, cards, anime and merchandise.",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_media_franchises",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0111",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which musical, adapted from Victor Hugo's novel, is the longest-running musical in West End history?",
+    "correct_answer": "Les Misérables",
+    "incorrect_answers": [
+      "The Phantom of the Opera",
+      "Cats",
+      "Miss Saigon",
+      "One Day More: The Sequel"
+    ],
+    "explanation": "Les Misérables has run in London continuously since 1985, making it the longest-running musical in West End history.",
+    "source_url": "https://en.wikipedia.org/wiki/Les_Mis%C3%A9rables_(musical)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0112",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Which Andrew Lloyd Webber musical is the longest-running show in Broadway history?",
+    "correct_answer": "The Phantom of the Opera",
+    "incorrect_answers": [
+      "Les Misérables",
+      "Chicago",
+      "Wicked",
+      "Cats: The Reunion Tour"
+    ],
+    "explanation": "The Phantom of the Opera's Broadway run reached 13,981 performances, the longest in Broadway history by over 3,500 performances.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(musical)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0113",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Lin-Manuel Miranda wrote and starred in which hip-hop musical about a US founding father?",
+    "correct_answer": "Hamilton",
+    "incorrect_answers": [
+      "In the Heights",
+      "Moulin Rouge!",
+      "Rent",
+      "Napoleon: The Musical"
+    ],
+    "explanation": "Hamilton's acclaimed 2015 Broadway production, with Miranda starring as Alexander Hamilton, won 11 Tony Awards.",
+    "source_url": "https://en.wikipedia.org/wiki/Hamilton_(musical)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0114",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "In the musical Wicked, the green-skinned Elphaba grows up to be which Wizard of Oz character?",
+    "correct_answer": "The Wicked Witch of the West",
+    "incorrect_answers": [
+      "The Good Witch of the North",
+      "The Cowardly Lion",
+      "Dorothy Gale",
+      "A Missouri realtor"
+    ],
+    "explanation": "Wicked reimagines Oz from the witches' side; Elphaba's name blends the initials of L. Frank Baum, spoken aloud.",
+    "source_url": "https://en.wikipedia.org/wiki/Wicked_(musical)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0115",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which performer holds the acting record of four Academy Awards, all for Best Actress?",
+    "correct_answer": "Katharine Hepburn",
+    "incorrect_answers": [
+      "Ingrid Bergman",
+      "Meryl Streep",
+      "Bette Davis",
+      "Her fourth nomination letter"
+    ],
+    "explanation": "Katharine Hepburn's record four Best Actress Oscars began with Morning Glory (1933).",
+    "source_url": "https://en.wikipedia.org/wiki/Katharine_Hepburn",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0116",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which producer holds the individual record for the most Academy Awards won, at 22 from 59 nominations?",
+    "correct_answer": "Walt Disney",
+    "incorrect_answers": [
+      "Steven Spielberg",
+      "Alfred Hitchcock",
+      "Cecil B. DeMille",
+      "Mickey Mouse"
+    ],
+    "explanation": "As a film producer, Walt Disney holds the record for the most Academy Awards won by an individual, 22 from 59 nominations.",
+    "source_url": "https://en.wikipedia.org/wiki/Walt_Disney",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0117",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Who became the first African American to win an Oscar, for playing Mammy in Gone with the Wind?",
+    "correct_answer": "Hattie McDaniel",
+    "incorrect_answers": [
+      "Dorothy Dandridge",
+      "Lena Horne",
+      "Sidney Poitier",
+      "A voting error"
+    ],
+    "explanation": "Hattie McDaniel won the 1940 Best Supporting Actress award for Gone with the Wind, becoming the first African American to win an Oscar.",
+    "source_url": "https://en.wikipedia.org/wiki/Hattie_McDaniel",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0118",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Who became the first Black male actor to win the Best Actor Oscar, for Lilies of the Field?",
+    "correct_answer": "Sidney Poitier",
+    "incorrect_answers": [
+      "James Earl Jones",
+      "Denzel Washington",
+      "Harry Belafonte",
+      "A method-acting trophy"
+    ],
+    "explanation": "In 1964 Sidney Poitier became the first Black male actor and first Bahamian to win the Academy Award for Best Actor, for Lilies of the Field (1963).",
+    "source_url": "https://en.wikipedia.org/wiki/Sidney_Poitier",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0119",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Which silent comedian's Little Tramp wears a bowler hat, carries a cane and sports a toothbrush moustache?",
+    "correct_answer": "Charlie Chaplin",
+    "incorrect_answers": [
+      "Harold Lloyd",
+      "Buster Keaton",
+      "Groucho Marx",
+      "A hipster barista"
+    ],
+    "explanation": "Charlie Chaplin's Tramp look, with its bowler hat, cane and toothbrush moustache, became the most recognizable image of silent comedy.",
+    "source_url": "https://en.wikipedia.org/wiki/Charlie_Chaplin",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0120",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 3,
+    "question": "An Emmy, Grammy, Oscar and Tony sweep is known by which four-letter term, coined by Philip Michael Thomas in 1984?",
+    "correct_answer": "EGOT",
+    "incorrect_answers": [
+      "The Grand Slam",
+      "The Crown Quartet",
+      "The Golden Quad",
+      "ASAP"
+    ],
+    "explanation": "Miami Vice star Philip Michael Thomas coined EGOT in 1984; Audrey Hepburn became the fifth EGOT and the first to do so posthumously in 1994.",
+    "source_url": "https://en.wikipedia.org/wiki/EGOT",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0121",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which Hong Kong action star, famous for performing his own dangerous stunts, received an honorary Academy Award in 2016?",
+    "correct_answer": "Jackie Chan",
+    "incorrect_answers": [
+      "Chow Yun-fat",
+      "Donnie Yen",
+      "Jet Li",
+      "A padded stunt mat"
+    ],
+    "explanation": "Jackie Chan received an honorary Academy Award in 2016, recognition for a career built on stunts he performed himself.",
+    "source_url": "https://en.wikipedia.org/wiki/Jackie_Chan",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0122",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which circus company, founded in Quebec in 1984 by former street performers, stages story-driven shows with no animal acts?",
+    "correct_answer": "Cirque du Soleil",
+    "incorrect_answers": [
+      "Ringling Bros.",
+      "UniverSoul Circus",
+      "Circus Krone",
+      "A gym membership"
+    ],
+    "explanation": "Guy Laliberté and Gilles Ste-Croix founded Cirque du Soleil in Baie-Saint-Paul, Quebec, in 1984, growing out of their stilt-walking troupe Les Échassiers.",
+    "source_url": "https://en.wikipedia.org/wiki/Cirque_du_Soleil",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  }
+]
