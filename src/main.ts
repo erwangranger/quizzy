@@ -16,11 +16,13 @@ import { activeLocale, restoreLang, syncDocumentLocale } from './locales'
 import { useGameStore } from './store/store'
 import { revealIconsWhenReady } from './fontGate'
 
-// Icon-font gate (design review t_6e958c63): main.scss holds .material-icons
-// at size 0 until html carries .icons-ready. Start lifting it as early as
-// possible; the gate module reveals only once the Material Icons face is
-// confirmed available, so the raw ligature words never paint on a first
-// visit.
+// Icon-font gate (design reviews t_6e958c63, t_a3e7cab0): index.html holds
+// .material-icons at size 0 until html carries .icons-ready (inline there:
+// a main.scss rule would sit inside the render-blocking Google @import
+// chain and never apply on a cold visit). Start lifting the gate as early
+// as possible; the module reveals only once an enumerated Material Icons
+// face reports status "loaded", so the raw ligature words never paint on a
+// first visit.
 void revealIconsWhenReady(document)
 
 const pinia = createPinia()
