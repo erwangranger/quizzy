@@ -69,7 +69,7 @@ npm install
 npm run dev                       # dev server
 npm test                          # unit tests
 npm run validate:questions        # validate question files (incl. questions/pending/)
-npm run promote:pending           # move reviewed pending questions into their shipped banks (news, course materials)
+npm run promote:pending           # move reviewed pending questions into their shipped banks (news, course materials, general knowledge)
 npm run build && npm run preview  # production build + local preview
 ```
 The site deploys to GitHub Pages automatically on every push to `main`.
@@ -115,7 +115,7 @@ Runs only fire while the app is open and the Mac is awake. A run missed in the l
 **Reviewing a PR**
 
 1. Check each question against its source link. Edit wording in the pending files, and set `reviewed: true` on the ones to keep.
-2. `npm run promote:pending`: reviewed questions move into their shipped bank (`questions/recent-news.json` / `questions/fr-recent-news.json` for news, `questions/course-materials_en.json` / `questions/course-materials_fr.json` for course material), the rest are dropped, and the pending files are deleted.
+2. `npm run promote:pending`: reviewed questions move into their shipped bank (`questions/recent-news.json` / `questions/fr-recent-news.json` for news, `questions/course-materials_en.json` / `questions/course-materials_fr.json` for course material, `questions/general-knowledge_en.json` / `questions/general-knowledge_fr.json` for the nine general-knowledge categories). The run validates the post-promotion state in memory before writing anything, and a pending file is deleted only once every question in it was promoted; questions still awaiting review stay behind in the file. A reviewed question whose category and language have no shipped bank aborts the run with a non-zero exit and changes nothing.
 3. Commit and merge. Unreviewed questions never ship. News questions older than 18 months drop out of play automatically.
 
 **Course-material batches** (a deck or handout turned into a study quiz) follow the same review flow with the [`.claude/commands/course-questions.md`](.claude/commands/course-questions.md) recipe: give it a `source` (PDF path or URL), a `lang` and a `slug`, and it opens a PR of pending questions grounded strictly in that material, shipped under the **Course materials** category. No web search, no outside facts: the material is the only source.
