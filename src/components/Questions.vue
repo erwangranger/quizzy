@@ -5,7 +5,14 @@
       {{ categoryLabel(currentQuestion.category) }}
       <span class="difficulty" :data-level="currentQuestion.difficulty">{{ t(`difficulty.${currentQuestion.difficulty}`) }}</span>
     </h3>
-    <h2>{{ currentQuestion.question }}</h2>
+    <!-- WCAG 3.1.2 Language of Parts: a drawn question carries its own lang
+         ('en'/'fr', normalized at custom-bank load), which can differ from the
+         page language (persisted locale restored over a bank preset after a
+         manual switch, or a mixed-language bank). Binding it on the bank-item
+         text lets the screen reader switch pronunciation for that part only;
+         the surrounding UI chrome already matches the page language by
+         construction, so it stays unmarked. -->
+    <h2 :lang="currentQuestion.lang">{{ currentQuestion.question }}</h2>
     <ul v-if="choicesVisible" :class="{ revealed: store.revealed }">
       <li v-for="(choice, i) in choices" :key="i">
         <button
@@ -36,10 +43,10 @@
     <div class="foot">
       <div v-if="store.revealed" class="reveal">
         <p class="reveal-answer">
-          <strong>{{ t('reveal.correctAnswer', { answer: currentQuestion.correct_answer }) }}</strong>
+          <strong :lang="currentQuestion.lang">{{ t('reveal.correctAnswer', { answer: currentQuestion.correct_answer }) }}</strong>
         </p>
         <p class="reveal-explanation-label">{{ t('reveal.explanation') }}</p>
-        <p class="reveal-explanation">{{ currentQuestion.explanation }}</p>
+        <p class="reveal-explanation" :lang="currentQuestion.lang">{{ currentQuestion.explanation }}</p>
         <span v-if="currentQuestion.as_of" class="as-of-badge">{{ t('reveal.asOf', { date: formatDate(currentQuestion.as_of) }) }}</span>
         <a v-if="currentQuestion.source_url" :href="currentQuestion.source_url" target="_blank" rel="noopener noreferrer" class="source-link">{{ t('reveal.source') }}</a>
         <!-- Flag this question: reason chips open a prefilled GitHub issue;
