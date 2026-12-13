@@ -20,9 +20,29 @@ export function isStale(q: Question, now: Date = new Date(), maxAgeMonths = NEWS
   return q.as_of < cutoff.toISOString().slice(0, 10)
 }
 
+// Ids and normalized texts of the bundled pool, for the cross-pool uniqueness
+// invariant (#44): a custom-bank item sharing either must not join the play
+// pool, or drawQuestions could return the same question twice in one draw.
+export interface PoolIndex {
+  ids: Set<string>
+  texts: Set<string>
+}
+
+// Memoized views of the bundled pool (#135): the import.meta.glob input is
+// static at runtime, so the validated pool is identical for the lifetime of
+// the page. Without the cache every loadAllQuestions() call — the reactive
+// categories getter, categoryCounts on every Starter chip re-render, every
+// draw — re-validated the whole bank, work that grows with every campaign
+// batch. Staleness evaluates once per page load, the right granularity: the
+// pool is the reviewed, in-date set as of when the app loaded, and the
+// 18-month cutoff cannot move enough mid-session to change what ships.
+let cachedPool: Question[] | null = null
+let cachedIndex: PoolIndex | null = null
+
 // The reviewed, in-date bundled pool: exactly what the play pool shipped
 // before custom banks existed.
 export function bundledQuestions(): Question[] {
+  if (cachedPool) return cachedPool
   const valid: Question[] = []
   for (const [path, mod] of Object.entries(modules)) {
     const file = path.split('/').pop() ?? path
@@ -36,22 +56,31 @@ export function bundledQuestions(): Question[] {
       if (q.reviewed && !isStale(q)) valid.push(q)
     }
   }
+  cachedPool = valid
   return valid
 }
 
-// Ids and normalized texts of the bundled pool, for the cross-pool uniqueness
-// invariant (#44): a custom-bank item sharing either must not join the play
-// pool, or drawQuestions could return the same question twice in one draw.
-export interface PoolIndex {
-  ids: Set<string>
-  texts: Set<string>
+export function bundledPoolIndex(pool: Question[] = bundledQuestions()): PoolIndex {
+  // Same memo (#135): questionBank passes the memoized pool, so the index is
+  // built once too. A caller-supplied different array (tests, ad-hoc pools)
+  // builds fresh and never poisons the cache.
+  if (pool !== cachedPool) return buildPoolIndex(pool)
+  if (cachedIndex === null) cachedIndex = buildPoolIndex(pool)
+  return cachedIndex
 }
 
-export function bundledPoolIndex(pool: Question[] = bundledQuestions()): PoolIndex {
+function buildPoolIndex(pool: Question[]): PoolIndex {
   return {
     ids: new Set(pool.map((q) => q.id)),
     texts: new Set(pool.map((q) => q.question.trim().toLowerCase())),
   }
+}
+
+// Test isolation: clears the memo so the next call re-validates and rebuilds.
+// Same discipline as resetBankCounts() and setCustomBank([]).
+export function resetBundledPool(): void {
+  cachedPool = null
+  cachedIndex = null
 }
 
 // What q collides on within the given pool index, or null when it is clean.
