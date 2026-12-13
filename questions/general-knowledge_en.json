@@ -4,7 +4,7 @@
     "lang": "en",
     "category": "geography",
     "difficulty": 1,
-    "question": "Which river flows through Montreal?",
+    "question": "Which river, flowing past Montreal, links the Great Lakes to the Atlantic?",
     "correct_answer": "Saint Lawrence River",
     "incorrect_answers": [
       "Ottawa River",

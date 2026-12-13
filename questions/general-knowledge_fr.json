@@ -4,7 +4,7 @@
     "lang": "fr",
     "category": "geography",
     "difficulty": 1,
-    "question": "Quelle rivière traverse Montréal ?",
+    "question": "Quelle rivière, qui longe Montréal, relie les Grands Lacs à l'océan Atlantique ?",
     "correct_answer": "Le fleuve Saint-Laurent",
     "incorrect_answers": [
       "La rivière des Outaouais",
