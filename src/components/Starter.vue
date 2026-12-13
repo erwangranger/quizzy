@@ -140,8 +140,13 @@
         >{{ n }}</button>
       </div>
     </div>
+    <!-- Zero-match filter: Start is disabled and this explains why -->
+    <p v-if="!store.hasQuestions" class="no-match" role="status">
+      {{ t('starter.noMatch') }}
+      <small>{{ t('starter.noMatchHint') }}</small>
+    </p>
     <!-- Launch button: clearly differentiated primary action, always last -->
-    <button class="start" @click="startGame">{{ t('starter.start') }}</button>
+    <button class="start" :disabled="!store.hasQuestions" @click="startGame">{{ t('starter.start') }}</button>
 
     <!-- Custom banks: the shipped one-click banks plus the bring-your-own
          loader, folded by default below the launch button (owner request) so
@@ -644,6 +649,24 @@ function closeAbout() {
     font-size: 1.5em;
     font-weight: bold;
     max-width: none;
+}
+
+.start:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+// Zero-match explanation, shown above the disabled Start button
+.no-match {
+    color: var(--c-accent);
+    font-weight: bold;
+    margin: 0.5em 0;
+    text-align: center;
+
+    small {
+        display: block;
+        font-weight: normal;
+    }
 }
 
 @media (hover:hover) {
