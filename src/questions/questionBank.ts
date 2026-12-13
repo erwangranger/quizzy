@@ -44,7 +44,9 @@ const EVICTED_KEY = 'quizzy.evicted-question-ids'
 // and repeats only begin after a genuine pool reset. The pool grows with
 // every batch, so no size belongs here: questionBank.test.ts measures the
 // shipped banks and fails the suite when a batch outgrows this limit.
-export const SEEN_LIMIT = 1000
+// 1600 gives headroom above the 1030-per-language GK target plus the other
+// shipped banks (~1100 en / ~1050 fr projected peak).
+export const SEEN_LIMIT = 1600
 
 // Returns the list of recently seen question IDs from localStorage, wrapped
 // so the game still works when storage is unavailable (private mode, quota).
