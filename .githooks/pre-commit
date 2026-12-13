@@ -1,0 +1,26 @@
+#!/usr/bin/env sh
+# quizzy pre-commit hook: block commits whose STAGED changes contain secrets.
+# Install once per clone:  git config core.hooksPath .githooks
+# Requires gitleaks 8.30.1 on PATH (see docs/SECRET-SCANNING.md).
+# Bypass (discouraged, and CI still scans the PR): git commit --no-verify
+
+set -eu
+
+if ! command -v gitleaks >/dev/null 2>&1; then
+  echo "pre-commit: gitleaks not found on PATH; commit blocked." >&2
+  echo "  Install gitleaks 8.30.1 (docs/SECRET-SCANNING.md) or bypass with --no-verify." >&2
+  exit 1
+fi
+
+repo_root="$(git rev-parse --show-toplevel)"
+config="$repo_root/.gitleaks.toml"
+
+# protect --staged scans only what is about to be committed.
+# --redact keeps secret values out of the terminal output.
+if ! gitleaks protect --staged --config "$config" --redact --no-banner --exit-code 1; then
+  echo "" >&2
+  echo "pre-commit: possible secret in staged changes; commit blocked." >&2
+  echo "  Remove the value, or use an environment variable / secret store." >&2
+  echo "  If it is a real secret, rotate it. Do not just allowlist it." >&2
+  exit 1
+fi

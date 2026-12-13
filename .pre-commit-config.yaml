@@ -1,0 +1,32 @@
+# pre-commit framework config: blocks commits whose STAGED changes contain secrets.
+# Setup and usage: see README.md ("Contributing: secret scanning") and docs/SECRET-SCANNING.md.
+#
+# Pinned to the same gitleaks version as CI (.github/workflows/secret-scan.yml): 8.30.1.
+# Uses the `gitleaks-system` variant: it runs the gitleaks 8.30.1 binary on PATH and does
+# not build from source. Check the version with: gitleaks version
+default_install_hook_types: [pre-commit]
+
+repos:
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.30.1
+    hooks:
+      - id: gitleaks-system
+        # Hook entry: `gitleaks git --pre-commit --redact --staged --verbose`.
+        # pass_filenames must be false: otherwise pre-commit appends staged filenames
+        # as positional args, gitleaks treats them as the repo path and scans nothing.
+        pass_filenames: false
+        always_run: true
+        # Same config and baseline as CI.
+        args: ["--config", ".gitleaks.toml", "--baseline-path", ".gitleaks-baseline.json"]
+
+  # Manual full-working-tree scan: the commit hook above only sees staged changes.
+  # Run with: pre-commit run --hook-stage manual gitleaks-dir --all-files
+  - repo: local
+    hooks:
+      - id: gitleaks-dir
+        name: Detect secrets across the working tree (manual)
+        entry: gitleaks dir --config .gitleaks.toml --baseline-path .gitleaks-baseline.json --redact --no-banner --exit-code 1 .
+        language: system
+        pass_filenames: false
+        always_run: true
+        stages: [manual]
