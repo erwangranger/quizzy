@@ -118,11 +118,13 @@ Runs only fire while the app is open and the Mac is awake. A run missed in the l
 2. `npm run promote:pending`: reviewed questions move into their shipped bank (`questions/recent-news.json` / `questions/fr-recent-news.json` for news, `questions/course-materials_en.json` / `questions/course-materials_fr.json` for course material, `questions/general-knowledge_en.json` / `questions/general-knowledge_fr.json` for the nine general-knowledge categories). The run validates the post-promotion state in memory before writing anything, and a pending file is deleted only once every question in it was promoted; questions still awaiting review stay behind in the file. A reviewed question whose category and language have no shipped bank aborts the run with a non-zero exit and changes nothing.
 3. Commit and merge. Unreviewed questions never ship. News questions older than 18 months drop out of play automatically.
 
+The About panel shows the result as a news horizon per language (`news through 2026-12-11` in English, `actualités jusqu'au 2026-12-09` in French): the `as_of` of the newest shipped news question for that language. The horizon is the news-coverage signal. A horizon that stops moving week over week means the weekly pipeline has stalled, even while the general-knowledge banks keep changing; check the horizon first when news questions feel stale. Items that age past the 18-month cutoff still count toward it until fresher coverage replaces them, so a stalled pipeline shows up as an old date, not a hidden one.
+
 **Course-material batches** (a deck or handout turned into a study quiz) follow the same review flow with the [`.claude/commands/course-questions.md`](.claude/commands/course-questions.md) recipe: give it a `source` (PDF path or URL), a `lang` and a `slug`, and it opens a PR of pending questions grounded strictly in that material, shipped under the **Course materials** category. No web search, no outside facts: the material is the only source.
 
 ## Releases
 
-Quizzy uses [Semantic Versioning](https://semver.org) (`MAJOR.MINOR.PATCH`, tags `vX.Y.Z`). The version and the date the question banks last changed are shown at the top of the About panel, e.g. `v0.2.0 · questions updated 2026-10-23`.
+Quizzy uses [Semantic Versioning](https://semver.org) (`MAJOR.MINOR.PATCH`, tags `vX.Y.Z`). The version, the date the question banks last changed and the per-language news horizon are shown at the top of the About panel, e.g. `v0.2.0 · questions updated 2026-10-23 · news through 2026-12-11 · 218 questions`. The horizon segment is hidden for a language with no news questions.
 
 Versions are cut automatically by [release-please](https://github.com/googleapis/release-please) from [conventional commits](https://www.conventionalcommits.org) on `main`:
 
@@ -133,7 +135,7 @@ Versions are cut automatically by [release-please](https://github.com/googleapis
 | `feat!:` / `BREAKING CHANGE:` | minor bump (major after 1.0) |
 | `docs:`, `chore:`, `refactor:`, `style:`, `test:` | no release |
 
-release-please keeps a "release PR" open that bumps `package.json` and writes `docs/CHANGELOG.md`. Merging it creates the tag and GitHub Release, and the normal deploy ships it. Squash-merged PR titles become the commit message, so write them as conventional commits. Weekly news questions are `chore(questions):`, so they never bump the version; the content date in About covers them.
+release-please keeps a "release PR" open that bumps `package.json` and writes `docs/CHANGELOG.md`. Merging it creates the tag and GitHub Release, and the normal deploy ships it. Squash-merged PR titles become the commit message, so write them as conventional commits. Weekly news questions are `chore(questions):`, so they never bump the version; what they move is the `news through` horizon on the About line (see [Weekly news questions](#weekly-news-questions)). The `questions updated` date keeps its own meaning: the date the question banks last changed, news coverage or not. The two are different signals and neither covers the other.
 
 ## Native iOS app (future, not implemented yet)
 

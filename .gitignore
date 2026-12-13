@@ -9,3 +9,7 @@ dev-dist
 .course-source/
 .course-extracted/
 review/*
+
+# Playwright e2e smoke (issue #163) local run output
+test-results/
+playwright-report/
