@@ -14,6 +14,7 @@ import { analytics } from './analytics'
 import { t } from './locales'
 import { NIGHT_KEY, recordGame } from './night'
 import { useGameStore } from './store/store'
+import { CATEGORY_EMOJI } from './share'
 
 // jsdom localStorage mock (same pattern as app-game-over.test.ts): the store
 // reads saved player names and writes the saved game through it.
@@ -77,11 +78,12 @@ describe('game-over modal focus trap', () => {
     await gameOverStore(2)
     const wrapper = mount(GameOverModal, { attachTo: document.body })
     const buttons = wrapper.find('[role="dialog"]').findAll<HTMLElement>('button')
-    expect(buttons).toHaveLength(2)
+    // Share, New Game, Rematch: the share card joined the focus set.
+    expect(buttons).toHaveLength(3)
 
-    // Tab on the last button (Rematch) wraps to the first (New Game)
-    buttons[1].element.focus()
-    const forward = pressKey(buttons[1].element, 'Tab')
+    // Tab on the last button (Rematch) wraps to the first (Share)
+    buttons[2].element.focus()
+    const forward = pressKey(buttons[2].element, 'Tab')
     expect(forward.defaultPrevented).toBe(true)
     expect(document.activeElement).toBe(buttons[0].element)
 
@@ -89,7 +91,7 @@ describe('game-over modal focus trap', () => {
     buttons[0].element.focus()
     const backward = pressKey(buttons[0].element, 'Tab', true)
     expect(backward.defaultPrevented).toBe(true)
-    expect(document.activeElement).toBe(buttons[1].element)
+    expect(document.activeElement).toBe(buttons[2].element)
   })
 
   it('multiplayer: mid-cycle Tab and Shift+Tab are left to the browser', async () => {
@@ -110,19 +112,20 @@ describe('game-over modal focus trap', () => {
     expect(backward.defaultPrevented).toBe(false)
   })
 
-  it('solo: the single focusable wraps to itself in both directions', async () => {
+  it('solo: boundary Tab/Shift+Tab wrap between the two focusables', async () => {
     await gameOverStore(1)
     const wrapper = mount(GameOverModal, { attachTo: document.body })
     const buttons = wrapper.find('[role="dialog"]').findAll<HTMLElement>('button')
-    expect(buttons).toHaveLength(1)
+    // Share, New Game: the share card joined the focus set.
+    expect(buttons).toHaveLength(2)
 
-    const forward = pressKey(buttons[0].element, 'Tab')
+    const forward = pressKey(buttons[1].element, 'Tab')
     expect(forward.defaultPrevented).toBe(true)
     expect(document.activeElement).toBe(buttons[0].element)
 
     const backward = pressKey(buttons[0].element, 'Tab', true)
     expect(backward.defaultPrevented).toBe(true)
-    expect(document.activeElement).toBe(buttons[0].element)
+    expect(document.activeElement).toBe(buttons[1].element)
   })
 
   it('a keyboard walk never lands outside the open dialog', async () => {
@@ -183,12 +186,14 @@ describe('game-over modal tie-break', () => {
     // focus trap's reachable set (generic selector, no opt-in needed).
     expect(section.text()).not.toContain(store.tieBreak.correct_answer)
     const dialogButtons = wrapper.find('[role="dialog"]').findAll('button')
-    expect(dialogButtons).toHaveLength(3)
+    // Reveal (tie-break block), Share (share card), New Game, Rematch: the
+    // share card joins the focus set.
+    expect(dialogButtons).toHaveLength(4)
     await dialogButtons[0].trigger('click')
     // After the reveal the button is gone and the correct answer shows.
     const revealed = wrapper.find('.tiebreak')
     expect(revealed.text()).toContain(store.tieBreak.correct_answer)
-    expect(wrapper.find('[role="dialog"]').findAll('button')).toHaveLength(2)
+    expect(wrapper.find('[role="dialog"]').findAll('button')).toHaveLength(3)
   })
 
   it('keeps the plain ranking for pass-and-play ties (no tie-break block)', async () => {
@@ -451,7 +456,10 @@ describe('game-over modal night standings', () => {
     expect(wrapper.find('.night').exists()).toBe(false)
     expect(wrapper.text()).not.toContain(t('gameover.night.standings'))
     expect(wrapper.text()).not.toContain(t('gameover.night.end'))
-    expect(wrapper.findAll('button').map((b) => b.text())).toEqual([t('gameover.newGame')])
+    expect(wrapper.findAll('button').map((b) => b.text())).toEqual([
+      t('share.button'),
+      t('gameover.newGame'),
+    ])
   })
 
   it('solo game-over hides the night block even with a live session in state', async () => {
@@ -464,6 +472,265 @@ describe('game-over modal night standings', () => {
     ])
     const wrapper = mount(GameOverModal, { attachTo: document.body })
     expect(wrapper.find('.night').exists()).toBe(false)
-    expect(wrapper.findAll('button').map((b) => b.text())).toEqual([t('gameover.newGame')])
+    expect(wrapper.findAll('button').map((b) => b.text())).toEqual([
+      t('share.button'),
+      t('gameover.newGame'),
+    ])
+  })
+})
+
+// Share card (t_569c267f): explicit-tap-only sharing with a clipboard
+// fallback. The share_tapped event fires exactly once per tap, when the
+// attempt settles, with the real method and outcome — never from mounting.
+describe('game-over modal share card', () => {
+  beforeEach(() => {
+    storage.clear()
+    setActivePinia(createPinia())
+  })
+
+  afterEach(() => {
+    vi.useRealTimers()
+    delete (window.navigator as unknown as Record<string, unknown>).share
+    delete (window.navigator as unknown as Record<string, unknown>).clipboard
+  })
+
+  // jsdom exposes no navigator.share and no navigator.clipboard: stub them
+  // per test via defineProperty (shadowing the prototype), clean up above.
+  function stubNavigator(prop: 'share' | 'clipboard', value: unknown) {
+    Object.defineProperty(window.navigator, prop, { configurable: true, value })
+  }
+
+  // A finished solo game through the real next() path with one answered
+  // (correct) question: the game-over handling populates the score, the
+  // category breakdown and the message the card renders.
+  async function soloAnsweredOver() {
+    const store = useGameStore()
+    store.setSetup({ count: 1, players: 1 })
+    await store.startGame()
+    store.answer(store.questions[0].choices.find((c) => c.answer)!)
+    store.next()
+    return store
+  }
+
+  it('renders the solo preview: score, emoji grid, message, URL line, Share button', async () => {
+    const store = await soloAnsweredOver()
+    const wrapper = mount(GameOverModal, { attachTo: document.body })
+    const card = wrapper.find('.share-card')
+    expect(card.exists()).toBe(true)
+    expect(card.find('h3').text()).toBe(t('share.title'))
+    expect(card.find('.share-score').text()).toBe(
+      t('gameover.score', { score: store.players[0].score.total, total: store.answeredTotal }),
+    )
+    // One grid cell for the answered question's category, emoji fixed in code
+    expect(card.findAll('.share-grid li')).toHaveLength(1)
+    expect(card.text()).toContain(CATEGORY_EMOJI[store.questions[0].category])
+    expect(card.find('.share-message').text()).toBe(t('message.10'))
+    expect(card.find('.share-url').text()).toBe(
+      t('share.cta', { url: 'https://erwangranger.github.io/quizzy/?utm_source=share' }),
+    )
+    expect(wrapper.find('.share-btn').text()).toBe(t('share.button'))
+  })
+
+  it('weighted solo: the card score line uses points, same as the modal', async () => {
+    const store = await soloAnsweredOver()
+    store.setup.weightByDifficulty = true
+    const wrapper = mount(GameOverModal, { attachTo: document.body })
+    expect(wrapper.find('.share-score').text()).toBe(
+      t('gameover.points', { points: store.players[0].score.total }),
+    )
+  })
+
+  it('multiplayer card: plain repeated ranks, points, correct counts, tied-game line', async () => {
+    const store = await gameOverStore(2)
+    const wrapper = mount(GameOverModal, { attachTo: document.body })
+    const card = wrapper.find('.share-card')
+    // Standings rows only (the tie line also carries .share-standing)
+    const rows = card
+      .findAll('.share-standing')
+      .filter((row) => !row.classes().includes('share-tie'))
+      .map((row) => row.text())
+    // Two teams, both 0-0: shared rank 1, no third row.
+    expect(rows).toHaveLength(2)
+    expect(card.text()).toContain('1. Player 1')
+    expect(card.text()).toContain('1. Player 2')
+    expect(card.text()).not.toContain('3.')
+    expect(card.text()).toContain(t('gameover.points', { points: 0 }))
+    expect(card.text()).toContain(t('gameover.correct', { correct: 0, total: store.answeredTotal }))
+    // 0-0 shared rank with no tie-break drawn: the plain tied-game line
+    expect(card.find('.share-tie').text()).toBe(t('share.tieTied'))
+  })
+
+  it('tie-break pending: the card shows the pending line, never a winner', async () => {
+    const store = await gameOverStore(2)
+    store.mode = 'quizmaster'
+    store.tieBreak = {
+      ...store.questions[0],
+      id: 'tb-share',
+      question: 'Who wins the hosted tie-break?',
+    }
+    const wrapper = mount(GameOverModal, { attachTo: document.body })
+    const card = wrapper.find('.share-card')
+    expect(card.text()).toContain(t('share.tiePending'))
+    expect(card.text()).not.toContain(t('share.tieTied'))
+  })
+
+  it('tap with the share sheet: hands over the text, one completed event, no clipboard', async () => {
+    await soloAnsweredOver()
+    const share = vi.fn().mockResolvedValue(undefined)
+    stubNavigator('share', share)
+    const writeText = vi.fn().mockResolvedValue(undefined)
+    stubNavigator('clipboard', { writeText })
+    const spy = vi.spyOn(analytics, 'shareTapped')
+    const wrapper = mount(GameOverModal, { attachTo: document.body })
+    await wrapper.find('.share-btn').trigger('click')
+    await flushPromises()
+
+    expect(share).toHaveBeenCalledTimes(1)
+    const arg = share.mock.calls[0][0] as { title: string; text: string }
+    expect(arg.title).toBe(t('app.title'))
+    expect(arg.text).toContain(t('gameover.score', { score: 1, total: 1 }))
+    expect(arg.text).toContain('https://erwangranger.github.io/quizzy/?utm_source=share')
+    expect(writeText).not.toHaveBeenCalled()
+    expect(spy).toHaveBeenCalledTimes(1)
+    expect(spy).toHaveBeenCalledWith('solo', 'share_sheet', 'completed')
+  })
+
+  it('cancelled share sheet: still one tap counted, nothing copied, no error UI', async () => {
+    await soloAnsweredOver()
+    stubNavigator('share', vi.fn().mockRejectedValue(new DOMException('backed out', 'AbortError')))
+    stubNavigator('clipboard', { writeText: vi.fn().mockResolvedValue(undefined) })
+    const spy = vi.spyOn(analytics, 'shareTapped')
+    const wrapper = mount(GameOverModal, { attachTo: document.body })
+    await wrapper.find('.share-btn').trigger('click')
+    await flushPromises()
+
+    expect(spy).toHaveBeenCalledTimes(1)
+    expect(spy).toHaveBeenCalledWith('solo', 'share_sheet', 'cancelled')
+    expect(wrapper.find('.share-btn').text()).toBe(t('share.button'))
+    expect(wrapper.find('.share-fallback').exists()).toBe(false)
+  })
+
+  it('non-cancel share failure routes to the clipboard', async () => {
+    await soloAnsweredOver()
+    stubNavigator('share', vi.fn().mockRejectedValue(new TypeError('permission denied')))
+    const writeText = vi.fn().mockResolvedValue(undefined)
+    stubNavigator('clipboard', { writeText })
+    const spy = vi.spyOn(analytics, 'shareTapped')
+    const wrapper = mount(GameOverModal, { attachTo: document.body })
+    await wrapper.find('.share-btn').trigger('click')
+    await flushPromises()
+
+    expect(writeText).toHaveBeenCalledTimes(1)
+    expect(spy).toHaveBeenCalledTimes(1)
+    expect(spy).toHaveBeenCalledWith('solo', 'clipboard', 'completed')
+    expect(wrapper.find('.share-btn').classes()).toContain('is-copied')
+  })
+
+  it('desktop (no share API): clipboard copies, Copied! shows and reverts, one event', async () => {
+    vi.useFakeTimers({ toFake: ['setTimeout', 'clearTimeout'] })
+    await soloAnsweredOver()
+    const writeText = vi.fn().mockResolvedValue(undefined)
+    stubNavigator('clipboard', { writeText })
+    const spy = vi.spyOn(analytics, 'shareTapped')
+    const wrapper = mount(GameOverModal, { attachTo: document.body })
+    const btn = wrapper.find('.share-btn')
+    await btn.trigger('click')
+    await flushPromises()
+
+    expect(writeText).toHaveBeenCalledTimes(1)
+    expect(writeText.mock.calls[0][0]).toContain(
+      'https://erwangranger.github.io/quizzy/?utm_source=share',
+    )
+    expect(btn.classes()).toContain('is-copied')
+    expect(btn.text()).toBe(t('share.copied'))
+
+    await vi.advanceTimersByTimeAsync(2500)
+    expect(btn.classes()).not.toContain('is-copied')
+    expect(btn.text()).toBe(t('share.button'))
+    expect(spy).toHaveBeenCalledTimes(1)
+    expect(spy).toHaveBeenCalledWith('solo', 'clipboard', 'completed')
+  })
+
+  it('clipboard refused: selectable text block, no Copied state, text_fallback event', async () => {
+    await soloAnsweredOver()
+    stubNavigator(
+      'clipboard',
+      { writeText: vi.fn().mockRejectedValue(new DOMException('denied', 'NotAllowedError')) },
+    )
+    const spy = vi.spyOn(analytics, 'shareTapped')
+    const wrapper = mount(GameOverModal, { attachTo: document.body })
+    await wrapper.find('.share-btn').trigger('click')
+    await flushPromises()
+
+    const block = wrapper.find('.share-fallback')
+    expect(block.exists()).toBe(true)
+    expect(block.attributes('tabindex')).toBe('0')
+    expect(block.text()).toContain(t('app.title'))
+    expect(block.text()).toContain('https://erwangranger.github.io/quizzy/?utm_source=share')
+    expect(wrapper.find('.share-fallback-hint').text()).toBe(t('share.fallbackHint'))
+    expect(wrapper.find('.share-btn').text()).toBe(t('share.button'))
+    expect(wrapper.find('.share-btn').classes()).not.toContain('is-copied')
+    expect(spy).toHaveBeenCalledTimes(1)
+    expect(spy).toHaveBeenCalledWith('solo', 'text_fallback', 'fallback')
+  })
+
+  it('missing clipboard API entirely: same terminal fallback, no crash', async () => {
+    await soloAnsweredOver()
+    // jsdom has no navigator.clipboard; do not stub it — the synchronous
+    // access path (navigator.clipboard undefined) must still land softly.
+    const spy = vi.spyOn(analytics, 'shareTapped')
+    const wrapper = mount(GameOverModal, { attachTo: document.body })
+    await wrapper.find('.share-btn').trigger('click')
+    await flushPromises()
+
+    expect(wrapper.find('.share-fallback').exists()).toBe(true)
+    expect(spy).toHaveBeenCalledTimes(1)
+    expect(spy).toHaveBeenCalledWith('solo', 'text_fallback', 'fallback')
+  })
+
+  it('no tap, no share: mounting touches no channel and fires no event', async () => {
+    await soloAnsweredOver()
+    const share = vi.fn()
+    stubNavigator('share', share)
+    const writeText = vi.fn()
+    stubNavigator('clipboard', { writeText })
+    const spy = vi.spyOn(analytics, 'shareTapped')
+    mount(GameOverModal, { attachTo: document.body })
+    await flushPromises()
+
+    expect(share).not.toHaveBeenCalled()
+    expect(writeText).not.toHaveBeenCalled()
+    expect(spy).not.toHaveBeenCalled()
+  })
+
+  it('a double-tap while the first attempt is in flight fires exactly one event', async () => {
+    await soloAnsweredOver()
+    let resolveWrite: () => void = () => {}
+    const writeText = vi
+      .fn()
+      .mockImplementation(() => new Promise<void>((resolve) => (resolveWrite = resolve)))
+    stubNavigator('clipboard', { writeText })
+    const spy = vi.spyOn(analytics, 'shareTapped')
+    const wrapper = mount(GameOverModal, { attachTo: document.body })
+    const btn = wrapper.find('.share-btn')
+    await btn.trigger('click')
+    await btn.trigger('click')
+    resolveWrite()
+    await flushPromises()
+
+    expect(writeText).toHaveBeenCalledTimes(1)
+    expect(spy).toHaveBeenCalledTimes(1)
+  })
+
+  it('multiplayer taps carry result_variant=multiplayer', async () => {
+    await gameOverStore(2)
+    stubNavigator('clipboard', { writeText: vi.fn().mockResolvedValue(undefined) })
+    const spy = vi.spyOn(analytics, 'shareTapped')
+    const wrapper = mount(GameOverModal, { attachTo: document.body })
+    await wrapper.find('.share-btn').trigger('click')
+    await flushPromises()
+
+    expect(spy).toHaveBeenCalledTimes(1)
+    expect(spy).toHaveBeenCalledWith('multiplayer', 'clipboard', 'completed')
   })
 })
