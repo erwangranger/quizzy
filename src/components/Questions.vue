@@ -35,13 +35,28 @@
          hairline, so no action resembles the answer buttons above -->
     <div class="foot">
       <div v-if="store.revealed" class="reveal">
-        <p class="reveal-answer">
-          <strong>{{ t('reveal.correctAnswer', { answer: currentQuestion.correct_answer }) }}</strong>
-        </p>
-        <p class="reveal-explanation-label">{{ t('reveal.explanation') }}</p>
-        <p class="reveal-explanation">{{ currentQuestion.explanation }}</p>
-        <span v-if="currentQuestion.as_of" class="as-of-badge">{{ t('reveal.asOf', { date: formatDate(currentQuestion.as_of) }) }}</span>
-        <a v-if="currentQuestion.source_url" :href="currentQuestion.source_url" target="_blank" rel="noopener noreferrer" class="source-link">{{ t('reveal.source') }}</a>
+        <!-- F3: the reveal announces itself. This wrapper is ONE polite live
+             region carrying the result plus the per-player score (a visually
+             hidden mirror of the tally below, same store expressions, kept
+             in lockstep by a test), so a screen reader hears "Correct
+             answer: X" and the score together, exactly once per reveal. The
+             flag tray's own status messages stay separate regions: they sit
+             outside this wrapper, so a flag action can never re-announce or
+             nest inside the reveal region. aria-atomic="false" keeps mark
+             toggles from re-reading everything: a change reads only the
+             changed line. -->
+        <div class="reveal-result" role="status" aria-atomic="false">
+          <p class="reveal-answer">
+            <strong>{{ t('reveal.correctAnswer', { answer: currentQuestion.correct_answer }) }}</strong>
+          </p>
+          <p class="reveal-explanation-label">{{ t('reveal.explanation') }}</p>
+          <p class="reveal-explanation">{{ currentQuestion.explanation }}</p>
+          <span v-if="currentQuestion.as_of" class="as-of-badge">{{ t('reveal.asOf', { date: formatDate(currentQuestion.as_of) }) }}</span>
+          <a v-if="currentQuestion.source_url" :href="currentQuestion.source_url" target="_blank" rel="noopener noreferrer" class="source-link">{{ t('reveal.source') }}</a>
+          <p v-for="(player, i) in store.players" :key="i" class="sr-only">
+            <strong>{{ player.name }}</strong>: {{ t('gameover.points', { points: player.score.total + store.pendingPoints(i) }) }}
+          </p>
+        </div>
         <!-- Flag this question: reason chips open a prefilled GitHub issue;
              the tap that opens the tray also copies the report to the
              clipboard as a fallback for players without a GitHub account -->
@@ -713,6 +728,33 @@ button.correct {
     margin: 0.8em 0;
     padding: 1em;
     text-align: left;
+}
+
+// F3 status wrapper: the scoped bare-div card rule above leaks onto every
+// child div (the reason .flag/.tally carry explicit resets); the live region
+// must stay invisible on the reveal panel and let the result block's own
+// elements lay out exactly as before the wrapper existed.
+.reveal-result {
+    margin: 0;
+    padding: 0;
+    min-width: 0;
+    border-radius: 0;
+    background: transparent;
+}
+
+// Visually hidden, exposed to assistive tech: the score half of the reveal
+// announcement (see .reveal-result). Clipped to nothing so it cannot shift
+// the panel layout; the visible tally stays the sighted players' copy.
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
 }
 
 .foot-actions {
