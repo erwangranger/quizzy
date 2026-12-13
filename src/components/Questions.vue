@@ -54,6 +54,10 @@
             </div>
             <p v-if="flagCopied" class="flag-copied" role="status">{{ t('flag.copied') }} 🚩</p>
           </template>
+          <!-- After a reason is picked: the tray closes, so say what happened.
+               window.open with noopener always returns null, so a blocked
+               tab cannot be detected; the clipboard copy is the fallback. -->
+          <p v-if="flagSent" class="flag-sent" role="status">{{ flagCopied ? t('flag.openedCopied') : t('flag.opened') }}</p>
         </div>
         <!-- Quizmaster marks who was right -->
         <div v-if="store.mode === 'quizmaster'" class="marks">
@@ -70,7 +74,7 @@
            while advancing between questions (solo shows one entry) -->
       <div class="tally">
         <p v-for="(player, i) in store.players" :key="i">
-          <strong>{{ player.name }}</strong>: {{ t('gameover.points', { points: player.score.total }) }}
+          <strong>{{ player.name }}</strong>: {{ t('gameover.points', { points: player.score.total + store.pendingPoints(i) }) }}
         </p>
       </div>
       <div class="foot-actions">
@@ -166,6 +170,7 @@ const overlayUp = computed(() => {
 // picking a reason opens the prefilled GitHub issue in a new tab.
 const flagOpen = ref(false)
 const flagCopied = ref(false)
+const flagSent = ref(false)
 
 type FlagReason = 'wrongAnswer' | 'badExplanation' | 'stale' | 'deadSource'
 
@@ -196,12 +201,13 @@ function flagWith(key: FlagReason) {
   const report = buildQuestionReport(currentQuestion.value!, reason)
   window.open(report.url, '_blank', 'noopener,noreferrer')
   flagOpen.value = false
-  flagCopied.value = false
+  flagSent.value = true
 }
 
 function resetFlag() {
   flagOpen.value = false
   flagCopied.value = false
+  flagSent.value = false
 }
 
 // Score the round and move on
@@ -373,6 +379,7 @@ h3 {
     background-color: var(--c-reveal);
 }
 
+.flag-sent,
 .flag-copied {
     font-size: 0.75em;
     color: var(--c-accent);

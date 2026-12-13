@@ -52,4 +52,19 @@ describe('game-over tally render', () => {
     expect(modal.text()).toContain(t('gameover.breakdown'))
     expect(wrapper.findAll('.breakdown li').length).toBeGreaterThan(0)
   })
+
+  // #24: the last question must not stay mounted behind the Game Over panel.
+  it('unmounts the game board behind the Game Over panel', async () => {
+    const store = useGameStore()
+    await store.startGame()
+    store.questions = store.questions.slice(0, 1)
+    store.setup.count = 1
+    const wrapper = mount(App)
+    store.revealAnswer()
+    store.next()
+    await flushPromises()
+    expect(store.isGameOver).toBe(true)
+    expect(wrapper.find('.modal').exists()).toBe(true)
+    expect(wrapper.findComponent({ name: 'GameBoard' }).exists()).toBe(false)
+  })
 })

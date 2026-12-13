@@ -272,6 +272,21 @@ The 2026-12-12 hardening wave: 34 PRs, all merged the same day, against the revi
 - "Trivia" phrasing replaced with neutral quiz/knowledge framing in user-facing copy (en + fr locales, `README.md`, `SPEC.md`, `package.json`, `index.html`); upstream project and Open Trivia DB names kept where they are proper nouns.
 - Added 🥴 SVG favicon (`public/favicon.svg`); removed the unreferenced upstream `src/assets/winsome-trivia.png`.
 
+## [0.7.1](https://github.com/erwangranger/quizzy/compare/quizzy-v0.7.0...quizzy-v0.7.1) (2026-12-12)
+
+
+### Bug Fixes
+
+* confirm that the GitHub report opened after flagging ([758be03](https://github.com/erwangranger/quizzy/commit/758be0382714985a4bd16dba0f2fde463832bad9))
+* confirm that the GitHub report opened after flagging a question ([#27](https://github.com/erwangranger/quizzy/issues/27)) ([af6ca0d](https://github.com/erwangranger/quizzy/commit/af6ca0d2e09f9cd2036fbbddc211b57f65937e52))
+* difficulty default, reveal score, language persistence ([#23](https://github.com/erwangranger/quizzy/issues/23) [#25](https://github.com/erwangranger/quizzy/issues/25) [#26](https://github.com/erwangranger/quizzy/issues/26)) ([9d687aa](https://github.com/erwangranger/quizzy/commit/9d687aaeddcf0fb3c38a9dc59fefba8e851b32df))
+* Game Over panel no longer shows the last question around its edges ([d7bd8ff](https://github.com/erwangranger/quizzy/commit/d7bd8ff9a440680db6c75677b84270fc593af84d))
+* include just-earned points on reveal ([#25](https://github.com/erwangranger/quizzy/issues/25)), persist language and set html lang ([#23](https://github.com/erwangranger/quizzy/issues/23)) ([25231ad](https://github.com/erwangranger/quizzy/commit/25231ad4b8254e1670fdc82b217eac525481ff5f))
+* pluralisme bank review edits, ignore review/ folder ([a0142d6](https://github.com/erwangranger/quizzy/commit/a0142d66eee5646779dbc51a65d6a0a8657ddfe5))
+* pluralisme bank review edits, ignore review/ folder ([0ec3f48](https://github.com/erwangranger/quizzy/commit/0ec3f48933687db137824d84dcadd0a944d67d41))
+* show Any as the selected difficulty by default ([#26](https://github.com/erwangranger/quizzy/issues/26)) ([1bb7d7d](https://github.com/erwangranger/quizzy/commit/1bb7d7d121a4a769f7a2ecd1bd4f9cb47628e908))
+* unmount the game board behind the Game Over panel and pin the overlay ([#24](https://github.com/erwangranger/quizzy/issues/24)) ([129b0c4](https://github.com/erwangranger/quizzy/commit/129b0c4d206853863c78b13a7879e1feacbbaafe))
+
 ## [0.7.0](https://github.com/erwangranger/quizzy/compare/quizzy-v0.6.0...quizzy-v0.7.0) (2026-11-08)
 
 
