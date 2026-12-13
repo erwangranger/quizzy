@@ -74,7 +74,24 @@ function getEvictedIds(): string[] {
   }
 }
 
-function saveSeenIds(ids: string[]): void {
+// Dedupe keeping the LAST occurrence of each id: the seen list is ordered
+// oldest-first, and a repeat draw re-appends ids that are already in it, so
+// the position that must survive is the re-append (the id's current
+// recency), not its original older slot (#139).
+function dedupeKeepLast(ids: string[]): string[] {
+  const lastAt = new Map<string, number>()
+  for (let i = 0; i < ids.length; i++) lastAt.set(ids[i], i)
+  return ids.filter((id, i) => lastAt.get(id) === i)
+}
+
+function saveSeenIds(allIds: string[]): void {
+  // A repeat draw (the not-enough-fresh branch in drawQuestions) re-appends
+  // ids that are already in the seen list. Without a dedupe the SEEN_LIMIT
+  // window fills with copies of the same ids, genuine history evicts early
+  // and the anti-repeat window silently shrinks. Same pattern as the
+  // evicted merge below, which keeps the first occurrence because eviction
+  // order is append-only.
+  const ids = dedupeKeepLast(allIds)
   const kept = ids.slice(-SEEN_LIMIT)
   try {
     window.localStorage.setItem(SEEN_KEY, JSON.stringify(kept))
