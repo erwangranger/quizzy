@@ -246,8 +246,8 @@ h3 {
   display: flex;
   flex-direction: column;
   position: fixed;
+  inset: 0;
   width: 100%;
-  height: 100%;
   z-index: 9999;
 }
 

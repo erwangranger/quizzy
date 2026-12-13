@@ -3,7 +3,7 @@
 // clipboard and shows reason chips, a chip opens the prefilled GitHub issue,
 // and leaving the reveal screen resets the tray.
 import { beforeEach, describe, expect, it, vi } from 'vitest'
-import { mount } from '@vue/test-utils'
+import { mount, flushPromises } from '@vue/test-utils'
 import { createPinia, setActivePinia } from 'pinia'
 import Questions from './components/Questions.vue'
 import { useGameStore, type Choice, type GameQuestion } from './store/store'
@@ -118,6 +118,45 @@ describe('flag this question', () => {
     // Tray resets after reporting
     expect(wrapper.find('.flag-chip').exists()).toBe(false)
     expect(wrapper.find('.flag-btn').exists()).toBe(true)
+  })
+
+  // #27: picking a reason must leave visible feedback that a report was opened.
+  it('confirms the GitHub report after a reason is picked', async () => {
+    const store = seedStore()
+    store.revealAnswer()
+    Object.defineProperty(navigator, 'clipboard', {
+      configurable: true,
+      value: { writeText: vi.fn().mockResolvedValue(undefined) },
+    })
+    Object.defineProperty(window, 'open', { configurable: true, value: vi.fn() })
+    const wrapper = mount(Questions)
+
+    await wrapper.find('.flag-btn').trigger('click')
+    await wrapper.findAll('.flag-chip')[0].trigger('click')
+    await flushPromises()
+
+    const status = wrapper.find('.flag-sent')
+    expect(status.exists()).toBe(true)
+    expect(status.attributes('role')).toBe('status')
+    // The clipboard copy succeeded, so the message names the fallback.
+    expect(status.text()).toBe(t('flag.openedCopied'))
+  })
+
+  it('confirms without the clipboard line when the copy failed', async () => {
+    const store = seedStore()
+    store.revealAnswer()
+    Object.defineProperty(navigator, 'clipboard', {
+      configurable: true,
+      value: { writeText: vi.fn().mockRejectedValue(new Error('no clipboard')) },
+    })
+    Object.defineProperty(window, 'open', { configurable: true, value: vi.fn() })
+    const wrapper = mount(Questions)
+
+    await wrapper.find('.flag-btn').trigger('click')
+    await wrapper.findAll('.flag-chip')[0].trigger('click')
+    await flushPromises()
+
+    expect(wrapper.find('.flag-sent').text()).toBe(t('flag.opened'))
   })
 
   it('offers only wrongAnswer and badExplanation without as_of or source_url', async () => {
