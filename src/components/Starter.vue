@@ -472,7 +472,10 @@ function closeAbout() {
     justify-content: center;
 
     button {
-        background: transparent;
+        // Functional text on the gradient rides the shade backing (policy in
+        // themes.css): bare, the ink measured 3.76:1/3.85:1 on the default
+        // stops; backed, 5.49:1/5.60:1 (F6, pinned in theme.test.ts).
+        background: var(--c-shade);
         border: 2px solid var(--c-ink);
         border-radius: 999px;
         color: var(--c-ink);
