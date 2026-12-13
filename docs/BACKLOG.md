@@ -47,7 +47,7 @@ The modal bug (render line dropped from `App.vue` in 0762018, no test caught it)
 ### P2 — user-visible, zero coverage
 - Saved-game restore completeness: `hiddenChoices`, `poolReset`, and `setup.{lang, categories, difficulty, hideChoices, weightByDifficulty, players}` can be dropped from `writeSavedGame`/`resumeGame` with zero failures — resumed quizmaster games would leak answers on screen; resumed fr games render English. Pin each field in the saved-game describe of `store.test.ts`.
 - `src/locales/` has no test file: `t()` param substitution, `categoryLabel` custom-bank branch ("Custom: {bank}"), fr dictionary values. Only compile-time key parity exists.
-- Analytics event names + param keys (`game_start`, `game_resume`, `page_view`, `question_shown`, `question_answered`): bare string literals, `event()` swallows all errors — a typo = silent GA4 data loss.
+- Analytics event names + param keys (`game_start`, `game_resume`, `page_view`, `question_shown`, `question_answered`, `share_tapped`): bare string literals, `event()` swallows all errors — a typo = silent GA4 data loss.
 - Resume button (`Starter.vue:4-7`, `v-if="saved"`), pool-reset banner (`Questions.vue:3`), quizmaster hide-choices DOM hinge (`Questions.vue:27-31`), ScoreDots `.correct/.incorrect` classes, wake-lock lifecycle (`requestWakeLock`/`releaseWakeLock`), `categories` getter, reset-seen button → `clearSeenQuestions`, `chooseLang` wiping category selection (`Starter.vue:156-158`), main.ts `?bank=` bootstrap order (second `createPinia()` drops the custom preselect — documented trap).
 
 ### P3 — nice-to-have
