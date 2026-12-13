@@ -21,10 +21,10 @@
       </div>
     </div>
 
-    <!-- Player count (1–4, segmented): one player is solo, 2+ reveals the mode choice -->
+    <!-- Player count (1-8, segmented): one player is solo, 2+ reveals the mode choice -->
     <div class="seg-row">
       <span class="seg-label">{{ t('starter.players') }}</span>
-      <div class="seg" role="group" :aria-label="t('starter.players')">
+      <div class="seg seg-players" role="group" :aria-label="t('starter.players')">
         <button
         v-for="n in maxPlayers"
         :key="n"
@@ -129,7 +129,7 @@
     <!-- Question count selector (segmented) -->
     <div class="seg-row">
       <span class="seg-label">{{ t('starter.questionCount') }}</span>
-      <div class="seg" role="group" :aria-label="t('starter.questionCount')">
+      <div class="seg seg-counts" role="group" :aria-label="t('starter.questionCount')">
         <button
         v-for="n in questionCounts"
         :key="n"
@@ -547,6 +547,24 @@ function closeAbout() {
 .seg-difficulty {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
+}
+
+// Players is the one seg with EIGHT options: at mobile widths eight chips
+// cannot share the label's row without wrapping an odd remainder (the host
+// pack lifted the cap to 8, and flex: 1 stretched the wrapped lone "8" to
+// full width). Same treatment as difficulty above: a fixed grid, 2x4 equal
+// chips beside the label at every viewport.
+.seg-players {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+// Question counts take the same grid: the base four stay one row of 4 in
+// every mode, and the quizmaster-only 30/40 land as two equal chips on a
+// second row instead of stretching a lone wrapped chip to full width.
+.seg-counts {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
 }
 
 // Category multi-select chips: tap toggles on/off

@@ -337,15 +337,22 @@ export const useGameStore = defineStore('game', {
     // player count (see setSetup), so existing store.solo readers keep working.
     solo: (state) => state.players.length === 1,
     // Competition ranking (1, 1, 3...): players sorted by total, ties share a rank.
+    // The tie resolution must chain through the accumulator: copying the raw
+    // previous entry's rank leaves a 0 on every tied entry after the second
+    // (a 3+ way tie rendered "1, 1, 0, 0...", routine with 8 quizmaster
+    // teams, latent with 4).
     ranking: (state) => {
       const sorted = [...state.players].sort((a, b) => b.score.total - a.score.total)
       return sorted.map((player, i) => ({
         player,
         rank: i > 0 && player.score.total === sorted[i - 1].score.total ? 0 : i + 1,
-      })).map((entry, i, all) => ({
-        player: entry.player,
-        rank: entry.rank === 0 ? all[i - 1].rank : entry.rank,
-      }))
+      })).reduce<{ player: Player; rank: number }[]>((resolved, entry) => {
+        resolved.push({
+          player: entry.player,
+          rank: entry.rank === 0 ? (resolved[resolved.length - 1]?.rank ?? entry.rank) : entry.rank,
+        })
+        return resolved
+      }, [])
     },
     // Correct answers per player, keyed by category. Each history row is
     // stamped with the drawn question's category at score time, so answers
