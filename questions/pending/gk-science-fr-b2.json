@@ -1,0 +1,572 @@
+[
+  {
+    "id": "scie-fr-0108",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 1,
+    "question": "Combien de vertèbres cervicales une girafe a-t-elle dans le cou ?",
+    "correct_answer": "Sept, comme l'humain",
+    "incorrect_answers": [
+      "Trois, comme le chameau",
+      "Douze, d'où son long cou",
+      "Cinq, comme le chat",
+      "Aucune, son cou est un tuyau"
+    ],
+    "explanation": "La girafe porte le même nombre de vertèbres cervicales que la plupart des autres mammifères, sept : chez elle, chacune mesure environ 40 centimètres de long.",
+    "source_url": "https://fr.wikipedia.org/wiki/Girafe",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0109",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 1,
+    "question": "De quoi le squelette d'un requin est-il fait ?",
+    "correct_answer": "De cartilage",
+    "incorrect_answers": [
+      "D'os",
+      "De chitine",
+      "De corail",
+      "De plastique bleu"
+    ],
+    "explanation": "Le requin n'a pas d'os : son squelette est entièrement formé de cartilage, un tissu souple et plus léger.",
+    "source_url": "https://fr.wikipedia.org/wiki/Requin",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0110",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Comment le grand dauphin dort-il tout en restant attentif à sa respiration ?",
+    "correct_answer": "Un hémisphère cérébral à la fois",
+    "incorrect_answers": [
+      "Les deux hémisphères à la fois",
+      "En apnée d'une traite",
+      "Sans jamais dormir",
+      "En rêvant de sardines"
+    ],
+    "explanation": "Le grand dauphin dort avec un hémisphère cérébral à la fois, un sommeil dit unihémisphérique : la moitié éveillée lui permet de remonter respirer en surface.",
+    "source_url": "https://fr.wikipedia.org/wiki/Grand_dauphin",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0111",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "D'où vient la couleur rose des plumes du flamant ?",
+    "correct_answer": "De son alimentation",
+    "incorrect_answers": [
+      "De sa génétique",
+      "Du soleil tropical",
+      "De son sang",
+      "D'un bain de grenadine"
+    ],
+    "explanation": "La couleur rose des flamants vient des caroténoïdes, pigments rouges et orangés, contenus dans les algues, les crustacés et le plancton dont ils se nourrissent.",
+    "source_url": "https://fr.wikipedia.org/wiki/Flamant_rose",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0112",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Quel arbre de 4 853 ans, nommé Mathusalem, est considéré comme le plus vieil arbre vivant connu du monde ?",
+    "correct_answer": "Le pin de Bristlecone",
+    "incorrect_answers": [
+      "Le séquoia géant",
+      "Le cyprès de Montezuma",
+      "Le baobab africain",
+      "Le sapin de Noël du salon"
+    ],
+    "explanation": "Le pin de Bristlecone nommé Mathusalem, dans les montagnes Blanches de Californie, serait le plus vieil arbre vivant connu : 4 853 ans. Sa localisation exacte reste secrète pour décourager le vandalisme.",
+    "source_url": "https://fr.wikipedia.org/wiki/Pinus_longaeva",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0113",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Combien de temps dure la gestation d'une éléphante ?",
+    "correct_answer": "De 20 à 22 mois",
+    "incorrect_answers": [
+      "De 9 à 12 mois",
+      "De 12 à 15 mois",
+      "De 5 à 8 mois",
+      "De 20 à 22 ans"
+    ],
+    "explanation": "La gestation d'une éléphante est la plus longue de tous les mammifères terrestres : elle dure de 20 à 22 mois.",
+    "source_url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0114",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Par quel dispositif les fourmis et les autres insectes respirent-ils ?",
+    "correct_answer": "Des trachées",
+    "incorrect_answers": [
+      "Des poumons",
+      "Des branchies",
+      "Leur sang",
+      "Des pailles à soda"
+    ],
+    "explanation": "Point de poumons chez l'insecte : la respiration passe par les trachées, des invaginations du tégument qui s'ouvrent à l'extérieur par des spiracles latéraux.",
+    "source_url": "https://fr.wikipedia.org/wiki/Insecte",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0115",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Quelle plante parasite produit la plus grande fleur individuelle connue, pouvant atteindre un mètre de diamètre ?",
+    "correct_answer": "La rafflesia d'Arnold",
+    "incorrect_answers": [
+      "Le lotus sacré",
+      "L'arum titan",
+      "Le tournesol géant",
+      "La pâquerette géante"
+    ],
+    "explanation": "La Rafflesia arnoldii porte la plus grande fleur individuelle connue : jusqu'à un mètre de diamètre pour 11 kg. Son odeur de viande avariée attire les mouches et lui vaut le surnom de fleur cadavre.",
+    "source_url": "https://fr.wikipedia.org/wiki/Rafflesia_arnoldii",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0116",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Avec quel matériau la solidité de la soie d'araignée est-elle couramment comparée ?",
+    "correct_answer": "L'acier",
+    "incorrect_answers": [
+      "Le carton",
+      "Le verre",
+      "Le plomb",
+      "Le nougat"
+    ],
+    "explanation": "La soie d'araignée est réputée aussi solide que l'acier, certains travaux la donnant même cinq fois plus résistante à poids égal.",
+    "source_url": "https://fr.wikipedia.org/wiki/Soie_d%27araign%C3%A9e",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0117",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Quelle méduse d'environ 1 cm peut redevenir polype et échapper ainsi à la mort naturelle ?",
+    "correct_answer": "Turritopsis dohrnii",
+    "incorrect_answers": [
+      "La méduse lune",
+      "La cyanea capillata",
+      "La physalie",
+      "La méduse en plastique"
+    ],
+    "explanation": "Turritopsis dohrnii, dite méduse immortelle, est biologiquement immortelle : elle peut ramener ses cellules au stade de polype et recommencer son cycle de vie.",
+    "source_url": "https://fr.wikipedia.org/wiki/Turritopsis_dohrnii",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0118",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 1,
+    "question": "Quelle est la fosse océanique la plus profonde du monde ?",
+    "correct_answer": "La fosse des Mariannes",
+    "incorrect_answers": [
+      "La fosse de Java",
+      "La fosse de Porto Rico",
+      "La fosse des Kouriles",
+      "La fosse aux lions"
+    ],
+    "explanation": "Le point le plus bas connu de la fosse des Mariannes, le Challenger Deep, atteint 10 984 mètres selon les relevés de 2010 : près de 11 kilomètres d'eau au-dessus du fond.",
+    "source_url": "https://fr.wikipedia.org/wiki/Fosse_des_Mariannes",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0119",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Quel lac est le plus profond du monde, avec 1 642 mètres ?",
+    "correct_answer": "Le lac Baïkal",
+    "incorrect_answers": [
+      "Le lac Tanganyika",
+      "Le lac Titicaca",
+      "Le lac Supérieur",
+      "Le lac de la baignoire"
+    ],
+    "explanation": "Le lac Baïkal, en Sibérie, plonge jusqu'à 1 642 mètres et son volume représente environ 20 % de toute l'eau douce de surface de la planète.",
+    "source_url": "https://fr.wikipedia.org/wiki/Lac_Ba%C3%AFkal",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0120",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Quel volcan équatorien est le point de la surface terrestre le plus éloigné du centre de la Terre ?",
+    "correct_answer": "Le Chimborazo",
+    "incorrect_answers": [
+      "L'Everest",
+      "Le K2",
+      "Le Kilimandjaro",
+      "Le mont en chantilly"
+    ],
+    "explanation": "À cause du renflement équatorial de la planète, le sommet du Chimborazo, à 6 384,4 kilomètres du centre de la Terre, est le point de surface le plus éloigné du centre, devant l'Everest (6 382,6 km).",
+    "source_url": "https://fr.wikipedia.org/wiki/Chimborazo_%28volcan%29",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0121",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 1,
+    "question": "Quelle part de la surface du globe recouvrent les océans ?",
+    "correct_answer": "Environ 71 %",
+    "incorrect_answers": [
+      "Environ 55 %",
+      "Environ 86 %",
+      "Environ 40 %",
+      "Environ 100 %"
+    ],
+    "explanation": "Environ 71 % de la surface du globe est recouverte par les océans : de là vient le surnom de planète bleue.",
+    "source_url": "https://fr.wikipedia.org/wiki/Terre",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0122",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "À quelle vitesse les plaques tectoniques se déplacent-elles en moyenne ?",
+    "correct_answer": "Quelques centimètres par an",
+    "incorrect_answers": [
+      "Quelques mètres par an",
+      "Quelques kilomètres par an",
+      "Quelques mètres par siècle",
+      "À la vitesse d'une fusée"
+    ],
+    "explanation": "Les plaques tectoniques se déplacent de quelques centimètres par an : à cette cadence, les continents ont parcouru des milliers de kilomètres au fil des temps géologiques.",
+    "source_url": "https://fr.wikipedia.org/wiki/Tectonique_des_plaques",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0123",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Un désert se définit par la sécheresse et non par la chaleur : quel est le plus grand désert du monde ?",
+    "correct_answer": "L'Antarctique",
+    "incorrect_answers": [
+      "Le Sahara",
+      "Le désert de Gobi",
+      "Le désert d'Atacama",
+      "Le désert de savon"
+    ],
+    "explanation": "Un désert se définit par la sécheresse, pas par la chaleur : avec des précipitations de l'ordre de 200 mm par an, l'intérieur du continent antarctique constitue le plus grand désert du monde, un désert glacé.",
+    "source_url": "https://fr.wikipedia.org/wiki/Antarctique",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0124",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Quelle structure vivante, longue de plus de 2 300 kilomètres, est la plus grande jamais construite par des organismes ?",
+    "correct_answer": "La Grande Barrière de corail",
+    "incorrect_answers": [
+      "La muraille de Chine",
+      "Le récif de Belize",
+      "Le delta du Nil",
+      "Le château de sable de la plage"
+    ],
+    "explanation": "Visible de l'espace, la Grande Barrière de corail est la plus grande structure vivante biogénique du monde : plus de 2 300 kilomètres de récifs bâtis par des milliards de polypes.",
+    "source_url": "https://fr.wikipedia.org/wiki/Grande_Barri%C3%A8re_de_corail",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0125",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Comment la durée du jour évolue-t-elle, la rotation terrestre ralentissant peu à peu ?",
+    "correct_answer": "Elle s'allonge légèrement",
+    "incorrect_answers": [
+      "Elle se raccourcit",
+      "Elle ne change jamais",
+      "Elle suit les saisons",
+      "Elle fait la sieste le dimanche"
+    ],
+    "explanation": "Le couple retardateur produit par les marées ralentit la rotation de la Terre : la durée du jour s'allonge d'environ 1,3 milliseconde par siècle.",
+    "source_url": "https://fr.wikipedia.org/wiki/Rotation_de_la_Terre",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0126",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Quel flux de particules venu du Soleil déclenche les aurores polaires ?",
+    "correct_answer": "Le vent solaire",
+    "incorrect_answers": [
+      "La pluie de météores",
+      "Les éclipses de Lune",
+      "La lumière des étoiles",
+      "Les barbecues du pôle Nord"
+    ],
+    "explanation": "Les particules chargées du vent solaire sont guidées vers les pôles par le champ magnétique terrestre : en frappant l'atmosphère, elles font briller le ciel d'ovales verts et rouges, les aurores.",
+    "source_url": "https://fr.wikipedia.org/wiki/Aurore_polaire",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0127",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Quel est l'âge de la Terre ?",
+    "correct_answer": "Environ 4,54 milliards d'années",
+    "incorrect_answers": [
+      "Environ 2 milliards d'années",
+      "Environ 13 milliards d'années",
+      "Environ 800 millions d'années",
+      "Environ 6 000 ans"
+    ],
+    "explanation": "D'après la datation radiométrique, la Terre s'est formée il y a 4,54 milliards d'années.",
+    "source_url": "https://fr.wikipedia.org/wiki/Terre",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0128",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 1,
+    "question": "Quel organe du corps humain est réputé pour sa grande capacité de régénération ?",
+    "correct_answer": "Le foie",
+    "incorrect_answers": [
+      "Le cœur",
+      "Le pancréas",
+      "La trachée",
+      "Le foie gras"
+    ],
+    "explanation": "Le foie est réputé pour sa capacité de régénération : ses hépatocytes polyploïdes, pouvant contenir jusqu'à 8 jeux de chromosomes, faciliteraient cette régénérescence.",
+    "source_url": "https://fr.wikipedia.org/wiki/Foie",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0129",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 1,
+    "question": "Quelle est la substance la plus dure du corps humain ?",
+    "correct_answer": "L'émail dentaire",
+    "incorrect_answers": [
+      "L'os du fémur",
+      "Le cartilage",
+      "L'ongle",
+      "L'ongle verni"
+    ],
+    "explanation": "L'émail qui recouvre la couronne des dents est la substance la plus dure du corps humain : il est surtout composé de phosphate et de carbonate de calcium.",
+    "source_url": "https://fr.wikipedia.org/wiki/%C3%89mail_dentaire",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0130",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Combien de jours survit en moyenne un globule rouge humain ?",
+    "correct_answer": "Environ 120 jours",
+    "incorrect_answers": [
+      "Environ 10 jours",
+      "Environ 30 jours",
+      "Environ 400 jours",
+      "Environ 120 ans"
+    ],
+    "explanation": "Un globule rouge circule environ 120 jours avant d'être recyclé, et la moelle osseuse en fabrique de nouveaux en permanence : environ deux millions par seconde.",
+    "source_url": "https://fr.wikipedia.org/wiki/%C3%89rythrocyte",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0131",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Quel vaisseau apporte l'essentiel du sang au foie après un repas ?",
+    "correct_answer": "La veine porte hépatique",
+    "incorrect_answers": [
+      "L'artère hépatique propre",
+      "La veine cave inférieure",
+      "L'artère pulmonaire",
+      "Le robinet de la cuisine"
+    ],
+    "explanation": "En période post-prandiale, environ 70 % du sang du foie provient de la veine porte hépatique, les 30 % restants de l'artère hépatique propre.",
+    "source_url": "https://fr.wikipedia.org/wiki/Foie",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0132",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Quelle surface totale d'échange offrent les poumons humains ?",
+    "correct_answer": "Environ 140 m²",
+    "incorrect_answers": [
+      "Environ 14 m²",
+      "Environ 2 m²",
+      "Environ 500 m²",
+      "Environ 140 cm²"
+    ],
+    "explanation": "La surface totale des poumons destinée aux échanges gazeux est d'environ 140 m², la taille d'un terrain de volley, pliée dans la cage thoracique.",
+    "source_url": "https://fr.wikipedia.org/wiki/Poumon",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0133",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Entre quelles valeurs le pH de l'estomac oscille-t-il ?",
+    "correct_answer": "Entre 1,5 et 5",
+    "incorrect_answers": [
+      "Entre 4 et 7",
+      "Entre 6 et 9",
+      "Entre 5 et 8",
+      "Entre -5 et 0"
+    ],
+    "explanation": "Le pH de l'estomac est compris entre 1,5 pendant la nuit et 5 en début de digestion : les enzymes gastriques ne fonctionnent qu'en milieu acide.",
+    "source_url": "https://fr.wikipedia.org/wiki/Estomac",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0134",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 1,
+    "question": "Quel pigment donne leur couleur à la peau, aux cheveux et aux yeux ?",
+    "correct_answer": "La mélanine",
+    "incorrect_answers": [
+      "La chlorophylle",
+      "La kératine",
+      "L'hémoglobine",
+      "Le colorant alimentaire"
+    ],
+    "explanation": "La mélanine, fabriquée par les mélanocytes, colore la peau, les cheveux et les yeux : sa quantité et son type déterminent les carnations et absorbent une partie des ultraviolets.",
+    "source_url": "https://fr.wikipedia.org/wiki/M%C3%A9lanine",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0135",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Quelle hormone, sécrétée par la glande pinéale en réponse à l'obscurité, est surnommée l'hormone du sommeil ?",
+    "correct_answer": "La mélatonine",
+    "incorrect_answers": [
+      "L'adrénaline",
+      "L'insuline",
+      "La dopamine",
+      "La somnoline"
+    ],
+    "explanation": "La mélatonine, molécule principale de la glande pinéale, est synthétisée surtout la nuit, en réponse à l'absence de lumière : sa production est inhibée par la lumière du jour.",
+    "source_url": "https://fr.wikipedia.org/wiki/M%C3%A9latonine",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0136",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Quelle part des espèces du lac Baïkal est endémique ?",
+    "correct_answer": "Près de la moitié",
+    "incorrect_answers": [
+      "La quasi-totalité",
+      "Environ un cinquième",
+      "Moins de 5 %",
+      "Aucune, elles sont partout"
+    ],
+    "explanation": "Près de la moitié des espèces du lac Baïkal sont endémiques : 87 genres et 11 familles n'existent nulle part ailleurs.",
+    "source_url": "https://fr.wikipedia.org/wiki/Lac_Ba%C3%AFkal",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0137",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Quelle partie de l'os fabrique les cellules du sang ?",
+    "correct_answer": "La moelle osseuse",
+    "incorrect_answers": [
+      "La moelle épinière",
+      "Le périoste",
+      "Le cartilage articulaire",
+      "Le sang en poudre"
+    ],
+    "explanation": "Dans la moelle osseuse naissent chaque jour des centaines de milliards de cellules sanguines : globules rouges, globules blancs et plaquettes. La moelle épinière, elle, appartient au système nerveux.",
+    "source_url": "https://fr.wikipedia.org/wiki/Moelle_osseuse",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  }
+]
