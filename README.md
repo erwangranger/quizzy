@@ -83,8 +83,6 @@ Two copies of this repo are kept in step by hand (they are not automatic mirrors
 | `origin` | GitHub (`erwangranger/quizzy`) | Release line: `main`, tags, release-please, GitHub Pages deploy. |
 | `gitea` | Gitea (`hermes/quizzy` on the instance in `GITEA_URL`) | Working line: where the weekly news and course-material PRs land and get auto-merged on green CI. |
 
-`upstream` is the original `Splode/open-trivia-app` fork source and is read-only for reference.
-
 ```bash
 git remote add gitea "$GITEA_URL/hermes/quizzy.git"   # once, if gitea isn't already configured
 git fetch origin && git fetch gitea
