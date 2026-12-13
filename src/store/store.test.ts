@@ -1154,6 +1154,55 @@ describe('useGameStore', () => {
       ])
     })
 
+    // Solo game-overs must record nothing (QA defect t_bbbb376b). These go
+    // through the real next()/skipRound() game-over path: the direct
+    // isGameOver fixture elsewhere never fires recordNight, which is how the
+    // gap shipped.
+    function newSoloGame(rounds: number): ReturnType<typeof useGameStore> {
+      const store = useGameStore()
+      store.setSetup({ players: 1, count: rounds })
+      store.startGame()
+      return store
+    }
+
+    it('a solo game-over records no night (next path)', () => {
+      const store = newSoloGame(2)
+      store.answer(store.questions[0].choices.find((c) => c.answer)!)
+      store.next()
+      store.answer(store.questions[1].choices.find((c) => c.answer)!)
+      store.next()
+      expect(store.isGameOver).toBe(true)
+      expect(store.solo).toBe(true)
+      expect(store.night).toBeNull()
+      expect(store.nightEnded).toBeNull()
+      expect(storage.has(NIGHT_KEY)).toBe(false)
+    })
+
+    it('a solo game-over records no night (skip path)', () => {
+      const store = newSoloGame(1)
+      store.skipRound()
+      expect(store.isGameOver).toBe(true)
+      expect(store.solo).toBe(true)
+      expect(store.night).toBeNull()
+      expect(storage.has(NIGHT_KEY)).toBe(false)
+    })
+
+    it('a solo game-over neither folds into nor rewrites a stored night', () => {
+      const store = newTwoPlayerGame(2)
+      playRounds(store, 2) // a real multiplayer night sits in storage
+      const nightJson = storage.get(NIGHT_KEY)!
+      store.resetGame()
+      store.setSetup({ players: 1, count: 1 })
+      store.startGame()
+      store.skipRound()
+      expect(store.isGameOver).toBe(true)
+      expect(store.solo).toBe(true)
+      // Stale storage is left alone on purpose: byte-identical, not folded
+      // into, not reset (the staleness rule and roster reseed handle it).
+      expect(storage.get(NIGHT_KEY)).toBe(nightJson)
+      expect(JSON.parse(nightJson).games).toBe(1)
+    })
+
     it('a stale night is discarded at the next game over, not folded into', () => {
       const store = newTwoPlayerGame(2)
       playRounds(store, 2)
