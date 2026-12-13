@@ -15,6 +15,7 @@
         :key="lang"
         type="button"
         :class="store.setup.lang === lang ? 'on' : null"
+        :aria-pressed="store.setup.lang === lang"
         @click="chooseLang(lang)"
         >{{ t(`starter.lang.${lang}`) }}</button>
       </div>
@@ -29,6 +30,7 @@
         :key="n"
         type="button"
         :class="store.setup.players === n ? 'on' : null"
+        :aria-pressed="store.setup.players === n"
         @click="store.setSetup({ players: n })"
         >{{ n }}</button>
       </div>
@@ -53,11 +55,13 @@
         <button
         type="button"
         :class="store.mode === 'quizmaster' ? 'on' : null"
+        :aria-pressed="store.mode === 'quizmaster'"
         @click="store.setMultiplayerMode('quizmaster')"
         >{{ t('starter.quizmaster') }}</button>
         <button
         type="button"
         :class="store.mode === 'pass-and-play' ? 'on' : null"
+        :aria-pressed="store.mode === 'pass-and-play'"
         @click="store.setMultiplayerMode('pass-and-play')"
         >{{ t('starter.passPlay') }}</button>
       </div>
@@ -114,6 +118,7 @@
         :key="n"
         type="button"
         :class="store.setup.count === n ? 'on' : null"
+        :aria-pressed="store.setup.count === n"
         @click="store.setSetup({ count: n })"
         >{{ n }}</button>
       </div>
@@ -467,7 +472,10 @@ function closeAbout() {
     justify-content: center;
 
     button {
-        background: transparent;
+        // Functional text on the gradient rides the shade backing (policy in
+        // themes.css): bare, the ink measured 3.76:1/3.85:1 on the default
+        // stops; backed, 5.49:1/5.60:1 (F6, pinned in theme.test.ts).
+        background: var(--c-shade);
         border: 2px solid var(--c-ink);
         border-radius: 999px;
         color: var(--c-ink);

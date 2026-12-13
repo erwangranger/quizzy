@@ -62,6 +62,7 @@
             v-for="(player, i) in store.players"
             :key="i"
             :class="store.marks[i] ? 'mark-active' : null"
+            :aria-pressed="store.marks[i]"
             @click="store.toggleMark(i)"
           >{{ player.name }}</button>
         </div>
