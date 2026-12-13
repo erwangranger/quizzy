@@ -67,7 +67,6 @@ button {
   font-family: 'Quicksand', sans-serif;
   font-size: 1.25em;
   margin: .5em 0;
-  outline: none;
   padding: 1em;
   transition: all 0.25s ease;
   max-width: 400px;
@@ -76,6 +75,23 @@ button {
     cursor: auto;
     pointer-events: none;
   }
+}
+
+// F1: keyboard focus must stay visible on every interactive control (button,
+// a, select, input, textarea, [tabindex]). The blanket outline suppression
+// the button rule used to carry left keyboard users with no indicator at
+// all; this one global rule restores it without special-casing any control.
+// F1 follow-up (WCAG 1.4.11, triage t_f03acecc): a single stroke color cannot
+// clear 3:1 against all five surfaces in every theme, so the indicator is a
+// compound ring. The dark --c-focus stroke carries on light surfaces, the
+// white --c-focus-edge halo carries on dark/mid surfaces, and the two strokes
+// clear 3:1 against each other. The halo paints under the outline and extends
+// 1px past its outer edge (6px spread covers the 3px outline at 2px offset),
+// GOV.UK-style. Geometry (3px / 2px offset) is unchanged from F1.
+:focus-visible {
+  outline: 3px solid var(--c-focus);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px var(--c-focus-edge);
 }
 
 h2 {
