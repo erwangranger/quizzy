@@ -36,33 +36,37 @@
       <!-- Night totals: cumulative standings across the night's games, kept
            across rematches until the host ends the night (or the session
            goes stale). The crowning view replaces the live standings after
-           End Night; the frozen standings stay visible for the verdict. -->
-      <div v-if="store.nightEnded" class="night">
-        <h3 class="night-champion">🏆 {{ t('gameover.night.champion', { names: championNames.join(' & ') }) }}</h3>
-        <ul class="ranking night-standings">
-          <li v-for="(row, i) in endedRows" :key="i">
-            {{ row.rank }}.
-            {{ row.name }}
-            <span :class="row.rank === 1 ? 'score-high' : ''">
-              {{ t('gameover.points', { points: row.total }) }}
-            </span>
-          </li>
-        </ul>
-      </div>
-      <div v-else-if="store.night" class="night">
-        <h3>{{ t('gameover.night.standings') }}</h3>
-        <p class="night-after">{{ afterLabel }}</p>
-        <ul class="ranking night-standings">
-          <li v-for="(row, i) in nightRows" :key="i">
-            {{ row.rank }}.
-            {{ row.name }}
-            <span :class="row.rank === 1 ? 'score-high' : ''">
-              {{ t('gameover.points', { points: row.total }) }}
-            </span>
-          </li>
-        </ul>
-        <button @click="endNight">{{ t('gameover.night.end') }}</button>
-      </div>
+           End Night; the frozen standings stay visible for the verdict.
+           Solo renders none of this (nights are a multiplayer thing): the
+           whole block is guarded on !store.solo, End Night button included. -->
+      <template v-if="!store.solo">
+        <div v-if="store.nightEnded" class="night">
+          <h3 class="night-champion">🏆 {{ t('gameover.night.champion', { names: championNames.join(' & ') }) }}</h3>
+          <ul class="ranking night-standings">
+            <li v-for="(row, i) in endedRows" :key="i">
+              {{ row.rank }}.
+              {{ row.name }}
+              <span :class="row.rank === 1 ? 'score-high' : ''">
+                {{ t('gameover.points', { points: row.total }) }}
+              </span>
+            </li>
+          </ul>
+        </div>
+        <div v-else-if="store.night" class="night">
+          <h3>{{ t('gameover.night.standings') }}</h3>
+          <p class="night-after">{{ afterLabel }}</p>
+          <ul class="ranking night-standings">
+            <li v-for="(row, i) in nightRows" :key="i">
+              {{ row.rank }}.
+              {{ row.name }}
+              <span :class="row.rank === 1 ? 'score-high' : ''">
+                {{ t('gameover.points', { points: row.total }) }}
+              </span>
+            </li>
+          </ul>
+          <button @click="endNight">{{ t('gameover.night.end') }}</button>
+        </div>
+      </template>
       <!-- Restart game buttons -->
       <button @click="newGame(true)">{{ t('gameover.newGame') }}</button>
       <button v-if="!store.solo" @click="newGame(false)">{{ t('gameover.rematch') }}</button>

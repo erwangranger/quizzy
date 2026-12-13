@@ -596,7 +596,13 @@ export const useGameStore = defineStore('game', {
     // isGameOver. recordGame() folds into the stored night when one is live
     // and the roster size matches, or seeds a fresh night otherwise; the
     // modal renders standings from this state, storage holds the durable copy.
+    // Solo game-overs stop here: nights are a multiplayer thing, so a solo
+    // game neither seeds a night nor folds into a stored one, and no
+    // quizzy.night-session is written (the modal hides the block in solo).
+    // Stale storage from a previous multiplayer night is left alone: the
+    // 12-hour staleness rule and the roster reseed already handle it.
     recordNight() {
+      if (this.solo) return
       // A crowning left over from a previous End Night must not survive a
       // newly recorded game: the new game-over owns the standings view.
       this.nightEnded = null

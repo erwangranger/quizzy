@@ -339,7 +339,9 @@ describe('game-over modal night standings', () => {
   })
 
   it('a tied night crowns every leader', async () => {
-    const store = useGameStore()
+    // Nights render for multiplayer game-overs only: a 2-player fixture (a
+    // solo store would render no night block at all).
+    const store = await gameOverStore(2)
     store.night = recordGame([
       { name: 'Anna', total: 3 },
       { name: 'Bob', total: 3 },
@@ -379,5 +381,41 @@ describe('game-over modal night standings', () => {
 
     expect(store.currentView).toBe('app-intro')
     expect(storage.has(NIGHT_KEY)).toBe(true)
+  })
+
+  // Solo game-overs go through the real next() path here, not the direct
+  // isGameOver fixture: recordNight only fires on the real path, which is
+  // how the solo defect (t_bbbb376b) shipped. Nights are a multiplayer
+  // thing: no block, no End Night, and New Game is the only button (no
+  // Rematch in solo).
+  async function soloRealOver() {
+    const store = useGameStore()
+    store.setSetup({ count: 1, players: 1 })
+    await store.startGame()
+    store.answer(store.questions[0].choices.find((c) => c.answer)!)
+    store.next()
+    return store
+  }
+
+  it('solo game-over (real next() path) renders no night block or End Night', async () => {
+    await soloRealOver()
+    const wrapper = mount(GameOverModal, { attachTo: document.body })
+    expect(wrapper.find('.night').exists()).toBe(false)
+    expect(wrapper.text()).not.toContain(t('gameover.night.standings'))
+    expect(wrapper.text()).not.toContain(t('gameover.night.end'))
+    expect(wrapper.findAll('button').map((b) => b.text())).toEqual([t('gameover.newGame')])
+  })
+
+  it('solo game-over hides the night block even with a live session in state', async () => {
+    const store = await soloRealOver()
+    // A leftover multiplayer night must not surface in solo: the guard is
+    // on the render, not only on the recording.
+    store.night = recordGame([
+      { name: 'Player 1', total: 2 },
+      { name: 'Player 2', total: 1 },
+    ])
+    const wrapper = mount(GameOverModal, { attachTo: document.body })
+    expect(wrapper.find('.night').exists()).toBe(false)
+    expect(wrapper.findAll('button').map((b) => b.text())).toEqual([t('gameover.newGame')])
   })
 })
