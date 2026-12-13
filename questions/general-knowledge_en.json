@@ -13279,5 +13279,3710 @@
     "as_of": null,
     "origin": "claude",
     "reviewed": true
+  },
+  {
+    "id": "arts-0077",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Vincenzo Peruggia, who stole the Mona Lisa in 1911, said his theft was motivated by what?",
+    "correct_answer": "Italian patriotism",
+    "incorrect_answers": [
+      "A collector's ransom",
+      "A museum vendetta",
+      "Revolutionary politics",
+      "He forgot his umbrella"
+    ],
+    "explanation": "The Mona Lisa's global fame partly stems from its 1911 theft by Vincenzo Peruggia, who attributed his actions to Italian patriotism, the belief that the painting should belong to Italy.",
+    "source_url": "https://en.wikipedia.org/wiki/Mona_Lisa",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0078",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "Van Gogh painted The Starry Night in June 1889 from the window of which place in Saint-Remy-de-Provence?",
+    "correct_answer": "An asylum",
+    "incorrect_answers": [
+      "A monastery",
+      "A military hospital",
+      "A lighthouse",
+      "A five-star hotel"
+    ],
+    "explanation": "The Starry Night depicts the view from the east-facing window of Van Gogh's asylum room at Saint-Remy-de-Provence, just before sunrise, with an imaginary village added.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Starry_Night",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0079",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Vermeer's Girl with a Pearl Earring is a tronie, a Dutch 17th-century term for what?",
+    "correct_answer": "A head study",
+    "incorrect_answers": [
+      "A religious icon",
+      "A family portrait",
+      "A scenery sketch",
+      "A passport photo"
+    ],
+    "explanation": "The painting is a tronie, the Dutch 17th-century description of a 'head' that was not meant to be a portrait; the girl wears exotic dress, an oriental turban, and a large pearl as an earring.",
+    "source_url": "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0080",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "According to Munch, the figure in The Scream was doing what?",
+    "correct_answer": "Sensing nature's scream",
+    "incorrect_answers": [
+      "Holding his breath",
+      "Covering his ears",
+      "Praying at sunset",
+      "Hailing a taxi"
+    ],
+    "explanation": "Munch recalled walking at sunset when the clouds turned blood red: he sensed an 'infinite scream passing through nature', so the figure hears the scream rather than making it.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Scream",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0081",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "Monet's roughly 250 Water Lilies canvases depict the flower garden at his home in which village?",
+    "correct_answer": "Giverny",
+    "incorrect_answers": [
+      "Auvers-sur-Oise",
+      "Honfleur",
+      "Pont-Aven",
+      "Las Vegas"
+    ],
+    "explanation": "The Water Lilies series of approximately 250 oil paintings depicts Monet's flower garden at his home in Giverny and was the main focus of his last 31 years.",
+    "source_url": "https://en.wikipedia.org/wiki/Water_Lilies_(Monet_series)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0082",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "In Velazquez's Las Meninas, the mirror on the back wall reflects which figures?",
+    "correct_answer": "The king and queen",
+    "incorrect_answers": [
+      "The painter's daughter",
+      "Two court jesters",
+      "The chamberlain alone",
+      "The royal dog walker"
+    ],
+    "explanation": "A mirror on the back wall reflects the upper bodies of two figures identified as King Philip IV and Queen Mariana, commonly read as posing for Velazquez as he paints them.",
+    "source_url": "https://en.wikipedia.org/wiki/Las_Meninas",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0083",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Rembrandt's The Night Watch got its misleading name because the canvas was coated with what?",
+    "correct_answer": "A dark varnish",
+    "incorrect_answers": [
+      "Candle soot",
+      "A tinted glaze",
+      "Smoke from fires",
+      "Night-vision tint"
+    ],
+    "explanation": "For much of its existence the painting was coated with a dark varnish, which gave the incorrect impression of a night scene and produced the name it is commonly known by.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Night_Watch",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0084",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Unlike the panel paintings usual in its time, Botticelli's The Birth of Venus was painted on what?",
+    "correct_answer": "Canvas",
+    "incorrect_answers": [
+      "Copper",
+      "Vellum",
+      "Slate",
+      "Cardboard"
+    ],
+    "explanation": "The Birth of Venus is tempera on canvas; where the Primavera is a panel painting, this work uses the cheaper canvas support, sewn from two pieces before painting.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Birth_of_Venus",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0085",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "Klimt's gold-leaf use in The Kiss was inspired by a trip to see the mosaics of which Italian city?",
+    "correct_answer": "Ravenna",
+    "incorrect_answers": [
+      "Florence",
+      "Venice",
+      "Assisi",
+      "Milan's outlet mall"
+    ],
+    "explanation": "Klimt's use of gold leaf was inspired by a 1903 trip to Ravenna, where he saw the Byzantine mosaics in the church of San Vitale and admired their flatness and lack of depth.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Kiss_(Klimt)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0086",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "The 1937 bombing of Guernica that Picasso's mural protests was carried out by whom?",
+    "correct_answer": "Nazi Germany and Fascist Italy",
+    "incorrect_answers": [
+      "The Spanish Republican air force",
+      "The French Foreign Legion",
+      "An international brigade",
+      "A swarm of angry seagulls"
+    ],
+    "explanation": "Picasso painted Guernica at his home in Paris in response to the 26 April 1937 bombing of the Basque town by Nazi Germany's Condor Legion and the Fascist government of Italy.",
+    "source_url": "https://en.wikipedia.org/wiki/Guernica_(Picasso)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0087",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Grant Wood posed his sister and which man for American Gothic?",
+    "correct_answer": "His dentist",
+    "incorrect_answers": [
+      "His farmer neighbor",
+      "The house's owner",
+      "A hired actor",
+      "The pitchfork salesman"
+    ],
+    "explanation": "The figures in American Gothic were modeled after Wood's sister Nan Wood Graham and Byron McKeeby, the Wood family's dentist.",
+    "source_url": "https://en.wikipedia.org/wiki/American_Gothic",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0088",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Delacroix's Liberty Leading the People commemorates which event?",
+    "correct_answer": "The July Revolution of 1830",
+    "incorrect_answers": [
+      "The French Revolution of 1789",
+      "The 1848 February Revolution",
+      "The storming of the Bastille",
+      "A very long street party"
+    ],
+    "explanation": "Liberty Leading the People is a painting of the romantic era by Eugene Delacroix, commemorating the July Revolution of 1830 that toppled King Charles X.",
+    "source_url": "https://en.wikipedia.org/wiki/Liberty_Leading_the_People",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0089",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "The marble block that became Michelangelo's David was quarried at which site?",
+    "correct_answer": "The Fantiscritti quarry at Carrara",
+    "incorrect_answers": [
+      "A quarry near Siena",
+      "The Paros quarries of Greece",
+      "A quarry at Pietrasanta",
+      "A craft store in Pisa"
+    ],
+    "explanation": "The massive block of white marble that became David came from the old Roman Fantiscritti quarry at the centre of the Carrara marble basins.",
+    "source_url": "https://en.wikipedia.org/wiki/David_(Michelangelo)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0090",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Who discovered the Venus de Milo on Milos in April 1820?",
+    "correct_answer": "A Greek farmer",
+    "incorrect_answers": [
+      "A French naval officer",
+      "A British diplomat",
+      "A local priest",
+      "The statue's sculptor"
+    ],
+    "explanation": "The Venus de Milo was discovered on 8 April 1820 by a Greek farmer on the island of Milos; the French sailor Olivier Voutier witnessed the discovery and encouraged the digging.",
+    "source_url": "https://en.wikipedia.org/wiki/Venus_de_Milo",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0091",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Rodin first conceived The Thinker for his Gates of Hell doorway as what figure?",
+    "correct_answer": "The Poet",
+    "incorrect_answers": [
+      "The Prophet",
+      "The Guardian",
+      "The Sinner",
+      "The Breakdancer"
+    ],
+    "explanation": "The Thinker was initially named The Poet, part of the 1880 commission for Rodin's doorway The Gates of Hell, which drew on Dante's Divine Comedy.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Thinker",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0092",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "The Winged Victory of Samothrace depicts which goddess alighting on a warship's bow?",
+    "correct_answer": "Nike",
+    "incorrect_answers": [
+      "Athena",
+      "Artemis",
+      "Aphrodite",
+      "A sneaker logo"
+    ],
+    "explanation": "The Winged Victory of Samothrace, in white Parian marble, depicts a winged woman, the goddess of victory (Nike), alighting on the bow of a warship.",
+    "source_url": "https://en.wikipedia.org/wiki/Winged_Victory_of_Samothrace",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0093",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Myron's original Discobolus bronze is lost; the statue is known today through what?",
+    "correct_answer": "Numerous Roman copies",
+    "incorrect_answers": [
+      "Fresco fragments",
+      "Silver coin designs",
+      "Contemporary sketches",
+      "A gym membership ad"
+    ],
+    "explanation": "Though the original Greek bronze cast of the Discobolus is lost, the work is known through numerous surviving Roman copies, full-scale in marble such as the Discobolus Palombara.",
+    "source_url": "https://en.wikipedia.org/wiki/Discobolus",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0094",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Since its excavation in Rome in 1506, the Laocoon group has stood in which museum?",
+    "correct_answer": "The Vatican Museums",
+    "incorrect_answers": [
+      "The British Museum",
+      "The Louvre in Paris",
+      "The Uffizi Gallery",
+      "The lost luggage desk"
+    ],
+    "explanation": "Laocoon and His Sons has been famous since it was excavated in Rome in 1506 and put on public display in the Vatican Museums, where it remains today.",
+    "source_url": "https://en.wikipedia.org/wiki/Laoco%C3%B6n_and_His_Sons",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0095",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "The outer layers of Rio de Janeiro's Christ the Redeemer statue are made of which stone?",
+    "correct_answer": "Soapstone",
+    "incorrect_answers": [
+      "Marble",
+      "Granite",
+      "Limestone",
+      "Cheddar cheese"
+    ],
+    "explanation": "Christ the Redeemer is an Art Deco statue built as reinforced concrete with a soapstone veneer; restorers have replaced outer soapstone layers after lightning strikes.",
+    "source_url": "https://en.wikipedia.org/wiki/Christ_the_Redeemer_(statue)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0096",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "Copenhagen's Little Mermaid statue was commissioned in 1909 by Carl Jacobsen, heir to which company?",
+    "correct_answer": "Carlsberg",
+    "incorrect_answers": [
+      "LEGO",
+      "Volvo",
+      "Bang & Olufsen",
+      "The mermaid fan club"
+    ],
+    "explanation": "The statue was commissioned in 1909 by Carl Jacobsen, son of the founder of Carlsberg, who had been fascinated by a ballet about Andersen's fairy tale.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Little_Mermaid_(statue)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0097",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "Farmers digging a well in 1974 stumbled upon which of these finds?",
+    "correct_answer": "The Terracotta Army",
+    "incorrect_answers": [
+      "The Easter Island moai",
+      "The Buddhas of Bamiyan",
+      "The Olmec colossal heads",
+      "The emperor's laundry"
+    ],
+    "explanation": "The Terracotta Army was discovered on 29 March 1974 by a group of farmers digging a well east of the Qin Emperor's tomb mound at Mount Li.",
+    "source_url": "https://en.wikipedia.org/wiki/Terracotta_Army",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0098",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "Who does the historian al-Maqrizi blame for defacing the Great Sphinx's nose?",
+    "correct_answer": "A Sufi Muslim",
+    "incorrect_answers": [
+      "Napoleon's gunners",
+      "A tomb robber",
+      "A crusader army",
+      "The Sphinx's barber"
+    ],
+    "explanation": "Writing in the early 15th century, al-Maqrizi attributed the loss of the nose to Muhammad Sa'im al-Dahr, a Sufi Muslim, in 1378, after seeing peasants make offerings to the Sphinx.",
+    "source_url": "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0099",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "The Prima Porta statue shows Augustus with a small Cupid riding what at his feet?",
+    "correct_answer": "A dolphin",
+    "incorrect_answers": [
+      "An eagle",
+      "A swan",
+      "A horse",
+      "A motor scooter"
+    ],
+    "explanation": "The small Cupid at Augustus's feet riding a dolphin, Venus's patron animal, refers to the claim that the Julian family were descended from the goddess Venus.",
+    "source_url": "https://en.wikipedia.org/wiki/Augustus_of_Prima_Porta",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0100",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "The famous bust of Nefertiti was found in 1912 in the Amarna workshop of which sculptor?",
+    "correct_answer": "Thutmose",
+    "incorrect_answers": [
+      "Imhotep",
+      "Ptahhotep",
+      "Hemiunu",
+      "King Tut's dentist"
+    ],
+    "explanation": "The bust is believed crafted about 1345 BC by the sculptor Thutmose; it was found on 6 December 1912 at Amarna by a German team led by Ludwig Borchardt.",
+    "source_url": "https://en.wikipedia.org/wiki/Nefertiti_Bust",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0101",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Pompeii's Alexander Mosaic shows Alexander charging which Persian king?",
+    "correct_answer": "Darius III",
+    "incorrect_answers": [
+      "Xerxes I",
+      "Cyrus the Great",
+      "Artaxerxes II",
+      "The palace accountant"
+    ],
+    "explanation": "The Alexander Mosaic, also known as the Battle of Issus mosaic, is a Roman floor mosaic from the House of the Faun in Pompeii, showing Alexander charging the Persian king Darius III.",
+    "source_url": "https://en.wikipedia.org/wiki/Alexander_Mosaic",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0102",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "In the Fiorelli process at Pompeii, what is poured into cavities left by victims buried in ash?",
+    "correct_answer": "Plaster of Paris",
+    "incorrect_answers": [
+      "Liquid concrete",
+      "Molten wax",
+      "Wet clay",
+      "Double espresso"
+    ],
+    "explanation": "Fiorelli realized that a corpse buried in the ash rotted away leaving a cavity; whenever an excavator found one, plaster of Paris was poured in to produce his famous casts.",
+    "source_url": "https://en.wikipedia.org/wiki/Giuseppe_Fiorelli",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0103",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "The entrance to France's Lascaux cave was discovered in September 1940 by whom?",
+    "correct_answer": "An 18-year-old and his dog",
+    "incorrect_answers": [
+      "A team of archaeologists",
+      "Two local shepherds",
+      "A village schoolteacher",
+      "A very curious badger"
+    ],
+    "explanation": "On 12 September 1940, the entrance to the Lascaux cave was discovered by 18-year-old Marcel Ravidat when his dog, Robot, led the way; the walls were covered with depictions of animals.",
+    "source_url": "https://en.wikipedia.org/wiki/Lascaux",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0104",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Altamira's prehistoric painters gave their bison rounded volume by exploiting what?",
+    "correct_answer": "The cave wall's natural contours",
+    "incorrect_answers": [
+      "Layered charcoal shading",
+      "Woven hide stencils",
+      "Carved stone armatures",
+      "Balloons behind the wall"
+    ],
+    "explanation": "Altamira's artists used charcoal and ochre or hematite for their polychrome works and exploited the natural contours of the rock to give the images volume.",
+    "source_url": "https://en.wikipedia.org/wiki/Cave_of_Altamira",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0105",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "The Charioteer of Delphi, dug up there in 1896, is a rare survivor of what?",
+    "correct_answer": "An ancient Greek bronze",
+    "incorrect_answers": [
+      "A Roman marble copy",
+      "An Egyptian faience figure",
+      "A Cretan fresco",
+      "A garden gnome"
+    ],
+    "explanation": "The Charioteer of Delphi, an ancient Greek bronze statue of about 470 BC, was discovered in 1896 during excavations at Delphi; most ancient bronzes were melted down or corroded.",
+    "source_url": "https://en.wikipedia.org/wiki/Charioteer_of_Delphi",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0106",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "Why did Rome's bronze equestrian statue of Marcus Aurelius escape being melted down?",
+    "correct_answer": "It was mistaken for Constantine",
+    "incorrect_answers": [
+      "It was buried by a flood",
+      "It was too heavy to move",
+      "The Church sheltered it",
+      "The horse ran too fast"
+    ],
+    "explanation": "The statue is one of only two surviving bronze statues of a pre-Christian Roman emperor; medieval Romans are thought to have mistakenly identified it as Constantine.",
+    "source_url": "https://en.wikipedia.org/wiki/Equestrian_statue_of_Marcus_Aurelius",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0107",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Which Colombian novelist, awarded the 1982 Nobel Prize in Literature, wrote One Hundred Years of Solitude?",
+    "correct_answer": "Gabriel Garcia Marquez",
+    "incorrect_answers": [
+      "Mario Vargas Llosa",
+      "Jorge Luis Borges",
+      "Isabel Allende",
+      "The ghost of Macondo's postman"
+    ],
+    "explanation": "Gabriel Garcia Marquez took the 1982 Nobel Prize in Literature; his 1967 novel One Hundred Years of Solitude made him the standard-bearer of magical realism.",
+    "source_url": "https://en.wikipedia.org/wiki/Gabriel_Garc%C3%ADa_M%C3%A1rquez",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0108",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "Which novelist won the 1961 Pulitzer Prize for To Kill a Mockingbird?",
+    "correct_answer": "Harper Lee",
+    "incorrect_answers": [
+      "Carson McCullers",
+      "Truman Capote",
+      "Flannery O'Connor",
+      "Atticus Finch's librarian"
+    ],
+    "explanation": "To Kill a Mockingbird, Harper Lee's only novel for over half a century, took the 1961 Pulitzer Prize for Fiction.",
+    "source_url": "https://en.wikipedia.org/wiki/To_Kill_a_Mockingbird",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0109",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Mary Shelley first imagined Frankenstein during a famous 1816 ghost-story contest at a villa on which lake?",
+    "correct_answer": "Lake Geneva",
+    "incorrect_answers": [
+      "Lake Como",
+      "Lake Lucerne",
+      "Lake Windermere",
+      "A puddle in the Shelleys' garden"
+    ],
+    "explanation": "The 1816 contest at Villa Diodati on Lake Geneva also produced John Polidori's The Vampyre, a founding text of vampire fiction.",
+    "source_url": "https://en.wikipedia.org/wiki/Frankenstein",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0110",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "James Joyce's Ulysses follows Leopold Bloom through Dublin on a single day now celebrated worldwide under what name?",
+    "correct_answer": "Bloomsday",
+    "incorrect_answers": [
+      "Bloomstide",
+      "Joycetide",
+      "Dublin Day",
+      "Leopold's Day Off"
+    ],
+    "explanation": "Ulysses compresses Homer's Odyssey into one Dublin day, 16 June 1904; fans still mark Bloomsday each 16 June with readings and retraced walks.",
+    "source_url": "https://en.wikipedia.org/wiki/Ulysses_(novel)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0111",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "In One Thousand and One Nights, which storyteller survives by leaving a new tale unfinished for her king each night?",
+    "correct_answer": "Scheherazade",
+    "incorrect_answers": [
+      "Dunyazad",
+      "Zubaidah",
+      "The vizier himself",
+      "The palace gossip queen"
+    ],
+    "explanation": "Scheherazade, the vizier's daughter, marries King Shahryar and suspends her execution 1,001 times by leaving each night's story on a cliffhanger.",
+    "source_url": "https://en.wikipedia.org/wiki/One_Thousand_and_One_Nights",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0112",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "The 16th-century Chinese novel Journey to the West follows which monkey warrior as he protects the monk Xuanzang on his pilgrimage?",
+    "correct_answer": "Sun Wukong",
+    "incorrect_answers": [
+      "Zhu Bajie",
+      "Sha Wujing",
+      "Jade Rabbit",
+      "Kongming on a cloud"
+    ],
+    "explanation": "Attributed to Wu Cheng'en in the Ming dynasty, the novel fictionalises the monk Xuanzang's real 7th-century pilgrimage to India, guarded by Sun Wukong, the Monkey King.",
+    "source_url": "https://en.wikipedia.org/wiki/Journey_to_the_West",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0113",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Margaret Atwood's The Handmaid's Tale is set in the Republic of Gilead, a totalitarian state that replaced what?",
+    "correct_answer": "The United States",
+    "incorrect_answers": [
+      "Canada",
+      "The United Kingdom",
+      "The Soviet Union",
+      "The DMV"
+    ],
+    "explanation": "Published in 1985, the novel imagines a theonomic regime, the Republic of Gilead, that has overthrown the United States government.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Handmaid%27s_Tale",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0114",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "Which novelist won the 1988 Pulitzer Prize for Beloved and the 1993 Nobel Prize in Literature?",
+    "correct_answer": "Toni Morrison",
+    "incorrect_answers": [
+      "Alice Walker",
+      "Maya Angelou",
+      "Zora Neale Hurston",
+      "Sethe's ghost"
+    ],
+    "explanation": "Toni Morrison won the 1988 Pulitzer Prize for Beloved, inspired by the true account of an escaped enslaved woman, and in 1993 became the first Black woman to receive the Nobel Prize in Literature.",
+    "source_url": "https://en.wikipedia.org/wiki/Toni_Morrison",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0115",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "J. R. R. Tolkien published which epic fantasy novel in three volumes between 1954 and 1955?",
+    "correct_answer": "The Lord of the Rings",
+    "incorrect_answers": [
+      "The Chronicles of Narnia",
+      "The Sword of Shannara",
+      "The Worm Ouroboros",
+      "The Silmarillion's Rough Draft"
+    ],
+    "explanation": "The Lord of the Rings, Tolkien's sequel to The Hobbit, was issued in three volumes, The Fellowship of the Ring, The Two Towers and The Return of the King, in 1954 and 1955.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0116",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Which Brontë sister published Wuthering Heights in 1847 under the pen name Ellis Bell?",
+    "correct_answer": "Emily Brontë",
+    "incorrect_answers": [
+      "Charlotte Brontë",
+      "Anne Brontë",
+      "Branwell Brontë",
+      "Their neighbour's cat"
+    ],
+    "explanation": "Wuthering Heights, Emily Brontë's only novel, appeared in 1847 as by Ellis Bell; the sisters used the surnames Currer, Ellis and Acton to skirt contemporary prejudice.",
+    "source_url": "https://en.wikipedia.org/wiki/Wuthering_Heights",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0117",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "Which novelist's 1981 novel Midnight's Children won the Booker Prize and was later judged the Booker of Bookers?",
+    "correct_answer": "Salman Rushdie",
+    "incorrect_answers": [
+      "Vikram Seth",
+      "Arundhati Roy",
+      "V. S. Naipaul",
+      "The narrator's pickle jar"
+    ],
+    "explanation": "Midnight's Children, narrated by a boy born at the stroke of Indian independence, won the 1981 Booker Prize and in 1993 the Booker of Bookers for the award's 25th anniversary.",
+    "source_url": "https://en.wikipedia.org/wiki/Midnight%27s_Children",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0118",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "Which English author sent young Alice down a rabbit hole in his 1865 novel?",
+    "correct_answer": "Lewis Carroll",
+    "incorrect_answers": [
+      "J. M. Barrie",
+      "A. A. Milne",
+      "Kenneth Grahame",
+      "The March Hare's tailor"
+    ],
+    "explanation": "Lewis Carroll, the Oxford mathematics don Charles Dodgson, published Alice's Adventures in Wonderland in 1865.",
+    "source_url": "https://en.wikipedia.org/wiki/Alice%27s_Adventures_in_Wonderland",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0119",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Dante's Divine Comedy is divided into three canticles named Inferno, Purgatorio and which third?",
+    "correct_answer": "Paradiso",
+    "incorrect_answers": [
+      "Convivio",
+      "Vita Nuova",
+      "Monarchia",
+      "Dante's pizza menu"
+    ],
+    "explanation": "The Divine Comedy's three canticles, Inferno, Purgatorio and Paradiso, carry Dante from Hell up through Purgatory to Paradise, guided first by Virgil and then by Beatrice.",
+    "source_url": "https://en.wikipedia.org/wiki/Divine_Comedy",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0120",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "The Old English epic Beowulf is set in Denmark and in the homeland of which people, the hero's own tribe?",
+    "correct_answer": "The Geats",
+    "incorrect_answers": [
+      "The Danes",
+      "The Swedes",
+      "The Frisians",
+      "The neighbourhood watch"
+    ],
+    "explanation": "Beowulf, a hero of the Geats from southern Sweden, sails to help Hrothgar, king of the Danes, whose hall Grendel has been raiding.",
+    "source_url": "https://en.wikipedia.org/wiki/Beowulf",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0121",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "Which American poet, the only one to win four Pulitzer Prizes for Poetry, wrote 'The Road Not Taken'?",
+    "correct_answer": "Robert Frost",
+    "incorrect_answers": [
+      "Carl Sandburg",
+      "Wallace Stevens",
+      "Edgar Allan Poe",
+      "The fork in the road"
+    ],
+    "explanation": "Robert Frost took four Pulitzer Prizes for Poetry; his 'The Road Not Taken' remains one of the most quoted American poems.",
+    "source_url": "https://en.wikipedia.org/wiki/Robert_Frost",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0122",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Which reclusive poet of Amherst wrote nearly 1,800 poems, of which only ten were published in her lifetime?",
+    "correct_answer": "Emily Dickinson",
+    "incorrect_answers": [
+      "Christina Rossetti",
+      "Elizabeth Barrett Browning",
+      "Anne Bradstreet",
+      "Her diary's padlock"
+    ],
+    "explanation": "Emily Dickinson lived in near-seclusion in Amherst; only ten poems and a letter of hers were published during her lifetime, and the collection of nearly 1,800 emerged after her death.",
+    "source_url": "https://en.wikipedia.org/wiki/Emily_Dickinson",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0123",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "A sonnet is a poem of exactly how many lines?",
+    "correct_answer": "14",
+    "incorrect_answers": [
+      "12",
+      "16",
+      "18",
+      "A baker's dozen"
+    ],
+    "explanation": "The 14-line sonnet came to England from Petrarch's Italian model; Shakespeare's variant ends in a rhyming couplet.",
+    "source_url": "https://en.wikipedia.org/wiki/Sonnet",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0124",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Which poet's 1922 poem The Waste Land opens with the line 'April is the cruellest month'?",
+    "correct_answer": "T. S. Eliot",
+    "incorrect_answers": [
+      "Ezra Pound",
+      "Hart Crane",
+      "H. D.",
+      "April's angry florist"
+    ],
+    "explanation": "Ezra Pound heavily edited the manuscript, but The Waste Land is T. S. Eliot's 1922 landmark, opening 'April is the cruellest month' in its section The Burial of the Dead.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Waste_Land",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0125",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "The Epic of Gilgamesh, the world's oldest surviving example of narrative literature, comes from which ancient region?",
+    "correct_answer": "Mesopotamia",
+    "incorrect_answers": [
+      "Ancient Egypt",
+      "Ancient Greece",
+      "The Indus Valley",
+      "Atlantis (allegedly)"
+    ],
+    "explanation": "The Epic of Gilgamesh, from ancient Mesopotamia, is the world's oldest surviving example of narrative literature, preserved on clay tablets in cuneiform.",
+    "source_url": "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0126",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Which English poet, by then completely blind, dictated his 1667 epic Paradise Lost?",
+    "correct_answer": "John Milton",
+    "incorrect_answers": [
+      "Andrew Marvell",
+      "John Dryden",
+      "William Blake",
+      "His daughter's stenographer"
+    ],
+    "explanation": "John Milton, blind by the time he wrote it, dictated the blank-verse Paradise Lost to amanuenses; it was first published in 1667.",
+    "source_url": "https://en.wikipedia.org/wiki/Paradise_Lost",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0127",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Which poet recited 'On the Pulse of Morning' at Bill Clinton's first inauguration in 1993?",
+    "correct_answer": "Maya Angelou",
+    "incorrect_answers": [
+      "Rita Dove",
+      "Nikki Giovanni",
+      "Audre Lorde",
+      "The caged bird itself"
+    ],
+    "explanation": "Maya Angelou's 1993 inaugural recitation made her the first poet to perform one since Robert Frost at Kennedy's 1961 inauguration.",
+    "source_url": "https://en.wikipedia.org/wiki/Maya_Angelou",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0128",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Frank Lloyd Wright's Fallingwater, built partly over a waterfall on Bear Run, stands in which US state?",
+    "correct_answer": "Pennsylvania",
+    "incorrect_answers": [
+      "Wisconsin",
+      "New York",
+      "Ohio",
+      "Nevada (no stream needed)"
+    ],
+    "explanation": "Fallingwater, designed in 1935, cantilevers over the Bear Run waterfall in southwest Pennsylvania, about 70 miles southeast of Pittsburgh.",
+    "source_url": "https://en.wikipedia.org/wiki/Fallingwater",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0129",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "Antoni Gaudí's Sagrada Família has been under construction in which Spanish city since 1882?",
+    "correct_answer": "Barcelona",
+    "incorrect_answers": [
+      "Madrid",
+      "Valencia",
+      "Seville",
+      "Gaudí's garage"
+    ],
+    "explanation": "Work began on Barcelona's Sagrada Família in 1882; Gaudí took over in 1883 and devoted his last decades to it, and it remains the largest unfinished Catholic church in the world.",
+    "source_url": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0130",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Which Danish architect designed the Sydney Opera House but resigned mid-project and never saw it completed?",
+    "correct_answer": "Jørn Utzon",
+    "incorrect_answers": [
+      "Alvar Aalto",
+      "Arne Jacobsen",
+      "Eero Saarinen",
+      "A jury of sailmakers"
+    ],
+    "explanation": "Jørn Utzon won the 1957 design competition for the Sydney Opera House, quit the troubled project in 1966, and never returned to Australia to see it finished.",
+    "source_url": "https://en.wikipedia.org/wiki/J%C3%B8rn_Utzon",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0131",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "Which Mughal emperor built the Taj Mahal at Agra as a tomb for his wife Mumtaz Mahal?",
+    "correct_answer": "Shah Jahan",
+    "incorrect_answers": [
+      "Akbar",
+      "Aurangzeb",
+      "Babur",
+      "The marble mason"
+    ],
+    "explanation": "Shah Jahan commissioned the white-marble mausoleum in 1631 for Mumtaz Mahal, who died giving birth to their fourteenth child.",
+    "source_url": "https://en.wikipedia.org/wiki/Taj_Mahal",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0132",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Which arched support built outside a Gothic cathedral carries the vault's outward thrust and frees the walls for stained glass?",
+    "correct_answer": "The flying buttress",
+    "incorrect_answers": [
+      "The rose window",
+      "The clerestory",
+      "The pinnacle crown",
+      "The cathedral's crutch"
+    ],
+    "explanation": "A flying buttress is an arch reaching from a vault's upper wall to a massive outer pier, conveying the lateral thrust to the ground so walls can open into glass.",
+    "source_url": "https://en.wikipedia.org/wiki/Flying_buttress",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0133",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Walter Gropius founded which German school of art and design in Weimar in 1919?",
+    "correct_answer": "The Bauhaus",
+    "incorrect_answers": [
+      "The Wiener Werkstätte",
+      "The Deutscher Werkbund",
+      "The HfG Ulm",
+      "A very tidy kindergarten"
+    ],
+    "explanation": "The Bauhaus, founded by Walter Gropius in Weimar in 1919, combined crafts and fine arts and reshaped modern design before the Nazis forced its closure in 1933.",
+    "source_url": "https://en.wikipedia.org/wiki/Bauhaus",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0134",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "Which Roman building, rebuilt under Hadrian around 126 AD, still holds the world's largest unreinforced concrete dome?",
+    "correct_answer": "The Pantheon",
+    "incorrect_answers": [
+      "The Colosseum",
+      "The Basilica of Maxentius",
+      "The Baths of Caracalla",
+      "Hadrian's garden gazebo"
+    ],
+    "explanation": "The Pantheon's dome, completed under Hadrian around 126 AD, remains the world's largest unreinforced concrete dome, lit by its central oculus.",
+    "source_url": "https://en.wikipedia.org/wiki/Pantheon,_Rome",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0135",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "In which city does the Hagia Sophia, completed for Emperor Justinian in 537, still stand today?",
+    "correct_answer": "Istanbul",
+    "incorrect_answers": [
+      "Athens",
+      "Rome",
+      "Alexandria",
+      "Justinian's timeshare"
+    ],
+    "explanation": "The Hagia Sophia was built in Istanbul, then Constantinople, between 532 and 537 under Justinian I, and served as the world's largest cathedral for centuries.",
+    "source_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-0136",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Angkor Wat, the largest religious monument in the world, stands in which country?",
+    "correct_answer": "Cambodia",
+    "incorrect_answers": [
+      "Thailand",
+      "Indonesia",
+      "Vietnam",
+      "The jungle's secret"
+    ],
+    "explanation": "Angkor Wat in Cambodia, begun in the 12th century as a Hindu temple to Vishnu for the Khmer Empire, is the largest religious monument in the world.",
+    "source_url": "https://en.wikipedia.org/wiki/Angkor_Wat",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0073",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "In the 1942 film Casablanca, what is the name of the nightclub run by Rick Blaine?",
+    "correct_answer": "Rick's Café Américain",
+    "incorrect_answers": [
+      "The Blue Parrot",
+      "La Belle Aurore",
+      "Café de Paris",
+      "A Burger King drive-thru"
+    ],
+    "explanation": "Refugees in Casablanca scheme for exit visas at Rick's Café Américain, where Ugarte's stolen letters of transit promise safe passage to Lisbon.",
+    "source_url": "https://en.wikipedia.org/wiki/Casablanca_(film)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0074",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which single word, spoken by Charles Foster Kane on his deathbed, drives the investigation in Citizen Kane?",
+    "correct_answer": "Rosebud",
+    "incorrect_answers": [
+      "Buttercup",
+      "Snowflake",
+      "Dandelion",
+      "His Wi-Fi password"
+    ],
+    "explanation": "'Rosebud' is the brand name of the sled from Kane's childhood; no character in the film ever learns what the dying man meant.",
+    "source_url": "https://en.wikipedia.org/wiki/Citizen_Kane",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0075",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 3,
+    "question": "Gone with the Wind was the first Best Picture winner to hold which of these distinctions?",
+    "correct_answer": "Filmed in color",
+    "incorrect_answers": [
+      "Based on a bestseller",
+      "Directed by a woman",
+      "Over three hours long",
+      "Shot on an iPhone"
+    ],
+    "explanation": "Gone with the Wind became the first color film to win Best Picture, and also received two further honorary awards for its use of equipment and color.",
+    "source_url": "https://en.wikipedia.org/wiki/Gone_with_the_Wind_(film)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0076",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Which 1975 Steven Spielberg shark thriller was the prototypical summer blockbuster, holding the all-time gross record until Star Wars?",
+    "correct_answer": "Jaws",
+    "incorrect_answers": [
+      "Deep Blue Sea",
+      "Open Water",
+      "The Deep",
+      "Finding Nemo"
+    ],
+    "explanation": "Jaws was the prototypical summer blockbuster; the film's three mechanical sharks were all nicknamed Bruce, after Spielberg's lawyer.",
+    "source_url": "https://en.wikipedia.org/wiki/Jaws_(film)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0077",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Which candy did Elliott use to lure E.T. home in the 1982 film, after Mars refused to lend M&M's to the movie?",
+    "correct_answer": "Reese's Pieces",
+    "incorrect_answers": [
+      "Jelly Belly",
+      "Nerds",
+      "Milk Duds",
+      "A jar of caviar"
+    ],
+    "explanation": "Mars, Incorporated refused the placement fearing E.T. would frighten children; Hershey's stepped in, and Reese's Pieces sales rose sharply.",
+    "source_url": "https://en.wikipedia.org/wiki/E.T._the_Extra-Terrestrial",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0078",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Vincent and Mia enter a twist contest at Jack Rabbit Slim's in which 1994 film?",
+    "correct_answer": "Pulp Fiction",
+    "incorrect_answers": [
+      "Reservoir Dogs",
+      "Jackie Brown",
+      "Kill Bill",
+      "Saturday Night Fever 2"
+    ],
+    "explanation": "In Pulp Fiction the pair eat at the 1950s-themed diner Jack Rabbit Slim's and join its twist contest, where Steve Buscemi cameos as a Buddy Holly waiter.",
+    "source_url": "https://en.wikipedia.org/wiki/Pulp_Fiction",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0079",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which 1991 film about FBI trainee Clarice Starling and Hannibal Lecter remains the only horror film to have won Best Picture?",
+    "correct_answer": "The Silence of the Lambs",
+    "incorrect_answers": [
+      "Rosemary's Baby",
+      "The Exorcist",
+      "Psycho",
+      "Home Alone 4"
+    ],
+    "explanation": "At the 64th Academy Awards it became the third film to sweep the Big Five: Best Picture, Director, Actor, Actress and Adapted Screenplay.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Silence_of_the_Lambs_(film)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0080",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "In Schindler's List, which color coat marks the little girl whose fate crystallizes Oskar Schindler's horror?",
+    "correct_answer": "Red",
+    "incorrect_answers": [
+      "Blue",
+      "Yellow",
+      "Green",
+      "Plaid with sequins"
+    ],
+    "explanation": "Schindler's List is shot almost entirely in black and white; the little girl in the red coat is among its few images of color.",
+    "source_url": "https://en.wikipedia.org/wiki/Schindler%27s_List",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0081",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "In Rocky, which building's steps does the boxer sprint up during his famous training run?",
+    "correct_answer": "The Philadelphia Museum of Art",
+    "incorrect_answers": [
+      "The Lincoln Memorial",
+      "Philadelphia City Hall",
+      "The Metropolitan Museum of Art",
+      "The mall food court"
+    ],
+    "explanation": "Rocky's triumphant run up the Philadelphia Museum of Art steps gave the 'Rocky Steps' their name, and a statue of the boxer stands nearby.",
+    "source_url": "https://en.wikipedia.org/wiki/Rocky",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0082",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "In the 1933 stop-motion classic King Kong, the giant ape makes his last stand atop which New York skyscraper?",
+    "correct_answer": "The Empire State Building",
+    "incorrect_answers": [
+      "The Chrysler Building",
+      "The Woolworth Building",
+      "30 Rockefeller Plaza",
+      "The Eiffel Tower"
+    ],
+    "explanation": "King Kong climbs the Empire State Building and swats at biplanes in the 1933 finale, animated by special-effects pioneer Willis H. O'Brien.",
+    "source_url": "https://en.wikipedia.org/wiki/King_Kong_(1933_film)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0083",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 3,
+    "question": "Which Alfred Hitchcock film replaced Citizen Kane as the greatest film ever made in the 2012 Sight and Sound poll?",
+    "correct_answer": "Vertigo",
+    "incorrect_answers": [
+      "Rear Window",
+      "North by Northwest",
+      "Psycho",
+      "The Birds 2: Migration"
+    ],
+    "explanation": "In the 2012 Sight & Sound Greatest Films of All Time poll, Vertigo replaced Citizen Kane at the top.",
+    "source_url": "https://en.wikipedia.org/wiki/Vertigo_(film)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0084",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "As Dave disconnects its memory in 2001: A Space Odyssey, which song does the computer HAL 9000 sing?",
+    "correct_answer": "Daisy Bell",
+    "incorrect_answers": [
+      "Auld Lang Syne",
+      "Pack Up Your Troubles",
+      "It's a Long Way to Tipperary",
+      "Never Gonna Give You Up"
+    ],
+    "explanation": "HAL sings 'Daisy Bell', the first song ever sung by a computer, recreated from John Kelly's speech-synthesis demonstration on an IBM 704.",
+    "source_url": "https://en.wikipedia.org/wiki/HAL_9000",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0085",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "A 1974 copyright lapse made Frank Capra's 1946 film free for anyone to broadcast, turning it into what?",
+    "correct_answer": "A Christmas classic",
+    "incorrect_answers": [
+      "A Broadway revival",
+      "A cult midnight film",
+      "A studio re-release",
+      "A doorstop classic"
+    ],
+    "explanation": "It's a Wonderful Life's U.S. copyright expired in 1974 for lack of renewal, and royalty-free broadcasts made it a Christmas classic.",
+    "source_url": "https://en.wikipedia.org/wiki/It%27s_a_Wonderful_Life",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0086",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which 1959 farce about two musicians fleeing the mob in drag topped AFI's 100 Years...100 Laughs list?",
+    "correct_answer": "Some Like It Hot",
+    "incorrect_answers": [
+      "Dr. Strangelove",
+      "Duck Soup",
+      "Annie Hall",
+      "The Room"
+    ],
+    "explanation": "The American Film Institute's 2000 '100 Years...100 Laughs' poll ranked Some Like It Hot the top American comedy; 253 critics in 52 countries later agreed.",
+    "source_url": "https://en.wikipedia.org/wiki/Some_Like_It_Hot",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0087",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 3,
+    "question": "Gene Kelly filmed Singin' in the Rain's drenched title number despite being sick with what?",
+    "correct_answer": "A 103-degree fever",
+    "incorrect_answers": [
+      "A sprained ankle",
+      "A broken toe",
+      "Food poisoning",
+      "Rain allergies"
+    ],
+    "explanation": "Kelly was sick with a 103-degree fever while splashing through the puddles of the title dance number.",
+    "source_url": "https://en.wikipedia.org/wiki/Singin%27_in_the_Rain",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0088",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "The Nightmare Before Christmas carries Tim Burton's name, but which animator actually directed the 1993 stop-motion film?",
+    "correct_answer": "Henry Selick",
+    "incorrect_answers": [
+      "Robert Zemeckis",
+      "Tim Burton",
+      "Joe Dante",
+      "Walt Disney himself"
+    ],
+    "explanation": "Henry Selick directed the 1993 stop-motion film from Tim Burton's story and characters, with Burton producing.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Nightmare_Before_Christmas",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0089",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Pixar modeled the eyes of its robot hero WALL-E on what object Andrew Stanton toyed with at a baseball game?",
+    "correct_answer": "Binoculars",
+    "incorrect_answers": [
+      "Opera glasses",
+      "A telescope",
+      "A pair of dice",
+      "Two soup cans"
+    ],
+    "explanation": "WALL-E's eyes were inspired by a pair of binoculars director Andrew Stanton fiddled with at an Oakland Athletics game, missing the entire inning.",
+    "source_url": "https://en.wikipedia.org/wiki/WALL-E",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0090",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which 2015 post-apocalyptic chase film won six awards at the 88th Academy Awards, from ten nominations?",
+    "correct_answer": "Mad Max: Fury Road",
+    "incorrect_answers": [
+      "The Revenant",
+      "La La Land",
+      "Dunkirk",
+      "Furiosa's Nail Salon"
+    ],
+    "explanation": "Mad Max: Fury Road drew ten nominations at the 88th Academy Awards, including Best Picture, and won six of them.",
+    "source_url": "https://en.wikipedia.org/wiki/Mad_Max:_Fury_Road",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0091",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Ricky Gervais's David Brent manages a Slough paper firm in which original mockumentary sitcom?",
+    "correct_answer": "The Office",
+    "incorrect_answers": [
+      "Peep Show",
+      "The Thick of It",
+      "Parks and Recreation",
+      "Dunder Mifflin: The Musical"
+    ],
+    "explanation": "The Office (2001), created by Ricky Gervais and Stephen Merchant for the BBC, made David Brent of the Slough paper firm a comedy icon.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Office_(British_TV_series)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0092",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Jerry Seinfeld and Larry David pitched which NBC sitcom as 'a show about nothing'?",
+    "correct_answer": "Seinfeld",
+    "incorrect_answers": [
+      "Friends",
+      "Frasier",
+      "Curb Your Enthusiasm",
+      "NewsRadio"
+    ],
+    "explanation": "Co-created by Jerry Seinfeld and Larry David for NBC, Seinfeld is famously described as 'a show about nothing'.",
+    "source_url": "https://en.wikipedia.org/wiki/Seinfeld",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0093",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "The TARDIS in Doctor Who is stuck disguised as what object, because its chameleon circuit is broken?",
+    "correct_answer": "A blue police telephone box",
+    "incorrect_answers": [
+      "A red telephone kiosk",
+      "A public call office",
+      "A garden shed",
+      "A phone-shaped cake"
+    ],
+    "explanation": "The TARDIS is bigger on the inside than out; its faulty chameleon circuit leaves it fixed as a 1960s British police telephone box.",
+    "source_url": "https://en.wikipedia.org/wiki/TARDIS",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0094",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which 1950s sitcom starring Lucille Ball and Desi Arnaz filmed with three 35 mm cameras before a live audience?",
+    "correct_answer": "I Love Lucy",
+    "incorrect_answers": [
+      "The Honeymooners",
+      "Our Miss Brooks",
+      "The Dick Van Dyke Show",
+      "The Kardashians"
+    ],
+    "explanation": "I Love Lucy's use of three 35 mm film cameras before a live studio audience became the standard sitcom production model.",
+    "source_url": "https://en.wikipedia.org/wiki/I_Love_Lucy",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0095",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 3,
+    "question": "John Cleese's irate hotelier Basil Fawlty terrorizes Torquay guests in which BBC sitcom that ran for just twelve episodes?",
+    "correct_answer": "Fawlty Towers",
+    "incorrect_answers": [
+      "Only Fools and Horses",
+      "Blackadder",
+      "'Allo 'Allo!",
+      "Basil's Budget Inn"
+    ],
+    "explanation": "Fawlty Towers ran two series of six episodes (1975 and 1979); Cleese conceived it after the Monty Python group stayed at Torquay's Gleneagles Hotel in 1970.",
+    "source_url": "https://en.wikipedia.org/wiki/Fawlty_Towers",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0096",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Which 2021 South Korean survival drama became Netflix's most-watched series?",
+    "correct_answer": "Squid Game",
+    "incorrect_answers": [
+      "Sweet Home",
+      "Kingdom",
+      "Hellbound",
+      "Bingo Night"
+    ],
+    "explanation": "Squid Game, Hwang Dong-hyuk's deadly children's-games drama, became Netflix's most-watched series after its September 2021 debut and won six Primetime Emmy Awards.",
+    "source_url": "https://en.wikipedia.org/wiki/Squid_Game",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0097",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Netflix's Stranger Things, with its Upside Down dimension, is set in the fictional town of Hawkins in which US state?",
+    "correct_answer": "Indiana",
+    "incorrect_answers": [
+      "Michigan",
+      "Ohio",
+      "Wisconsin",
+      "The Upside Down"
+    ],
+    "explanation": "The Netflix hit is set in Hawkins, Indiana, where Will Byers' disappearance opens the search into the Upside Down.",
+    "source_url": "https://en.wikipedia.org/wiki/Stranger_Things",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0098",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "The 'Dead Parrot' sketch, in which John Cleese argues over a deceased 'Norwegian Blue', debuted on which troupe's BBC series?",
+    "correct_answer": "Monty Python",
+    "incorrect_answers": [
+      "Beyond the Fringe",
+      "Morecambe and Wise",
+      "The Goon Show",
+      "Parrots Anonymous"
+    ],
+    "explanation": "The Dead Parrot sketch aired on Monty Python's Flying Circus in 1969; the shop insists the 'Norwegian Blue' is resting, even pining for the fjords.",
+    "source_url": "https://en.wikipedia.org/wiki/Dead_Parrot_sketch",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0099",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 3,
+    "question": "The murder of which homecoming queen drives the mystery of David Lynch's Twin Peaks?",
+    "correct_answer": "Laura Palmer",
+    "incorrect_answers": [
+      "Audrey Horne",
+      "Donna Hayward",
+      "Shelly Johnson",
+      "The Log Lady"
+    ],
+    "explanation": "Twin Peaks opens with the murder of homecoming queen Laura Palmer, and 'Who killed Laura Palmer?' became the show's driving question.",
+    "source_url": "https://en.wikipedia.org/wiki/Twin_Peaks",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0100",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "The theme song of which sitcom, set in a Boston bar, promises a place 'where everybody knows your name'?",
+    "correct_answer": "Cheers",
+    "incorrect_answers": [
+      "Taxi",
+      "Frasier",
+      "It's Always Sunny in Philadelphia",
+      "Cheers 2: Last Call"
+    ],
+    "explanation": "The Bull & Finch Pub in Boston inspired Cheers; Gary Portnoy's theme 'Where Everybody Knows Your Name' became its signature.",
+    "source_url": "https://en.wikipedia.org/wiki/Cheers",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0101",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which 1988 anime film, with biker Kaneda racing through Neo-Tokyo, helped carry Japanese animation to Western audiences?",
+    "correct_answer": "Akira",
+    "incorrect_answers": [
+      "Ghost in the Shell",
+      "Ninja Scroll",
+      "Perfect Blue",
+      "Speed Racer"
+    ],
+    "explanation": "Katsuhiro Otomo adapted Akira from his manga, setting its biker gang loose in the 2019 metropolis of Neo-Tokyo.",
+    "source_url": "https://en.wikipedia.org/wiki/Akira_(1988_film)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0102",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which 1991 Disney musical was the first animated feature nominated for the Best Picture Oscar?",
+    "correct_answer": "Beauty and the Beast",
+    "incorrect_answers": [
+      "The Little Mermaid",
+      "The Lion King",
+      "Aladdin",
+      "Bambi on Ice"
+    ],
+    "explanation": "At the 64th Academy Awards, Beauty and the Beast became the first animated film nominated for Best Picture.",
+    "source_url": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(1991_film)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0103",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Before creating SpongeBob SquarePants, Stephen Hillenburg taught which school subject?",
+    "correct_answer": "Marine biology",
+    "incorrect_answers": [
+      "Cartooning",
+      "Chemistry",
+      "Geology",
+      "Advanced fry cooking"
+    ],
+    "explanation": "Hillenburg taught marine biology and drew 'The Intertidal Zone', a comic of tide-pool creatures that later became SpongeBob SquarePants.",
+    "source_url": "https://en.wikipedia.org/wiki/Stephen_Hillenburg",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0104",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which animated series about a Stone Age family was the first animated series with a prime-time slot on American television?",
+    "correct_answer": "The Flintstones",
+    "incorrect_answers": [
+      "The Jetsons",
+      "Yogi Bear",
+      "Top Cat",
+      "The Honeymooners, but caves"
+    ],
+    "explanation": "The Flintstones ran on ABC from 1960 to 1966 as the first animated series with a prime-time slot and the first animated sitcom.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Flintstones",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0105",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Which mustachioed plumber, created by Shigeru Miyamoto, debuted in the 1981 arcade game Donkey Kong?",
+    "correct_answer": "Mario",
+    "incorrect_answers": [
+      "Luigi",
+      "Sonic",
+      "Kirby",
+      "A sentient mushroom"
+    ],
+    "explanation": "Miyamoto's character first appeared in Donkey Kong (1981) under the name Jumpman; Nintendo later named him after its American landlord, Mario Segale.",
+    "source_url": "https://en.wikipedia.org/wiki/Mario",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0106",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which falling-block puzzle game did a Soviet Academy of Sciences engineer create in 1984?",
+    "correct_answer": "Tetris",
+    "incorrect_answers": [
+      "Columns",
+      "Dr. Mario",
+      "Pipe Mania",
+      "Kremlin Bricks"
+    ],
+    "explanation": "Alexey Pajitnov created Tetris at the Soviet Academy of Sciences in 1984.",
+    "source_url": "https://en.wikipedia.org/wiki/Tetris",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0107",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Which dot-munching arcade hero, created by Toru Iwatani, flees the ghosts Blinky, Pinky, Inky and Clyde?",
+    "correct_answer": "Pac-Man",
+    "incorrect_answers": [
+      "Dig Dug",
+      "Frogger",
+      "Donkey Kong",
+      "Ghostbusters"
+    ],
+    "explanation": "Toru Iwatani designed Pac-Man in 1980 to draw players beyond the era's space shooters.",
+    "source_url": "https://en.wikipedia.org/wiki/Pac-Man",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0108",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Which block-building sandbox game is the best-selling video game of all time?",
+    "correct_answer": "Minecraft",
+    "incorrect_answers": [
+      "Grand Theft Auto V",
+      "Fortnite",
+      "Tetris",
+      "Excel"
+    ],
+    "explanation": "Minecraft has sold over 425 million copies worldwide, making it the best-selling video game of all time.",
+    "source_url": "https://en.wikipedia.org/wiki/Minecraft",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0109",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 3,
+    "question": "Which 1993 id Software game popularized the first-person shooter and gave multiplayer its 'deathmatch' name?",
+    "correct_answer": "Doom",
+    "incorrect_answers": [
+      "Wolfenstein 3D",
+      "Duke Nukem 3D",
+      "Quake",
+      "FarmVille"
+    ],
+    "explanation": "Doom's four-player network mode was termed 'deathmatch' by John Romero; Kevin Cloud named the act of killing opponents 'fragging'.",
+    "source_url": "https://en.wikipedia.org/wiki/Doom_(1993_video_game)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0110",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which media franchise spanning games, trading cards and anime is the highest-grossing media franchise of all time?",
+    "correct_answer": "Pokémon",
+    "incorrect_answers": [
+      "Star Wars",
+      "Hello Kitty",
+      "Marvel Cinematic Universe",
+      "Tamagotchi"
+    ],
+    "explanation": "Pokémon tops the tally of highest-grossing media franchises, its combined revenue spanning games, cards, anime and merchandise.",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_media_franchises",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0111",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which musical, adapted from Victor Hugo's novel, is the longest-running musical in West End history?",
+    "correct_answer": "Les Misérables",
+    "incorrect_answers": [
+      "The Phantom of the Opera",
+      "Cats",
+      "Miss Saigon",
+      "One Day More: The Sequel"
+    ],
+    "explanation": "Les Misérables has run in London continuously since 1985, making it the longest-running musical in West End history.",
+    "source_url": "https://en.wikipedia.org/wiki/Les_Mis%C3%A9rables_(musical)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0112",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Which Andrew Lloyd Webber musical is the longest-running show in Broadway history?",
+    "correct_answer": "The Phantom of the Opera",
+    "incorrect_answers": [
+      "Les Misérables",
+      "Chicago",
+      "Wicked",
+      "Cats: The Reunion Tour"
+    ],
+    "explanation": "The Phantom of the Opera's Broadway run reached 13,981 performances, the longest in Broadway history by over 3,500 performances.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(musical)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0113",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Lin-Manuel Miranda wrote and starred in which hip-hop musical about a US founding father?",
+    "correct_answer": "Hamilton",
+    "incorrect_answers": [
+      "In the Heights",
+      "Moulin Rouge!",
+      "Rent",
+      "Napoleon: The Musical"
+    ],
+    "explanation": "Hamilton's acclaimed 2015 Broadway production, with Miranda starring as Alexander Hamilton, won 11 Tony Awards.",
+    "source_url": "https://en.wikipedia.org/wiki/Hamilton_(musical)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0114",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "In the musical Wicked, the green-skinned Elphaba grows up to be which Wizard of Oz character?",
+    "correct_answer": "The Wicked Witch of the West",
+    "incorrect_answers": [
+      "The Good Witch of the North",
+      "The Cowardly Lion",
+      "Dorothy Gale",
+      "A Missouri realtor"
+    ],
+    "explanation": "Wicked reimagines Oz from the witches' side; Elphaba's name blends the initials of L. Frank Baum, spoken aloud.",
+    "source_url": "https://en.wikipedia.org/wiki/Wicked_(musical)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0115",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which performer holds the acting record of four Academy Awards, all for Best Actress?",
+    "correct_answer": "Katharine Hepburn",
+    "incorrect_answers": [
+      "Ingrid Bergman",
+      "Meryl Streep",
+      "Bette Davis",
+      "Her fourth nomination letter"
+    ],
+    "explanation": "Katharine Hepburn's record four Best Actress Oscars began with Morning Glory (1933).",
+    "source_url": "https://en.wikipedia.org/wiki/Katharine_Hepburn",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0116",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which producer holds the individual record for the most Academy Awards won, at 22 from 59 nominations?",
+    "correct_answer": "Walt Disney",
+    "incorrect_answers": [
+      "Steven Spielberg",
+      "Alfred Hitchcock",
+      "Cecil B. DeMille",
+      "Mickey Mouse"
+    ],
+    "explanation": "As a film producer, Walt Disney holds the record for the most Academy Awards won by an individual, 22 from 59 nominations.",
+    "source_url": "https://en.wikipedia.org/wiki/Walt_Disney",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0117",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Who became the first African American to win an Oscar, for playing Mammy in Gone with the Wind?",
+    "correct_answer": "Hattie McDaniel",
+    "incorrect_answers": [
+      "Dorothy Dandridge",
+      "Lena Horne",
+      "Sidney Poitier",
+      "A voting error"
+    ],
+    "explanation": "Hattie McDaniel won the 1940 Best Supporting Actress award for Gone with the Wind, becoming the first African American to win an Oscar.",
+    "source_url": "https://en.wikipedia.org/wiki/Hattie_McDaniel",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0118",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Who became the first Black male actor to win the Best Actor Oscar, for Lilies of the Field?",
+    "correct_answer": "Sidney Poitier",
+    "incorrect_answers": [
+      "James Earl Jones",
+      "Denzel Washington",
+      "Harry Belafonte",
+      "A method-acting trophy"
+    ],
+    "explanation": "In 1964 Sidney Poitier became the first Black male actor and first Bahamian to win the Academy Award for Best Actor, for Lilies of the Field (1963).",
+    "source_url": "https://en.wikipedia.org/wiki/Sidney_Poitier",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0119",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Which silent comedian's Little Tramp wears a bowler hat, carries a cane and sports a toothbrush moustache?",
+    "correct_answer": "Charlie Chaplin",
+    "incorrect_answers": [
+      "Harold Lloyd",
+      "Buster Keaton",
+      "Groucho Marx",
+      "A hipster barista"
+    ],
+    "explanation": "Charlie Chaplin's Tramp look, with its bowler hat, cane and toothbrush moustache, became the most recognizable image of silent comedy.",
+    "source_url": "https://en.wikipedia.org/wiki/Charlie_Chaplin",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0120",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 3,
+    "question": "An Emmy, Grammy, Oscar and Tony sweep is known by which four-letter term, coined by Philip Michael Thomas in 1984?",
+    "correct_answer": "EGOT",
+    "incorrect_answers": [
+      "The Grand Slam",
+      "The Crown Quartet",
+      "The Golden Quad",
+      "ASAP"
+    ],
+    "explanation": "Miami Vice star Philip Michael Thomas coined EGOT in 1984; Audrey Hepburn became the fifth EGOT and the first to do so posthumously in 1994.",
+    "source_url": "https://en.wikipedia.org/wiki/EGOT",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0121",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which Hong Kong action star, famous for performing his own dangerous stunts, received an honorary Academy Award in 2016?",
+    "correct_answer": "Jackie Chan",
+    "incorrect_answers": [
+      "Chow Yun-fat",
+      "Donnie Yen",
+      "Jet Li",
+      "A padded stunt mat"
+    ],
+    "explanation": "Jackie Chan received an honorary Academy Award in 2016, recognition for a career built on stunts he performed himself.",
+    "source_url": "https://en.wikipedia.org/wiki/Jackie_Chan",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "ente-0122",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which circus company, founded in Quebec in 1984 by former street performers, stages story-driven shows with no animal acts?",
+    "correct_answer": "Cirque du Soleil",
+    "incorrect_answers": [
+      "Ringling Bros.",
+      "UniverSoul Circus",
+      "Circus Krone",
+      "A gym membership"
+    ],
+    "explanation": "Guy Laliberté and Gilles Ste-Croix founded Cirque du Soleil in Baie-Saint-Paul, Quebec, in 1984, growing out of their stilt-walking troupe Les Échassiers.",
+    "source_url": "https://en.wikipedia.org/wiki/Cirque_du_Soleil",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0054",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "How many pedals does a concert pedal harp have?",
+    "correct_answer": "7",
+    "incorrect_answers": [
+      "5",
+      "9",
+      "12",
+      "One per mood"
+    ],
+    "explanation": "The pedal harp contains seven pedals, each affecting the tuning of all strings of one pitch class, which lets it play a wide classical repertoire.",
+    "source_url": "https://en.wikipedia.org/wiki/Harp",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0055",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "What fitting supports a modern cello's weight on the floor?",
+    "correct_answer": "An endpin",
+    "incorrect_answers": [
+      "A chinrest",
+      "A shoulder rest",
+      "A foot pedal",
+      "A tiny butler"
+    ],
+    "explanation": "Similar to the double bass, the cello has an endpin that rests on the floor to support the instrument's weight; modern cellos carry one at the bottom.",
+    "source_url": "https://en.wikipedia.org/wiki/Cello",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0056",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "The accordion sounds when its bellows push air past which parts?",
+    "correct_answer": "Free reeds",
+    "incorrect_answers": [
+      "Vibrating strings",
+      "Struck metal bars",
+      "A rotating cylinder",
+      "The player's dinner"
+    ],
+    "explanation": "Accordions are bellows-driven free-reed aerophones, producing sound as air flows past a reed held in a frame.",
+    "source_url": "https://en.wikipedia.org/wiki/Accordion",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0057",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "In which Pacific archipelago was the ukulele, an instrument of Portuguese origin, popularized?",
+    "correct_answer": "Hawaii",
+    "incorrect_answers": [
+      "Tahiti",
+      "Fiji",
+      "Samoa",
+      "The Shetland Islands"
+    ],
+    "explanation": "The ukulele is of Portuguese origin, based on small guitar-like instruments such as the machete, and was popularized in Hawaii in the 19th century.",
+    "source_url": "https://en.wikipedia.org/wiki/Ukulele",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0058",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Which orchestral woodwind is an edge-blown aerophone that needs no reed?",
+    "correct_answer": "The flute",
+    "incorrect_answers": [
+      "The oboe",
+      "The clarinet",
+      "The bassoon",
+      "The kazoo"
+    ],
+    "explanation": "In the Hornbostel-Sachs classification, flutes are edge-blown aerophones: a narrow stream of air is directed against an edge, with no vibrating reed.",
+    "source_url": "https://en.wikipedia.org/wiki/Flute",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0059",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Which large woodwind sounds through a double reed, as the oboe also does?",
+    "correct_answer": "The bassoon",
+    "incorrect_answers": [
+      "The clarinet",
+      "The saxophone",
+      "The recorder",
+      "The hoover"
+    ],
+    "explanation": "The bassoon is a double-reed woodwind: like the oboe, its tone comes from a double reed rather than a single reed or an edge.",
+    "source_url": "https://en.wikipedia.org/wiki/Bassoon",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0060",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Which Central American country proclaimed the marimba its national instrument in 1821?",
+    "correct_answer": "Guatemala",
+    "incorrect_answers": [
+      "Honduras",
+      "El Salvador",
+      "Belize",
+      "Wakanda"
+    ],
+    "explanation": "In 1821, the marimba was proclaimed the national instrument of Guatemala in its independence proclamation.",
+    "source_url": "https://en.wikipedia.org/wiki/Marimba",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0061",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Which 13-string zither, played with fingerpicks, is the national instrument of Japan?",
+    "correct_answer": "The koto",
+    "incorrect_answers": [
+      "The shamisen",
+      "The shakuhachi",
+      "The taiko",
+      "The karaoke machine"
+    ],
+    "explanation": "The koto, derived from the Chinese guzheng, is Japan's national instrument; its most common type uses 13 strings plucked with three fingerpicks.",
+    "source_url": "https://en.wikipedia.org/wiki/Koto_(instrument)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0062",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "The steelpan, built from oil drums, is the national instrument of which Caribbean nation?",
+    "correct_answer": "Trinidad and Tobago",
+    "incorrect_answers": [
+      "Jamaica",
+      "Barbados",
+      "The Bahamas",
+      "The Isle of Man"
+    ],
+    "explanation": "Trinidad and Tobago declared the steelpan its national instrument in 1992; early steelbands formed as orchestras of frying pans, dustbin lids and oil drums.",
+    "source_url": "https://en.wikipedia.org/wiki/Steelpan",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0063",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "The didgeridoo's hollow bore is the work of which insects at large in eucalyptus trees?",
+    "correct_answer": "Termites",
+    "incorrect_answers": [
+      "Carpenter ants",
+      "Bark beetles",
+      "Wood wasps",
+      "Industrious beavers"
+    ],
+    "explanation": "Didgeridoo makers seek suitably hollow live trees in areas with obvious termite activity; termites attack the living eucalyptus and hollow out the bore.",
+    "source_url": "https://en.wikipedia.org/wiki/Didgeridoo",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0064",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Which kind of control ran the oscillator and filter modules of Robert Moog's 1964 synthesizer?",
+    "correct_answer": "Voltage-controlled",
+    "incorrect_answers": [
+      "Spring-driven",
+      "Hand-cranked",
+      "Steam-powered",
+      "Mood-controlled"
+    ],
+    "explanation": "The Moog synthesizer, a modular synthesizer invented by American engineer Robert Moog in 1964, used voltage-controlled modules, oscillators and filters included.",
+    "source_url": "https://en.wikipedia.org/wiki/Moog_synthesizer",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0065",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "A musical staff has how many lines?",
+    "correct_answer": "5",
+    "incorrect_answers": [
+      "4",
+      "6",
+      "7",
+      "One per finger"
+    ],
+    "explanation": "The standard staff is a set of five horizontal lines with spaces between them, each line and space representing a different musical pitch.",
+    "source_url": "https://en.wikipedia.org/wiki/Staff_(music)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0066",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "What is the interval from one C up to the next C called?",
+    "correct_answer": "An octave",
+    "incorrect_answers": [
+      "A fifth",
+      "A fourth",
+      "A sixth",
+      "An octopus"
+    ],
+    "explanation": "The octave takes its name from the Latin octavus, meaning eighth, and is the interval between one pitch and another with double its frequency.",
+    "source_url": "https://en.wikipedia.org/wiki/Octave",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0067",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Which Italian tempo marking, meaning cheerful, calls for a fast, lively pace?",
+    "correct_answer": "Allegro",
+    "incorrect_answers": [
+      "Adagio",
+      "Andante",
+      "Presto",
+      "Al dente"
+    ],
+    "explanation": "Well-known Italian tempo indications include Allegro (English: cheerful), Andante (walking-pace) and Presto (quickly); presto is the faster of the two quick marks.",
+    "source_url": "https://en.wikipedia.org/wiki/Tempo",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0068",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Which Italian term tells a string player to return to bowing after pizzicato?",
+    "correct_answer": "Arco",
+    "incorrect_answers": [
+      "Legato",
+      "Tremolo",
+      "Vibrato",
+      "Arcade"
+    ],
+    "explanation": "Pizzicato, roughly translated as plucked, is ended when a return to bowing is indicated by the Italian term arco.",
+    "source_url": "https://en.wikipedia.org/wiki/Pizzicato",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0069",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "In a time signature, what does the bottom number specify?",
+    "correct_answer": "The note value that gets one beat",
+    "incorrect_answers": [
+      "The number of beats per measure",
+      "The tempo in beats per minute",
+      "How loud each beat is played",
+      "Which beat is the coolest"
+    ],
+    "explanation": "The bottom numeral of a time signature names the note value that carries the beat, while the top number counts how many of them fill each measure.",
+    "source_url": "https://en.wikipedia.org/wiki/Time_signature",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0070",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "In sheet music, the plain symbol C is shorthand for which time signature?",
+    "correct_answer": "4/4, common time",
+    "incorrect_answers": [
+      "2/2, cut time",
+      "3/4, waltz time",
+      "6/8, compound time",
+      "Coffee time"
+    ],
+    "explanation": "The plain C symbol has come to mean 4/4, or common time; a C cut through by a vertical line instead means cut time, 2/2.",
+    "source_url": "https://en.wikipedia.org/wiki/Alla_breve",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0071",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "What is the smallest interval commonly used in Western music?",
+    "correct_answer": "A semitone",
+    "incorrect_answers": [
+      "A whole tone",
+      "A microtone",
+      "A quarter tone",
+      "A nervous glance"
+    ],
+    "explanation": "Semitones are the smallest intervals commonly used in Western harmony and melody; each whole tone divides into two of them.",
+    "source_url": "https://en.wikipedia.org/wiki/Semitone",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0072",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Which four players make up a string quartet?",
+    "correct_answer": "Two violinists, a violist and a cellist",
+    "incorrect_answers": [
+      "Two violinists, a cellist and a bassist",
+      "A violinist, two violists and a cellist",
+      "A violinist, a violist, a cellist and a bassist",
+      "Two violinists, a banjoist and a thereminist"
+    ],
+    "explanation": "The associated musical ensemble consists of two violinists, a violist and a cellist, four broadly similar instruments whose writing both constrains and tests a composer.",
+    "source_url": "https://en.wikipedia.org/wiki/String_quartet",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0073",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Which notation mark, nicknamed the birdseye, tells a performer to hold a note longer than written?",
+    "correct_answer": "A fermata",
+    "incorrect_answers": [
+      "A crescendo",
+      "A segno",
+      "A da capo",
+      "A snooze button"
+    ],
+    "explanation": "The fermata, also known as a hold or pause and colloquially a birdseye, is held longer at the performer's discretion, with twice as long a common choice.",
+    "source_url": "https://en.wikipedia.org/wiki/Fermata",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0074",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Which two intervals above the root form a major triad?",
+    "correct_answer": "A major third and a perfect fifth",
+    "incorrect_answers": [
+      "A minor third and a perfect fifth",
+      "A major third and a minor sixth",
+      "A perfect fourth and a major sixth",
+      "A wing and a prayer"
+    ],
+    "explanation": "Major triads contain a major third and a perfect fifth above the root, symbolized R 3 5, or 0-4-7 as semitones.",
+    "source_url": "https://en.wikipedia.org/wiki/Triad_(music)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0075",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Which minor key shares C major's key signature of no sharps and no flats?",
+    "correct_answer": "A minor",
+    "incorrect_answers": [
+      "E minor",
+      "D minor",
+      "B minor",
+      "Z minor"
+    ],
+    "explanation": "The relative of C major is A minor, with no sharps or flats in either key signature.",
+    "source_url": "https://en.wikipedia.org/wiki/Relative_key",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0076",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "What term names a short, recurring musical phrase associated with a particular person, place, or idea?",
+    "correct_answer": "A leitmotif",
+    "incorrect_answers": [
+      "An ostinato",
+      "A cadenza",
+      "A libretto",
+      "An encore"
+    ],
+    "explanation": "A leitmotif is a short, recurring musical phrase associated with a particular person, place, or idea, closely related to the idee fixe.",
+    "source_url": "https://en.wikipedia.org/wiki/Leitmotif",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0077",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Which Jamaican style was both a successor of ska and a precursor to reggae?",
+    "correct_answer": "Rocksteady",
+    "incorrect_answers": [
+      "Mento",
+      "Dub",
+      "Dancehall",
+      "Limbo"
+    ],
+    "explanation": "Rocksteady, a successor of ska and a precursor to reggae, was the dominant style of music in Jamaica for nearly two years in the mid-1960s.",
+    "source_url": "https://en.wikipedia.org/wiki/Rocksteady",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0078",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Early tango was played by European immigrants in Buenos Aires and which other city?",
+    "correct_answer": "Montevideo",
+    "incorrect_answers": [
+      "Rosario",
+      "Córdoba",
+      "Valparaíso",
+      "Port Royal"
+    ],
+    "explanation": "Early tango was played by European immigrants in Buenos Aires and Montevideo; the first generation of Buenos Aires tango players was called the Guardia Vieja, the Old Guard.",
+    "source_url": "https://en.wikipedia.org/wiki/Tango_music",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0079",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Flamenco developed within the gitano culture of which Spanish region?",
+    "correct_answer": "Andalusia",
+    "incorrect_answers": [
+      "Catalonia",
+      "Galicia",
+      "The Basque Country",
+      "The Algarve"
+    ],
+    "explanation": "Flamenco developed within the gitano culture of the Andalusian region of southern Spain, with a historical presence also in Extremadura.",
+    "source_url": "https://en.wikipedia.org/wiki/Flamenco",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0080",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Which Portuguese music genre's signature mood is the bittersweet longing called saudade?",
+    "correct_answer": "Fado",
+    "incorrect_answers": [
+      "Morna",
+      "Sevillanas",
+      "Choro",
+      "The hokey cokey"
+    ],
+    "explanation": "Fado's characteristic feeling is loosely captured by the Portuguese word saudade, a longing symbolizing a permanent, irreparable loss.",
+    "source_url": "https://en.wikipedia.org/wiki/Fado",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0081",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "The polka originated in which region, today part of the Czech Republic?",
+    "correct_answer": "Bohemia",
+    "incorrect_answers": [
+      "Moravia",
+      "Bavaria",
+      "Silesia",
+      "Polka Dot Island"
+    ],
+    "explanation": "Polka is a couple dance in 2/4 time originating in nineteenth-century Bohemia, now part of the Czech Republic.",
+    "source_url": "https://en.wikipedia.org/wiki/Polka",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0082",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Which 1940s jazz style traded swing's danceable big bands for small combos and virtuosic improvisation?",
+    "correct_answer": "Bebop",
+    "incorrect_answers": [
+      "Cool jazz",
+      "Boogie-woogie",
+      "Free jazz",
+      "Big-band polka"
+    ],
+    "explanation": "Bebop, developed in the early-to-mid 1940s, was a fast musician's music played by small combos, not as danceable as swing and demanding close listening.",
+    "source_url": "https://en.wikipedia.org/wiki/Bebop",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0083",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "House music took its name from which Chicago club that ran from 1977 to 1982?",
+    "correct_answer": "The Warehouse",
+    "incorrect_answers": [
+      "The Paradise Garage",
+      "The Loft",
+      "The Mudd Club",
+      "The hardware store"
+    ],
+    "explanation": "One account states the name house music originated from a Chicago club called the Warehouse, open from 1977 to 1982, where DJ Frankie Knuckles played.",
+    "source_url": "https://en.wikipedia.org/wiki/House_music",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0084",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Which US city's producers, including the Belleville Three, fastened on the word techno in the mid-1980s?",
+    "correct_answer": "Detroit",
+    "incorrect_answers": [
+      "Chicago",
+      "New York",
+      "Miami",
+      "The Death Valley sound system"
+    ],
+    "explanation": "Techno's cultural origins are listed as mid-1980s Detroit, Michigan; Neil Rushton and the Belleville Three decided to fasten on the word techno.",
+    "source_url": "https://en.wikipedia.org/wiki/Techno",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0085",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Afrobeat fuses Yoruba music, jazz and funk with which Ghanaian style?",
+    "correct_answer": "Highlife",
+    "incorrect_answers": [
+      "Makossa",
+      "Soukous",
+      "Raï",
+      "Lighthouse music"
+    ],
+    "explanation": "Afrobeat is a West African genre fusing influences from Yoruba and Ghanaian music such as highlife, alongside jazz and funk.",
+    "source_url": "https://en.wikipedia.org/wiki/Afrobeat",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0086",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Which vinyl record type, accidentally discovered by Tom Moulton, let disco DJs cut louder grooves?",
+    "correct_answer": "The 12-inch single",
+    "incorrect_answers": [
+      "The 7-inch single",
+      "The 10-inch EP",
+      "The 5-inch flexi disc",
+      "A dinner plate"
+    ],
+    "explanation": "The 12-inch single, said to have been accidentally discovered by Tom Moulton, allows louder levels to be cut on the vinyl and is commonly used in disco, where DJs play it in clubs.",
+    "source_url": "https://en.wikipedia.org/wiki/Twelve-inch_single",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0087",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Which Bowery club, opened in 1973, is where histories of punk place the genre's New York roots?",
+    "correct_answer": "CBGB",
+    "incorrect_answers": [
+      "Max's Kansas City",
+      "Whisky a Go Go",
+      "The Roxy",
+      "The DMV"
+    ],
+    "explanation": "CBGB opened in 1973 at 315 Bowery; histories of punk have positioned it as the venue where the genre took root in New York before its transatlantic spread.",
+    "source_url": "https://en.wikipedia.org/wiki/CBGB",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-0088",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Which pocket-sized free-reed instrument is also known as the mouth organ?",
+    "correct_answer": "The harmonica",
+    "incorrect_answers": [
+      "The kazoo",
+      "The ocarina",
+      "The pan flute",
+      "A very small church organ"
+    ],
+    "explanation": "The harmonica, a free-reed wind instrument, is also known as the French harp or the mouth organ.",
+    "source_url": "https://en.wikipedia.org/wiki/Harmonica",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0073",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "Who invented basketball in 1891 while working as a physical education teacher in Springfield?",
+    "correct_answer": "James Naismith",
+    "incorrect_answers": [
+      "James Gordon Bennett",
+      "James Dewar",
+      "James Dressler",
+      "A guy named James, probably"
+    ],
+    "explanation": "James Naismith is credited with inventing basketball; the original 1891 court at Springfield College used a peach basket attached to the wall.",
+    "source_url": "https://en.wikipedia.org/wiki/James_Naismith",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0074",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "How many pieces does each player start with in backgammon?",
+    "correct_answer": "15",
+    "incorrect_answers": [
+      "12",
+      "18",
+      "20",
+      "One very slow one"
+    ],
+    "explanation": "In backgammon each player begins with 15 pieces, traditionally called men and increasingly known as checkers in the United States.",
+    "source_url": "https://en.wikipedia.org/wiki/Backgammon",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0075",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "How many squares are there on a standard chessboard?",
+    "correct_answer": "64",
+    "incorrect_answers": [
+      "48",
+      "72",
+      "100",
+      "Depends on your mood"
+    ],
+    "explanation": "A chessboard is a square board of 64 squares arranged in an 8x8 grid, half light and half dark by convention.",
+    "source_url": "https://en.wikipedia.org/wiki/Chess",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0076",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "How many cards make up a standard French-suited deck, the pack used for most card games in English-speaking countries?",
+    "correct_answer": "52",
+    "incorrect_answers": [
+      "48",
+      "56",
+      "40",
+      "As many as fit in the box"
+    ],
+    "explanation": "The standard 52-card deck of French-suited playing cards is the most common pack used today; it carries a suit and rank on every unique face.",
+    "source_url": "https://en.wikipedia.org/wiki/Standard_52-card_deck",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0077",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "Which 1972 Atari arcade game was the first commercially successful video game?",
+    "correct_answer": "Pong",
+    "incorrect_answers": [
+      "Space Invaders",
+      "Breakout",
+      "Asteroids",
+      "Two lines and a dot"
+    ],
+    "explanation": "Pong was the first commercially successful video game, helping to establish the video game industry after its 1972 arcade release.",
+    "source_url": "https://en.wikipedia.org/wiki/Pong",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0078",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "During normal play, how many players from one ice hockey team are on the ice, including the goaltender?",
+    "correct_answer": "6",
+    "incorrect_answers": [
+      "5",
+      "7",
+      "4",
+      "However many fit"
+    ],
+    "explanation": "During normal play there are six players on ice skates per side, one of them the goaltender; they are typically three forwards, two defencemen and a goalie.",
+    "source_url": "https://en.wikipedia.org/wiki/Ice_hockey",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0079",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "In which country did the kite originate, with its invention claimed for 5th-century BC philosophers Mozi and Lu Ban?",
+    "correct_answer": "China",
+    "incorrect_answers": [
+      "Japan",
+      "India",
+      "Egypt",
+      "A windy one"
+    ],
+    "explanation": "In China the kite has been claimed as the invention of 5th-century BC philosophers Mozi and Lu Ban, who flew wooden kites called muyuan.",
+    "source_url": "https://en.wikipedia.org/wiki/Kite",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0080",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Which martial art was created in 1882 by Kanō Jigorō in Japan?",
+    "correct_answer": "Judo",
+    "incorrect_answers": [
+      "Karate",
+      "Aikido",
+      "Kendo",
+      "Very polite fighting"
+    ],
+    "explanation": "Judo was created in 1882 by Kanō Jigorō as an eclectic martial art that set itself apart from its jujutsu predecessors through an emphasis on randori, or free practice.",
+    "source_url": "https://en.wikipedia.org/wiki/Judo",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0081",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "In which country did taekwondo originate?",
+    "correct_answer": "Korea",
+    "incorrect_answers": [
+      "Japan",
+      "China",
+      "Thailand",
+      "A country with strong opinions about kicking"
+    ],
+    "explanation": "Taekwondo is a Korean martial art and combat sport that relies primarily on kicking techniques along with punching.",
+    "source_url": "https://en.wikipedia.org/wiki/Taekwondo",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0082",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "In field lacrosse, the oldest organized sport in North America, how many players are on each team?",
+    "correct_answer": "10",
+    "incorrect_answers": [
+      "9",
+      "11",
+      "12",
+      "As many as own a stick"
+    ],
+    "explanation": "Lacrosse, whose origins lie with the indigenous people of North America as early as the 12th century, has ten players on each team in the men's outdoor game: three attackmen, three midfielders, three defensemen and one goalie.",
+    "source_url": "https://en.wikipedia.org/wiki/Lacrosse",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0083",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "How many players make up a full Australian rules football team on the field?",
+    "correct_answer": "18",
+    "incorrect_answers": [
+      "15",
+      "20",
+      "22",
+      "Everyone who shows up"
+    ],
+    "explanation": "Australian rules football is played between two teams of 18 players on an oval field, often a modified cricket ground.",
+    "source_url": "https://en.wikipedia.org/wiki/Australian_rules_football",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0084",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "In water polo, how many players from each team are in the water during play?",
+    "correct_answer": "7",
+    "incorrect_answers": [
+      "5",
+      "6",
+      "9",
+      "Wet ones"
+    ],
+    "explanation": "Water polo is played between two teams of seven players each, made up of six field players and one goalkeeper.",
+    "source_url": "https://en.wikipedia.org/wiki/Water_polo",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0085",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "How many players from each team take the court in an indoor handball match?",
+    "correct_answer": "7",
+    "incorrect_answers": [
+      "6",
+      "8",
+      "5",
+      "Two of them hold the snack bag"
+    ],
+    "explanation": "Indoor handball is played by two teams of seven players each: six outcourt players plus a goalkeeper.",
+    "source_url": "https://en.wikipedia.org/wiki/Handball",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0086",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "In rugby league football, how many players does each side field?",
+    "correct_answer": "13",
+    "incorrect_answers": [
+      "11",
+      "15",
+      "17",
+      "Whoever brought the ball"
+    ],
+    "explanation": "Rugby league is played by two teams of thirteen players on a rectangular field, a code that split from rugby union's fifteen-a-side format.",
+    "source_url": "https://en.wikipedia.org/wiki/Rugby_league",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0087",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "In American football, how many downs does the offense get to gain ten yards and keep the drive alive?",
+    "correct_answer": "4",
+    "incorrect_answers": [
+      "3",
+      "5",
+      "6",
+      "Until someone yells mercy"
+    ],
+    "explanation": "Teams are given four downs instead of three to advance the ball 10 yards; failing to do so turns the football over to the defense.",
+    "source_url": "https://en.wikipedia.org/wiki/American_football",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0088",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "The inaugural FIFA Women's World Cup (1991) went to which national team?",
+    "correct_answer": "United States",
+    "incorrect_answers": [
+      "Norway",
+      "Germany",
+      "China",
+      "The trophy's previous owner"
+    ],
+    "explanation": "The 1991 FIFA Women's World Cup, the first ever held, took place in Guangdong, China, and was won by the United States.",
+    "source_url": "https://en.wikipedia.org/wiki/1991_FIFA_Women%27s_World_Cup",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0089",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "In cricket, how many stumps form a wicket?",
+    "correct_answer": "3",
+    "incorrect_answers": [
+      "2",
+      "4",
+      "5",
+      "Enough to build a fence"
+    ],
+    "explanation": "In cricket the stumps are the three vertical posts that support the bails and form the wicket.",
+    "source_url": "https://en.wikipedia.org/wiki/Stump_(cricket)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0090",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Which nation has won the FIFA World Cup more times than any other?",
+    "correct_answer": "Brazil",
+    "incorrect_answers": [
+      "Argentina",
+      "France",
+      "Spain",
+      "Everyone but the referees"
+    ],
+    "explanation": "With five titles (1958, 1962, 1970, 1994, 2002), Brazil has won the men's World Cup on more occasions than any other national team.",
+    "source_url": "https://en.wikipedia.org/wiki/Brazil_national_football_team",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0091",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "In which sport does a rally-scoring game officially go to 11 points at professional level?",
+    "correct_answer": "Squash",
+    "incorrect_answers": [
+      "Racquetball",
+      "Badminton",
+      "Volleyball",
+      "Competitive hallway running"
+    ],
+    "explanation": "Games in squash are played according to point-a-rally scoring (PARS) to 11 points, the current official scoring system for all levels of professional tournaments.",
+    "source_url": "https://en.wikipedia.org/wiki/Squash_(sport)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0092",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "The modern pentathlon takes its competitors through how many events?",
+    "correct_answer": "5",
+    "incorrect_answers": [
+      "4",
+      "6",
+      "7",
+      "All of them, then a nap"
+    ],
+    "explanation": "The modern pentathlon is an Olympic multisport consisting of five events; first held in 1912, it was inspired by the Ancient Olympic pentathlon.",
+    "source_url": "https://en.wikipedia.org/wiki/Modern_pentathlon",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0093",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "How many events make up the decathlon in modern athletics?",
+    "correct_answer": "10",
+    "incorrect_answers": [
+      "8",
+      "12",
+      "7",
+      "One per weekday"
+    ],
+    "explanation": "In modern athletics the decathlon's 10 events are the 100 metres, long jump, shot put, high jump, 400 metres, 110 metres hurdles, discus throw, pole vault, javelin throw and 1500 metres.",
+    "source_url": "https://en.wikipedia.org/wiki/Decathlon",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0094",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "How long is a round in modern professional boxing?",
+    "correct_answer": "3 minutes",
+    "incorrect_answers": [
+      "2 minutes",
+      "4 minutes",
+      "5 minutes",
+      "Until someone gets bored"
+    ],
+    "explanation": "In modern boxing there is a three-minute limit to rounds, with a minute spent between each round while the fighters rest in their corners.",
+    "source_url": "https://en.wikipedia.org/wiki/Boxing",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0095",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "In darts, what is the highest score possible with three darts?",
+    "correct_answer": "180",
+    "incorrect_answers": [
+      "150",
+      "170",
+      "160",
+      "A hole in the wall"
+    ],
+    "explanation": "The highest score possible with three darts is 180, commonly known as a 'ton 80', obtained when all three darts land in the triple 20.",
+    "source_url": "https://en.wikipedia.org/wiki/Darts",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0096",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "How many tiles are in a traditional mahjong set, based on Chinese characters and symbols?",
+    "correct_answer": "144",
+    "incorrect_answers": [
+      "120",
+      "152",
+      "168",
+      "One for every excuse"
+    ],
+    "explanation": "Mahjong is typically played with a set of 144 tiles based on Chinese characters and symbols, though regional variations may add or exclude tiles.",
+    "source_url": "https://en.wikipedia.org/wiki/Mahjong",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0097",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "What does the name Lego come from, via the Danish phrase leg godt?",
+    "correct_answer": "Play well",
+    "incorrect_answers": [
+      "Build bright",
+      "Wooden joy",
+      "Little blocks",
+      "Sound a brick makes"
+    ],
+    "explanation": "In 1934 the company came to be called Lego, derived from the Danish phrase leg godt, which means 'play well'.",
+    "source_url": "https://en.wikipedia.org/wiki/Lego",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0098",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Which puzzle video game was created in the mid-1980s by Soviet software engineer Alexey Pajitnov?",
+    "correct_answer": "Tetris",
+    "incorrect_answers": [
+      "Minesweeper",
+      "Snake",
+      "Lemmings",
+      "Falling furniture"
+    ],
+    "explanation": "Tetris is a puzzle video game created by Soviet software engineer Alexey Pajitnov in the mid-1980s, built around arranging falling tetrominoes.",
+    "source_url": "https://en.wikipedia.org/wiki/Tetris",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0099",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Who created the card game cribbage, according to the diarist John Aubrey?",
+    "correct_answer": "Sir John Suckling",
+    "incorrect_answers": [
+      "Sir Walter Raleigh",
+      "Francis Bacon",
+      "Samuel Pepys",
+      "A man with too many pegs"
+    ],
+    "explanation": "According to John Aubrey, cribbage was created by the English poet Sir John Suckling in the early 17th century as a derivation of the game noddy.",
+    "source_url": "https://en.wikipedia.org/wiki/Cribbage",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0100",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Tackling the ball carrier in his own end zone scores the defense how many points in American football?",
+    "correct_answer": "2",
+    "incorrect_answers": [
+      "1",
+      "3",
+      "5",
+      "A firm handshake"
+    ],
+    "explanation": "A safety is scored when the ball carrier is tackled in the carrier's own end zone; safeties are worth two points, awarded to the defense.",
+    "source_url": "https://en.wikipedia.org/wiki/American_football",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0101",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Since October 2000, regulation table tennis balls have had what diameter?",
+    "correct_answer": "40 mm",
+    "incorrect_answers": [
+      "38 mm",
+      "42 mm",
+      "44 mm",
+      "The bigger the better"
+    ],
+    "explanation": "After the 2000 Olympics in Sydney, 38 mm table tennis balls were officially replaced by 40 mm balls in October 2000, making rallies longer and the sport more telegenic.",
+    "source_url": "https://en.wikipedia.org/wiki/Table_tennis",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0102",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Which horse race is the traditional third and final leg of the American Triple Crown?",
+    "correct_answer": "Belmont Stakes",
+    "incorrect_answers": [
+      "Preakness Stakes",
+      "Kentucky Derby",
+      "Epsom Derby",
+      "The one with the big hat"
+    ],
+    "explanation": "The Belmont Stakes, nicknamed 'The Test of the Champion', is the traditional third and final leg of the Triple Crown, run at Belmont Park in Elmont, New York.",
+    "source_url": "https://en.wikipedia.org/wiki/Belmont_Stakes",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0103",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "The leader of the general classification in the Giro d'Italia wears a jersey of which colour?",
+    "correct_answer": "Pink",
+    "incorrect_answers": [
+      "Yellow",
+      "Red",
+      "White",
+      "Whatever matches the espresso"
+    ],
+    "explanation": "The rider with the lowest aggregate time is the leader of the general classification and wears the pink jersey, the maglia rosa.",
+    "source_url": "https://en.wikipedia.org/wiki/Giro_d%27Italia",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0104",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Which game is played on a 5x5 card with columns headed B, I, N, G and O, drawing numbers up to 75?",
+    "correct_answer": "Bingo",
+    "incorrect_answers": [
+      "Keno",
+      "Lotería",
+      "Beano",
+      "Shouting at paper"
+    ],
+    "explanation": "A typical American bingo game utilizes the numbers 1 through 75, with the card's five columns labeled B, I, N, G and O and a free space in the middle.",
+    "source_url": "https://en.wikipedia.org/wiki/Bingo_(American_version)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0105",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "How many grid lines across and down make up the standard Go board?",
+    "correct_answer": "19 x 19",
+    "incorrect_answers": [
+      "17 x 17",
+      "15 x 15",
+      "21 x 21",
+      "However many survive the game"
+    ],
+    "explanation": "The standard Go board has a 19x19 grid of lines containing 361 points, and the game's pieces are stones placed on the line intersections.",
+    "source_url": "https://en.wikipedia.org/wiki/Go_(game)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0106",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "The Rubik's Cube was invented in 1974 by a Hungarian sculptor and professor of architecture with which name?",
+    "correct_answer": "Ernő Rubik",
+    "incorrect_answers": [
+      "Ernő Goldfinger",
+      "Emmerich Kálmán",
+      "Béla Bartók",
+      "A very patient man"
+    ],
+    "explanation": "The Rubik's Cube is a 3D combination puzzle invented in 1974 by Hungarian sculptor and professor of architecture Ernő Rubik, originally called the Magic Cube.",
+    "source_url": "https://en.wikipedia.org/wiki/Rubik%27s_Cube",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0107",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "The London cartographer credited with commercialising jigsaw puzzles around 1760 had which name?",
+    "correct_answer": "John Spilsbury",
+    "incorrect_answers": [
+      "John Rocque",
+      "John Cary",
+      "John Speed",
+      "A man with sharp scissors"
+    ],
+    "explanation": "John Spilsbury, a London cartographer and engraver, is credited with commercialising jigsaw puzzles around 1760, cutting world maps into pieces so students could reassemble them.",
+    "source_url": "https://en.wikipedia.org/wiki/Jigsaw_puzzle",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0108",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "Which toy did George Nissen and Larry Griswold build the first modern example of in 1936?",
+    "correct_answer": "Trampoline",
+    "incorrect_answers": [
+      "Pogo stick",
+      "Hula hoop",
+      "Slackline",
+      "A rug with ambition"
+    ],
+    "explanation": "The first modern trampoline was built by George Nissen and Larry Griswold in 1936; Nissen was a gymnast and Griswold a tumbler at the University of Iowa.",
+    "source_url": "https://en.wikipedia.org/wiki/Trampoline",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0109",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "A rowing eight carries which total number of people aboard, counting the coxswain?",
+    "correct_answer": "9",
+    "incorrect_answers": [
+      "8",
+      "10",
+      "12",
+      "Depends how many fit the river"
+    ],
+    "explanation": "An eight is a racing shell designed for eight rowers propelled by sweep oars, steered by a coxswain, making nine people aboard.",
+    "source_url": "https://en.wikipedia.org/wiki/Eight_(rowing)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0110",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "In 1997, which car became the first land vehicle to officially break the sound barrier?",
+    "correct_answer": "ThrustSSC",
+    "incorrect_answers": [
+      "Bloodhound LSR",
+      "The Blue Flame",
+      "Budweiser Rocket",
+      "A very loud go-kart"
+    ],
+    "explanation": "ThrustSSC, driven by Andy Green, reached 1228 km/h at Black Rock Desert on 15 October 1997, becoming the first land vehicle to officially break the sound barrier.",
+    "source_url": "https://en.wikipedia.org/wiki/ThrustSSC",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0111",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "Who became the first person to run a mile in under four minutes, doing so at Iffley Road track in 1954?",
+    "correct_answer": "Roger Bannister",
+    "incorrect_answers": [
+      "John Landy",
+      "Wes Santee",
+      "Gunder Hägg",
+      "A man chased by wolves"
+    ],
+    "explanation": "Roger Bannister ran the first sub-4-minute mile on 6 May 1954 at Iffley Road track in Oxford, with Chris Chataway and Chris Brasher providing the pacing.",
+    "source_url": "https://en.wikipedia.org/wiki/Roger_Bannister",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0112",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "Which high jump technique, popularized and perfected by its namesake American athlete, clears the bar backwards with the athlete landing on shoulders and back?",
+    "correct_answer": "Fosbury flop",
+    "incorrect_answers": [
+      "Western roll",
+      "Straddle technique",
+      "Scissors jump",
+      "The stumbling apology"
+    ],
+    "explanation": "The Fosbury flop is a high jump style popularized and perfected by Dick Fosbury, whose 1968 Mexico City gold medal brought it attention; it gives the jumper a characteristic 'backward over the bar' appearance.",
+    "source_url": "https://en.wikipedia.org/wiki/Fosbury_flop",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0113",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "At the 1968 Mexico City Olympics, Bob Beamon set a long jump world record of what distance?",
+    "correct_answer": "8.90 m",
+    "incorrect_answers": [
+      "8.55 m",
+      "9.12 m",
+      "8.24 m",
+      "A leap and a half"
+    ],
+    "explanation": "By jumping 8.90 m at the Mexico City Olympics in 1968, Bob Beamon broke the existing record by 55 cm, and his world record stood for almost 23 years until Mike Powell broke it in 1991.",
+    "source_url": "https://en.wikipedia.org/wiki/Bob_Beamon",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0114",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "Which two drivers share the record for the most Formula One World Drivers' Championships, with seven each?",
+    "correct_answer": "Michael Schumacher and Lewis Hamilton",
+    "incorrect_answers": [
+      "Ayrton Senna and Alain Prost",
+      "Sebastian Vettel and Max Verstappen",
+      "Juan Manuel Fangio and Jim Clark",
+      "Two men and a tire wall"
+    ],
+    "explanation": "Michael Schumacher and Lewis Hamilton hold the record for the most World Drivers' championships with seven each, trailed by Juan Manuel Fangio with five.",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers%27_Champions",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0115",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "Which boxer, then aged 18, won light-heavyweight gold at the 1960 Summer Olympics before turning professional later that year?",
+    "correct_answer": "Muhammad Ali",
+    "incorrect_answers": [
+      "Joe Frazier",
+      "George Foreman",
+      "Sonny Liston",
+      "Rocky Balboa"
+    ],
+    "explanation": "At 18, Muhammad Ali won a gold medal in the light heavyweight division at the 1960 Summer Olympics in Rome and turned professional later that year.",
+    "source_url": "https://en.wikipedia.org/wiki/Muhammad_Ali",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0116",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "The Japanese name of karate now uses characters meaning what, after a deliberate change from 'Chinese hand'?",
+    "correct_answer": "Empty hand",
+    "incorrect_answers": [
+      "Open hand",
+      "Iron fist",
+      "Silent foot",
+      "Karaoke with punching"
+    ],
+    "explanation": "The name of karate was altered from 'Chinese hand' to a homophone meaning 'empty hand', a word pronounced identically but with a different meaning.",
+    "source_url": "https://en.wikipedia.org/wiki/Karate",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0117",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "Which game designer created The Landlord's Game in 1903, the forerunner of Monopoly?",
+    "correct_answer": "Lizzie Magie",
+    "incorrect_answers": [
+      "Charles Darrow",
+      "George Parker",
+      "Milton Bradley",
+      "Mr. Monopoly himself"
+    ],
+    "explanation": "Monopoly is derived from The Landlord's Game, created in 1903 in the United States by Lizzie Magie to show that an economy rewarding individuals beats one where monopolies hold all the wealth.",
+    "source_url": "https://en.wikipedia.org/wiki/Monopoly_(game)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0118",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "What record time did Usain Bolt set over 100 metres at the 2009 World Championships in Berlin?",
+    "correct_answer": "9.58 seconds",
+    "incorrect_answers": [
+      "9.69 seconds",
+      "9.74 seconds",
+      "9.63 seconds",
+      "Faster than the camera"
+    ],
+    "explanation": "Bolt improved upon his second 100 m world record of 9.69 with 9.58 seconds in 2009, the biggest improvement since the start of electronic timing.",
+    "source_url": "https://en.wikipedia.org/wiki/Usain_Bolt",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0119",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Which city hosted the first Paralympic Games in 1960, drawing 400 athletes with disabilities from 23 countries?",
+    "correct_answer": "Rome",
+    "incorrect_answers": [
+      "Tokyo",
+      "London",
+      "Paris",
+      "Somewhere with good ramps"
+    ],
+    "explanation": "The Paralympics began as a small gathering of British World War II veterans in 1948; the 1960 Games in Rome drew 400 athletes with disabilities from 23 countries.",
+    "source_url": "https://en.wikipedia.org/wiki/Paralympic_Games",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0120",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Which French city gives its name to the famous 24-hour endurance sports car race first run in 1923?",
+    "correct_answer": "Le Mans",
+    "incorrect_answers": [
+      "Lyon",
+      "Bordeaux",
+      "Reims",
+      "A quiet village in Provence"
+    ],
+    "explanation": "The 24 Hours of Le Mans is an endurance sports car race held annually near the city of Le Mans, France, first run in 1923.",
+    "source_url": "https://en.wikipedia.org/wiki/24_Hours_of_Le_Mans",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0121",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "The name of the penny-farthing bicycle came from two British items of what kind?",
+    "correct_answer": "Coins",
+    "incorrect_answers": [
+      "Foods",
+      "Birds",
+      "Ships",
+      "A big wheel and a small idea"
+    ],
+    "explanation": "The penny-farthing's name came from the British penny and farthing coins, the penny being much larger than the farthing, matching the side view of the huge front wheel leading the small rear one.",
+    "source_url": "https://en.wikipedia.org/wiki/Penny-farthing",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "spor-0122",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "In Japanese, the name Sudoku comes from 'su' and 'doku' meaning which two words?",
+    "correct_answer": "Number and single",
+    "incorrect_answers": [
+      "Grid and order",
+      "One and logic",
+      "Digit and row",
+      "Sudoku and boomerang"
+    ],
+    "explanation": "In 1986 Nikoli president Maki Kaji shortened the puzzle's name to sudoku, where 'su' is number and 'doku' is single; the modern puzzle first appeared in 1979 as Number Place.",
+    "source_url": "https://en.wikipedia.org/wiki/Sudoku",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
   }
 ]
