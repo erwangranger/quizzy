@@ -3,7 +3,7 @@ import { createPinia, setActivePinia } from 'pinia'
 import { loadAllQuestions } from '../questions/questionBank'
 import { setCustomBank } from '../customBank'
 import type { Question } from '../questions/schema'
-import { activeLocale, setLocale } from '../locales'
+import { activeLocale, setLocale, t } from '../locales'
 import { peekSavedGame, useGameStore } from './store'
 
 // jsdom localStorage needs --localstorage-file; in-memory mock so the
@@ -675,6 +675,33 @@ describe('useGameStore', () => {
 
       storage.set(KEY, JSON.stringify({ ...good, round: 99 }))
       expect(useGameStore().resumeGame()).toBe(false)
+    })
+
+    it('resumes a save with an unknown setup.lang instead of crashing t()', () => {
+      const store = useGameStore()
+      store.startGame()
+      const raw = JSON.parse(storage.get(KEY)!)
+      raw.setup.lang = 'banana'
+      storage.set(KEY, JSON.stringify(raw))
+      // Valid in every field peekSavedGame() checks, so the save survives the
+      // peek: only the lang is coerced, the game is not discarded.
+      expect(peekSavedGame()).not.toBeNull()
+
+      setActivePinia(createPinia())
+      const fresh = useGameStore()
+      expect(fresh.resumeGame()).toBe(true)
+      // The store keeps its own lang; the unknown value never reaches
+      // setLocale, so t() keeps working (before the guard, t() crashed on
+      // messages['banana'] being undefined).
+      expect(fresh.setup.lang).toBe('en')
+      expect(['en', 'fr']).toContain(activeLocale.value)
+      expect(() => t('app.title')).not.toThrow()
+      // PR #107 persists setLocale calls to quizzy.lang: an invalid value must
+      // never land there. Nothing writes the key yet on main; once the
+      // persistence lands, only 'en'/'fr' may appear.
+      const persisted = storage.get('quizzy.lang')
+      expect(persisted === undefined || persisted === 'en' || persisted === 'fr').toBe(true)
+      setLocale('en') // leave the shared locale as other tests found it
     })
 
     it('keeps working when storage throws', () => {
