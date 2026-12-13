@@ -86,6 +86,7 @@ Two copies of this repo are kept in step by hand (they are not automatic mirrors
 `upstream` is the original `Splode/open-trivia-app` fork source and is read-only for reference.
 
 ```bash
+git remote add gitea "$GITEA_URL/hermes/quizzy.git"   # once, if gitea isn't already configured
 git fetch origin && git fetch gitea
 ```
 
