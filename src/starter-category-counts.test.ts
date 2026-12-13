@@ -29,9 +29,13 @@ const localStorageMock = {
 Object.defineProperty(window, 'localStorage', { value: localStorageMock })
 
 // Only the category chips: the shipped-banks chips live in a .chips too
-// once the custom fold is open, so exclude that container here.
+// once the custom fold is open, so exclude that container here. The
+// All-categories chip (t_d722a575) leads the row and is not a category.
 function categoryChipTexts(wrapper: ReturnType<typeof mount<typeof Starter>>): string[] {
-  return wrapper.findAll('.chips:not(.shipped-banks) button').map((b) => b.text())
+  return wrapper
+    .findAll('.chips:not(.shipped-banks) button')
+    .filter((b) => !b.classes().includes('all-categories'))
+    .map((b) => b.text())
 }
 
 // Independent expectation: pool supply per category for one lang under the
