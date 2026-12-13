@@ -254,26 +254,26 @@ describe('shipped scheme palettes', () => {
 // >= 4.5:1 in every shipped scheme. These tests pin the component to that
 // token so a regression to a bare gradient fails CI.
 
-describe('category chips shade backing (F6)', () => {
-  const starter = readFileSync(resolve(process.cwd(), 'src/components/Starter.vue'), 'utf8')
+const starter = readFileSync(resolve(process.cwd(), 'src/components/Starter.vue'), 'utf8')
 
-  // Extract a CSS rule body by brace counting (the chips block nests button
-  // and &.on rules, so a regex-to-the-next-} would cut it short).
-  function blockOf(src: string, selector: RegExp): string {
-    const m = src.match(selector)
-    expect(m, `no rule matching ${selector} in Starter.vue`).not.toBeNull()
-    const open = src.indexOf('{', (m as RegExpMatchArray).index!)
-    let depth = 0
-    for (let i = open; i < src.length; i++) {
-      if (src[i] === '{') depth += 1
-      else if (src[i] === '}') {
-        depth -= 1
-        if (depth === 0) return src.slice(open, i + 1)
-      }
+// Extract a CSS rule body by brace counting (the chips block nests button
+// and &.on rules, so a regex-to-the-next-} would cut it short).
+function blockOf(src: string, selector: RegExp): string {
+  const m = src.match(selector)
+  expect(m, `no rule matching ${selector} in Starter.vue`).not.toBeNull()
+  const open = src.indexOf('{', (m as RegExpMatchArray).index!)
+  let depth = 0
+  for (let i = open; i < src.length; i++) {
+    if (src[i] === '{') depth += 1
+    else if (src[i] === '}') {
+      depth -= 1
+      if (depth === 0) return src.slice(open, i + 1)
     }
-    return ''
   }
+  return ''
+}
 
+describe('category chips shade backing (F6)', () => {
   it('backs the unselected chips with the shade, never the bare gradient', () => {
     const buttonRule = blockOf(blockOf(starter, /^\.chips \{/m), /button \{/)
     expect(buttonRule, 'unselected .chips button background')
@@ -285,6 +285,32 @@ describe('category chips shade backing (F6)', () => {
     const onRule = blockOf(blockOf(starter, /^\.chips \{/m), /&\.on \{/)
     expect(onRule, '.on chip background').toMatch(/background:\s*var\(--c-correct\)/)
     expect(onRule, '.on chip text color').toMatch(/color:\s*var\(--c-on-signal\)/)
+  })
+})
+
+// ---- toggle label shade backing ----------------------------------------------
+
+// The setup toggle labels (hide choices, weighted scoring) were the last
+// functional text sitting bare on the page gradient: --c-ink on a transparent
+// background measured 3.76:1 / 3.85:1 against the default scheme's stops,
+// under the 4.5 policy (same numbers as the F6 chips). Both labels now ride
+// the --c-shade backing, covered numerically by the per-scheme
+// ink-over-shade-composite assertions above. These tests pin the component to
+// that token so a regression to a bare gradient fails CI.
+
+describe('toggle label shade backing', () => {
+  it('backs the toggle labels with the shade, never the bare gradient', () => {
+    const labelRule = blockOf(blockOf(starter, /^\.toggle \{/m), /\.toggle-label \{/)
+    expect(labelRule, 'toggle label background').toMatch(/background:\s*var\(--c-shade\)/)
+    expect(labelRule).not.toMatch(/background:\s*(transparent|none)/)
+  })
+
+  it('classes every toggle label span, present and future', () => {
+    // Two spans carry the class today (hideChoices, weightByDifficulty). A
+    // new toggle shipped without the class would put bare ink back on the
+    // gradient, so pin the count and force a conscious test update.
+    const spans = [...starter.matchAll(/<span class="toggle-label">/g)].length
+    expect(spans, 'toggle label spans carrying the shade-backed class').toBe(2)
   })
 })
 
