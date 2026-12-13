@@ -33,14 +33,6 @@
         <option v-for="s in SCHEMES" :key="s.id" :value="s.id">{{ t(s.labelKey) }}</option>
       </select>
     </div>
-    <div class="quizzes" v-if="customQuizzes.length > 0">
-      <p class="quizzes-lead">{{ t('about.customQuizzes') }}</p>
-      <ul class="quizzes-list">
-        <li v-for="quiz in customQuizzes" :key="quiz.file">
-          <a :href="quizHref(quiz.file)" class="link-light">{{ bankCountLabel(quiz.name, quiz.file) }}</a>
-        </li>
-      </ul>
-    </div>
     <div class="install">
       <p class="install-lead">{{ t('about.installLead') }}</p>
       <ul class="install-steps">
@@ -69,8 +61,6 @@ declare const __CONTENT_DATE__: string
 import { t } from '../locales'
 import { useGameStore } from '../store/store'
 import { SCHEMES, applyScheme, loadScheme } from '../theme'
-import { customQuizzes } from '../shippedBanks'
-import { bankCountLabel, loadBankCounts } from '../bankCounts'
 import { bundledQuestions } from '../questions/bundled'
 
 const store = useGameStore()
@@ -81,10 +71,6 @@ const contentDate = __CONTENT_DATE__
 // reviewed, in-date set drawQuestions plays) at render time. Never hardcoded:
 // adding or removing questions changes this number on the next build.
 const bankSize = bundledQuestions().length
-
-// Launcher-bank counts share the Starter's cache; whichever surface mounts
-// first fetches the bank files once and both display the same numbers.
-void loadBankCounts()
 
 // Color scheme picker (issue #23): the value comes from the data-attribute
 // the pre-paint script set, so the select always shows the active scheme.
@@ -98,15 +84,6 @@ function onSchemeChange(e: Event) {
 // current game keeps its drawn questions; the next draw starts fresh.
 function resetSeen() {
   store.clearSeenQuestions()
-}
-
-// Pre-loaded custom quizzes: the shared shipped-bank list (src/shippedBanks.ts,
-// also rendered as one-click chips on the Starter). The link re-enters the
-// app with a relative ?bank= parameter (works on Pages subpath, in dev and
-// inside a Capacitor WebView alike).
-
-function quizHref(file: string): string {
-  return new URL(`?bank=${file}`, window.location.href).href
 }
 </script>
 <style lang="scss" scoped>
@@ -150,8 +127,7 @@ function quizHref(file: string): string {
 // tall, under the 44px iOS HIG minimum. Each row becomes a 44px strip; the
 // row spacing moves from the li margins into the strip's own padding, and
 // the animated underline stays hugging the text instead of the strip edge.
-.links,
-.quizzes-list {
+.links {
   li {
     margin: 0;
   }
@@ -190,21 +166,6 @@ function quizHref(file: string): string {
     max-width: 280px;
     padding: 0.5em 0.75em;
     width: 80%;
-  }
-}
-
-// Pre-loaded custom quizzes: same rhythm as the install block
-.quizzes {
-  margin-bottom: 1.5em;
-
-  .quizzes-lead {
-    color: var(--c-accent);
-    font-size: 0.85em;
-    margin-bottom: 0.75em;
-  }
-
-  .quizzes-list li {
-    margin: 0.4em 0;
   }
 }
 
