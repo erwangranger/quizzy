@@ -1,0 +1,667 @@
+[
+  {
+    "id": "tech-0019",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which English mathematician designed the Analytical Engine, a proposed mechanical general-purpose computer, in the 1830s?",
+    "correct_answer": "Charles Babbage",
+    "incorrect_answers": [
+      "Michael Faraday",
+      "George Boole",
+      "Charles Darwin",
+      "The Victorian Office of Steam-Powered Paperwork"
+    ],
+    "explanation": "Babbage designed the Analytical Engine after his Difference Engine; its design anticipated the modern computer, with an arithmetic unit called the mill and a store that served as memory.",
+    "source_url": "https://en.wikipedia.org/wiki/Analytical_engine",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0020",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Which insect was found inside a relay of the Harvard Mark II in 1947 and taped into the machine's logbook?",
+    "correct_answer": "A moth",
+    "incorrect_answers": [
+      "A beetle",
+      "A cockroach",
+      "A dragonfly",
+      "A very small intern"
+    ],
+    "explanation": "The operators traced an error in the Mark II to a moth trapped in a relay and taped it into the logbook with the note 'first actual case of bug being found', popularising the word bug.",
+    "source_url": "https://en.wikipedia.org/wiki/Software_bug",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0021",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Which device, first demonstrated at Bell Labs in December 1947, replaced the vacuum tube in electronics?",
+    "correct_answer": "The transistor",
+    "incorrect_answers": [
+      "The microprocessor",
+      "The integrated circuit",
+      "The solar cell",
+      "A very loud vacuum"
+    ],
+    "explanation": "John Bardeen and Walter Brattain demonstrated the first working transistor at Bell Labs on 23 December 1947; William Shockley led the group, and all three shared the 1956 Nobel Prize in Physics.",
+    "source_url": "https://en.wikipedia.org/wiki/Transistor",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0022",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Who built the first working integrated circuit at Texas Instruments in 1958?",
+    "correct_answer": "Jack Kilby",
+    "incorrect_answers": [
+      "Robert Noyce",
+      "Gordon Moore",
+      "Andy Grove",
+      "An intern with a very steady hand"
+    ],
+    "explanation": "Jack Kilby built the first working integrated circuit at Texas Instruments in 1958 and shared the 2000 Nobel Prize in Physics for it; Robert Noyce of Fairchild independently made a similar circuit a few months later.",
+    "source_url": "https://en.wikipedia.org/wiki/Jack_Kilby",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0023",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Which computer, delivered to the US Census Bureau in 1951, was the first commercial computer in the United States?",
+    "correct_answer": "UNIVAC I",
+    "incorrect_answers": [
+      "IBM 701",
+      "Harvard Mark I",
+      "Zuse Z4",
+      "An extremely organised filing cabinet"
+    ],
+    "explanation": "The UNIVAC I was delivered to the United States Census Bureau in 1951; a later machine, run by CBS, famously predicted Eisenhower's 1952 landslide from a sample of just 5.5 percent of the turnout.",
+    "source_url": "https://en.wikipedia.org/wiki/UNIVAC_I",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0024",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which computer designer, called the father of supercomputing, released the Cray-1 in 1976 as the first product of his own company?",
+    "correct_answer": "Seymour Cray",
+    "incorrect_answers": [
+      "Gene Amdahl",
+      "Grace Hopper",
+      "John von Neumann",
+      "The machine designed itself, honest"
+    ],
+    "explanation": "Seymour Cray, called the father of supercomputing, left Control Data to found Cray Research; its first product, the Cray-1 of 1976, beat anything on the market by a wide margin.",
+    "source_url": "https://en.wikipedia.org/wiki/Seymour_Cray",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0025",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which programming language did Dennis Ritchie create at Bell Labs around 1972?",
+    "correct_answer": "The C language",
+    "incorrect_answers": [
+      "The Fortran language",
+      "The Pascal language",
+      "The COBOL language",
+      "The C++++ language, one better"
+    ],
+    "explanation": "Dennis Ritchie developed C at Bell Labs; its initial purpose was to construct utilities running on Unix, and it was later applied to re-implementing the Unix kernel itself.",
+    "source_url": "https://en.wikipedia.org/wiki/C_(programming_language)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0026",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Which programming language is named after a British comedy troupe rather than a snake?",
+    "correct_answer": "Python",
+    "incorrect_answers": [
+      "Cobra",
+      "Anaconda",
+      "Viper",
+      "A snake with a laptop"
+    ],
+    "explanation": "Guido van Rossum named Python after the British comedy series Monty Python's Flying Circus, whose sketches he enjoyed far more than any snake.",
+    "source_url": "https://en.wikipedia.org/wiki/Python_(programming_language)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0027",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Which programming language, begun at Sun Microsystems by James Gosling's team, was initially called Oak after a tree outside his office?",
+    "correct_answer": "Java",
+    "incorrect_answers": [
+      "JavaScript",
+      "Ruby",
+      "Groovy",
+      "A cup of coffee, obviously"
+    ],
+    "explanation": "James Gosling's team at Sun Microsystems initiated the Java project in 1991; the language was initially called Oak after an oak tree outside his office, then renamed on the way to its 1995 release.",
+    "source_url": "https://en.wikipedia.org/wiki/Java_(programming_language)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0028",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Whose punch-card tabulating machines processed the 1890 US Census and evolved into a company that became IBM?",
+    "correct_answer": "Herman Hollerith",
+    "incorrect_answers": [
+      "Thomas J. Watson",
+      "Charles Ranlett Flint",
+      "William Burroughs",
+      "The census, counting itself"
+    ],
+    "explanation": "Herman Hollerith developed an electromechanical tabulating machine for punched cards to summarise census data; his firm was amalgamated into CTR in 1911, renamed International Business Machines in 1924.",
+    "source_url": "https://en.wikipedia.org/wiki/Herman_Hollerith",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0029",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which experimental computer, built at Xerox PARC in 1973, pioneered the graphical user interface?",
+    "correct_answer": "The Xerox Alto",
+    "incorrect_answers": [
+      "The Apple Lisa",
+      "The Xerox Star",
+      "The IBM PC",
+      "A photocopier with delusions"
+    ],
+    "explanation": "The Xerox Alto, introduced on 1 March 1973, was the first computer built around a graphical user interface; in 1979 Steve Jobs arranged a visit to PARC, and the Alto's ideas reached Apple's Lisa and Macintosh.",
+    "source_url": "https://en.wikipedia.org/wiki/Xerox_Alto",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0030",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Who designed the Apple I and the Apple II, the first personal computer able to display colour graphics?",
+    "correct_answer": "Steve Wozniak",
+    "incorrect_answers": [
+      "Steve Jobs",
+      "Ron Wayne",
+      "Mike Markkula",
+      "The Apple logo designer"
+    ],
+    "explanation": "Wozniak started developing the Apple I in 1975 while Jobs oversaw its plastic case, then designed the Apple II, the first personal computer with the ability to display colour graphics.",
+    "source_url": "https://en.wikipedia.org/wiki/Steve_Wozniak",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0031",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Which machine, nicknamed the Baby, was the first electronic stored-program computer, running its first program in June 1948?",
+    "correct_answer": "The Manchester Baby",
+    "incorrect_answers": [
+      "The Cambridge EDSAC",
+      "The Harvard Mark I",
+      "The Zuse Z3",
+      "Nine months in the making"
+    ],
+    "explanation": "The Manchester Baby, formally the Small-Scale Experimental Machine, was built at the Victoria University of Manchester and ran its first program on 21 June 1948, the first electronic stored-program computer.",
+    "source_url": "https://en.wikipedia.org/wiki/Manchester_Baby",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0032",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which code-breaking machine, designed by Post Office engineer Tommy Flowers, attacked its first Lorenz message at Bletchley Park on 5 February 1944?",
+    "correct_answer": "Colossus",
+    "incorrect_answers": [
+      "The Bombe",
+      "Enigma",
+      "The Zuse Z3",
+      "The world's largest jigsaw puzzle"
+    ],
+    "explanation": "Tommy Flowers built Colossus at the Post Office Research Station to attack the Lorenz cipher; it successfully attacked its first message on 5 February 1944 and is regarded as the world's first programmable, electronic, digital computer.",
+    "source_url": "https://en.wikipedia.org/wiki/Colossus_computer",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0033",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which web browser, written by Tim Berners-Lee at CERN, was the first ever built?",
+    "correct_answer": "WorldWideWeb",
+    "incorrect_answers": [
+      "Nexus",
+      "Lynx",
+      "Navigator",
+      "An abacus with a modem"
+    ],
+    "explanation": "Berners-Lee wrote the WorldWideWeb browser in the second half of 1990; renamed Nexus to avoid confusion with the Web itself, it could edit pages as well as view them.",
+    "source_url": "https://en.wikipedia.org/wiki/WorldWideWeb",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0034",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "The first ARPANET host-to-host message, sent in October 1969, was meant to be 'LOGIN' but the system crashed after which two letters?",
+    "correct_answer": "LO",
+    "incorrect_answers": [
+      "LA",
+      "HI",
+      "NO",
+      "The operator's dropped jaw"
+    ],
+    "explanation": "Kline typed the first message from Boelter Hall at UCLA to the Stanford Research Institute; the SDS 940 crashed after he typed two characters, so the first two characters transmitted over the ARPANET were 'lo'.",
+    "source_url": "https://en.wikipedia.org/wiki/ARPANET",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0035",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Which symbol did Ray Tomlinson choose in 1971 to separate the user name from the host machine in an email address?",
+    "correct_answer": "The @ sign",
+    "incorrect_answers": [
+      "The # sign",
+      "The & sign",
+      "The % sign",
+      "A tiny semaphore flag"
+    ],
+    "explanation": "Tomlinson invented the first email program on the ARPANET in 1971 and used the @ sign to separate the username from the host machine, a scheme still used in every email address.",
+    "source_url": "https://en.wikipedia.org/wiki/Ray_Tomlinson",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0036",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Who sent the first email spam, advertising a DEC product presentation, to 600 ARPANET users in 1978?",
+    "correct_answer": "Gary Thuerk",
+    "incorrect_answers": [
+      "Ray Tomlinson",
+      "Vint Cerf",
+      "Paul Baran",
+      "A prince with money to move"
+    ],
+    "explanation": "Gary Thuerk sent the first email spam in 1978, a DEC product presentation sent to 600 addresses; he was reprimanded and told not to do it again.",
+    "source_url": "https://en.wikipedia.org/wiki/Email_spam",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0037",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which challenge-response test, coined as a term in 2003 by a team including Luis von Ahn, aims to deter bot attacks by determining whether a user is human?",
+    "correct_answer": "CAPTCHA",
+    "incorrect_answers": [
+      "The Turing test",
+      "Two-factor login",
+      "A checksum",
+      "An honour system"
+    ],
+    "explanation": "CAPTCHA is a challenge-response Turing test; the term was coined in 2003 by Luis von Ahn, Manuel Blum, Nicholas J. Hopper and John Langford to deter bot attacks and spam.",
+    "source_url": "https://en.wikipedia.org/wiki/CAPTCHA",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0038",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "By what name was Google's search engine known before it was renamed Google in 1997?",
+    "correct_answer": "BackRub",
+    "incorrect_answers": [
+      "PageRank",
+      "Gopher",
+      "Archie",
+      "The Yahoo clone, frankly"
+    ],
+    "explanation": "Larry Page and Sergey Brin's crawler analysed the web's backlinks, so the engine ran under the name BackRub until they renamed it Google, a misspelling of googol, the number 1 followed by 100 zeros.",
+    "source_url": "https://en.wikipedia.org/wiki/History_of_Google",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0039",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Which computer firm registered the world's first .com domain, symbolics.com, in March 1985?",
+    "correct_answer": "Symbolics",
+    "incorrect_answers": [
+      "Thinking Machines",
+      "Digital Equipment",
+      "Lotus",
+      "The original domain squatter"
+    ],
+    "explanation": "The Lisp machine maker Symbolics registered symbolics.com on 15 March 1985, the first .com domain in the world; in 2009 it was sold to a domain name investment company.",
+    "source_url": "https://en.wikipedia.org/wiki/Symbolics",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0040",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which browser, built at the National Center for Supercomputing Applications and released in January 1993, popularised the World Wide Web?",
+    "correct_answer": "Mosaic",
+    "incorrect_answers": [
+      "Arena",
+      "Amaya",
+      "Opera",
+      "The web's first couch"
+    ],
+    "explanation": "NCSA Mosaic was created by Marc Andreessen and Eric Bina at the National Center for Supercomputing Applications and released in January 1993, instrumental in popularising the World Wide Web.",
+    "source_url": "https://en.wikipedia.org/wiki/NCSA_Mosaic",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0041",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "The world's first webcam was pointed in 1993 at which object in Cambridge University's computer lab?",
+    "correct_answer": "A coffee pot",
+    "incorrect_answers": [
+      "A teapot",
+      "A whiteboard",
+      "The fridge",
+      "The last slice of cake"
+    ],
+    "explanation": "Researchers trained a camera on the Trojan Room coffee pot so distant staff could see whether fresh coffee waited; the pot later fetched 3,350 pounds when auctioned on eBay.",
+    "source_url": "https://en.wikipedia.org/wiki/Trojan_Room_coffee_pot",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0042",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which protocol did Vint Cerf and Bob Kahn describe in 1974, giving the internet reliable data delivery?",
+    "correct_answer": "TCP",
+    "incorrect_answers": [
+      "UDP",
+      "FTP",
+      "SMTP",
+      "TLC, for data"
+    ],
+    "explanation": "Cerf and Kahn's 1974 paper described the protocol that became TCP, providing reliable, ordered, and error-checked delivery of a stream of bytes between applications on connected hosts.",
+    "source_url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0043",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "What was the first item ever sold on eBay?",
+    "correct_answer": "A broken laser pointer",
+    "incorrect_answers": [
+      "A used toaster",
+      "A rare coin",
+      "A beanie baby",
+      "The website itself"
+    ],
+    "explanation": "Omidyar's AuctionWeb site made its first sale in 1995 when a broken laser pointer auctioned for 14.83 dollars; the buyer told him he collected broken laser pointers.",
+    "source_url": "https://en.wikipedia.org/wiki/eBay",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0044",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Which satellite, launched by the Soviet Union in October 1957, started the space age?",
+    "correct_answer": "Sputnik 1",
+    "incorrect_answers": [
+      "Explorer 1",
+      "Vostok 1",
+      "Soyuz 1",
+      "A beacon on a kite"
+    ],
+    "explanation": "Sputnik 1, launched on 4 October 1957, was the first artificial Earth satellite; its steady beep both thrilled and terrified listeners and precipitated the American Sputnik crisis.",
+    "source_url": "https://en.wikipedia.org/wiki/Sputnik_1",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0045",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Which dog, launched aboard Sputnik 2 in November 1957, became the first animal to orbit the Earth?",
+    "correct_answer": "Laika",
+    "incorrect_answers": [
+      "Belka",
+      "Strelka",
+      "Chernushka",
+      "A very good girl"
+    ],
+    "explanation": "Laika, a stray mongrel from the streets of Moscow, flew aboard Sputnik 2 on 3 November 1957 and became the first animal to orbit Earth; Belka and Strelka returned safely from orbit in 1960.",
+    "source_url": "https://en.wikipedia.org/wiki/Laika",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0046",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Who became the first human to orbit Earth, aboard Vostok 1 on 12 April 1961?",
+    "correct_answer": "Yuri Gagarin",
+    "incorrect_answers": [
+      "Alan Shepard",
+      "John Glenn",
+      "Gherman Titov",
+      "The man in the Moon"
+    ],
+    "explanation": "Vostok 1, launched from Baikonur Cosmodrome on 12 April 1961, was the first human orbital spaceflight in history, flown by Yuri Gagarin.",
+    "source_url": "https://en.wikipedia.org/wiki/Vostok_1",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0047",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Which mission landed the first humans on the Moon in July 1969?",
+    "correct_answer": "Apollo 11",
+    "incorrect_answers": [
+      "Apollo 10",
+      "Apollo 13",
+      "Apollo 12",
+      "Apollo 12½"
+    ],
+    "explanation": "Apollo 11's lunar module Eagle landed in the Sea of Tranquility on 20 July 1969; Armstrong became the first human to walk on the Moon while Collins waited in lunar orbit.",
+    "source_url": "https://en.wikipedia.org/wiki/Apollo_11",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0048",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which Apollo mission's crew photographed the 'Earthrise' image over the lunar horizon on Christmas Eve 1968?",
+    "correct_answer": "Apollo 8",
+    "incorrect_answers": [
+      "Apollo 7",
+      "Apollo 9",
+      "Apollo 12",
+      "Apollo Zero"
+    ],
+    "explanation": "William Anders took the Earthrise photograph from lunar orbit on 24 December 1968 during the Apollo 8 mission; the crew read Genesis the same evening.",
+    "source_url": "https://en.wikipedia.org/wiki/Earthrise",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0049",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which spacecraft, launched in 1977, became the first human-made object to enter interstellar space?",
+    "correct_answer": "Voyager 1",
+    "incorrect_answers": [
+      "Voyager 2",
+      "Pioneer 10",
+      "New Horizons",
+      "A Frisbee with ambition"
+    ],
+    "explanation": "Voyager 1 crossed the heliopause and entered interstellar space on 25 August 2012, the first spacecraft to do so, and remains the most distant human-made object from Earth.",
+    "source_url": "https://en.wikipedia.org/wiki/Voyager_1",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0050",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "What record, carrying sounds and pictures of Earth for any extraterrestrials who might find it, rides aboard both Voyager probes?",
+    "correct_answer": "The Golden Record",
+    "incorrect_answers": [
+      "A farewell letter",
+      "A star map of home",
+      "A spare hard drive",
+      "A mixtape for aliens, annotated"
+    ],
+    "explanation": "The Voyager Golden Record carries sounds and data to reconstruct images portraying the diversity of life and culture on Earth; a copy rides on each of the two Voyager spacecraft, chosen under project director Carl Sagan.",
+    "source_url": "https://en.wikipedia.org/wiki/Voyager_Golden_Record",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0051",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which space telescope, launched in 1990, returned blurry images until astronauts corrected its main mirror in orbit?",
+    "correct_answer": "The Hubble Space Telescope",
+    "incorrect_answers": [
+      "The Kepler telescope",
+      "The Spitzer telescope",
+      "The James Webb telescope",
+      "The one with the smudged lens"
+    ],
+    "explanation": "Hubble's main mirror was flawed by spherical aberration; a 1993 shuttle servicing mission fitted the COSTAR corrective optics device, and the telescope went on to measure the universe's expansion.",
+    "source_url": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0052",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "What was the first module of the International Space Station, launched on a Proton rocket in November 1998?",
+    "correct_answer": "Zarya",
+    "incorrect_answers": [
+      "Unity",
+      "Zvezda",
+      "Destiny",
+      "The garage module"
+    ],
+    "explanation": "Zarya launched on 20 November 1998 atop a Proton-K rocket as the first module of the International Space Station, providing its early power, propulsion and guidance during the STS-88 assembly flight.",
+    "source_url": "https://en.wikipedia.org/wiki/Zarya_(ISS_module)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0053",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which small rover, delivered to Mars by the Pathfinder lander in 1997, was the first rover to operate on Mars?",
+    "correct_answer": "Sojourner",
+    "incorrect_answers": [
+      "Spirit",
+      "Opportunity",
+      "Curiosity",
+      "Wall-E's grandfather"
+    ],
+    "explanation": "Sojourner operated on Mars for 92 sols with the Mars Pathfinder mission, the first wheeled vehicle to operate on an astronomical object other than Earth or the Moon.",
+    "source_url": "https://en.wikipedia.org/wiki/Sojourner_(rover)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  }
+]
