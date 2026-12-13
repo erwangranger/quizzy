@@ -1252,5 +1252,176 @@
     "as_of": "2026-11-03",
     "origin": "claude",
     "reviewed": true
+  },
+  {
+    "id": "news-20261212-01",
+    "lang": "en",
+    "category": "recent-news",
+    "difficulty": 2,
+    "question": "In December 2026, after eight years of travelling, the two orbiters of the ESA-JAXA mission BepiColombo separated to study which planet from orbit?",
+    "correct_answer": "Mercury",
+    "incorrect_answers": [
+      "Venus",
+      "Mars",
+      "Jupiter",
+      "The Death Star"
+    ],
+    "explanation": "The Mercury Planetary Orbiter and JAXA's Mio split during the night of 9 December 2026, about 8,847 km above Mercury, making BepiColombo the first two-spacecraft mission at the planet. Science operations begin in April 2027.",
+    "source_url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+    "as_of": "2026-12-09",
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "news-20261212-02",
+    "lang": "en",
+    "category": "recent-news",
+    "difficulty": 3,
+    "question": "In December 2026, which ESA asteroid mission fired its thrusters to change course entirely on its own, a first for a European deep-space mission?",
+    "correct_answer": "Hera",
+    "incorrect_answers": [
+      "Juice",
+      "Rosetta",
+      "BepiColombo",
+      "The Millennium Falcon"
+    ],
+    "explanation": "ESA reported on 9 December 2026 that Hera, flying around the Didymos and Dimorphos asteroids, executed a trajectory-changing burn with no supervision from ground control, relying on its own guidance software, cameras and thrusters.",
+    "source_url": "https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself",
+    "as_of": "2026-12-09",
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "news-20261212-03",
+    "lang": "en",
+    "category": "recent-news",
+    "difficulty": 2,
+    "question": "In December 2026, NASA unveiled the first images from its new flagship space telescope. Which American astronomer, often called the 'mother of Hubble', is it named after?",
+    "correct_answer": "Nancy Grace Roman",
+    "incorrect_answers": [
+      "Vera Rubin",
+      "Henrietta Swan Leavitt",
+      "Jocelyn Bell Burnell",
+      "Mrs. Hubble"
+    ],
+    "explanation": "The Nancy Grace Roman Space Telescope released seven first images on 7 December 2026, unveiled at the American Geophysical Union meeting. Roman, NASA's first chief astronomer, championed the Hubble Space Telescope.",
+    "source_url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+    "as_of": "2026-12-07",
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "news-20261212-04",
+    "lang": "en",
+    "category": "recent-news",
+    "difficulty": 3,
+    "question": "In December 2026, Anthropic announced that a PhD student used its Claude chatbot to uncover a dwarf planet candidate in archival data from which NASA telescope?",
+    "correct_answer": "TESS",
+    "incorrect_answers": [
+      "Hubble",
+      "Kepler",
+      "James Webb",
+      "A pair of binoculars"
+    ],
+    "explanation": "Doctoral student Nolan Koblischke asked Claude to look for a hypothesised Planet Nine; within hours it flagged an unusually bright dwarf planet candidate, later dubbed TESS TNO-2, in Transiting Exoplanet Survey Satellite images.",
+    "source_url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+    "as_of": "2026-12-08",
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "news-20261212-05",
+    "lang": "en",
+    "category": "recent-news",
+    "difficulty": 3,
+    "question": "In December 2026, Brazilian scientists mapped the world's largest tropical marine forest, a 14,500 km² seaweed ecosystem off the coasts of which two states?",
+    "correct_answer": "Bahia and Espírito Santo",
+    "incorrect_answers": [
+      "São Paulo and Rio de Janeiro",
+      "Pernambuco and Alagoas",
+      "Pará and Maranhão",
+      "Bikini Bottom"
+    ],
+    "explanation": "A decade of mapping the Abrolhos bank, published in Current Biology, found kelp-like forests anchored on living rhodoliths off southern Bahia and northern Espírito Santo, with the total possibly reaching 20,000 km².",
+    "source_url": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest",
+    "as_of": "2026-12-08",
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "news-20261212-06",
+    "lang": "en",
+    "category": "recent-news",
+    "difficulty": 2,
+    "question": "In December 2026, the world's largest wildlife crossing opened in California. Over which motorway does the Wallis Annenberg Wildlife Crossing span?",
+    "correct_answer": "US 101",
+    "incorrect_answers": [
+      "Interstate 5",
+      "Interstate 405",
+      "State Route 1",
+      "The 401"
+    ],
+    "explanation": "The crossing opened on 2 December 2026 and spans ten lanes of US 101 plus Agoura Road at Liberty Canyon, reconnecting the Santa Monica Mountains for mountain lions and other wildlife hemmed in by Los Angeles traffic.",
+    "source_url": "https://www.euronews.com/2026/12/02/worlds-largest-wildlife-crossing-opens-in-california",
+    "as_of": "2026-12-02",
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "news-20261212-07",
+    "lang": "en",
+    "category": "recent-news",
+    "difficulty": 2,
+    "question": "In December 2026, the largest Guggenheim museum in the world opened in Abu Dhabi. Which Pritzker Prize-winning architect designed its 28 galleries and ten cones?",
+    "correct_answer": "Frank Gehry",
+    "incorrect_answers": [
+      "Zaha Hadid",
+      "Renzo Piano",
+      "Norman Foster",
+      "Bob the Builder"
+    ],
+    "explanation": "The Guggenheim Abu Dhabi opened on Saadiyat Island on 11 December 2026, twenty years after the project was announced. Frank Gehry designed its 28 galleries beneath ten sculptural cones, the largest of the Guggenheim museums.",
+    "source_url": "https://www.guggenheim.org/press-release/guggenheim-abu-dhabi-opening-day",
+    "as_of": "2026-12-11",
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "news-20261212-09",
+    "lang": "en",
+    "category": "recent-news",
+    "difficulty": 3,
+    "question": "In December 2026, a modeling study concluded that if Venus was ever habitable, the habitable stretch lasted at most about how long, early in the planet's history?",
+    "correct_answer": "About 300 million years",
+    "incorrect_answers": [
+      "About 30 million years",
+      "About 3 billion years",
+      "About 1.5 billion years",
+      "Venus has always been a spa"
+    ],
+    "explanation": "Salazar and colleagues modelled spin-climate coupling in Nature Astronomy: a habitable Venus would spin up, lose its protective clouds and fall into runaway greenhouse. The maximum window was roughly 300 million years, under 7% of the planet's age.",
+    "source_url": "https://www.reuters.com/science/unlike-earth-habitable-conditions-venus-may-have-been-brief-2026-12-09/",
+    "as_of": "2026-12-09",
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "news-20261212-10",
+    "lang": "en",
+    "category": "recent-news",
+    "difficulty": 2,
+    "question": "In December 2026, Copenhagen inaugurated KAI, a waterfront 'water culture house' with ten pools. Which Japanese architect's practice designed it?",
+    "correct_answer": "Kengo Kuma",
+    "incorrect_answers": [
+      "Tadao Ando",
+      "Shigeru Ban",
+      "Sou Fujimoto",
+      "The Little Mermaid"
+    ],
+    "explanation": "KAI opened on Paper Island on 5 December 2026 with the Danish king attending. Kengo Kuma & Associates, winners of the 2017 competition, clad five pyramid-roofed towers in 300,000 handmade bricks overlooking the harbour.",
+    "source_url": "https://kai.kk.dk/en/front-page/press/new-landmark-by-kengo-kuma-to-open-in-copenhagen-on-5-december-2026",
+    "as_of": "2026-12-05",
+    "origin": "claude",
+    "reviewed": true
   }
 ]
