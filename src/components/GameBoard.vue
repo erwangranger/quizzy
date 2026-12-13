@@ -10,17 +10,24 @@
 
     <!-- Pass-and-play interstitial: covers the board so the next player
          cannot see the previous answer. Solo skips it. -->
-    <div v-if="showInterstitial" class="modal fade-in">
+    <div
+      v-if="showInterstitial"
+      ref="interstitial"
+      class="modal fade-in"
+      role="dialog"
+      aria-modal="true"
+      :aria-labelledby="titleId"
+    >
       <div class="interstitial-card slide-in">
-        <h1>{{ t('interstitial.passTo', { name: currentName }) }}</h1>
-        <button @click="ready">{{ t('interstitial.ready') }}</button>
+        <h1 :id="titleId">{{ t('interstitial.passTo', { name: currentName }) }}</h1>
+        <button ref="readyButton" @click="ready">{{ t('interstitial.ready') }}</button>
       </div>
     </div>
   </section>
 </template>
 
 <script setup lang="ts">
-import { computed } from 'vue'
+import { computed, nextTick, onBeforeUnmount, onMounted, ref, useId, watch } from 'vue'
 import Questions from './Questions.vue'
 import ScoreDots from './ScoreDots.vue'
 import StarPower from './StarPower.vue'
@@ -48,6 +55,57 @@ const showInterstitial = computed(() => {
 function ready() {
   store.readyNext()
 }
+
+// Interstitial focus and inert. The dialog is modal: focus goes to its Ready
+// button on show, and everything else in #app (header and Menu button
+// included) becomes inert so Tab cannot reach the hidden page behind the
+// overlay. Only elements that were not already inert are touched, so Vue's
+// own :inert binding on Questions is left alone; they are restored on hide.
+const titleId = useId()
+const interstitial = ref<HTMLElement | null>(null)
+const readyButton = ref<HTMLButtonElement | null>(null)
+let inerted: HTMLElement[] = []
+
+function inertOutsideDialog() {
+  const modal = interstitial.value
+  if (!modal) return
+  const root: HTMLElement = document.getElementById('app') ?? document.body
+  let node: HTMLElement = modal
+  while (node !== root && node.parentElement) {
+    const parent: HTMLElement = node.parentElement
+    for (const sibling of Array.from(parent.children)) {
+      if (sibling === node || !(sibling instanceof HTMLElement)) continue
+      if (sibling.hasAttribute('inert')) continue
+      sibling.setAttribute('inert', '')
+      inerted.push(sibling)
+    }
+    node = parent
+  }
+}
+
+function restoreInert() {
+  for (const el of inerted) el.removeAttribute('inert')
+  inerted = []
+}
+
+async function enterHandoff() {
+  await nextTick()
+  // The overlay may have closed again before the DOM caught up.
+  if (!showInterstitial.value) return
+  inertOutsideDialog()
+  readyButton.value?.focus()
+}
+
+watch(showInterstitial, (show) => {
+  if (show) void enterHandoff()
+  else restoreInert()
+})
+
+onMounted(() => {
+  if (showInterstitial.value) void enterHandoff()
+})
+
+onBeforeUnmount(restoreInert)
 
 </script>
 
