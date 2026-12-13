@@ -56,6 +56,21 @@ describe('validateQuestion', () => {
     expect(dup.map((i) => i.message).some((m) => m.includes('equals correct answer'))).toBe(true)
   })
 
+  it('rejects duplicate strings among the incorrect answers', () => {
+    const issues = validateQuestion(
+      validQuestion({ incorrect_answers: ['Paris', 'Paris', 'Lyon', 'Nice'] }),
+    )
+    expect(issues.map((i) => i.field)).toContain('incorrect_answers')
+    expect(issues.map((i) => i.message).some((m) => m.includes('4 distinct'))).toBe(true)
+    // trim-equal variants count as duplicates too: both render as "Lyon"
+    const padded = validateQuestion(
+      validQuestion({ incorrect_answers: ['Lyon', ' Lyon ', 'Nice', 'Nantes'] }),
+    )
+    expect(padded.map((i) => i.field)).toContain('incorrect_answers')
+    // four distinct values stay valid
+    expect(validateQuestion(validQuestion())).toEqual([])
+  })
+
   it('does not count an abbreviation like "Dr." as a sentence boundary (ente-0038)', () => {
     // The live ente-0038 explanation: "Dr. Caligari" used to eat one of the
     // three allowed sentences, so this text failed with a phantom 4th sentence.
