@@ -1,4 +1,4 @@
-import { defineStore, type Pinia } from 'pinia'
+import { defineStore, getActivePinia, type Pinia } from 'pinia'
 import type { Category, Difficulty, Lang, Question } from '../questions/schema'
 import { drawQuestions, getCategories, resetSeenQuestions } from '../questions/questionBank'
 import { analytics } from '../analytics'
@@ -50,6 +50,34 @@ function getWakeLock(): WakeLockApi['wakeLock'] {
   const nav = navigator as WakeLockApi
   return nav.wakeLock
 }
+
+// Browsers release the WakeLockSentinel whenever the tab is hidden (app
+// switch, phone lock) or the screen locks; the sentinel goes inert without
+// the game knowing (#142). One listener per document re-requests the lock
+// when the board is visible again. Installed on the first requestWakeLock()
+// (a quizmaster game start or resume); the handler resolves whichever store
+// is active at event time, so a fresh store never reacts through stale state.
+const wakeLockDocs = new WeakSet<Document>()
+
+function onWakeLockVisibilityChange() {
+  if (document.visibilityState !== 'visible') return
+  const pinia = getActivePinia()
+  if (!pinia) return
+  const store = useGameStore(pinia)
+  // Re-acquire only for a live quizmaster board: game over released the
+  // lock on purpose, and a menu/intro view has no game to keep awake.
+  if (store.mode !== 'quizmaster' || store.isGameOver) return
+  if (store.currentView !== 'app-game-board') return
+  void store.requestWakeLock()
+}
+
+function ensureWakeLockVisibilityListener() {
+  if (typeof document === 'undefined') return
+  if (wakeLockDocs.has(document)) return
+  wakeLockDocs.add(document)
+  document.addEventListener('visibilitychange', onWakeLockVisibilityChange)
+}
+
 interface State {
   aboutShow: boolean
   currentView: string
@@ -553,9 +581,13 @@ export const useGameStore = defineStore('game', {
       return true
     },
     // Quizmaster mode keeps the screen awake for the whole game (Screen Wake
-    // Lock API; no-op where unsupported, e.g. jsdom or older Safari).
+    // Lock API; no-op where unsupported, e.g. jsdom or older Safari). Also
+    // arms the visibilitychange re-acquire listener: the browser silently
+    // drops the sentinel when the tab is hidden, and the lock must come back
+    // when the board is visible again.
     async requestWakeLock() {
       if (this.mode !== 'quizmaster') return
+      ensureWakeLockVisibilityListener()
       try {
         const wakeLock = getWakeLock()
         this.wakeLockSentinel = wakeLock ? await wakeLock.request('screen') : null
