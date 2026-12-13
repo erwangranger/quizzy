@@ -102,9 +102,7 @@ describe('App mount coverage', () => {
 
     const interstitial = wrapper.find('.interstitial-card')
     expect(interstitial.exists()).toBe(true)
-    expect(interstitial.text()).toContain(
-      t('interstitial.passTo', { name: store.players[1].name }),
-    )
+    expect(interstitial.text()).toContain(t('interstitial.passTo', { name: store.players[1].name }))
     expect(wrapper.find('.star-layer').exists()).toBe(true)
     // The board is paused while the phone changes hands
     expect(store.isPaused).toBe(true)
@@ -178,9 +176,7 @@ describe('App mount coverage', () => {
     const ranking = modal.find('ol.ranking')
     expect(ranking.exists()).toBe(true)
     // Direct rows only: each rank row embeds its own breakdown <ul>
-    const rows = Array.from(ranking.element.children).filter(
-      (el) => el.tagName === 'LI',
-    )
+    const rows = Array.from(ranking.element.children).filter((el) => el.tagName === 'LI')
     expect(rows).toHaveLength(2)
     expect(ranking.text()).toContain('1.')
     expect(ranking.text()).toContain('2.')

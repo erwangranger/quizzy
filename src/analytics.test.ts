@@ -38,9 +38,7 @@ interface GtagWindow extends Window {
 function eventCalls(): unknown[][] {
   // gtag() queues its Arguments object (never a real array — that is the
   // documented gtm.js contract), so filter on entry[0], not Array.isArray.
-  return ((window as GtagWindow).dataLayer ?? []).filter(
-    (entry) => (entry as unknown[])[0] === 'event',
-  ) as unknown[][]
+  return ((window as GtagWindow).dataLayer ?? []).filter((entry) => (entry as unknown[])[0] === 'event') as unknown[][]
 }
 
 describe('analytics', () => {
@@ -89,9 +87,7 @@ describe('analytics', () => {
       [PARAMS.round]: 3,
     })
     expect(calls[2][1]).toBe(EVENTS.pageView)
-    expect(Object.keys(calls[2][2] as object).sort()).toEqual(
-      [PARAMS.pageTitle, PARAMS.pageLocation].sort(),
-    )
+    expect(Object.keys(calls[2][2] as object).sort()).toEqual([PARAMS.pageTitle, PARAMS.pageLocation].sort())
     expect(calls[3][1]).toBe(EVENTS.questionShown)
     expect(calls[3][2]).toEqual({
       [PARAMS.questionId]: 'geo-0001',
@@ -138,9 +134,7 @@ describe('analytics', () => {
     analytics.questionShown(longB, 'custom')
     analytics.questionShown('geo-0001', 'geography')
 
-    const ids = eventCalls().map(
-      (c) => (c[2] as Record<string, string>)[PARAMS.questionId],
-    )
+    const ids = eventCalls().map((c) => (c[2] as Record<string, string>)[PARAMS.questionId])
     for (const id of ids) expect(id.length, id).toBeLessThanOrEqual(100)
     expect(ids[2]).toBe('geo-0001') // short ids pass through untouched
     expect(ids[0]).not.toBe(ids[1]) // distinct long ids stay distinct buckets

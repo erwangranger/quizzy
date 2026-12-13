@@ -9,7 +9,7 @@ import { createApp, watch } from 'vue'
 import { createPinia } from 'pinia'
 import './main.scss'
 import './styles/themes.css'
-import { analytics } from './analytics'
+import './analytics' // side effects only; the binding was unused
 import App from './App.vue'
 import { loadCustomBankParam, setCustomBank, presetSetup } from './customBank'
 import { activeLocale, restoreLang, syncDocumentLocale } from './locales'

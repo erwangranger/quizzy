@@ -1,6 +1,12 @@
 import { defineStore, getActivePinia, type Pinia } from 'pinia'
 import type { Category, Difficulty, Lang, Question } from '../questions/schema'
-import { countDrawable, drawQuestions, drawTieBreakQuestion, getCategories, resetSeenQuestions } from '../questions/questionBank'
+import {
+  countDrawable,
+  drawQuestions,
+  drawTieBreakQuestion,
+  getCategories,
+  resetSeenQuestions,
+} from '../questions/questionBank'
 import { analytics } from '../analytics'
 import { setLocale, t, restoreLang } from '../locales'
 import { clearNightStorage, recordGame, type NightSession } from '../night'
@@ -217,9 +223,7 @@ function loadPlayerNames(count: number): Player[] {
   try {
     const raw = window.localStorage.getItem(PLAYERS_KEY)
     const parsed: unknown = raw ? JSON.parse(raw) : []
-    names = Array.isArray(parsed)
-      ? parsed.filter((n): n is string => typeof n === 'string' && n.trim() !== '')
-      : []
+    names = Array.isArray(parsed) ? parsed.filter((n): n is string => typeof n === 'string' && n.trim() !== '') : []
   } catch {
     names = []
   }
@@ -352,16 +356,18 @@ export const useGameStore = defineStore('game', {
     // teams, latent with 4).
     ranking: (state) => {
       const sorted = [...state.players].sort((a, b) => b.score.total - a.score.total)
-      return sorted.map((player, i) => ({
-        player,
-        rank: i > 0 && player.score.total === sorted[i - 1].score.total ? 0 : i + 1,
-      })).reduce<{ player: Player; rank: number }[]>((resolved, entry) => {
-        resolved.push({
-          player: entry.player,
-          rank: entry.rank === 0 ? (resolved[resolved.length - 1]?.rank ?? entry.rank) : entry.rank,
-        })
-        return resolved
-      }, [])
+      return sorted
+        .map((player, i) => ({
+          player,
+          rank: i > 0 && player.score.total === sorted[i - 1].score.total ? 0 : i + 1,
+        }))
+        .reduce<{ player: Player; rank: number }[]>((resolved, entry) => {
+          resolved.push({
+            player: entry.player,
+            rank: entry.rank === 0 ? (resolved[resolved.length - 1]?.rank ?? entry.rank) : entry.rank,
+          })
+          return resolved
+        }, [])
     },
     // Correct answers per player, keyed by category. Each history row is
     // stamped with the drawn question's category at score time, so answers
@@ -520,12 +526,7 @@ export const useGameStore = defineStore('game', {
       const player = this.players[index]
       if (!player) return
       const category = this.questions[this.round]?.category
-      analytics.questionAnswered(
-        this.questions[this.round]?.id ?? '',
-        points > 0,
-        this.mode,
-        index + 1,
-      )
+      analytics.questionAnswered(this.questions[this.round]?.id ?? '', points > 0, this.mode, index + 1)
       if (points > 0) {
         player.score.history.push({ correct: true, incorrect: false, category })
         player.score.total += points

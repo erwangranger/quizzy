@@ -38,9 +38,9 @@ describe('share emoji map', () => {
 
 describe('appShareUrl', () => {
   it('pins origin + pathname on the Pages subpath (no dead 404 share)', () => {
-    expect(
-      appShareUrl({ protocol: 'https:', origin: 'https://erwangranger.github.io', pathname: '/quizzy/' }),
-    ).toBe('https://erwangranger.github.io/quizzy/?utm_source=share')
+    expect(appShareUrl({ protocol: 'https:', origin: 'https://erwangranger.github.io', pathname: '/quizzy/' })).toBe(
+      'https://erwangranger.github.io/quizzy/?utm_source=share',
+    )
   })
 
   it('carries neither search nor hash, even on a bank URL (no inline-deck export)', () => {
@@ -57,16 +57,16 @@ describe('appShareUrl', () => {
   })
 
   it('falls back to the production URL on non-https runtimes (Capacitor guard)', () => {
-    expect(
-      appShareUrl({ protocol: 'capacitor:', origin: 'capacitor://localhost', pathname: '/index.html' }),
-    ).toBe('https://erwangranger.github.io/quizzy/?utm_source=share')
+    expect(appShareUrl({ protocol: 'capacitor:', origin: 'capacitor://localhost', pathname: '/index.html' })).toBe(
+      'https://erwangranger.github.io/quizzy/?utm_source=share',
+    )
   })
 
   it('honors a build-time VITE_PUBLIC_APP_URL override on non-https runtimes', () => {
     vi.stubEnv('VITE_PUBLIC_APP_URL', 'https://example.com/app/')
-    expect(
-      appShareUrl({ protocol: 'http:', origin: 'http://localhost:4173', pathname: '/' }),
-    ).toBe('https://example.com/app/?utm_source=share')
+    expect(appShareUrl({ protocol: 'http:', origin: 'http://localhost:4173', pathname: '/' })).toBe(
+      'https://example.com/app/?utm_source=share',
+    )
   })
 })
 

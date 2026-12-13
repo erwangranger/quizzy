@@ -179,10 +179,7 @@ describe('Starter custom deck loader', () => {
   })
 
   it('drops invalid questions but keeps the playable ones, with both messages', async () => {
-    const deck = JSON.stringify([
-      { broken: true },
-      JSON.parse(validDeck)[0],
-    ])
+    const deck = JSON.stringify([{ broken: true }, JSON.parse(validDeck)[0]])
     const wrapper = mount(Starter)
     await expandCustomDeck(wrapper)
 
@@ -294,7 +291,7 @@ describe('Starter custom deck loader', () => {
   })
 
   it('reports a failed file read and still resets the input (#40)', async () => {
-    const store = useGameStore()
+    useGameStore()
     const wrapper = mount(Starter)
     await expandCustomDeck(wrapper)
     const input = wrapper.find('input[type="file"]')
@@ -346,7 +343,9 @@ describe('Starter shipped-bank section', () => {
     },
   ])
 
-  function installFetch(impl: (url: string, init?: { signal?: AbortSignal }) => Promise<Response>): typeof window.fetch {
+  function installFetch(
+    impl: (url: string, init?: { signal?: AbortSignal }) => Promise<Response>,
+  ): typeof window.fetch {
     const original = window.fetch
     Object.defineProperty(window, 'fetch', { configurable: true, value: impl })
     return original
@@ -363,7 +362,14 @@ describe('Starter shipped-bank section', () => {
     await expandCustomDeck(wrapper)
     const panel = wrapper.find('#custom-deck-panel')
     const kids = Array.from(panel.element.children).map((el) => el.className || el.tagName.toLowerCase())
-    expect(kids).toEqual(['custom-lead', 'chips shipped-banks', 'custom-lead', 'custom-file', 'textarea', 'custom-load'])
+    expect(kids).toEqual([
+      'custom-lead',
+      'chips shipped-banks',
+      'custom-lead',
+      'custom-file',
+      'textarea',
+      'custom-load',
+    ])
 
     const names = wrapper.findAll('.shipped-banks button').map((b) => b.text())
     expect(names).toEqual(customQuizzes.map((q) => q.name))

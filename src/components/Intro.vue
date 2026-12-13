@@ -9,4 +9,3 @@
 import Tagline from './Tagline.vue'
 import Starter from './Starter.vue'
 </script>
-

@@ -9,12 +9,25 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
-const CATEGORIES = ['geography', 'history', 'science', 'arts-literature', 'entertainment', 'sports-leisure', 'music', 'food-drink', 'technology', 'recent-news', 'course-materials']
+const CATEGORIES = [
+  'geography',
+  'history',
+  'science',
+  'arts-literature',
+  'entertainment',
+  'sports-leisure',
+  'music',
+  'food-drink',
+  'technology',
+  'recent-news',
+  'course-materials',
+]
 const NEAR_DUPLICATE = 0.8
 
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/
 const HTML_ENTITY = /&[a-zA-Z]+;|&#\d+;|&#x[0-9a-fA-F]+;/
-const MONTH_YEAR = /(January|February|March|April|May|June|July|August|September|October|November|December|janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre) 20\d{2}/
+const MONTH_YEAR =
+  /(January|February|March|April|May|June|July|August|September|October|November|December|janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre) 20\d{2}/
 
 // Normalized token set of a question, for near-duplicate detection
 function tokens(text) {
@@ -80,77 +93,32 @@ export function normalizeForTemplate(text) {
 // which country?" are the same fact and the same clone family.
 export const TEMPLATE_SCHEMAS = {
   'capital-of': {
-    en: [
-      /what is the capital of/,
-      /which city (?:is|was) the capital of/,
-      /is the capital of which/,
-    ],
-    fr: [
-      /quelle est la capitale (?:de|du|des) /,
-      /quelle ville (?:est|etait) la capitale/,
-      /est la capitale de quel/,
-    ],
+    en: [/what is the capital of/, /which city (?:is|was) the capital of/, /is the capital of which/],
+    fr: [/quelle est la capitale (?:de|du|des) /, /quelle ville (?:est|etait) la capitale/, /est la capitale de quel/],
   },
   'river-through-place': {
-    en: [
-      /which river (?:flows|runs|passes) through/,
-      /on the banks of which river/,
-    ],
-    fr: [
-      /(?:quelle riviere|quel fleuve).{0,80}(?:traverse|coule a travers)/,
-    ],
+    en: [/which river (?:flows|runs|passes) through/, /on the banks of which river/],
+    fr: [/(?:quelle riviere|quel fleuve).{0,80}(?:traverse|coule a travers)/],
   },
   'longest-river': {
-    en: [
-      /longest river/,
-      /river is the longest/,
-      /river\s+the longest/,
-    ],
-    fr: [
-      /plus long(?:ue)? (?:fleuve|riviere)/,
-      /(?:fleuve|riviere).{0,140}plus long(?:ue)?/,
-    ],
+    en: [/longest river/, /river is the longest/, /river\s+the longest/],
+    fr: [/plus long(?:ue)? (?:fleuve|riviere)/, /(?:fleuve|riviere).{0,140}plus long(?:ue)?/],
   },
   'element-symbol': {
-    en: [
-      /element.{0,40}\bsymbol\b/,
-      /symbol stands for/,
-      /carries which.{0,25}\bsymbol\b/,
-    ],
-    fr: [
-      /element.{0,40}\bsymbole\b/,
-      /symbole.{0,25}\bdesigne\b/,
-      /porte quel.{0,25}\bsymbole\b/,
-    ],
+    en: [/element.{0,40}\bsymbol\b/, /symbol stands for/, /carries which.{0,25}\bsymbol\b/],
+    fr: [/element.{0,40}\bsymbole\b/, /symbole.{0,25}\bdesigne\b/, /porte quel.{0,25}\bsymbole\b/],
   },
   'keys-of-instrument': {
-    en: [
-      /how many (?:keys|strings) does/,
-      /has how many (?:keys|strings)/,
-    ],
-    fr: [
-      /combien de (?:touches|cordes) (?:compte|possede|a)\b/,
-    ],
+    en: [/how many (?:keys|strings) does/, /has how many (?:keys|strings)/],
+    fr: [/combien de (?:touches|cordes) (?:compte|possede|a)\b/],
   },
   'who-painted': {
-    en: [
-      /who painted/,
-      /(?:painter|surrealist) painted/,
-    ],
-    fr: [
-      /qui a peint/,
-      /peintre.{0,40}a peint/,
-    ],
+    en: [/who painted/, /(?:painter|surrealist) painted/],
+    fr: [/qui a peint/, /peintre.{0,40}a peint/],
   },
   'who-wrote': {
-    en: [
-      /who wrote/,
-      /(?:playwright|poet|author) wrote/,
-    ],
-    fr: [
-      /qui a ecrit/,
-      /(?:poete|auteur|dramaturge|ecrivain|romancier).{0,50}a ecrit/,
-    ],
+    en: [/who wrote/, /(?:playwright|poet|author) wrote/],
+    fr: [/qui a ecrit/, /(?:poete|auteur|dramaturge|ecrivain|romancier).{0,50}a ecrit/],
   },
 }
 
@@ -181,7 +149,11 @@ function parseTemplateBudgets(parsed) {
     }
     if (key === '_default') continue
     const [schema, category, lang] = key.split('|')
-    if (!Object.hasOwn(TEMPLATE_SCHEMAS, schema ?? '') || !CATEGORIES.includes(category) || (lang !== 'en' && lang !== 'fr')) {
+    if (
+      !Object.hasOwn(TEMPLATE_SCHEMAS, schema ?? '') ||
+      !CATEGORIES.includes(category) ||
+      (lang !== 'en' && lang !== 'fr')
+    ) {
       return { error: `"${key}" is not a schema|category|lang cell of the template registry` }
     }
     budgets.set(key, value)
@@ -264,21 +236,27 @@ export function validateQuestionFiles(entries, { templateBudgets } = {}) {
       if (q.origin === 'claude' && !/^news-\d{8}-\d{2}$/.test(q.id ?? '') && !/^[a-z-]+-\d{4}$/.test(q.id ?? '')) {
         fail(path, id, `claude id must match <category-prefix>-<4 digits> or news-YYYYMMDD-<nn>, got "${q.id}"`)
       }
-      if (prefix === 'news' && q.origin !== 'claude') fail(path, id, 'news- ids are reserved for claude-origin questions')
+      if (prefix === 'news' && q.origin !== 'claude')
+        fail(path, id, 'news- ids are reserved for claude-origin questions')
 
       if (q.lang !== 'en' && q.lang !== 'fr') fail(path, id, `lang must be "en" or "fr", got ${JSON.stringify(q.lang)}`)
-      if (!CATEGORIES.includes(q.category)) fail(path, id, `category must be one of ${CATEGORIES.join(', ')}, got ${JSON.stringify(q.category)}`)
-      if (![1, 2, 3].includes(q.difficulty)) fail(path, id, `difficulty must be 1, 2 or 3, got ${JSON.stringify(q.difficulty)}`)
+      if (!CATEGORIES.includes(q.category))
+        fail(path, id, `category must be one of ${CATEGORIES.join(', ')}, got ${JSON.stringify(q.category)}`)
+      if (![1, 2, 3].includes(q.difficulty))
+        fail(path, id, `difficulty must be 1, 2 or 3, got ${JSON.stringify(q.difficulty)}`)
 
-      if (typeof q.question !== 'string' || q.question.trim().length === 0) fail(path, id, 'question must be a non-empty string')
+      if (typeof q.question !== 'string' || q.question.trim().length === 0)
+        fail(path, id, 'question must be a non-empty string')
       else if (HTML_ENTITY.test(q.question)) fail(path, id, 'question must be plain text without HTML entities')
 
-      if (typeof q.correct_answer !== 'string' || q.correct_answer.trim().length === 0) fail(path, id, 'correct_answer must be a non-empty string')
+      if (typeof q.correct_answer !== 'string' || q.correct_answer.trim().length === 0)
+        fail(path, id, 'correct_answer must be a non-empty string')
       if (!Array.isArray(q.incorrect_answers) || q.incorrect_answers.length !== 4) {
         fail(path, id, 'incorrect_answers must have exactly 4 items')
       } else {
         for (const wrong of q.incorrect_answers) {
-          if (typeof wrong !== 'string' || wrong.trim().length === 0) fail(path, id, 'incorrect_answers items must be non-empty strings')
+          if (typeof wrong !== 'string' || wrong.trim().length === 0)
+            fail(path, id, 'incorrect_answers items must be non-empty strings')
           if (wrong === q.correct_answer) fail(path, id, `incorrect answer equals correct answer: "${wrong}"`)
         }
         // 4 distinct distractors: two identical strings render as identical
@@ -286,7 +264,8 @@ export function validateQuestionFiles(entries, { templateBudgets } = {}) {
         // Type problems are already reported above.
         if (q.incorrect_answers.every((wrong) => typeof wrong === 'string')) {
           const distinct = new Set(q.incorrect_answers.map((wrong) => wrong.trim()))
-          if (distinct.size !== 4) fail(path, id, `incorrect_answers must be 4 distinct values (found ${distinct.size} distinct after trim)`)
+          if (distinct.size !== 4)
+            fail(path, id, `incorrect_answers must be 4 distinct values (found ${distinct.size} distinct after trim)`)
         }
       }
 
@@ -312,14 +291,16 @@ export function validateQuestionFiles(entries, { templateBudgets } = {}) {
       }
 
       if (q.category === 'recent-news') {
-        if (q.source_url === null || q.source_url === undefined) fail(path, id, 'recent-news questions require a non-null source_url')
+        if (q.source_url === null || q.source_url === undefined)
+          fail(path, id, 'recent-news questions require a non-null source_url')
         if (!q.as_of) fail(path, id, 'recent-news questions require as_of')
         if (typeof q.question === 'string' && !MONTH_YEAR.test(q.question)) {
           fail(path, id, 'recent-news question text must be date-anchored (e.g. "In September 2026, ...")')
         }
       }
 
-      if (q.origin !== 'human' && q.origin !== 'claude') fail(path, id, `origin must be "human" or "claude", got ${JSON.stringify(q.origin)}`)
+      if (q.origin !== 'human' && q.origin !== 'claude')
+        fail(path, id, `origin must be "human" or "claude", got ${JSON.stringify(q.origin)}`)
       if (typeof q.reviewed !== 'boolean') fail(path, id, 'reviewed must be a boolean')
     })
 
@@ -351,7 +332,11 @@ export function validateQuestionFiles(entries, { templateBudgets } = {}) {
     }
   }
 
-  const templateQuestions = templateBudgetGate(entries, fail, templateBudgets !== undefined ? parseTemplateBudgets(templateBudgets) : loadTemplateBudgets())
+  const templateQuestions = templateBudgetGate(
+    entries,
+    fail,
+    templateBudgets !== undefined ? parseTemplateBudgets(templateBudgets) : loadTemplateBudgets(),
+  )
   return { errors, warnings, seenIds, seenTexts, questionCount, templateQuestions }
 }
 
@@ -381,10 +366,15 @@ function templateBudgetGate(entries, fail, parsedBudgets) {
     })
   }
   for (const cell of cells.values()) {
-    const budget = parsedBudgets.budgets.get(`${cell.schema}|${cell.category}|${cell.lang}`) ?? parsedBudgets.defaultBudget
+    const budget =
+      parsedBudgets.budgets.get(`${cell.schema}|${cell.category}|${cell.lang}`) ?? parsedBudgets.defaultBudget
     for (let i = budget; i < cell.used.length; i++) {
       const { path, id } = cell.used[i]
-      fail(path, id, `template budget exceeded for '${cell.schema}' in ${cell.category}/${cell.lang} (${cell.used.length}/${budget} used): rephrase with a different fact schema, or raise the budget in scripts/template-budgets.json and justify it in the PR body.`)
+      fail(
+        path,
+        id,
+        `template budget exceeded for '${cell.schema}' in ${cell.category}/${cell.lang} (${cell.used.length}/${budget} used): rephrase with a different fact schema, or raise the budget in scripts/template-budgets.json and justify it in the PR body.`,
+      )
     }
   }
   return templateQuestions
@@ -426,7 +416,11 @@ export function gateLauncherBanks({ seenIds, seenTexts, fail, log }) {
     const source = readFileSync(LAUNCHER_SOURCE, 'utf8')
     const list = source.match(/const customQuizzes = \[([\s\S]*?)\n\]/)
     if (!list) {
-      fail(LAUNCHER_SOURCE, null, 'customQuizzes list not found in src/shippedBanks.ts; the launcher is the gate input, do not bypass it')
+      fail(
+        LAUNCHER_SOURCE,
+        null,
+        'customQuizzes list not found in src/shippedBanks.ts; the launcher is the gate input, do not bypass it',
+      )
     } else {
       const launched = [...list[1].matchAll(/\{\s*name:\s*'([^']+)',\s*file:\s*'([^']+)'\s*\}/g)].map((m) => m[2])
       if (launched.length === 0) fail(LAUNCHER_SOURCE, null, 'customQuizzes list parsed but empty')
@@ -456,14 +450,21 @@ export function gateLauncherBanks({ seenIds, seenTexts, fail, log }) {
           const id = typeof q.id === 'string' ? q.id : `(index ${i})`
           launcherQuestions++
           if (!Array.isArray(q.incorrect_answers) || q.incorrect_answers.length !== 4) {
-            fail(file, id, `incorrect_answers must have exactly 4 items, found ${Array.isArray(q.incorrect_answers) ? q.incorrect_answers.length : typeof q.incorrect_answers}`)
+            fail(
+              file,
+              id,
+              `incorrect_answers must have exactly 4 items, found ${Array.isArray(q.incorrect_answers) ? q.incorrect_answers.length : typeof q.incorrect_answers}`,
+            )
           } else {
             for (const wrong of q.incorrect_answers) {
-              if (typeof wrong === 'string' && /\r|\n/.test(wrong)) fail(file, id, 'options must be single-line (no newlines)')
+              if (typeof wrong === 'string' && /\r|\n/.test(wrong))
+                fail(file, id, 'options must be single-line (no newlines)')
             }
           }
-          if (typeof q.correct_answer === 'string' && /\r|\n/.test(q.correct_answer)) fail(file, id, 'options must be single-line (no newlines)')
-          if (![1, 2, 3].includes(q.difficulty)) fail(file, id, `difficulty must be 1, 2 or 3, got ${JSON.stringify(q.difficulty)}`)
+          if (typeof q.correct_answer === 'string' && /\r|\n/.test(q.correct_answer))
+            fail(file, id, 'options must be single-line (no newlines)')
+          if (![1, 2, 3].includes(q.difficulty))
+            fail(file, id, `difficulty must be 1, 2 or 3, got ${JSON.stringify(q.difficulty)}`)
           if (!SOURCE_EXEMPT.has(file) && (typeof q.source_url !== 'string' || !/^https?:\/\//.test(q.source_url))) {
             fail(file, id, `source_url must be an absolute http(s) URL, got ${JSON.stringify(q.source_url ?? null)}`)
           }
@@ -477,12 +478,18 @@ export function gateLauncherBanks({ seenIds, seenTexts, fail, log }) {
             else seenIds.set(q.id, file)
           }
         })
-        log(`Launcher bank ${file}: gated ${data.length} question(s)${SOURCE_EXEMPT.has(file) ? ' (source_url exempt)' : ''}`)
+        log(
+          `Launcher bank ${file}: gated ${data.length} question(s)${SOURCE_EXEMPT.has(file) ? ' (source_url exempt)' : ''}`,
+        )
       }
       for (const f of jsonFiles(PUBLIC_DIR)) {
         const base = f.split('/').pop()
         if (!launched.includes(base)) {
-          fail(f, null, 'shipped in public/ but not launched in About.vue; add it to customQuizzes or move it out of public/')
+          fail(
+            f,
+            null,
+            'shipped in public/ but not launched in About.vue; add it to customQuizzes or move it out of public/',
+          )
         }
       }
     }

@@ -11,11 +11,7 @@
            marks pills and the tally carry names; this strip must too).
            Solo keeps no label: one row, nothing to tell apart. -->
       <span v-if="store.players.length > 1" class="who">{{ player.name }}</span>
-      <i
-      class="droplet"
-      v-for="(drop, i) in quantity"
-      :key="i"
-      :class="player.score.history[i]"></i>
+      <i class="droplet" v-for="(drop, i) in quantity" :key="i" :class="player.score.history[i]"></i>
     </div>
   </div>
 </template>

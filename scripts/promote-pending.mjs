@@ -35,16 +35,34 @@ const VALIDATOR = fileURLToPath(new URL('./validate-questions.mjs', import.meta.
 const PENDING_DIR = join('questions', 'pending')
 const BANKS = {
   'recent-news': { en: join('questions', 'recent-news.json'), fr: join('questions', 'fr-recent-news.json') },
-  'course-materials': { en: join('questions', 'course-materials_en.json'), fr: join('questions', 'course-materials_fr.json') },
-  'music': { en: join('questions', 'general-knowledge_en.json'), fr: join('questions', 'general-knowledge_fr.json') },
-  'food-drink': { en: join('questions', 'general-knowledge_en.json'), fr: join('questions', 'general-knowledge_fr.json') },
-  'technology': { en: join('questions', 'general-knowledge_en.json'), fr: join('questions', 'general-knowledge_fr.json') },
-  'science': { en: join('questions', 'general-knowledge_en.json'), fr: join('questions', 'general-knowledge_fr.json') },
-  'arts-literature': { en: join('questions', 'general-knowledge_en.json'), fr: join('questions', 'general-knowledge_fr.json') },
-  'entertainment': { en: join('questions', 'general-knowledge_en.json'), fr: join('questions', 'general-knowledge_fr.json') },
-  'sports-leisure': { en: join('questions', 'general-knowledge_en.json'), fr: join('questions', 'general-knowledge_fr.json') },
-  'geography': { en: join('questions', 'general-knowledge_en.json'), fr: join('questions', 'general-knowledge_fr.json') },
-  'history': { en: join('questions', 'general-knowledge_en.json'), fr: join('questions', 'general-knowledge_fr.json') },
+  'course-materials': {
+    en: join('questions', 'course-materials_en.json'),
+    fr: join('questions', 'course-materials_fr.json'),
+  },
+  music: { en: join('questions', 'general-knowledge_en.json'), fr: join('questions', 'general-knowledge_fr.json') },
+  'food-drink': {
+    en: join('questions', 'general-knowledge_en.json'),
+    fr: join('questions', 'general-knowledge_fr.json'),
+  },
+  technology: {
+    en: join('questions', 'general-knowledge_en.json'),
+    fr: join('questions', 'general-knowledge_fr.json'),
+  },
+  science: { en: join('questions', 'general-knowledge_en.json'), fr: join('questions', 'general-knowledge_fr.json') },
+  'arts-literature': {
+    en: join('questions', 'general-knowledge_en.json'),
+    fr: join('questions', 'general-knowledge_fr.json'),
+  },
+  entertainment: {
+    en: join('questions', 'general-knowledge_en.json'),
+    fr: join('questions', 'general-knowledge_fr.json'),
+  },
+  'sports-leisure': {
+    en: join('questions', 'general-knowledge_en.json'),
+    fr: join('questions', 'general-knowledge_fr.json'),
+  },
+  geography: { en: join('questions', 'general-knowledge_en.json'), fr: join('questions', 'general-knowledge_fr.json') },
+  history: { en: join('questions', 'general-knowledge_en.json'), fr: join('questions', 'general-knowledge_fr.json') },
 }
 
 if (!existsSync(PENDING_DIR)) {
@@ -107,7 +125,9 @@ if (noDest.length > 0) {
     console.error(`  ${file} [${q.id}]: category ${JSON.stringify(q.category)} lang ${JSON.stringify(q.lang)}`)
   }
   console.error('Aborting before any disk write: questions/pending/ and the bank files are unchanged.')
-  console.error('Add the missing category/lang to BANKS in scripts/promote-pending.mjs (or fix the question), then re-run.')
+  console.error(
+    'Add the missing category/lang to BANKS in scripts/promote-pending.mjs (or fix the question), then re-run.',
+  )
   process.exit(1)
 }
 
@@ -186,16 +206,21 @@ if (existsSync(PENDING_DIR) && readdirSync(PENDING_DIR).length === 0) rmSync(PEN
 for (const file of pendingFiles) {
   const { promoted: p, kept, total } = perFile.get(file)
   if (kept.length === 0) console.log(`  ${file}: ${p.length}/${total} promoted, file deleted`)
-  else console.log(`  ${file}: ${p.length}/${total} promoted, ${kept.length} kept in questions/pending/ (awaiting review)`)
+  else
+    console.log(`  ${file}: ${p.length}/${total} promoted, ${kept.length} kept in questions/pending/ (awaiting review)`)
 }
-console.log(`Promoted ${promoted} reviewed question(s), kept ${keptTotal} unreviewed in questions/pending/ (deleted ${deletedFiles} file(s), rewrote ${rewrittenFiles}).`)
+console.log(
+  `Promoted ${promoted} reviewed question(s), kept ${keptTotal} unreviewed in questions/pending/ (deleted ${deletedFiles} file(s), rewrote ${rewrittenFiles}).`,
+)
 
 // Accounting gate: every parsed question must be either promoted into a bank
 // or kept in its pending file. This is unreachable by construction; if it
 // ever fires, the bookkeeping above is broken and the tree must be checked
 // against git before anything else happens.
 if (promoted + keptTotal !== parsedTotal) {
-  console.error(`FATAL: accounting mismatch: ${parsedTotal} parsed, ${promoted} promoted, ${keptTotal} kept — ${parsedTotal - promoted - keptTotal} unaccounted for. Verify questions/pending/ and the bank files against git before continuing.`)
+  console.error(
+    `FATAL: accounting mismatch: ${parsedTotal} parsed, ${promoted} promoted, ${keptTotal} kept — ${parsedTotal - promoted - keptTotal} unaccounted for. Verify questions/pending/ and the bank files against git before continuing.`,
+  )
   process.exit(1)
 }
 

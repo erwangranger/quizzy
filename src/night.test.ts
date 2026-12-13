@@ -83,7 +83,7 @@ describe('recordGame', () => {
   })
 
   it('keys by entry index: same-name teams never collide or merge', () => {
-    const night = recordGame([
+    recordGame([
       { name: 'Team X', total: 3 },
       { name: 'Team X', total: 7 },
     ])

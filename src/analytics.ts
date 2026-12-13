@@ -38,6 +38,7 @@ function load(): void {
   // gtm.js treats Arguments-form entries as gtag commands and silently
   // ignores array-form ones (events never reach Google).
   w.gtag = function gtag(this: unknown[]) {
+    // eslint-disable-next-line prefer-rest-params -- MUST be the arguments object (see note above)
     w.dataLayer!.push(arguments as unknown as unknown[])
   }
   w.gtag('js', new Date())
@@ -167,12 +168,7 @@ function questionShown(questionId: string, category: string): void {
 // per recorded choice. Solo: one event. Identifies the player by seat
 // number (1-4), never by name: names are free text users type on the
 // device and must not leave it.
-function questionAnswered(
-  questionId: string,
-  correct: boolean,
-  mode: string,
-  playerSeat?: number,
-): void {
+function questionAnswered(questionId: string, correct: boolean, mode: string, playerSeat?: number): void {
   event(EVENTS.questionAnswered, {
     [PARAMS.questionId]: clampQuestionId(questionId),
     [PARAMS.correct]: correct,

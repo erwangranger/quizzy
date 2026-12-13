@@ -46,14 +46,11 @@ type GateDocument = {
 // check(). A CSS-registered face may carry its family quoted (Google's
 // @font-face uses 'Material Icons'), so strip quotes before matching.
 const iconFaceLoaded = (fonts: GateFontSet): boolean =>
-  [...fonts].some(
-    (face) => face.family.replace(/["']/g, '') === ICON_FAMILY && face.status === 'loaded',
-  )
+  [...fonts].some((face) => face.family.replace(/["']/g, '') === ICON_FAMILY && face.status === 'loaded')
 
 export async function revealIconsWhenReady(
   doc: GateDocument,
-  pause: (ms: number) => Promise<void> = (ms) =>
-    new Promise<void>((resolve) => setTimeout(resolve, ms)),
+  pause: (ms: number) => Promise<void> = (ms) => new Promise<void>((resolve) => setTimeout(resolve, ms)),
 ): Promise<void> {
   const reveal = () => doc.documentElement.classList.add('icons-ready')
   const fonts = doc.fonts

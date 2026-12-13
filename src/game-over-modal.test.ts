@@ -230,9 +230,7 @@ describe('game-over modal Escape', () => {
     expect(store.aboutShow).toBe(false)
     // Scores cleared, roster kept (Main Menu keeps the play-mode setup)
     expect(store.players).toHaveLength(store.setup.players)
-    expect(
-      store.players.every((p) => p.score.history.length === 0 && p.score.total === 0),
-    ).toBe(true)
+    expect(store.players.every((p) => p.score.history.length === 0 && p.score.total === 0)).toBe(true)
   })
 
   it('is a dismiss, not New Game / Rematch: no fresh game is drawn', async () => {
@@ -403,17 +401,13 @@ describe('game-over modal night standings', () => {
     await wrapper.find('.night').find('button').trigger('click')
     await flushPromises()
 
-    expect(wrapper.find('.night').text()).toContain(
-      t('gameover.night.champion', { names: 'Anna & Bob' }),
-    )
+    expect(wrapper.find('.night').text()).toContain(t('gameover.night.champion', { names: 'Anna & Bob' }))
   })
 
   it('modal New Game discards the night without crowning', async () => {
     const store = await multiplayerNightOver()
     const wrapper = mount(GameOverModal, { attachTo: document.body })
-    const newGame = wrapper
-      .findAll('button')
-      .find((b) => b.text() === t('gameover.newGame'))
+    const newGame = wrapper.findAll('button').find((b) => b.text() === t('gameover.newGame'))
     expect(newGame).toBeDefined()
     await newGame!.trigger('click')
     await flushPromises()
@@ -456,10 +450,7 @@ describe('game-over modal night standings', () => {
     expect(wrapper.find('.night').exists()).toBe(false)
     expect(wrapper.text()).not.toContain(t('gameover.night.standings'))
     expect(wrapper.text()).not.toContain(t('gameover.night.end'))
-    expect(wrapper.findAll('button').map((b) => b.text())).toEqual([
-      t('share.button'),
-      t('gameover.newGame'),
-    ])
+    expect(wrapper.findAll('button').map((b) => b.text())).toEqual([t('share.button'), t('gameover.newGame')])
   })
 
   it('solo game-over hides the night block even with a live session in state', async () => {
@@ -472,10 +463,7 @@ describe('game-over modal night standings', () => {
     ])
     const wrapper = mount(GameOverModal, { attachTo: document.body })
     expect(wrapper.find('.night').exists()).toBe(false)
-    expect(wrapper.findAll('button').map((b) => b.text())).toEqual([
-      t('share.button'),
-      t('gameover.newGame'),
-    ])
+    expect(wrapper.findAll('button').map((b) => b.text())).toEqual([t('share.button'), t('gameover.newGame')])
   })
 })
 
@@ -535,9 +523,7 @@ describe('game-over modal share card', () => {
     const store = await soloAnsweredOver()
     store.setup.weightByDifficulty = true
     const wrapper = mount(GameOverModal, { attachTo: document.body })
-    expect(wrapper.find('.share-score').text()).toBe(
-      t('gameover.points', { points: store.players[0].score.total }),
-    )
+    expect(wrapper.find('.share-score').text()).toBe(t('gameover.points', { points: store.players[0].score.total }))
   })
 
   it('multiplayer card: plain repeated ranks, points, correct counts, tied-game line', async () => {
@@ -638,9 +624,7 @@ describe('game-over modal share card', () => {
     await flushPromises()
 
     expect(writeText).toHaveBeenCalledTimes(1)
-    expect(writeText.mock.calls[0][0]).toContain(
-      'https://erwangranger.github.io/quizzy/?utm_source=share',
-    )
+    expect(writeText.mock.calls[0][0]).toContain('https://erwangranger.github.io/quizzy/?utm_source=share')
     expect(btn.classes()).toContain('is-copied')
     expect(btn.text()).toBe(t('share.copied'))
 
@@ -653,10 +637,7 @@ describe('game-over modal share card', () => {
 
   it('clipboard refused: selectable text block, no Copied state, text_fallback event', async () => {
     await soloAnsweredOver()
-    stubNavigator(
-      'clipboard',
-      { writeText: vi.fn().mockRejectedValue(new DOMException('denied', 'NotAllowedError')) },
-    )
+    stubNavigator('clipboard', { writeText: vi.fn().mockRejectedValue(new DOMException('denied', 'NotAllowedError')) })
     const spy = vi.spyOn(analytics, 'shareTapped')
     const wrapper = mount(GameOverModal, { attachTo: document.body })
     await wrapper.find('.share-btn').trigger('click')
@@ -706,9 +687,7 @@ describe('game-over modal share card', () => {
   it('a double-tap while the first attempt is in flight fires exactly one event', async () => {
     await soloAnsweredOver()
     let resolveWrite: () => void = () => {}
-    const writeText = vi
-      .fn()
-      .mockImplementation(() => new Promise<void>((resolve) => (resolveWrite = resolve)))
+    const writeText = vi.fn().mockImplementation(() => new Promise<void>((resolve) => (resolveWrite = resolve)))
     stubNavigator('clipboard', { writeText })
     const spy = vi.spyOn(analytics, 'shareTapped')
     const wrapper = mount(GameOverModal, { attachTo: document.body })

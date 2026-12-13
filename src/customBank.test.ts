@@ -16,7 +16,6 @@ import {
 } from './customBank'
 import { drawQuestions, loadAllQuestions, getCategories } from './questions/questionBank'
 import { bundledPoolIndex } from './questions/bundled'
-import type { Question } from './questions/schema'
 
 // jsdom localStorage needs --localstorage-file; provide an in-memory mock so
 // seen-question tracking is deterministic in tests. Assigned directly on the
@@ -115,7 +114,11 @@ describe('normalizeCustomBank', () => {
   })
 
   it('drops invalid items with an error each, keeps the rest', () => {
-    const { questions, errors } = normalizeCustomBank([bankQuestion(), 'not an object', bankQuestion({ incorrect_answers: [] })])
+    const { questions, errors } = normalizeCustomBank([
+      bankQuestion(),
+      'not an object',
+      bankQuestion({ incorrect_answers: [] }),
+    ])
     expect(questions).toHaveLength(1)
     expect(errors).toHaveLength(2)
   })
@@ -312,7 +315,11 @@ describe('custom bank integration', () => {
   })
 
   it('presetSetup picks the bank language, custom category and a fitting count', () => {
-    const bank = normalizeCustomBank([bankQuestion(), bankQuestion({ lang: 'fr', question: 'En fr ?' }), bankQuestion({ question: 'Third?' })]).questions
+    const bank = normalizeCustomBank([
+      bankQuestion(),
+      bankQuestion({ lang: 'fr', question: 'En fr ?' }),
+      bankQuestion({ question: 'Third?' }),
+    ]).questions
     // Only the 2 en questions are drawable under the en preset; the fr one
     // must not inflate the count (#40).
     expect(presetSetup(bank)).toEqual({ lang: 'en', categories: ['custom'], count: 2 })
@@ -331,7 +338,9 @@ describe('custom bank integration', () => {
   })
 
   it('presetSetup still caps the count at 10 within one language', () => {
-    const bank = normalizeCustomBank(Array.from({ length: 12 }, (_, i) => bankQuestion({ question: `Question ${i}?` }))).questions
+    const bank = normalizeCustomBank(
+      Array.from({ length: 12 }, (_, i) => bankQuestion({ question: `Question ${i}?` })),
+    ).questions
     expect(presetSetup(bank)).toEqual({ lang: 'en', categories: ['custom'], count: 10 })
   })
 
@@ -345,7 +354,11 @@ describe('custom bank integration', () => {
   })
 
   it('draws from the custom category once set', () => {
-    const bank = normalizeCustomBank([bankQuestion(), bankQuestion({ question: 'Second?' }), bankQuestion({ question: 'Third?' })]).questions
+    const bank = normalizeCustomBank([
+      bankQuestion(),
+      bankQuestion({ question: 'Second?' }),
+      bankQuestion({ question: 'Third?' }),
+    ]).questions
     setCustomBank(bank)
     const { questions } = drawQuestions({ lang: 'en', categories: ['custom'], count: 2 })
     expect(questions).toHaveLength(2)
@@ -371,7 +384,20 @@ describe('custom bank integration', () => {
     const bank = normalizeCustomBank([bankQuestion()]).questions
     const keys = Object.keys(bank[0]).sort()
     expect(keys).toEqual(
-      ['as_of', 'category', 'correct_answer', 'difficulty', 'explanation', 'id', 'incorrect_answers', 'lang', 'origin', 'question', 'reviewed', 'source_url'].sort(),
+      [
+        'as_of',
+        'category',
+        'correct_answer',
+        'difficulty',
+        'explanation',
+        'id',
+        'incorrect_answers',
+        'lang',
+        'origin',
+        'question',
+        'reviewed',
+        'source_url',
+      ].sort(),
     )
   })
 })
@@ -416,7 +442,10 @@ describe('custom-bank collisions with the bundled pool (#44)', () => {
   it('loadCustomBankText feeds the bundled pool in: colliding items are dropped with an error line', () => {
     const bundled = loadAllQuestions()[0]
     const result = loadCustomBankText(
-      JSON.stringify([bankQuestion({ id: bundled.id }), bankQuestion({ id: 'own-0001', question: 'Entirely fresh ask?' })]),
+      JSON.stringify([
+        bankQuestion({ id: bundled.id }),
+        bankQuestion({ id: 'own-0001', question: 'Entirely fresh ask?' }),
+      ]),
       'collide.json',
     )
     expect(result.questions).toHaveLength(1)

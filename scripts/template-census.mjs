@@ -26,7 +26,7 @@
 import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { TEMPLATE_SCHEMAS, matchTemplateSchema } from './question-validation.mjs'
+import { matchTemplateSchema } from './question-validation.mjs'
 
 const SCRIPT_DIR = dirname(fileURLToPath(import.meta.url))
 const REPO_ROOT = join(SCRIPT_DIR, '..')
@@ -67,7 +67,9 @@ for (const path of files) {
     process.exit(1)
   }
   if (!Array.isArray(data)) {
-    console.error(`template census: ${path} is not an array of question objects — fix the tree before running the census`)
+    console.error(
+      `template census: ${path} is not an array of question objects — fix the tree before running the census`,
+    )
     process.exit(1)
   }
   for (const q of data) questions.push({ file: path, ...q })
@@ -98,8 +100,12 @@ for (const q of questions) {
 const cellKeys = [...rawCells.keys()].sort()
 const pad = (s, n) => (s + ' '.repeat(n)).slice(0, n)
 console.log(`template census — scope: questions/*.json + questions/pending/*.json`)
-console.log(`files: ${files.length}, questions: ${questions.length}, templated: ${templatedTotal} (${questions.length ? ((100 * templatedTotal) / questions.length).toFixed(1) : '0.0'}%)\n`)
-console.log(`${pad('category', 17)} ${pad('lang', 4)} ${pad('raw', 5)} ${pad('templ', 6)} ${pad('share', 7)} per-schema counts / largest single-schema share`)
+console.log(
+  `files: ${files.length}, questions: ${questions.length}, templated: ${templatedTotal} (${questions.length ? ((100 * templatedTotal) / questions.length).toFixed(1) : '0.0'}%)\n`,
+)
+console.log(
+  `${pad('category', 17)} ${pad('lang', 4)} ${pad('raw', 5)} ${pad('templ', 6)} ${pad('share', 7)} per-schema counts / largest single-schema share`,
+)
 const tripWires = []
 for (const key of cellKeys) {
   const [category, lang] = key.split('|')
@@ -115,9 +121,13 @@ for (const key of cellKeys) {
   const detail = schemaCounts.length
     ? `${schemaCounts.map((s) => `${s.schema}=${s.n}`).join(', ')} / largest ${largest.schema} ${(100 * largestShare).toFixed(1)}%`
     : '-'
-  console.log(`${pad(category, 17)} ${pad(lang, 4)} ${pad(String(raw), 5)} ${pad(String(templated), 6)} ${pad(`${(100 * share).toFixed(1)}%`, 7)} ${detail}`)
+  console.log(
+    `${pad(category, 17)} ${pad(lang, 4)} ${pad(String(raw), 5)} ${pad(String(templated), 6)} ${pad(`${(100 * share).toFixed(1)}%`, 7)} ${detail}`,
+  )
   if (largest && largestShare >= TRIP_WIRE_SHARE) {
-    tripWires.push(`  ${category}/${lang}: ${largest.schema} ${largest.n}/${raw} = ${(100 * largestShare).toFixed(1)}% (>= 15%)`)
+    tripWires.push(
+      `  ${category}/${lang}: ${largest.schema} ${largest.n}/${raw} = ${(100 * largestShare).toFixed(1)}% (>= 15%)`,
+    )
   }
 }
 console.log('')
@@ -153,7 +163,9 @@ const budgets = { _default: DEFAULT_BUDGET }
 for (const [key, n] of budgetLines) budgets[key] = n
 writeFileSync(BUDGETS_PATH, JSON.stringify(budgets, null, 2) + '\n')
 
-console.log(`\nbudgets written to scripts/template-budgets.json: ${budgetLines.length} cell(s) + _default=${DEFAULT_BUDGET}`)
+console.log(
+  `\nbudgets written to scripts/template-budgets.json: ${budgetLines.length} cell(s) + _default=${DEFAULT_BUDGET}`,
+)
 if (raised.length > 0) {
   console.log(`BUDGET RAISED — zero-growth violation unless justified in the PR body:`)
   for (const line of raised) console.log(line)
