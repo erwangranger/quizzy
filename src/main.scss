@@ -9,7 +9,10 @@ body {
   color: var(--c-ink);
   display: flex;
   font-family: 'Quicksand', sans-serif;
+  // 100vh stays as the fallback for engines without dvh; the declaration
+  // after it tracks the real viewport (collapsed browser UI, installed PWA).
   height: 100vh;
+  height: 100dvh;
   justify-content: center;
   text-align: center;
 }
