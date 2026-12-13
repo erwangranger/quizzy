@@ -30,7 +30,7 @@ The whole flow, from setup to game over, as it looks on a phone:
 2. **Weight by Difficulty** *(optional)* — tick this to make harder questions worth more points. Left off, every question scores the same.
 3. **Pick a language** — English (`en`) or French (`fr`).
 4. **Pick a difficulty** *(optional)* — Easy, Medium, or Hard draws only that difficulty; leave it on **Any** for a mix.
-5. **Pick a category**: Geography, History, Science, Arts & Literature, Entertainment, Sports & Leisure, Music, Food & Drink, Technology, or Recent News. The chip list is derived from the shipped banks, so it differs a little by language: English shows 10 chips, French adds Course materials (11).
+5. **Pick a category**: Geography, History, Science, Arts & Literature, Entertainment, Sports & Leisure, Music, Food & Drink, Technology, or Recent News. A chip appears only when the category can fill the largest offered game length (20 questions) in the chosen language, so the chip list is derived from the shipped banks and differs a little by language: English shows 10 chips, and French shows the same 10 (its Course materials worked example holds 6 questions, under the bar).
 6. **Pick how many questions** — 5, 10, 15, or 20.
 7. Hit **Start** and answer the questions. Not sure about one? **Skip** it — no penalty, it just moves on.
 8. At the end, check your score and start another round, or head back to the menu.
@@ -69,7 +69,7 @@ npm install
 npm run dev                       # dev server
 npm test                          # unit tests
 npm run validate:questions        # validate question files (incl. questions/pending/)
-npm run promote:pending           # move reviewed pending questions into their shipped banks (news, course materials)
+npm run promote:pending           # move reviewed pending questions into their shipped banks (news, course materials, general knowledge)
 npm run build && npm run preview  # production build + local preview
 ```
 The site deploys to GitHub Pages automatically on every push to `main`.
@@ -83,14 +83,12 @@ Two copies of this repo are kept in step by hand (they are not automatic mirrors
 | `origin` | GitHub (`erwangranger/quizzy`) | Release line: `main`, tags, release-please, GitHub Pages deploy. |
 | `gitea` | Gitea (`hermes/quizzy` on the instance in `GITEA_URL`) | Working line: where the weekly news and course-material PRs land and get auto-merged on green CI. |
 
-`upstream` is the original `Splode/open-trivia-app` fork source and is read-only for reference.
-
 ```bash
 git remote add gitea "$GITEA_URL/hermes/quizzy.git"   # once, if gitea isn't already configured
 git fetch origin && git fetch gitea
 ```
 
-The two `main`s descend from the Gitea history, not from the squashed GitHub import. The shared commit graph runs up to `3dc4eb2` (the merge base). From there, Gitea `main` continues with Gitea-merged fixes (e.g. PR #120). GitHub `main` does not: it merges `27ea54e` (`Import/gitea main (#34)`, parent `581aadd`, a squashed copy of the then-current Gitea tree) into the release line — `8bf0b9b` (release 0.8.0, parented on `3dc4eb2`) merged with `27ea54e` in `26958e4`, which GitHub PR #35 (`d7dd285`) merged into `main`. So GitHub `main` does carry the Gitea graph, but also the redundant squashed import as a merge parent and the release-please line (0.8.0+, tag `quizzy-v0.8.0`); Gitea `main` carries the Gitea-side fixes that haven't reached GitHub. Neither `main` fast-forwards onto the other. Before syncing, compare `git log origin/main..gitea/main` and `git log gitea/main..origin/main` to see what is missing on each side. Cherry-pick or merge by change; never replay one history onto the other.
+The two `main`s descend from the Gitea history, not from the squashed GitHub import. The shared commit graph runs up to `3dc4eb2` (the merge base). Both `main`s carry the Gitea-merged code changes (the PR #120 About fix reached GitHub via cherry-pick, keeping the Gitea PR number in the changelog). What differs is release artifacts and process: GitHub `main` additionally carries the squashed `Import/gitea main (#34)` commit as a redundant merge parent, the release-please line (0.8.0+, tag `quizzy-v0.8.0`) and the README/remotes documentation; Gitea `main` lacks those. Neither `main` fast-forwards onto the other. Before syncing, compare `git log origin/main..gitea/main` and `git log gitea/main..origin/main` to see what is missing on each side. Cherry-pick or merge by change; never replay one history onto the other.
 
 ## Custom question banks
 
@@ -133,14 +131,16 @@ Runs only fire while the app is open and the Mac is awake. A run missed in the l
 **Reviewing a PR**
 
 1. Check each question against its source link. Edit wording in the pending files, and set `reviewed: true` on the ones to keep.
-2. `npm run promote:pending`: reviewed questions move into their shipped bank (`questions/recent-news.json` / `questions/fr-recent-news.json` for news, `questions/course-materials_en.json` / `questions/course-materials_fr.json` for course material), the rest are dropped, and the pending files are deleted.
+2. `npm run promote:pending`: reviewed questions move into their shipped bank (`questions/recent-news.json` / `questions/fr-recent-news.json` for news, `questions/course-materials_en.json` / `questions/course-materials_fr.json` for course material, `questions/general-knowledge_en.json` / `questions/general-knowledge_fr.json` for the nine general-knowledge categories). The run validates the post-promotion state in memory before writing anything, and a pending file is deleted only once every question in it was promoted; questions still awaiting review stay behind in the file. A reviewed question whose category and language have no shipped bank aborts the run with a non-zero exit and changes nothing.
 3. Commit and merge. Unreviewed questions never ship. News questions older than 18 months drop out of play automatically.
+
+The About panel shows the result as a news horizon per language (`news through 2026-12-11` in English, `actualités jusqu'au 2026-12-09` in French): the `as_of` of the newest shipped news question for that language. The horizon is the news-coverage signal. A horizon that stops moving week over week means the weekly pipeline has stalled, even while the general-knowledge banks keep changing; check the horizon first when news questions feel stale. Items that age past the 18-month cutoff still count toward it until fresher coverage replaces them, so a stalled pipeline shows up as an old date, not a hidden one.
 
 **Course-material batches** (a deck or handout turned into a study quiz) follow the same review flow with the [`.claude/commands/course-questions.md`](.claude/commands/course-questions.md) recipe: give it a `source` (PDF path or URL), a `lang` and a `slug`, and it opens a PR of pending questions grounded strictly in that material, shipped under the **Course materials** category. No web search, no outside facts: the material is the only source.
 
 ## Releases
 
-Quizzy uses [Semantic Versioning](https://semver.org) (`MAJOR.MINOR.PATCH`, tags `vX.Y.Z`). The version and the date the question banks last changed are shown at the top of the About panel, e.g. `v0.2.0 · questions updated 2026-10-23`.
+Quizzy uses [Semantic Versioning](https://semver.org) (`MAJOR.MINOR.PATCH`, tags `vX.Y.Z`). The version, the date the question banks last changed and the per-language news horizon are shown at the top of the About panel, e.g. `v0.2.0 · questions updated 2026-10-23 · news through 2026-12-11 · 218 questions`. The horizon segment is hidden for a language with no news questions.
 
 Versions are cut automatically by [release-please](https://github.com/googleapis/release-please) from [conventional commits](https://www.conventionalcommits.org) on `main`:
 
@@ -151,7 +151,7 @@ Versions are cut automatically by [release-please](https://github.com/googleapis
 | `feat!:` / `BREAKING CHANGE:` | minor bump (major after 1.0) |
 | `docs:`, `chore:`, `refactor:`, `style:`, `test:` | no release |
 
-release-please keeps a "release PR" open that bumps `package.json` and writes `docs/CHANGELOG.md`. Merging it creates the tag and GitHub Release, and the normal deploy ships it. Squash-merged PR titles become the commit message, so write them as conventional commits. Weekly news questions are `chore(questions):`, so they never bump the version; the content date in About covers them.
+release-please keeps a "release PR" open that bumps `package.json` and writes `docs/CHANGELOG.md`. Merging it creates the tag and GitHub Release, and the normal deploy ships it. Squash-merged PR titles become the commit message, so write them as conventional commits. Weekly news questions are `chore(questions):`, so they never bump the version; what they move is the `news through` horizon on the About line (see [Weekly news questions](#weekly-news-questions)). The `questions updated` date keeps its own meaning: the date the question banks last changed, news coverage or not. The two are different signals and neither covers the other.
 
 ## Native iOS app (future, not implemented yet)
 

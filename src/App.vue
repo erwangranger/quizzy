@@ -123,8 +123,15 @@ main {
   margin: 0;
   padding: 0;
   position: fixed;
+  // Installed PWA (apple meta tags + manifest display: standalone): with
+  // viewport-fit=cover the page extends under the status bar and the notch.
+  // The env() terms are 0 everywhere the inset does not exist, so browser
+  // rendering is unchanged; the plain offsets stay as the fallback for
+  // engines without env() support.
   right: .5em;
+  right: calc(.5em + env(safe-area-inset-right));
   top: .25em;
+  top: calc(.25em + env(safe-area-inset-top));
   // The global `button` rule transitions all properties; the old div snapped
   // instantly (e.g. theme switches recoloring var(--c-panel)). Keep that snap.
   transition: none;
@@ -162,7 +169,15 @@ main {
   // edge. The inset cannot move the Start button (it only adds trailing
   // space) and must stay small so it does not create a scrollbar at heights
   // where the page fit without one.
+  // Safe areas (issue #187): with viewport-fit=cover the installed page
+  // extends under the home indicator, the status bar and (in landscape) the
+  // notch. env() is 0 wherever no inset exists, so browser rendering is
+  // unchanged; the plain 2em stays as the env() fallback.
   padding-bottom: 2em;
+  padding-bottom: calc(2em + env(safe-area-inset-bottom));
+  padding-top: env(safe-area-inset-top);
+  padding-right: env(safe-area-inset-right);
+  padding-left: env(safe-area-inset-left);
 }
 
 .icon-menu,
