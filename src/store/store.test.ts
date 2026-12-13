@@ -3,7 +3,7 @@ import { createPinia, setActivePinia } from 'pinia'
 import { loadAllQuestions } from '../questions/questionBank'
 import { setCustomBank } from '../customBank'
 import type { Question } from '../questions/schema'
-import { activeLocale, setLocale } from '../locales'
+import { activeLocale, LANG_KEY, setLocale } from '../locales'
 import { peekSavedGame, useGameStore } from './store'
 
 // jsdom localStorage needs --localstorage-file; in-memory mock so the
@@ -97,6 +97,36 @@ describe('useGameStore', () => {
     const next = useGameStore()
     next.setSetup({ players: 2 })
     expect(next.players.map((p) => p.name)).toEqual(['Ada', 'Player 2'])
+  })
+
+  it('persists the language choice on setSetup — store and key move together (UX F13)', () => {
+    setLocale('en')
+    storage.clear()
+    const store = useGameStore()
+    // The Starter language buttons go through setSetup({ lang }): the store
+    // and the persisted key must never drift apart. Only lang persists —
+    // players, categories and count stay session state.
+    store.setSetup({ lang: 'fr', categories: [] })
+    expect(store.setup.lang).toBe('fr')
+    expect(activeLocale.value).toBe('fr')
+    expect(storage.get(LANG_KEY)).toBe('fr')
+
+    store.setSetup({ lang: 'en' })
+    expect(store.setup.lang).toBe('en')
+    expect(activeLocale.value).toBe('en')
+    expect(storage.get(LANG_KEY)).toBe('en')
+  })
+
+  it('writes nothing to the lang key when setup changes without a language (UX F13)', () => {
+    setLocale('en')
+    storage.clear()
+    const store = useGameStore()
+    // Players/categories/count are session state: touching them alone must
+    // not persist anything under the lang key.
+    store.setSetup({ players: 2, categories: ['geography'], count: 5 })
+    expect(store.setup.players).toBe(2)
+    expect(store.setup.count).toBe(5)
+    expect(storage.has(LANG_KEY)).toBe(false)
   })
 
   it('draws from the local bank with shuffled 5-way choices', () => {

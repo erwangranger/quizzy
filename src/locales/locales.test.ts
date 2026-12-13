@@ -3,7 +3,7 @@
 // French dictionary spot checks. Only compile-time key parity existed before.
 import { afterEach, beforeEach, describe, expect, it } from 'vitest'
 import { watch } from 'vue'
-import { activeLocale, categoryLabel, syncDocumentLocale, setLocale, t } from './index'
+import { activeLocale, categoryLabel, LANG_KEY, restoreLang, syncDocumentLocale, setLocale, storedLang, t } from './index'
 import { setCustomBank } from '../customBank'
 import type { Question } from '../questions/schema'
 
@@ -120,5 +120,54 @@ describe('document locale sync (F2)', () => {
     stop()
     setLocale('en')
     expect(document.documentElement.lang).toBe('fr')
+  })
+})
+
+// Language persistence (UX review F13): the chosen language survives a
+// reload. The store side (setSetup mirrors the persisted key) is covered in
+// store.test.ts; main.ts cannot be imported here (it boots and mounts the
+// whole app), so the boot sequence is pinned piecewise through restoreLang().
+describe('language persistence (F13)', () => {
+  beforeEach(() => {
+    // setLocale('en') first (resets the activeLocale module state), then wipe
+    // storage so the persistence tests always start from a clean key.
+    setLocale('en')
+    window.localStorage.clear()
+  })
+
+  afterEach(() => {
+    window.localStorage.clear()
+  })
+
+  it('persists the choice on setLocale and survives a round-trip', () => {
+    setLocale('fr')
+    expect(window.localStorage.getItem(LANG_KEY)).toBe('fr')
+    setLocale('en')
+    expect(window.localStorage.getItem(LANG_KEY)).toBe('en')
+  })
+
+  it('storedLang() falls back to "en" on absent or corrupt values, without throwing', () => {
+    expect(storedLang()).toBe('en') // key absent
+    for (const bad of ['banana', '"fr"', '12', 'FR', 'null', '']) {
+      window.localStorage.setItem(LANG_KEY, bad)
+      expect(storedLang()).toBe('en')
+    }
+    window.localStorage.setItem(LANG_KEY, 'fr')
+    expect(storedLang()).toBe('fr')
+  })
+
+  it('restoreLang() reactivates the persisted locale and stays read-only', () => {
+    window.localStorage.setItem(LANG_KEY, 'fr')
+    expect(restoreLang()).toBe('fr')
+    expect(activeLocale.value).toBe('fr')
+    // Restore reads, it never writes: the persisted key is setLocale's job.
+    expect(window.localStorage.getItem(LANG_KEY)).toBe('fr')
+
+    setLocale('en')
+    window.localStorage.setItem(LANG_KEY, 'banana')
+    expect(restoreLang()).toBe('en')
+    expect(activeLocale.value).toBe('en')
+    // Corrupt values are ignored on restore, not repaired (theme.ts parity).
+    expect(window.localStorage.getItem(LANG_KEY)).toBe('banana')
   })
 })
