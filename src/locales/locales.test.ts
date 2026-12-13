@@ -36,6 +36,17 @@ describe('locales', () => {
     expect(t('starter.playerName', { n: 4 })).toBe('Name of player 4')
   })
 
+  it('night totals keys interpolate games and champion names (en and fr)', () => {
+    expect(t('gameover.night.after', { games: 3 })).toBe('Totals after 3 games')
+    expect(t('gameover.night.champion', { names: 'Ada & Bob' })).toBe('Night champion: Ada & Bob')
+    setLocale('fr')
+    expect(t('gameover.night.after', { games: 3 })).toBe('Totaux après 3 parties')
+    expect(t('gameover.night.champion', { names: 'Ada & Bob' })).toBe(
+      'Champion de la soirée : Ada & Bob',
+    )
+    setLocale('en')
+  })
+
   it('leaves a placeholder as-is when its param is not supplied', () => {
     expect(t('starter.resumeHint', { total: 10 })).toBe('Question {round} of 10')
     expect(t('gameboard.turn')).toBe("{name}'s Turn")

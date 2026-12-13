@@ -12,6 +12,7 @@ import App from './App.vue'
 import GameOverModal from './components/GameOverModal.vue'
 import { analytics } from './analytics'
 import { t } from './locales'
+import { NIGHT_KEY, recordGame } from './night'
 import { useGameStore } from './store/store'
 
 // jsdom localStorage mock (same pattern as app-game-over.test.ts): the store
@@ -309,5 +310,160 @@ describe('game-over modal Escape (App integration)', () => {
     expect(pageViewSpy.mock.calls).toHaveLength(2)
     expect(gameStartSpy).toHaveBeenCalledTimes(1)
     expect(answeredSpy).toHaveBeenCalledTimes(1)
+  })
+})
+
+describe('game-over modal night standings', () => {
+  beforeEach(() => {
+    storage.clear()
+    setActivePinia(createPinia())
+  })
+
+  // A finished two-player game whose night went through the real game-over
+  // path (recordNight fires in next()). Player 1 answers correctly, Player 2
+  // wrongly, so totals are deterministic. `games` replays the rematch flow.
+  async function multiplayerNightOver(games = 1) {
+    const store = useGameStore()
+    store.setSetup({ count: 1, players: 2 })
+    await store.startGame()
+    for (let g = 0; g < games; g++) {
+      store.answer(store.questions[0].choices.find((c) => c.answer)!)
+      store.answer(store.questions[0].choices.find((c) => !c.answer)!)
+      store.next()
+      if (g < games - 1) {
+        store.resetGame()
+        await store.startGame()
+      }
+    }
+    return store
+  }
+
+  it('shows the running night standings and the End Night action', async () => {
+    await multiplayerNightOver()
+    const wrapper = mount(GameOverModal, { attachTo: document.body })
+    const night = wrapper.find('.night')
+    expect(night.exists()).toBe(true)
+    expect(night.text()).toContain(t('gameover.night.standings'))
+    // Both teams with their night totals, leader first
+    expect(night.text()).toContain('Player 1')
+    expect(night.text()).toContain('Player 2')
+    expect(night.text()).toContain(t('gameover.points', { points: 1 }))
+    expect(night.text()).toContain(t('gameover.points', { points: 0 }))
+    // One finished game: singular wording
+    expect(night.text()).toContain(t('gameover.night.afterOne'))
+    const buttons = night.findAll('button')
+    expect(buttons).toHaveLength(1)
+    expect(buttons[0].text()).toBe(t('gameover.night.end'))
+  })
+
+  it('plural wording after several games', async () => {
+    await multiplayerNightOver(2)
+    const wrapper = mount(GameOverModal, { attachTo: document.body })
+    expect(wrapper.find('.night').text()).toContain(t('gameover.night.after', { games: 2 }))
+  })
+
+  it('no night, no standings block (direct game-over fixture)', async () => {
+    await gameOverStore(2)
+    const wrapper = mount(GameOverModal, { attachTo: document.body })
+    expect(wrapper.find('.night').exists()).toBe(false)
+  })
+
+  it('End Night crowns the leader and clears the session', async () => {
+    const store = await multiplayerNightOver()
+    const wrapper = mount(GameOverModal, { attachTo: document.body })
+    await wrapper.find('.night').find('button').trigger('click')
+    await flushPromises()
+
+    expect(storage.has(NIGHT_KEY)).toBe(false)
+    expect(store.night).toBeNull()
+    expect(store.nightEnded).not.toBeNull()
+    // Crowning replaces the live standings: champion line, final rows, and
+    // no End Night button left to press twice.
+    const night = wrapper.find('.night')
+    expect(night.text()).toContain('🏆')
+    expect(night.text()).toContain(t('gameover.night.champion', { names: 'Player 1' }))
+    expect(night.text()).toContain(t('gameover.points', { points: 1 }))
+    expect(night.findAll('button')).toHaveLength(0)
+  })
+
+  it('a tied night crowns every leader', async () => {
+    // Nights render for multiplayer game-overs only: a 2-player fixture (a
+    // solo store would render no night block at all).
+    const store = await gameOverStore(2)
+    store.night = recordGame([
+      { name: 'Anna', total: 3 },
+      { name: 'Bob', total: 3 },
+    ])
+    const wrapper = mount(GameOverModal, { attachTo: document.body })
+    await wrapper.find('.night').find('button').trigger('click')
+    await flushPromises()
+
+    expect(wrapper.find('.night').text()).toContain(
+      t('gameover.night.champion', { names: 'Anna & Bob' }),
+    )
+  })
+
+  it('modal New Game discards the night without crowning', async () => {
+    const store = await multiplayerNightOver()
+    const wrapper = mount(GameOverModal, { attachTo: document.body })
+    const newGame = wrapper
+      .findAll('button')
+      .find((b) => b.text() === t('gameover.newGame'))
+    expect(newGame).toBeDefined()
+    await newGame!.trigger('click')
+    await flushPromises()
+
+    expect(storage.has(NIGHT_KEY)).toBe(false)
+    expect(store.night).toBeNull()
+    expect(store.nightEnded).toBeNull()
+    expect(store.currentView).toBe('app-intro')
+  })
+
+  it('Escape-dismiss keeps the night: a dismiss never destroys standings', async () => {
+    const store = await multiplayerNightOver()
+    const wrapper = mount(GameOverModal, { attachTo: document.body })
+    const dialog = wrapper.find<HTMLElement>('[role="dialog"]')
+    dialog.element.focus()
+    pressKey(dialog.element, 'Escape')
+    await flushPromises()
+
+    expect(store.currentView).toBe('app-intro')
+    expect(storage.has(NIGHT_KEY)).toBe(true)
+  })
+
+  // Solo game-overs go through the real next() path here, not the direct
+  // isGameOver fixture: recordNight only fires on the real path, which is
+  // how the solo defect (t_bbbb376b) shipped. Nights are a multiplayer
+  // thing: no block, no End Night, and New Game is the only button (no
+  // Rematch in solo).
+  async function soloRealOver() {
+    const store = useGameStore()
+    store.setSetup({ count: 1, players: 1 })
+    await store.startGame()
+    store.answer(store.questions[0].choices.find((c) => c.answer)!)
+    store.next()
+    return store
+  }
+
+  it('solo game-over (real next() path) renders no night block or End Night', async () => {
+    await soloRealOver()
+    const wrapper = mount(GameOverModal, { attachTo: document.body })
+    expect(wrapper.find('.night').exists()).toBe(false)
+    expect(wrapper.text()).not.toContain(t('gameover.night.standings'))
+    expect(wrapper.text()).not.toContain(t('gameover.night.end'))
+    expect(wrapper.findAll('button').map((b) => b.text())).toEqual([t('gameover.newGame')])
+  })
+
+  it('solo game-over hides the night block even with a live session in state', async () => {
+    const store = await soloRealOver()
+    // A leftover multiplayer night must not surface in solo: the guard is
+    // on the render, not only on the recording.
+    store.night = recordGame([
+      { name: 'Player 1', total: 2 },
+      { name: 'Player 2', total: 1 },
+    ])
+    const wrapper = mount(GameOverModal, { attachTo: document.body })
+    expect(wrapper.find('.night').exists()).toBe(false)
+    expect(wrapper.findAll('button').map((b) => b.text())).toEqual([t('gameover.newGame')])
   })
 })

@@ -1077,6 +1077,244 @@ describe('useGameStore', () => {
     })
   })
 
+  describe('night session', () => {
+    const NIGHT_KEY = 'quizzy.night-session'
+    const SAVED_KEY = 'quizzy.saved-game'
+
+    beforeEach(() => {
+      storage.clear()
+      setCustomBank([])
+      setActivePinia(createPinia())
+    })
+
+    // Two-player pass-and-play game: Player 1 takes the correct choice every
+    // round, Player 2 a wrong one, so totals are deterministic (1 point per
+    // round with weighting off).
+    function newTwoPlayerGame(rounds: number): ReturnType<typeof useGameStore> {
+      const store = useGameStore()
+      store.setSetup({ players: 2, count: rounds })
+      store.startGame()
+      return store
+    }
+
+    function playRounds(store: ReturnType<typeof useGameStore>, rounds: number): void {
+      for (let r = 0; r < rounds; r++) {
+        store.answer(store.questions[r].choices.find((c) => c.answer)!)
+        store.answer(store.questions[r].choices.find((c) => !c.answer)!)
+        store.next()
+      }
+    }
+
+    it('records the finished game at game over (next path)', () => {
+      const store = newTwoPlayerGame(2)
+      playRounds(store, 2)
+      expect(store.isGameOver).toBe(true)
+      expect(store.night).not.toBeNull()
+      expect(store.night!.games).toBe(1)
+      expect(store.night!.entries).toEqual([
+        { name: 'Player 1', games: [2] },
+        { name: 'Player 2', games: [0] },
+      ])
+      expect(JSON.parse(storage.get(NIGHT_KEY)!).games).toBe(1)
+    })
+
+    it('rematch continues the night: game 2 folds into game 1 by index', () => {
+      const store = newTwoPlayerGame(2)
+      playRounds(store, 2)
+      const startedAt = store.night!.startedAt
+      store.resetGame()
+      // The board reset clears the render state but keeps the durable night.
+      expect(store.night).toBeNull()
+      expect(storage.has(NIGHT_KEY)).toBe(true)
+      store.startGame() // the modal's Rematch path (resetGame + startGame)
+      playRounds(store, 2)
+      expect(store.isGameOver).toBe(true)
+      expect(store.night!.games).toBe(2)
+      // Same night: the first game's start survives the fold.
+      expect(store.night!.startedAt).toBe(startedAt)
+      expect(store.night!.entries).toEqual([
+        { name: 'Player 1', games: [2, 2] },
+        { name: 'Player 2', games: [0, 0] },
+      ])
+    })
+
+    it('modal New Game (discardNight) starts a fresh night on the next game', () => {
+      const store = newTwoPlayerGame(2)
+      playRounds(store, 2)
+      store.discardNight()
+      expect(storage.has(NIGHT_KEY)).toBe(false)
+      expect(store.night).toBeNull()
+      store.resetGame()
+      store.startGame()
+      playRounds(store, 2)
+      // A brand-new night: only game 2's points, game count 1.
+      expect(store.night!.games).toBe(1)
+      expect(store.night!.entries).toEqual([
+        { name: 'Player 1', games: [2] },
+        { name: 'Player 2', games: [0] },
+      ])
+    })
+
+    it('endNight freezes the standings and clears the session', () => {
+      const store = newTwoPlayerGame(2)
+      playRounds(store, 2)
+      const frozen = store.night
+      store.endNight()
+      expect(store.night).toBeNull()
+      expect(store.nightEnded).toEqual(frozen)
+      expect(storage.has(NIGHT_KEY)).toBe(false)
+    })
+
+    it('a newly recorded game clears a leftover crowning', () => {
+      const store = newTwoPlayerGame(2)
+      playRounds(store, 2)
+      store.endNight()
+      expect(store.nightEnded).not.toBeNull()
+      store.resetGame()
+      store.startGame()
+      playRounds(store, 2)
+      expect(store.nightEnded).toBeNull()
+      // The ended night was cleared from storage: this game-over seeds fresh.
+      expect(store.night!.games).toBe(1)
+    })
+
+    it('a roster-size change starts a fresh night instead of misfolding', () => {
+      const store = newTwoPlayerGame(2)
+      playRounds(store, 2)
+      store.setSetup({ players: 3, count: 2 })
+      store.startGame()
+      playRounds(store, 2)
+      expect(store.night!.games).toBe(1)
+      expect(store.night!.entries).toHaveLength(3)
+    })
+
+    it('skip on the last question records the night too', () => {
+      const store = newTwoPlayerGame(1)
+      store.skipRound()
+      expect(store.isGameOver).toBe(true)
+      expect(store.night!.games).toBe(1)
+      expect(store.night!.entries).toEqual([
+        { name: 'Player 1', games: [0] },
+        { name: 'Player 2', games: [0] },
+      ])
+    })
+
+    // Solo game-overs must record nothing (QA defect t_bbbb376b). These go
+    // through the real next()/skipRound() game-over path: the direct
+    // isGameOver fixture elsewhere never fires recordNight, which is how the
+    // gap shipped.
+    function newSoloGame(rounds: number): ReturnType<typeof useGameStore> {
+      const store = useGameStore()
+      store.setSetup({ players: 1, count: rounds })
+      store.startGame()
+      return store
+    }
+
+    it('a solo game-over records no night (next path)', () => {
+      const store = newSoloGame(2)
+      store.answer(store.questions[0].choices.find((c) => c.answer)!)
+      store.next()
+      store.answer(store.questions[1].choices.find((c) => c.answer)!)
+      store.next()
+      expect(store.isGameOver).toBe(true)
+      expect(store.solo).toBe(true)
+      expect(store.night).toBeNull()
+      expect(store.nightEnded).toBeNull()
+      expect(storage.has(NIGHT_KEY)).toBe(false)
+    })
+
+    it('a solo game-over records no night (skip path)', () => {
+      const store = newSoloGame(1)
+      store.skipRound()
+      expect(store.isGameOver).toBe(true)
+      expect(store.solo).toBe(true)
+      expect(store.night).toBeNull()
+      expect(storage.has(NIGHT_KEY)).toBe(false)
+    })
+
+    it('a solo game-over neither folds into nor rewrites a stored night', () => {
+      const store = newTwoPlayerGame(2)
+      playRounds(store, 2) // a real multiplayer night sits in storage
+      const nightJson = storage.get(NIGHT_KEY)!
+      store.resetGame()
+      store.setSetup({ players: 1, count: 1 })
+      store.startGame()
+      store.skipRound()
+      expect(store.isGameOver).toBe(true)
+      expect(store.solo).toBe(true)
+      // Stale storage is left alone on purpose: byte-identical, not folded
+      // into, not reset (the staleness rule and roster reseed handle it).
+      expect(storage.get(NIGHT_KEY)).toBe(nightJson)
+      expect(JSON.parse(nightJson).games).toBe(1)
+    })
+
+    it('a stale night is discarded at the next game over, not folded into', () => {
+      const store = newTwoPlayerGame(2)
+      playRounds(store, 2)
+      // Age the stored night past the 12h window without playing anything.
+      const night = JSON.parse(storage.get(NIGHT_KEY)!)
+      night.lastGameAt = Date.now() - 13 * 60 * 60 * 1000
+      storage.set(NIGHT_KEY, JSON.stringify(night))
+      store.resetGame()
+      store.startGame()
+      playRounds(store, 2)
+      expect(store.night!.games).toBe(1)
+      expect(store.night!.entries).toEqual([
+        { name: 'Player 1', games: [2] },
+        { name: 'Player 2', games: [0] },
+      ])
+    })
+
+    it('a saved game and the night coexist; resume leaves the night untouched', () => {
+      const store = newTwoPlayerGame(2)
+      playRounds(store, 2) // game 1 over: night recorded
+      const nightJson = storage.get(NIGHT_KEY)!
+      store.resetGame()
+      store.startGame() // game 2 begins: its save sits beside the night key
+      store.answer(store.questions[0].choices.find((c) => c.answer)!)
+      store.answer(store.questions[0].choices.find((c) => !c.answer)!)
+      store.next() // round 1 starts, save updated
+      expect(storage.has(SAVED_KEY)).toBe(true)
+      expect(storage.get(NIGHT_KEY)).toBe(nightJson)
+
+      // A reload killed the pinia state: resume the saved game 2.
+      setActivePinia(createPinia())
+      const fresh = useGameStore()
+      expect(fresh.night).toBeNull()
+      expect(fresh.resumeGame()).toBe(true)
+      // The resume read the saved game only: the night session is byte-equal.
+      expect(storage.get(NIGHT_KEY)).toBe(nightJson)
+      // Finishing the resumed game folds it into the existing night.
+      fresh.answer(fresh.questions[1].choices.find((c) => c.answer)!)
+      fresh.answer(fresh.questions[1].choices.find((c) => !c.answer)!)
+      fresh.next()
+      expect(fresh.isGameOver).toBe(true)
+      expect(fresh.night!.games).toBe(2)
+      expect(fresh.night!.entries).toEqual([
+        { name: 'Player 1', games: [2, 2] },
+        { name: 'Player 2', games: [0, 0] },
+      ])
+    })
+
+    it('a resumed game with a different roster size seeds a fresh night', () => {
+      newTwoPlayerGame(2)
+      playRounds(useGameStore(), 2) // game 1 over: 2-entry night in storage
+      const roster = useGameStore()
+      roster.setSetup({ players: 3, count: 1 })
+      roster.startGame() // a 3-player game 2 in progress
+      setActivePinia(createPinia())
+      const fresh = useGameStore()
+      expect(fresh.resumeGame()).toBe(true)
+      fresh.answer(fresh.questions[0].choices.find((c) => c.answer)!)
+      fresh.answer(fresh.questions[0].choices.find((c) => !c.answer)!)
+      fresh.answer(fresh.questions[0].choices.find((c) => !c.answer)!)
+      fresh.next()
+      // The 2-entry night cannot absorb a 3-player game: fresh night.
+      expect(fresh.night!.games).toBe(1)
+      expect(fresh.night!.entries).toHaveLength(3)
+    })
+  })
+
   // Host pack: a quizmaster game that ends with several teams sharing rank 1
   // draws one tie-break question from OUTSIDE the played pool. The host
   // reveals it in the game-over modal and calls the winner; scores and the
