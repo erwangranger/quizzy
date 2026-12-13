@@ -122,3 +122,36 @@ jobs:
             405) echo "PR #${PR_NUMBER} left unmerged: $(cat /tmp/merge-resp.json)"; exit 1;;
             *)   echo "merge POST failed (HTTP ${code}): $(cat /tmp/merge-resp.json)"; exit 1;;
           esac
+
+      # Merge receipt: after the merge POST lands, leave a one-line comment
+      # on the PR so a lane merge is visible without API access. Best-effort
+      # by design: the merge has already happened, so a comment failure must
+      # never fail this job or block the merge, hence continue-on-error plus
+      # a failure-tolerant, time-boxed curl. Receipt only runs when the
+      # merge step succeeded (steps stop after a failure).
+      - name: Post the merge receipt comment (best-effort)
+        continue-on-error: true
+        env:
+          GITEA_TOKEN: ${{ secrets.AUTOMERGE_TOKEN }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          set -u
+          run_id="${RUN_ID:-${GITHUB_RUN_ID:-unknown}}"
+          api="${GITHUB_SERVER_URL%/}/api/v1/repos/${GITHUB_REPOSITORY}/issues/${PR_NUMBER}/comments"
+          if [ "$run_id" = "unknown" ]; then
+            body="Auto-merged by the CI-green lane"
+          else
+            body="Auto-merged by the CI-green lane, run ${run_id} (${GITHUB_SERVER_URL%/}/${GITHUB_REPOSITORY}/actions/runs/${run_id})"
+          fi
+          code=$(curl -sS --connect-timeout 10 -m 30 \
+            -o /tmp/receipt-resp.json -w '%{http_code}' -X POST \
+            -H "Authorization: token ${GITEA_TOKEN}" \
+            -H "Content-Type: application/json" \
+            -d "$(printf '{"body":"%s"}' "$body")" \
+            "$api") || code=000
+          if [ "$code" = "200" ]; then
+            echo "receipt comment posted on PR #${PR_NUMBER}"
+          else
+            echo "receipt comment failed (HTTP ${code}): $(cat /tmp/receipt-resp.json 2>/dev/null || true)"
+          fi
