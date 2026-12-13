@@ -3,6 +3,7 @@ import type { Category, Difficulty, Lang, Question } from '../questions/schema'
 import { drawQuestions, getCategories, resetSeenQuestions } from '../questions/questionBank'
 import { analytics } from '../analytics'
 import { setLocale, t, restoreLang } from '../locales'
+import { clearNightStorage, recordGame, type NightSession } from '../night'
 
 export interface Choice {
   text: string
@@ -96,6 +97,12 @@ interface State {
   setup: GameSetup
   poolReset: boolean
   wakeLockSentinel: WakeLockSentinel | null
+  // Night totals (t_1602af19): the live night session as of the last game
+  // over (standings source for the modal), and the frozen session after the
+  // host ends the night (crowning source). null when there is no night;
+  // storage in src/night.ts is the durable copy across reloads.
+  night: NightSession | null
+  nightEnded: NightSession | null
   // Bumped when a custom bank loads at runtime (Starter paste/upload): the
   // bank lives outside pinia's reactivity, so derived getters that read it
   // (categories) need a reactive nudge to recompute.
@@ -298,6 +305,8 @@ export const useGameStore = defineStore('game', {
     },
     poolReset: false, // seen-question pool was exhausted on the last draw
     wakeLockSentinel: null,
+    night: null, // live night session (set at game over, cleared on end/discard)
+    nightEnded: null, // frozen standings after End Night, for the crowning view
     bankEpoch: 0,
   }),
   getters: {
@@ -489,6 +498,7 @@ export const useGameStore = defineStore('game', {
       if (this.round === this.questions.length - 1) {
         this.isGameOver = true
         clearSavedGame()
+        this.recordNight()
         this.releaseWakeLock()
       } else {
         this.incrementRound()
@@ -510,6 +520,7 @@ export const useGameStore = defineStore('game', {
       if (this.round === this.questions.length - 1) {
         this.isGameOver = true
         clearSavedGame()
+        this.recordNight()
         this.releaseWakeLock()
       } else {
         this.incrementRound()
@@ -580,6 +591,36 @@ export const useGameStore = defineStore('game', {
       this.trackQuestionShown()
       return true
     },
+    // Fold the finished game into the night session (night totals feature).
+    // Called from next() and skipRound(), the only two spots that set
+    // isGameOver. recordGame() folds into the stored night when one is live
+    // and the roster size matches, or seeds a fresh night otherwise; the
+    // modal renders standings from this state, storage holds the durable copy.
+    recordNight() {
+      // A crowning left over from a previous End Night must not survive a
+      // newly recorded game: the new game-over owns the standings view.
+      this.nightEnded = null
+      this.night = recordGame(this.players.map((p) => ({ name: p.name, total: p.score.total })))
+    },
+    // End Night on the game-over modal: freeze the final standings for the
+    // crowning view and clear the session, so the next game starts a new
+    // night. Idempotent: with no live night it only clears storage.
+    endNight() {
+      if (this.night) {
+        this.nightEnded = this.night
+      }
+      this.night = null
+      clearNightStorage()
+    },
+    // The game-over modal's New Game starts a new night (proposal: rematch
+    // continues the night, a new game starts one): drop the session without
+    // crowning. Escape-dismiss and the mid-game Main Menu intentionally do
+    // NOT call this: a mere dismiss must not destroy the running standings.
+    discardNight() {
+      this.night = null
+      this.nightEnded = null
+      clearNightStorage()
+    },
     // Quizmaster mode keeps the screen awake for the whole game (Screen Wake
     // Lock API; no-op where unsupported, e.g. jsdom or older Safari). Also
     // arms the visibilitychange re-acquire listener: the browser silently
@@ -633,6 +674,11 @@ export const useGameStore = defineStore('game', {
       this.hiddenChoices = false
       this.players = this.players.map((p) => ({ name: p.name, score: { history: [], total: 0 } }))
       this.poolReset = false
+      // Night render state follows the board reset; storage is untouched, so
+      // a rematch re-folds into the stored night at the next game over (the
+      // modal's New Game discards storage separately via discardNight).
+      this.night = null
+      this.nightEnded = null
       clearSavedGame()
       this.releaseWakeLock()
     },

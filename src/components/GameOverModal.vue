@@ -33,6 +33,36 @@
           </li>
         </ol>
       </div>
+      <!-- Night totals: cumulative standings across the night's games, kept
+           across rematches until the host ends the night (or the session
+           goes stale). The crowning view replaces the live standings after
+           End Night; the frozen standings stay visible for the verdict. -->
+      <div v-if="store.nightEnded" class="night">
+        <h3 class="night-champion">🏆 {{ t('gameover.night.champion', { names: championNames.join(' & ') }) }}</h3>
+        <ul class="ranking night-standings">
+          <li v-for="(row, i) in endedRows" :key="i">
+            {{ row.rank }}.
+            {{ row.name }}
+            <span :class="row.rank === 1 ? 'score-high' : ''">
+              {{ t('gameover.points', { points: row.total }) }}
+            </span>
+          </li>
+        </ul>
+      </div>
+      <div v-else-if="store.night" class="night">
+        <h3>{{ t('gameover.night.standings') }}</h3>
+        <p class="night-after">{{ afterLabel }}</p>
+        <ul class="ranking night-standings">
+          <li v-for="(row, i) in nightRows" :key="i">
+            {{ row.rank }}.
+            {{ row.name }}
+            <span :class="row.rank === 1 ? 'score-high' : ''">
+              {{ t('gameover.points', { points: row.total }) }}
+            </span>
+          </li>
+        </ul>
+        <button @click="endNight">{{ t('gameover.night.end') }}</button>
+      </div>
       <!-- Restart game buttons -->
       <button @click="newGame(true)">{{ t('gameover.newGame') }}</button>
       <button v-if="!store.solo" @click="newGame(false)">{{ t('gameover.rematch') }}</button>
@@ -44,6 +74,7 @@
 import { computed, onMounted, ref } from 'vue'
 import { useGameStore, type Player } from '../store/store'
 import { t, categoryLabel } from '../locales'
+import { nightChampions, nightTotals } from '../night'
 import type { Category } from '../questions/schema'
 
 const store = useGameStore()
@@ -114,6 +145,9 @@ function onKeydown(event: KeyboardEvent) {
 // idempotent: a key repeat or a second Escape before the v-if'd modal
 // unmounts cannot re-run it, and this path fires no game-over handling of
 // its own (resetGame/newGame only ever clear isGameOver, never set it).
+// The night session is deliberately kept on Escape: a dismiss must not
+// destroy the running standings. New Game is the explicit fresh-night
+// action; End Night crowns the leader.
 function toMenu() {
   if (!store.isGameOver) return
   store.resetGame()
@@ -168,7 +202,30 @@ function breakdownText(player: Player): string[] {
   )
 }
 
+// Night standings rows, ranked by night total (ties share a rank). The live
+// session renders the running table; the frozen one renders under the crown.
+const nightRows = computed(() => (store.night ? nightTotals(store.night) : []))
+const endedRows = computed(() => (store.nightEnded ? nightTotals(store.nightEnded) : []))
+const championNames = computed(() => (store.nightEnded ? nightChampions(store.nightEnded) : []))
+
+// t() has no plural support (same constraint as starter.customLoaded), so the
+// 1-game wording gets its own key.
+const afterLabel = computed(() => {
+  const games = store.night?.games ?? 0
+  return games === 1 ? t('gameover.night.afterOne') : t('gameover.night.after', { games })
+})
+
+function endNight() {
+  store.endNight()
+}
+
 function newGame(payload: boolean) {
+  if (payload) {
+    // New Game starts a new night (proposal: rematch continues the night,
+    // a new game starts one): drop the running session without crowning.
+    // Rematch keeps it; the next game-over folds into the stored night.
+    store.discardNight()
+  }
   store.resetGame()
   if (payload) {
     store.newGame()
@@ -227,6 +284,24 @@ h3 {
   li {
     color: var(--c-on-surface);
   }
+}
+
+.night {
+  margin-top: 1.5em;
+}
+
+.night-after {
+  color: var(--c-on-surface);
+  margin: 0.25em 0 0;
+}
+
+.night-standings {
+  margin-top: 0.5em;
+}
+
+.night-champion {
+  color: var(--c-accent-strong);
+  margin-bottom: 0.25em;
 }
 
 .container {
