@@ -9,7 +9,7 @@ Open work only. Finished work lives in `CHANGELOG.md` and git history; the roadm
 
 ## Phase 5 follow-ups
 - One-time setup on the laptop: create a Gitea access token with `write:repository`, export `GITEA_URL` and `GITEA_TOKEN` in the environment the scheduled task inherits, create the `quizzy-news` scheduled task, then "Run now". Not yet done. That first run is the acceptance check. Web search inside a scheduled run is not documented, so confirm it works there.
-- GA `question_shown` by category can show whether Recent News earns a weekly batch, or whether a fortnightly cadence is enough.
+- GA `question_shown` by category can show whether Recent News earns a weekly batch, or whether a fortnightly cadence is enough. Closing condition: decide weekly vs fortnightly when >= 8 full weeks of post-GA `question_shown` data exist AND >= 200 recent-news `question_shown` events.
 
 ## Resume follow-ups
 - Not yet verified on a device: resume after a real phone call / iOS tab kill, French resume UI.
