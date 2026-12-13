@@ -1,12 +1,12 @@
 <template>
   <section>
-    <Instructions />
+    <Tagline />
     <Starter />
   </section>
 </template>
 
 <script setup lang="ts">
-import Instructions from './Instructions.vue'
+import Tagline from './Tagline.vue'
 import Starter from './Starter.vue'
 </script>
 
