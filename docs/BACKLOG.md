@@ -8,21 +8,28 @@ Open work only. Finished work lives in `CHANGELOG.md` and git history; the roadm
 - Phase 5: built (laptop scheduled task, see README "Weekly news questions"). Acceptance is pending: the first "Run now" producing a valid PR (below).
 
 ## Phase 5 follow-ups
-- One-time setup on the laptop: `brew install gh && gh auth login`, create the `quizzy-news` scheduled task, then "Run now". Not yet done. That first run is the acceptance check. Web search inside a scheduled run is not documented, so confirm it works there.
+- One-time setup on the laptop: create a Gitea access token with `write:repository`, export `GITEA_URL` and `GITEA_TOKEN` in the environment the scheduled task inherits, create the `quizzy-news` scheduled task, then "Run now". Not yet done. That first run is the acceptance check. Web search inside a scheduled run is not documented, so confirm it works there.
 - GA `question_shown` by category can show whether Recent News earns a weekly batch, or whether a fortnightly cadence is enough.
 
 ## Resume follow-ups
 - Wake Lock is not re-acquired when the tab is hidden and shown again (affects normal quizmaster games too, not just resumed ones).
 - Not yet verified on a device: resume after a real phone call / iOS tab kill, French resume UI.
 
-## Special categories from course materials (idea)
-- Feed in `.pdf` files or raw text; an AI generates quiz questions from them so students can check they understood course materials.
-- Fits the existing data model: generated questions are `questions/*.json` entries loaded through `questionBank`.
-- Same constraint as Phase 5: no AI calls from the client; generation runs offline and is reviewed before merging. Can reuse the Phase 5 recipe pattern (a `.claude/commands/` file + pending/ + promote).
+## Mobile UI review and fresh README screenshots (owner request, 2026-12-12)
+Two linked items, sequenced after the custom-deck fold below merges: the fold changes the Starter, which is exactly what both need to capture, so review and screenshot the folded UI once, not twice.
 
-## Custom deck paste/upload (idea — URL half shipped)
-- Shipped: `?bank=` URLs (remote, relative, inline base64) + the About quick-launch list — see CHANGELOG "Custom question banks". A deck that can't live at a URL still has no path in.
-- Remaining idea: paste or file-upload a `questions/*.json` on the Starter for teacher-handout JSON files.
+- Mobile UI review: a complete pass of every screen as it renders on a phone (Starter with the folded Custom section, question, reveal, pass-and-play interstitial, game-over, About, installed-PWA mode) against SPEC §4 (portrait mandated). Audit touch-target sizes, viewport and scroll behavior, and fr-locale rendering. Emulation-based in this environment; real-device confirmation stays with the owner, same as the Phase 4.4 check and the resume device items above. Findings become one issue per defect, fixed through the normal PR flow.
+- Fresh README screenshots: the README embeds four (start, question, answer, game-over) and they predate the custom-deck loader, the new themes, flag-this-question, A-E choice labels, and the player name on game-over. Regenerate them from the post-fold, post-review UI, same filenames so the README needs no edits; while in there, consider adding an About shot since the launcher is now the custom banks' front door.
+
+## Special categories from course materials (shipped 2026-12-11)
+- Shipped: the offline generation pipeline, no AI calls from the client (SPEC non-goal unchanged). The [`.claude/commands/course-questions.md`](../.claude/commands/course-questions.md) recipe turns a course PDF/text into a pending batch (`category: "course-materials"`), `promote:pending` routes reviewed questions into `questions/course-materials_<lang>.json`, and the Starter's **Course materials** chip drills them. Worked example: 6 fr questions from the IAE Bordeaux "capital humain" deck (Arezki, Keramidas & Soldo, 2016).
+
+## Custom deck paste/upload (shipped 2026-12-11)
+- Both halves shipped: `?bank=` URLs (remote, relative, inline base64) + the About quick-launch list, and the Starter paste/upload loader (file picker + paste box, readable error lines, category chips refresh). See CHANGELOG "Custom question banks" and issue #11.
+
+## Custom deck fold into a collapsed Starter section (shipped 2026-12-12)
+- Shipped in PR #33: the loader now lives in a collapsed "Custom" section below the Start button, folded by default, toggle is the section heading with `aria-expanded`/`aria-controls`, paste-in-progress text survives fold/unfold. Owner request 2026-12-12, mockup in `docs/design/custom-deck-section-mockup.png`. Runtime parity (loaded deck behaves identically to the same deck via `?bank=`) verified under receipt 581; static gate under 507.
+- The parity rule stands for any future loader change: a URL-loaded deck and a loaded one must behave identically.
 
 ## Test coverage gaps (2026-11-07, from the game-over modal regression)
 The modal bug (render line dropped from `App.vue` in 0762018, no test caught it) exposed a structural gap: the suite has exactly one component-mount test (`app-game-over.test.ts`, solo happy path). Nothing mounts App at intro, in multiplayer, or mid-reveal, so every conditional render branch is dark. Audit from 2026-11-07 (three read-only passes: render wiring, store actions/getters, persistence/locales/analytics flows):
@@ -46,7 +53,7 @@ The modal bug (render line dropped from `App.vue` in 0762018, no test caught it)
 ### P3 — nice-to-have
 - Static PWA shell invariants: icon paths in `index.html`/manifest, workbox `globPatterns` must keep `json` (banks are precached offline).
 - `index.html:2` hardcodes `lang="en"`; never updates on `setLocale` (accessibility nit).
-- `scoreMessage` ratio thresholds; customQuizzes filenames in `About.vue` vs files in `public/`; `peekSavedGame` shape hardening.
+- `scoreMessage` ratio thresholds; `peekSavedGame` shape hardening. (The customQuizzes-vs-`public/` check shipped as the launcher gate in `validate:questions`.)
 
 **Highest-leverage fix**: one parametrized App-level test — fresh pinia → Intro renders; `startGame` → GameBoard/Questions; 2 players pass-and-play → interstitial; `revealAnswer` → Next; last round → modal (both solo and multiplayer branches); mocked `onNeedRefresh` → UpdatePrompt. Catches most P1s in one file.
 
@@ -63,6 +70,6 @@ The modal bug (render line dropped from `App.vue` in 0762018, no test caught it)
 - No router / URL-per-screen: game state is not URL-addressable (only one saved game, in localStorage) so deep links would dead-end, and a router is a new runtime dependency. Screen analytics use virtual `page_view` events instead (see CHANGELOG "Google Analytics").
 - The GA Measurement ID is public and committed in `.env.production`; a Measurement Protocol API secret, if ever needed, must never be committed.
 - `Questions.vue` has a scoped bare-`div` card rule that leaks onto any new block `div` inside the card. Reset margin/padding/min-width/border-radius/background explicitly, as `.foot`, `.foot-actions` and `.tally` do.
-- Out of scope unless the owner asks: accounts, theming, sound, timers, haptics, landscape (SPEC §4 mandates portrait).
-- The pre-loaded demo banks (`public/*.json`: sample, demo, logic en/fr) are intentionally outside `questions/` and uncovered by `validate:questions` — they follow the lenient custom-bank rules (normalization on load), not the shipped-bank schema. Don't move them under the validator without a reason.
+- Out of scope unless the owner asks: accounts, sound, timers, haptics, landscape (SPEC §4 mandates portrait). Theming left this list by owner request: the color-scheme picker shipped in #23 (see SPEC §4).
+- The About launcher (`src/components/About.vue`, `customQuizzes`) is the content promise: every bank it lists is content and must pass the shipped-bank gate in `validate:questions` (exactly 4 incorrect answers, no newlines in options, difficulty 1-3, absolute `source_url`). Exemptions are named per file with a one-line reason, never a glob: `demo-bank.json` and `sample-bank.json` (they demo the `?bank=` mechanics, not content), and the logic banks on `source_url` only (self-contained reasoning puzzles, nothing to cite; shape and difficulty gates still apply). A bank dropped into `public/` without a launcher entry fails validation until it declares itself. At runtime, launcher banks still follow the lenient custom-bank rules (normalization on load), not the full `questions/` schema. Don't move them under the `questions/` validator without a reason.
 - `public/demo-bank.json` content is deliberately trivial (capital of France, 2+2) — it demos the `?bank=` mechanics, not question quality.

@@ -10,21 +10,19 @@ No account, nothing to install — open the link and play. It works on phones, t
 
 ## What it looks like
 
-Pick how many players, then choose a language, a category, and how many questions you want:
+The whole flow, from setup to game over, as it looks on a phone:
 
-![The Quizzy start screen: choose the number of players, a language, a category, and the number of questions](docs/screenshots/start.png)
+<p align="center">
+  <img src="docs/screenshots/ios/start.png" alt="The Quizzy start screen: choose the number of players, a language, a category, and the number of questions" width="280">
+  <img src="docs/screenshots/ios/question.png" alt="A question with five answer choices" width="280">
+  <img src="docs/screenshots/ios/answer.png" alt="A revealed question showing the correct answer in green, wrong ones in red, and an explanation" width="280">
+  <img src="docs/screenshots/ios/game-over.png" alt="Game over screen showing the final score and a category breakdown" width="280">
+</p>
 
-Answer multiple-choice questions at your own pace:
-
-![A question with five answer choices](docs/screenshots/question.png)
-
-After each answer you instantly see whether you were right, along with a short explanation:
-
-![A revealed question showing the correct answer in green, wrong ones in red, and an explanation](docs/screenshots/answer.png)
-
-When the quiz is over you get your score and a breakdown by category:
-
-![Game over screen showing the final score and a category breakdown](docs/screenshots/game-over.png)
+- **Start:** pick how many players, then choose a language, a category, and how many questions.
+- **Question:** answer multiple-choice questions at your own pace.
+- **Answer:** after each answer you instantly see whether you were right, along with a short explanation.
+- **Game over:** you get your score and a breakdown by category.
 
 ## How to play
 
@@ -32,7 +30,7 @@ When the quiz is over you get your score and a breakdown by category:
 2. **Weight by Difficulty** *(optional)* — tick this to make harder questions worth more points. Left off, every question scores the same.
 3. **Pick a language** — English (`en`) or French (`fr`).
 4. **Pick a difficulty** *(optional)* — Easy, Medium, or Hard draws only that difficulty; leave it on **Any** for a mix.
-5. **Pick a category** — Geography, History, Science, Arts & Literature, Entertainment, Sports & Leisure, or Recent News.
+5. **Pick a category**: Geography, History, Science, Arts & Literature, Entertainment, Sports & Leisure, Music, Food & Drink, Technology, or Recent News. The chip list is derived from the shipped banks, so it differs a little by language: English shows 10 chips, French adds Course materials (11).
 6. **Pick how many questions** — 5, 10, 15, or 20.
 7. Hit **Start** and answer the questions. Not sure about one? **Skip** it — no penalty, it just moves on.
 8. At the end, check your score and start another round, or head back to the menu.
@@ -62,7 +60,7 @@ Once installed, Quizzy launches full screen like any other app, with no browser 
 
 - The **menu button** in the top-right corner opens an About panel with the app version, install instructions, a link to the source code, and a way to report a problem.
 - Interrupted by a phone call or a closed tab? Your game is saved on the device. Reopen Quizzy and tap **Resume game** on the start screen to pick up where you left off.
-- Quizzy avoids repeating questions until you've seen the whole deck — a message tells you when it starts over.
+- Quizzy avoids repeating recent questions, and a message tells you when it starts over.
 
 Quizzy is built with Vue 3, Pinia, TypeScript, Vite and SCSS. Questions live as JSON files in `questions/` — no external API (see the data model in [`docs/SPEC.md`](docs/SPEC.md)). Only questions with `reviewed: true` are bundled into the build; new banks land in `questions/pending/` until reviewed.
 
@@ -71,7 +69,7 @@ npm install
 npm run dev                       # dev server
 npm test                          # unit tests
 npm run validate:questions        # validate question files (incl. questions/pending/)
-npm run promote:pending           # move reviewed pending questions into the news banks
+npm run promote:pending           # move reviewed pending questions into their shipped banks (news, course materials)
 npm run build && npm run preview  # production build + local preview
 ```
 The site deploys to GitHub Pages automatically on every push to `main`.
@@ -95,27 +93,32 @@ npm run bank:encode -- questions/my-bank.json   # prints share URLs (inline + re
 
 When a bank URL loads, the game presets itself: a **Custom** category chip preselected — labelled `Custom: {bank}` from the file or URL name (e.g. `Custom: demo-bank`; inline banks show just `Custom: inline`) — the bank's language, and a fitting default question count. Draw, recency and the 5-way shuffle behave exactly as with the built-in banks.
 
+The language preset applies to the whole interface, not just the questions: loading an English bank while playing in Français switches the UI to English. That is by design, and the Language control on the start screen switches back.
+
 ## Weekly news questions
 
 A Claude Code Desktop scheduled task on the owner's laptop writes about 10 English and 10 French Recent News questions every week and opens a pull request. The recipe it follows is [`.claude/commands/news-questions.md`](.claude/commands/news-questions.md). You can also run it by hand with `/news-questions` (e.g. `/news-questions count=5`).
 
 **One-time setup**
 
-1. `brew install gh && gh auth login`.
-2. In the Claude desktop app's Code tab, go to **Scheduled** → **New task** → **Set up manually**:
+1. On the Gitea instance, create an access token with the **write:repository** scope (Settings → Applications → Generate New Token) and note the instance base URL (for example `http://gitea.example:3000`).
+2. Make sure the environment the scheduled task inherits exports both values: `GITEA_URL` (the instance base URL) and `GITEA_TOKEN` (the token). The recipe reads the token from the environment only, never from a file in the repo, and never prints it. Git push access to the Gitea remote is the second half of the preflight: `git ls-remote --heads origin` must succeed under the same credentials.
+3. In the Claude desktop app's Code tab, go to **Scheduled** → **New task** → **Set up manually**:
    - Name: `quizzy-news`.
    - Schedule: weekly, Monday 09:00.
    - Advanced settings: **Only on this computer**. Local folder: this repo, with **Worktree** on so runs never touch your working copy.
    - Instructions: *Read `.claude/commands/news-questions.md` and follow it exactly.*
-3. Click **Run now** once. Approve ("always allow") anything the committed `.claude/settings.json` allowlist doesn't cover, so later runs don't stall waiting for you.
+4. Click **Run now** once. Approve ("always allow") anything the committed `.claude/settings.json` allowlist doesn't cover, so later runs don't stall waiting for you.
 
 Runs only fire while the app is open and the Mac is awake. A run missed in the last 7 days catches up once on wake or app start. To avoid missing runs, turn on Settings → This computer → System → **Keep computer awake**.
 
 **Reviewing a PR**
 
 1. Check each question against its source link. Edit wording in the pending files, and set `reviewed: true` on the ones to keep.
-2. `npm run promote:pending`: reviewed questions move into `questions/recent-news.json` / `questions/fr-recent-news.json`, the rest are dropped, and the pending files are deleted.
+2. `npm run promote:pending`: reviewed questions move into their shipped bank (`questions/recent-news.json` / `questions/fr-recent-news.json` for news, `questions/course-materials_en.json` / `questions/course-materials_fr.json` for course material), the rest are dropped, and the pending files are deleted.
 3. Commit and merge. Unreviewed questions never ship. News questions older than 18 months drop out of play automatically.
+
+**Course-material batches** (a deck or handout turned into a study quiz) follow the same review flow with the [`.claude/commands/course-questions.md`](.claude/commands/course-questions.md) recipe: give it a `source` (PDF path or URL), a `lang` and a `slug`, and it opens a PR of pending questions grounded strictly in that material, shipped under the **Course materials** category. No web search, no outside facts: the material is the only source.
 
 ## Releases
 

@@ -10,9 +10,17 @@ permissions:
 
 jobs:
   release-please:
+    # Run on exactly one forge (2026-12-12 ruling: GitHub is the release
+    # home). Both Gitea Actions and GitHub Actions fire push-to-main events,
+    # and googleapis/release-please-action always targets github.com (no API
+    # URL override is set; releases, tags and the Pages site live there), so
+    # without this gate the action ran twice per change and failed red on
+    # Gitea. Gated to the github.com host: skipped (not failed) on Gitea,
+    # runs exactly once per change, on GitHub.
+    if: github.server_url == 'https://github.com'
     runs-on: ubuntu-latest
     steps:
-      - uses: googleapis/release-please-action@v4
+      - uses: googleapis/release-please-action@5c625bfb5d1ff62eadeeb3772007f7f66fdcf071 # v4
         with:
           config-file: release-please-config.json
           manifest-file: .release-please-manifest.json

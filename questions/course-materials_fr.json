@@ -1,0 +1,116 @@
+[
+  {
+    "id": "course-capitalhumain-0001",
+    "lang": "fr",
+    "category": "course-materials",
+    "difficulty": 1,
+    "question": "Dans le design de recherche, quelle méthode complète les six entretiens semi-directifs ?",
+    "correct_answer": "L'observation directe non participante (deux séances)",
+    "incorrect_answers": [
+      "Des questionnaires envoyés au public du festival",
+      "Des focus groups avec les élus locaux",
+      "Un audit des comptes du festival",
+      "Un stage d'improvisation théâtrale avec l'équipe"
+    ],
+    "explanation": "La diapositive « Design de la recherche » annonce des entretiens semi-directifs (n=6), une observation directe non participante (n=2) et des données secondaires, le tout sous double codage.",
+    "source_url": "https://www.fondation.univ-bordeaux.fr/wp-content/uploads/2016/07/2016-06-CAPITAL-HUMAIN-Arezki-Keramidas-Soldo.pdf",
+    "as_of": "2016-06-23",
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "course-capitalhumain-0002",
+    "lang": "fr",
+    "category": "course-materials",
+    "difficulty": 1,
+    "question": "Quelles sont les trois « cibles » de la mobilisation collective selon le cadre de Wils et al. ?",
+    "correct_answer": "Le poste, le groupe, l'organisation",
+    "incorrect_answers": [
+      "Le salaire, le statut, le titre",
+      "Le poste, le salaire, le manager",
+      "L'équipe, la direction, le public",
+      "La scène, la billetterie et le stand de frites"
+    ],
+    "explanation": "La diapositive de définition liste poste, groupe et organisation comme cibles de la mobilisation, mises en regard des trajectoires individuelle, collective et organisationnelle.",
+    "source_url": "https://www.fondation.univ-bordeaux.fr/wp-content/uploads/2016/07/2016-06-CAPITAL-HUMAIN-Arezki-Keramidas-Soldo.pdf",
+    "as_of": "2016-06-23",
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "course-capitalhumain-0003",
+    "lang": "fr",
+    "category": "course-materials",
+    "difficulty": 2,
+    "question": "Dans le modèle traditionnel de la mobilisation collective, quelles sont les trois dimensions ?",
+    "correct_answer": "Les antécédents, les formes d'expression, les impacts",
+    "incorrect_answers": [
+      "Le recrutement, la formation, la rémunération",
+      "La vision, le leadership, le climat",
+      "L'individu, le groupe, l'organisation",
+      "Le pot d'accueil, le séminaire annuel, le badge"
+    ],
+    "explanation": "Le modèle (Ait Razouk, 2014, entre autres sources) s'organise en trois dimensions : les antécédents, les formes d'expression et les impacts.",
+    "source_url": "https://www.fondation.univ-bordeaux.fr/wp-content/uploads/2016/07/2016-06-CAPITAL-HUMAIN-Arezki-Keramidas-Soldo.pdf",
+    "as_of": "2016-06-23",
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "course-capitalhumain-0004",
+    "lang": "fr",
+    "category": "course-materials",
+    "difficulty": 2,
+    "question": "Quels leviers classiques de GRH figurent côté « non mobilisateurs / démobilisateurs » dans la lecture critique du modèle ?",
+    "correct_answer": "L'entretien annuel et les primes",
+    "incorrect_answers": [
+      "La vision partagée et le leadership transformationnel",
+      "La gestion démocratique et la délégation",
+      "Les pratiques de sensemaking",
+      "Un gâteau offert à l'équipe chaque vendredi"
+    ],
+    "explanation": "Le tableau des leviers classe explicitement l'entretien annuel et les primes (PGRH) parmi les leviers non mobilisateurs ou démobilisateurs observés sur le terrain.",
+    "source_url": "https://www.fondation.univ-bordeaux.fr/wp-content/uploads/2016/07/2016-06-CAPITAL-HUMAIN-Arezki-Keramidas-Soldo.pdf",
+    "as_of": "2016-06-23",
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "course-capitalhumain-0005",
+    "lang": "fr",
+    "category": "course-materials",
+    "difficulty": 2,
+    "question": "Quelle ambition l'équipe associe-t-elle à son étude de cas unique ?",
+    "correct_answer": "Un cas inédit et exemplaire, instrumental à visée explicative",
+    "incorrect_answers": [
+      "Une réplication fidèle d'une étude canadienne",
+      "Un échantillon aléatoire de festivals subventionnés",
+      "Une expérimentation en laboratoire contrôlée",
+      "Un sujet imposé par le sponsor du festival"
+    ],
+    "explanation": "La stratégie de recherche est une étude de cas unique holistique (Yin), instrumentale à visée explicative (Stake, David), présentée comme inédite et exemplaire.",
+    "source_url": "https://www.fondation.univ-bordeaux.fr/wp-content/uploads/2016/07/2016-06-CAPITAL-HUMAIN-Arezki-Keramidas-Soldo.pdf",
+    "as_of": "2016-06-23",
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "course-capitalhumain-0006",
+    "lang": "fr",
+    "category": "course-materials",
+    "difficulty": 3,
+    "question": "Quelle tension structurelle le deck rattache-t-il au « pluralisme » des organisations festivalières ?",
+    "correct_answer": "La dualité entre art et management",
+    "incorrect_answers": [
+      "La dualité entre marketing et communication",
+      "La dualité entre saison et hors-saison",
+      "La dualité entre bénévoles et salariés",
+      "La dualité entre le café du festival et la cantine"
+    ],
+    "explanation": "Sur la diapositive des freins à l'action collective, le « pluralisme » (Denis, 2001) débouche sur la « Dualité entre art et management (Chiapello, 1998 ; Evrard & Colbert, 2000) ».",
+    "source_url": "https://www.fondation.univ-bordeaux.fr/wp-content/uploads/2016/07/2016-06-CAPITAL-HUMAIN-Arezki-Keramidas-Soldo.pdf",
+    "as_of": "2016-06-23",
+    "origin": "claude",
+    "reviewed": true
+  }
+]

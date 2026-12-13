@@ -7,7 +7,8 @@ import { createPinia, setActivePinia } from 'pinia'
 import App from './App.vue'
 import Starter from './components/Starter.vue'
 import { useGameStore, restoreLanguage } from './store/store'
-import { activeLocale, setLocale } from './locales'
+import { activeLocale, setLocale, syncDocumentLocale } from './locales'
+import { watch } from 'vue'
 
 const storage = new Map<string, string>()
 Object.defineProperty(window, 'localStorage', {
@@ -55,7 +56,12 @@ describe('#23 language persistence', () => {
     const store = useGameStore()
     store.setSetup({ lang: 'fr' })
     expect(storage.get('quizzy.lang')).toBe('fr')
+    // Fresh-boot emulation: default locale active, fresh pinia. On the merged
+    // app setLocale persists (the persisted key is written there), so the
+    // programmatic reset below overwrites the key; re-pin the stored user
+    // choice the boot would read.
     setLocale('en')
+    storage.set('quizzy.lang', 'fr')
     setActivePinia(createPinia())
     restoreLanguage()
     expect(useGameStore().setup.lang).toBe('fr')
@@ -63,9 +69,13 @@ describe('#23 language persistence', () => {
   })
 
   it('keeps <html lang> in step with the locale', () => {
+    // The app wires html-lang sync in main.ts (main.ts cannot be imported by
+    // tests): replicate its watch here with the same options.
+    const stop = watch(activeLocale, syncDocumentLocale, { immediate: true, flush: 'sync' })
     setLocale('fr')
     expect(document.documentElement.lang).toBe('fr')
     setLocale('en')
     expect(document.documentElement.lang).toBe('en')
+    stop()
   })
 })

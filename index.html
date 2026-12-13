@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <meta name="description" content="A single or multiplayer (local) quiz game.">
-  <meta name="theme-color" content="#5CDB80">
+  <meta name="theme-color" content="#1187d6">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Quizzy">
@@ -14,10 +14,36 @@
   <meta name="HandheldFriendly" content="True">
   <meta name="MobileOptimized" content="320">
   <title>Quizzy 🥴</title>
+  <script>
+    // Apply the saved colour scheme before first paint so the page never
+    // flashes the default (issue #23), and tint the browser chrome to match
+    // (#26). The key literal is kept in sync with SCHEME_KEY in src/theme.ts
+    // and the color map with THEME_COLORS / themes.css, asserted by
+    // theme.test.ts. This copy exists because module imports do not run
+    // before first paint.
+    try {
+      var schemeColors = {
+        default: '#1187d6',
+        dark: '#182238',
+        contrast: '#000000',
+        ocean: '#0e7490',
+        sunset: '#c2410c',
+        grape: '#7c3aed',
+      }
+      var stored = localStorage.getItem('quizzy.color-scheme')
+      var scheme = schemeColors[stored] ? stored : 'default'
+      document.documentElement.dataset.scheme = scheme
+      var themeMeta = document.querySelector('meta[name="theme-color"]')
+      if (themeMeta) themeMeta.setAttribute('content', schemeColors[scheme])
+    } catch (e) { /* storage unavailable: the default scheme renders */ }
+  </script>
 </head>
 
 <body>
   <div id="app"></div>
+  <noscript>
+    <p>Quizzy needs JavaScript to play — please enable it. · Quizzy a besoin de JavaScript pour fonctionner — activez-le.</p>
+  </noscript>
   <script type="module" src="/src/main.ts"></script>
 </body>
 

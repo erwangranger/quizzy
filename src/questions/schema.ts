@@ -15,6 +15,9 @@ export type Category =
   | 'food-drink'
   | 'technology'
   | 'recent-news'
+  // shipped banks generated offline from course material (PDFs, handouts);
+  // see .claude/commands/course-questions.md and scripts/promote-pending.mjs
+  | 'course-materials'
   | 'custom'
 export type Difficulty = 1 | 2 | 3
 export type Origin = 'human' | 'claude'
@@ -45,6 +48,7 @@ export const CATEGORIES: readonly Category[] = [
   'food-drink',
   'technology',
   'recent-news',
+  'course-materials',
   'custom',
 ]
 
@@ -55,10 +59,23 @@ export interface ValidationIssue {
 }
 
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/
-const HTML_ENTITY = /&[a-zA-Z]+;|&#\d+;/
+const HTML_ENTITY = /&[a-zA-Z]+;|&#\d+;|&#x[0-9a-fA-F]+;/
 const MONTH_YEAR = /(January|February|March|April|May|June|July|August|September|October|November|December|janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre) 20\d{2}/
 const SHORT_ID = /^[a-z-]+-\d{4}$/ // human questions and claude-generated general knowledge
 const NEWS_ID = /^news-\d{8}-\d{2}$/ // claude-generated news-pipeline questions
+
+// A sentence boundary is a ., ! or ? run followed (after optional
+// whitespace) by a word starting with a letter. Requiring three letters
+// before the punctuation keeps abbreviations like "Dr." inside their
+// sentence ("The Cabinet of Dr. Caligari" stays one sentence instead of
+// eating the 1-3 sentence headroom); the no-space alternative keeps
+// "X.Y"-style runs splitting. Boundaries are counted, so trailing
+// punctuation never creates a phantom sentence.
+const SENTENCE_BOUNDARY = /(?<=\p{L}{3})[.!?]+\s*(?=\p{L})|(?<=\p{L})[.!?]+(?=\p{L})/gu
+
+function countSentences(text: string): number {
+  return (text.match(SENTENCE_BOUNDARY)?.length ?? 0) + 1
+}
 
 // Validates one question object against the section-5 field rules.
 // Returns issues found; empty array means valid. Shape-agnostic: accepts
@@ -99,7 +116,7 @@ export function validateQuestion(input: unknown): ValidationIssue[] {
   } else if (q.explanation.length > 400) {
     fail('explanation', `exceeds 400 characters (${q.explanation.length})`)
   } else if (q.explanation.trim().length > 0) {
-    const sentences = q.explanation.split(/[.!?]+\s/).filter((s) => s.trim().length > 0).length
+    const sentences = countSentences(q.explanation)
     if (sentences > 3) fail('explanation', `must be 1-3 sentences, found ${sentences}`)
   }
 

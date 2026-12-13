@@ -1,13 +1,12 @@
 @use './styles/variables' as *;
-@import url( 'https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,900');
 @import url( 'https://fonts.googleapis.com/css?family=Quicksand:400,700');
 @import url( 'https://fonts.googleapis.com/icon?family=Material+Icons');
 
 body {
-  background-color: #4481eb;
-  background-image: $back-gradient;
+  background-color: var(--c-bg-start);
+  background-image: var(--c-gradient);
   background-repeat: no-repeat;
-  color: $color-white;
+  color: var(--c-ink);
   display: flex;
   font-family: 'Quicksand', sans-serif;
   height: 100vh;
@@ -27,7 +26,7 @@ ul {
     padding: 0;
 }
 
-a, a.link-light, a.link-dark {
+a, a.link-light {
   color: inherit;
   position: relative;
   text-decoration: none;
@@ -51,33 +50,23 @@ a, a.link-light, a.link-dark {
 
 a.link-light {
   &:hover {
-    color: $color-med;
+    color: var(--c-ink);
   }
   &::before {
-    background-color: $color-white;
-  }
-}
-
-a.link-dark {
-  &:hover {
-    color: $color-white;
-  }
-  &::before {
-    background-color: $color-med;
+    background-color: var(--c-ink);
   }
 }
 
 button {
   align-self: center;
-  background-color: $color-white;
-  border: 2px solid $color-white;
+  background-color: var(--c-surface);
+  border: 2px solid var(--c-surface);
   border-radius: 190px;
-  color: $color-darkest;
+  color: var(--c-on-surface);
   cursor: pointer;
   font-family: 'Quicksand', sans-serif;
   font-size: 1.25em;
   margin: .5em 0;
-  outline: none;
   padding: 1em;
   transition: all 0.25s ease;
   max-width: 400px;
@@ -86,6 +75,23 @@ button {
     cursor: auto;
     pointer-events: none;
   }
+}
+
+// F1: keyboard focus must stay visible on every interactive control (button,
+// a, select, input, textarea, [tabindex]). The blanket outline suppression
+// the button rule used to carry left keyboard users with no indicator at
+// all; this one global rule restores it without special-casing any control.
+// F1 follow-up (WCAG 1.4.11, triage t_f03acecc): a single stroke color cannot
+// clear 3:1 against all five surfaces in every theme, so the indicator is a
+// compound ring. The dark --c-focus stroke carries on light surfaces, the
+// white --c-focus-edge halo carries on dark/mid surfaces, and the two strokes
+// clear 3:1 against each other. The halo paints under the outline and extends
+// 1px past its outer edge (6px spread covers the 3px outline at 2px offset),
+// GOV.UK-style. Geometry (3px / 2px offset) is unchanged from F1.
+:focus-visible {
+  outline: 3px solid var(--c-focus);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px var(--c-focus-edge);
 }
 
 h2 {
@@ -98,9 +104,9 @@ ul {
 
 @media (hover:hover) {
   button:hover, button:active {
-    background-color: $color-med;
-    border: 2px solid $color-med;
-    color: $color-white;
+    background-color: var(--c-btn-accent);
+    border: 2px solid var(--c-btn-accent);
+    color: var(--c-on-accent);
   }
 }
 
@@ -129,11 +135,7 @@ ul {
 
 // Styling for score displays
 .score-high {
-  color: $color-green;
-}
-
-.score-low {
-  color: $color-red;
+  color: var(--c-correct);
 }
 
 @keyframes fade-in {
@@ -169,4 +171,22 @@ ul {
         opacity: 0;
         margin-bottom: 0;
     }
+}
+
+// Reduced motion (issue #51): the Questions reveal mark has its own
+// prefers-reduced-motion rule; every other animation in the app — the
+// gameboard modal fade/slide, the About open/close expand, the .fade and
+// update-fade Vue transitions, the star shower — is covered here. Collapse
+// durations to near-instant instead of `animation: none` so `forwards`
+// fill modes still land on their end state.
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+    scroll-behavior: auto !important;
+  }
 }
