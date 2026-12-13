@@ -9,3 +9,4 @@ dev-dist
 .course-source/
 .course-extracted/
 review/*
+.qgen/*
