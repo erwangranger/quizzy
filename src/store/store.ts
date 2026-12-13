@@ -1,8 +1,8 @@
-import { defineStore } from 'pinia'
+import { defineStore, type Pinia } from 'pinia'
 import type { Category, Difficulty, Lang, Question } from '../questions/schema'
 import { drawQuestions, getCategories, resetSeenQuestions } from '../questions/questionBank'
 import { analytics } from '../analytics'
-import { setLocale, t } from '../locales'
+import { setLocale, t, restoreLang } from '../locales'
 
 export interface Choice {
   text: string
@@ -129,6 +129,17 @@ function seededShuffle<T>(items: T[], seedText: string): T[] {
   return arr
 }
 const LETTERS = ['A', 'B', 'C', 'D', 'E'] as const
+
+// Boot restore as a store-level API (kept from the github-side #23 fix; the
+// absorbed ui-issues regression pins it). Thin wrapper over the locales
+// boot-restore: validation and the persisted key live there (storedLang /
+// LANG_KEY in src/locales), persistence happens in setLocale. The app boot
+// path in main.ts uses restoreLang() + setSetup directly; A resumed game
+// overrides the restored language with its own in resumeGame.
+export function restoreLanguage(pinia?: Pinia): void {
+  const lang = restoreLang()
+  if (lang !== 'en') useGameStore(pinia).setSetup({ lang })
+}
 
 // Saved player names from localStorage, wrapped so the game still works when
 // storage is unavailable (private mode, quota). Missing names fall back to the
@@ -308,6 +319,16 @@ export const useGameStore = defineStore('game', {
     // Call after setCustomBank() at runtime: recomputes bank-derived getters.
     noteBankChanged() {
       this.bankEpoch += 1
+    },
+    // Points the current round will add for one player, so the reveal screen
+    // can show the score including the answer just given. Scoring itself
+    // still happens in next(), since quizmaster marks stay editable until then.
+    pendingPoints(index: number): number {
+      if (!this.revealed) return 0
+      const question = this.questions[this.round]
+      const points = this.setup.weightByDifficulty && question ? question.difficulty : 1
+      if (this.mode === 'quizmaster') return this.marks[index] ? points : 0
+      return this.playerChoices[index]?.answer ? points : 0
     },
     aboutToggle() {
       this.aboutShow = !this.aboutShow
