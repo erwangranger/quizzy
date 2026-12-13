@@ -371,19 +371,19 @@ describe('Starter shipped-bank section', () => {
     expect(leads).toEqual([t('starter.customShipped'), t('starter.customOwn')])
   })
 
-  it('renders the same bank set as the About panel, in the same order', async () => {
+  it('About no longer mirrors the shipped banks: the Starter fold is the only surface', async () => {
     const wrapper = mount(Starter)
     await expandCustomDeck(wrapper)
     const about = mount(About, { global: { plugins: [createPinia()] } })
 
-    const shipped = wrapper.findAll('.shipped-banks button').map((b) => b.text())
-    const aboutLinks = about.findAll('.quizzes-list a')
+    // The Starter keeps the full one-click bank list
+    const shipped = wrapper.findAll('.shipped-banks button')
     expect(shipped).toHaveLength(customQuizzes.length)
-    expect(shipped).toEqual(aboutLinks.map((a) => a.text()))
-    // About keeps its plain ?bank= anchors over the same shared array
-    aboutLinks.forEach((a, i) => {
-      expect((a.element as HTMLAnchorElement).getAttribute('href')).toContain(`?bank=${customQuizzes[i].file}`)
-    })
+    // The About panel dropped its duplicate custom-quiz list: no list, no
+    // lead, nothing left to mirror.
+    expect(about.find('.quizzes-list').exists()).toBe(false)
+    expect(about.find('.quizzes').exists()).toBe(false)
+    expect(about.text()).not.toContain('Custom quizzes')
   })
 
   it('loads a shipped bank in place on click: same fetch chain, naming, preset, ok status', async () => {
@@ -592,63 +592,19 @@ describe('Starter shipped-bank section', () => {
 })
 
 describe('About bank counts (#93)', () => {
-  // A small valid bank with questions that collide with no bundled question
-  const aboutBank = JSON.stringify([
-    {
-      id: 'about-0001',
-      question: 'Which river flows through the Gaspé Peninsula?',
-      correct_answer: 'Saint Lawrence River',
-      incorrect_answers: ['Ottawa River', 'Hudson River', 'Richelieu River', 'A very wide creek'],
-      explanation: 'Geography.',
-    },
-    {
-      id: 'about-0002',
-      question: 'What is the capital of Quebec?',
-      correct_answer: 'Quebec',
-      incorrect_answers: ['Ontario', 'New Brunswick', 'Nova Scotia', 'A maritime legend'],
-      explanation: 'Geography.',
-    },
-  ])
+  it("shows the default bank's true count in the version line", async () => {
+    const wrapper = mount(About)
+    await flushPromises()
 
-  it("shows the default bank's true count in the version line and the launcher banks' counts in the list", async () => {
-    const original = window.fetch
-    Object.defineProperty(window, 'fetch', {
-      configurable: true,
-      value: () => Promise.resolve(new Response(aboutBank)),
-    })
-    try {
-      const wrapper = mount(About)
-      await flushPromises()
+    // Default bank: computed from the bundled pool at render time, never a
+    // constant (questionBank.test.ts pins the pool's exact size separately)
+    const expected = bundledQuestions().length
+    expect(expected).toBeGreaterThan(0)
+    expect(wrapper.find('.version').text()).toContain(`${expected} questions`)
 
-      // Default bank: computed from the bundled pool at render time, never a
-      // constant (questionBank.test.ts pins the pool's exact size separately)
-      const expected = bundledQuestions().length
-      expect(expected).toBeGreaterThan(0)
-      expect(wrapper.find('.version').text()).toContain(`${expected} questions`)
-
-      // Launcher banks: same counts as the Starter chips, same fetch+normalize
-      const links = wrapper.findAll('.quizzes-list a')
-      expect(links).toHaveLength(customQuizzes.length)
-      expect(links[0].text()).toBe('Canada sample (2)')
-    } finally {
-      Object.defineProperty(window, 'fetch', { configurable: true, value: original })
-    }
-  })
-
-  it('falls back to bare bank names in the list when the count fetch fails', async () => {
-    const original = window.fetch
-    Object.defineProperty(window, 'fetch', {
-      configurable: true,
-      value: () => Promise.resolve(new Response('nope', { status: 404 })),
-    })
-    try {
-      const wrapper = mount(About)
-      await flushPromises()
-
-      const links = wrapper.findAll('.quizzes-list a')
-      expect(links[0].text()).toBe('Canada sample')
-    } finally {
-      Object.defineProperty(window, 'fetch', { configurable: true, value: original })
-    }
+    // The launcher-bank list left the panel (2026-12-13): About makes no
+    // bank-count fetches anymore, the Starter's custom-deck fold is the only
+    // consumer of bankCounts.
+    expect(wrapper.find('.quizzes-list').exists()).toBe(false)
   })
 })
