@@ -153,6 +153,16 @@ main {
 
 .container {
   width: 100%;
+
+  // F10 (UX review 0398a05): the page used to end flush with the viewport's
+  // bottom edge when scrolled to its end at 1280x800 — the reviewer measured
+  // a trailing empty tail with zero bottom breathing room. A bottom inset on
+  // the container gives the scrolled-to-end state visible padding below the
+  // last control (the custom-banks fold) instead of content glued to the
+  // edge. The inset cannot move the Start button (it only adds trailing
+  // space) and must stay small so it does not create a scrollbar at heights
+  // where the page fit without one.
+  padding-bottom: 2em;
 }
 
 .icon-menu,
