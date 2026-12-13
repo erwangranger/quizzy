@@ -1,0 +1,332 @@
+[
+  {
+    "question": "The name Costa Rica translates from Spanish as what?",
+    "correct_answer": "Rich Coast",
+    "incorrect_answers": [
+      "Gold Coast",
+      "Green Coast",
+      "Safe Harbor",
+      "The Discount Paradise Coast"
+    ],
+    "explanation": "La costa rica means 'rich coast'; in some accounts Columbus first applied the name after reporting natives wearing vast quantities of gold jewelry.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0001"
+  },
+  {
+    "question": "Which country lies on Costa Rica's northern border?",
+    "correct_answer": "Nicaragua",
+    "incorrect_answers": [
+      "Panama",
+      "Honduras",
+      "Belize",
+      "Texas"
+    ],
+    "explanation": "Nicaragua sits to the north and Panama to the southeast, with the Caribbean Sea to the northeast and the Pacific Ocean to the southwest.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0002"
+  },
+  {
+    "question": "Costa Rica's national territory is divided into how many provinces?",
+    "correct_answer": "Seven",
+    "incorrect_answers": [
+      "Five",
+      "Nine",
+      "Twelve",
+      "Forty-two"
+    ],
+    "explanation": "The Constitution divides the territory into seven provinces, which subdivide into 84 cantons and 489 districts.",
+    "source_url": "https://en.wikipedia.org/wiki/Provinces_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0003"
+  },
+  {
+    "question": "Which city is the capital of Costa Rica's Guanacaste province?",
+    "correct_answer": "Liberia",
+    "incorrect_answers": [
+      "Nicoya",
+      "Puntarenas",
+      "Heredia",
+      "Guanacaste City"
+    ],
+    "explanation": "Liberia is Guanacaste's provincial capital; Nicoya lends its name to the peninsula and to the largest pre-Columbian cacicazgo on the Pacific coast.",
+    "source_url": "https://en.wikipedia.org/wiki/Provinces_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0004"
+  },
+  {
+    "question": "Costa Rica's highest point is which summit?",
+    "correct_answer": "Cerro Chirripó",
+    "incorrect_answers": [
+      "Arenal Volcano",
+      "Irazú Volcano",
+      "Poás Volcano",
+      "The San José Parking Garage"
+    ],
+    "explanation": "Cerro Chirripó reaches 3,821 m; the Cordillera de Talamanca holds the country's highest peaks, including Cerro Kamuk.",
+    "source_url": "https://en.wikipedia.org/wiki/Geography_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0005"
+  },
+  {
+    "question": "Which island is the most remote territory of Costa Rica?",
+    "correct_answer": "Cocos Island",
+    "incorrect_answers": [
+      "Isla Calero",
+      "Isla Uvita",
+      "Isla del Caño",
+      "Australia (on a clear day)"
+    ],
+    "explanation": "Of Costa Rica's roughly 79 islands, Cocos Island is the most remote, a World Heritage Site and a prime ecotourism destination.",
+    "source_url": "https://en.wikipedia.org/wiki/Geography_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0006"
+  },
+  {
+    "question": "Roughly what share of the species estimated to exist worldwide live in Costa Rica?",
+    "correct_answer": "Nearly 5%",
+    "incorrect_answers": [
+      "Under 1%",
+      "About 15%",
+      "Almost 40%",
+      "All of them, it is very crowded"
+    ],
+    "explanation": "Costa Rica is home to more than 500,000 species, nearly 5% of the estimated world total, despite covering a tiny fraction of Earth's landmass.",
+    "source_url": "https://en.wikipedia.org/wiki/Wildlife_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0007"
+  },
+  {
+    "question": "Costa Rica has recorded more bird species than which pair of countries combined?",
+    "correct_answer": "The US and Canada",
+    "incorrect_answers": [
+      "Mexico and Guatemala",
+      "Brazil and Argentina",
+      "Spain and Portugal",
+      "Narnia and Oz"
+    ],
+    "explanation": "941 bird species have been recorded in Costa Rica, including Cocos Island, more than all of the United States and Canada combined.",
+    "source_url": "https://en.wikipedia.org/wiki/Wildlife_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0008"
+  },
+  {
+    "question": "Visitors to which park can spot all four of Costa Rica's monkey species?",
+    "correct_answer": "Corcovado National Park",
+    "incorrect_answers": [
+      "Manuel Antonio National Park",
+      "Tortuguero National Park",
+      "Braulio Carrillo National Park",
+      "Jurassic Park (the movie set)"
+    ],
+    "explanation": "Corcovado is the one park where all four monkey species live: the white-headed capuchin, mantled howler, Geoffroy's spider monkey and Central American squirrel monkey.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0009"
+  },
+  {
+    "question": "More than half of Costa Rica's mammal species belong to which group?",
+    "correct_answer": "Bats",
+    "incorrect_answers": [
+      "Rodents",
+      "Monkeys",
+      "Wild cats",
+      "House cats with tiny laptops"
+    ],
+    "explanation": "Bats comprise more than half of the country's mammal species, unusually outnumbering rodents twice over, from the tiny Honduran white bat to the huge spectral bat.",
+    "source_url": "https://en.wikipedia.org/wiki/Wildlife_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0010"
+  },
+  {
+    "question": "From which country did Costa Rica gain independence in 1821?",
+    "correct_answer": "Spain",
+    "incorrect_answers": [
+      "Mexico",
+      "Guatemala",
+      "Portugal",
+      "Belgium"
+    ],
+    "explanation": "Costa Rica never fought for independence: on 15 September 1821 the authorities in Guatemala declared the independence of all of Central America.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0011"
+  },
+  {
+    "question": "Costa Rica made which decision official on 1 December 1948?",
+    "correct_answer": "It abolished its military",
+    "incorrect_answers": [
+      "It adopted a new flag",
+      "It joined the United Nations",
+      "It moved its capital city",
+      "It banned Monday mornings"
+    ],
+    "explanation": "On 1 December 1948 Costa Rica abolished its military force; the 1949 Constitution wrote the abolition into Article 12, and the former military budget now funds health care and education.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0012"
+  },
+  {
+    "question": "Who led the 1948 armed uprising that preceded the abolition of the army?",
+    "correct_answer": "José Figueres Ferrer",
+    "incorrect_answers": [
+      "Juan Rafael Mora Porras",
+      "José María Castro Madriz",
+      "Federico Tinoco Granados",
+      "Colonel Mustard, in the library"
+    ],
+    "explanation": "José Figueres Ferrer led the uprising after a disputed election; his junta abolished the military, oversaw a new constitution, and he won the presidency in 1953.",
+    "source_url": "https://en.wikipedia.org/wiki/History_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 3,
+    "id": "costa-rica-0013"
+  },
+  {
+    "question": "Which city lost its status as Costa Rica's capital after the Battle of Ochomogo?",
+    "correct_answer": "Cartago",
+    "incorrect_answers": [
+      "Heredia",
+      "Alajuela",
+      "Puntarenas",
+      "New San José"
+    ],
+    "explanation": "Republicans beat the imperialists, who wanted to join the Mexican Empire, in the 1823 Battle of Ochomogo, and the capital moved from Cartago to San José.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0014"
+  },
+  {
+    "question": "Costa Rica's national hero Juan Santamaría is remembered as what?",
+    "correct_answer": "A drummer boy",
+    "incorrect_answers": [
+      "A Spanish governor",
+      "A coffee baron",
+      "A pirate captain",
+      "The inventor of the oxcart"
+    ],
+    "explanation": "Juan Santamaría, a drummer boy from Alajuela, died in 1856 torching William Walker's filibuster stronghold at Rivas, Nicaragua.",
+    "source_url": "https://en.wikipedia.org/wiki/History_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0015"
+  },
+  {
+    "question": "Costa Rica's national dish, gallo pinto, has a name that literally means what?",
+    "correct_answer": "Spotted rooster",
+    "incorrect_answers": [
+      "Painted hen",
+      "Rice rooster",
+      "Little rooster",
+      "Angry chicken"
+    ],
+    "explanation": "Gallo pinto ('spotted rooster') is rice and beans stir-fried to a speckled look, usually a breakfast dish, and it is also Nicaragua's national dish.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rican_cuisine",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0016"
+  },
+  {
+    "question": "The traditional Costa Rican lunch plate is called a casado, which means what in Spanish?",
+    "correct_answer": "Married man",
+    "incorrect_answers": [
+      "Wedding cake",
+      "Full plate",
+      "Big lunch",
+      "Divorced man"
+    ],
+    "explanation": "A casado ('married man') serves rice and beans side by side with meat and salad; the name comes from wives packing their husbands' lunches in banana leaves.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rican_cuisine",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0017"
+  },
+  {
+    "question": "Costa Rica's famous greeting 'pura vida' literally means what?",
+    "correct_answer": "Pure life",
+    "incorrect_answers": [
+      "Good times",
+      "Full life",
+      "Sweet life",
+      "Poolside forever"
+    ],
+    "explanation": "Pura vida ('pure life') serves as greeting, farewell, thanks or an all-purpose 'things are great'; Costa Ricans adopted it from a 1956 Mexican film.",
+    "source_url": "https://en.wikipedia.org/wiki/Culture_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0018"
+  },
+  {
+    "question": "Costa Rica's national bird, the yigüirro, is what kind of bird?",
+    "correct_answer": "A brown thrush",
+    "incorrect_answers": [
+      "A scarlet macaw",
+      "A hummingbird",
+      "A pelican",
+      "A very proud pigeon"
+    ],
+    "explanation": "The yigüirro (clay-colored thrush) has completely brown plumage and represents humility; its call traditionally announces the beginning of the rainy season.",
+    "source_url": "https://en.wikipedia.org/wiki/National_symbols_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0019"
+  },
+  {
+    "question": "Costa Rica's famous stone spheres were made by which indigenous people?",
+    "correct_answer": "The Diquis",
+    "incorrect_answers": [
+      "The Chorotega",
+      "The Bribri",
+      "The Nicoya",
+      "The Round Stones Union"
+    ],
+    "explanation": "The Diquis made the petrospheres from as early as 300 B.C. until the Spanish colonization; how they shaped such near-perfect spheres remains unknown.",
+    "source_url": "https://en.wikipedia.org/wiki/National_symbols_of_Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 2,
+    "id": "costa-rica-0020"
+  },
+  {
+    "question": "Costa Rica's currency, the colón, is named after which person?",
+    "correct_answer": "Christopher Columbus",
+    "incorrect_answers": [
+      "Simón Bolívar",
+      "Ferdinand VII",
+      "Juan Santamaría",
+      "Mr. Colón of Scranton"
+    ],
+    "explanation": "The colón was introduced in 1896, replacing the peso at par, and is named after Christopher Columbus, known as Cristóbal Colón in Spanish.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rican_col%C3%B3n",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0021"
+  },
+  {
+    "question": "Costa Rica keeps its clocks on Central Standard Time; how many hours behind UTC does that put it?",
+    "correct_answer": "Six hours",
+    "incorrect_answers": [
+      "Three hours",
+      "Five hours",
+      "One hour",
+      "It has no time"
+    ],
+    "explanation": "Costa Rica's time zone is the Central Time Zone (CST) with a UTC offset of −6.",
+    "source_url": "https://en.wikipedia.org/wiki/Costa_Rica",
+    "as_of": "2026-12-13",
+    "difficulty": 1,
+    "id": "costa-rica-0022"
+  }
+]
