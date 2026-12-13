@@ -200,6 +200,50 @@ describe('shipped scheme palettes', () => {
   }
 })
 
+// ---- category chips shade backing (F6) ---------------------------------------
+
+// The unselected category chips were the last functional text sitting bare on
+// the page gradient: --c-ink on a transparent background measured 3.76:1 /
+// 3.85:1 against the default scheme's stops, under the 4.5 policy. They now
+// ride the same --c-shade backing as the seg labels and the instructions
+// blurb, whose per-scheme ink-over-shade-composite assertions above guarantee
+// >= 4.5:1 in every shipped scheme. These tests pin the component to that
+// token so a regression to a bare gradient fails CI.
+
+describe('category chips shade backing (F6)', () => {
+  const starter = readFileSync(resolve(process.cwd(), 'src/components/Starter.vue'), 'utf8')
+
+  // Extract a CSS rule body by brace counting (the chips block nests button
+  // and &.on rules, so a regex-to-the-next-} would cut it short).
+  function blockOf(src: string, selector: RegExp): string {
+    const m = src.match(selector)
+    expect(m, `no rule matching ${selector} in Starter.vue`).not.toBeNull()
+    const open = src.indexOf('{', (m as RegExpMatchArray).index!)
+    let depth = 0
+    for (let i = open; i < src.length; i++) {
+      if (src[i] === '{') depth += 1
+      else if (src[i] === '}') {
+        depth -= 1
+        if (depth === 0) return src.slice(open, i + 1)
+      }
+    }
+    return ''
+  }
+
+  it('backs the unselected chips with the shade, never the bare gradient', () => {
+    const buttonRule = blockOf(blockOf(starter, /^\.chips \{/m), /button \{/)
+    expect(buttonRule, 'unselected .chips button background')
+      .toMatch(/background:\s*var\(--c-shade\)/)
+    expect(buttonRule).not.toMatch(/background:\s*(transparent|none)/)
+  })
+
+  it('leaves the selected (.on) chip on the correct signal colors', () => {
+    const onRule = blockOf(blockOf(starter, /^\.chips \{/m), /&\.on \{/)
+    expect(onRule, '.on chip background').toMatch(/background:\s*var\(--c-correct\)/)
+    expect(onRule, '.on chip text color').toMatch(/color:\s*var\(--c-on-signal\)/)
+  })
+})
+
 // ---- picker component ------------------------------------------------------
 
 // jsdom localStorage mock (same pattern as app-mount.test.ts)
