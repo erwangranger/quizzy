@@ -10068,5 +10068,2000 @@
     "as_of": null,
     "origin": "claude",
     "reviewed": true
+  },
+  {
+    "id": "food-fr-0017",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quel plat de légumes mijotés à l'huile d'olive, spécialité de Nice, est devenu l'un des plus célèbres de la cuisine provençale ?",
+    "correct_answer": "La ratatouille",
+    "incorrect_answers": [
+      "La pipérade",
+      "La fougasse",
+      "La brandade",
+      "Un mijoté de galets verts"
+    ],
+    "explanation": "La ratatouille est une spécialité des cuisines niçoise et provençale, un ragoût mijoté de légumes méditerranéens à l'huile d'olive.",
+    "source_url": "https://fr.wikipedia.org/wiki/Ratatouille",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0018",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quel plat alsacien a pour base un chou fermenté en saumure, servi chaud avec des viandes et des pommes de terre ?",
+    "correct_answer": "La choucroute",
+    "incorrect_answers": [
+      "La flammekueche",
+      "Le baeckeoffe",
+      "Le kouglof",
+      "La confiture de choux"
+    ],
+    "explanation": "La choucroute est un chou coupé finement, transformé par lacto-fermentation dans une saumure, servi avec des viandes et des pommes de terre.",
+    "source_url": "https://fr.wikipedia.org/wiki/Choucroute",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0019",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quel sandwich chaud gratiné au jambon et au fromage devient un « madame » quand on le couronne d'un œuf au plat ?",
+    "correct_answer": "Le croque-monsieur",
+    "incorrect_answers": [
+      "Le jambon-beurre",
+      "Le club sandwich",
+      "Le panini",
+      "Le croque-gnome"
+    ],
+    "explanation": "Le croque-monsieur marie pain de mie grillé, jambon blanc et fromage ; surmonté d'un œuf au plat, il devient le croque-madame.",
+    "source_url": "https://fr.wikipedia.org/wiki/Croque-monsieur",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0020",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quelle spécialité bretonne fine et ronde, cuite sur une billig, se déguste sucrée au froment ou salée au blé noir ?",
+    "correct_answer": "La crêpe",
+    "incorrect_answers": [
+      "La gaufre",
+      "Le blini",
+      "Le pancake",
+      "Un vinyle au beurre salé"
+    ],
+    "explanation": "En Bretagne, la crêpe se cuit sur une plaque nommée billig ; les crêpes de froment sont sucrées et celles de blé noir plutôt salées.",
+    "source_url": "https://fr.wikipedia.org/wiki/Crêpe",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0021",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quelle pizza aux couleurs du drapeau italien, tomate, mozzarella et basilic, fut préparée en 1889 pour la reine Marguerite de Savoie ?",
+    "correct_answer": "La pizza margherita",
+    "incorrect_answers": [
+      "La pizza marinara",
+      "La pizza capricciosa",
+      "La pizza romana",
+      "La pizza au drapeau breton"
+    ],
+    "explanation": "La pizza margherita, aux couleurs de l'Italie, aurait été préparée par le pizzaiolo Raffaele Esposito en 1889 pour la reine Marguerite de Savoie.",
+    "source_url": "https://fr.wikipedia.org/wiki/Pizza_Margherita",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0022",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quel dessert italien au mascarpone et au café doit son nom à une expression qui signifie « remonte-moi le moral » ?",
+    "correct_answer": "Le tiramisu",
+    "incorrect_answers": [
+      "La panna cotta",
+      "Le zabaione",
+      "L'affogato",
+      "Le moral en poudre"
+    ],
+    "explanation": "Tiramisu vient de l'italien « tirami sù », « remonte-moi » au sens de « remonte-moi le moral » ; le dessert associe mascarpone, café et cacao.",
+    "source_url": "https://fr.wikipedia.org/wiki/Tiramisu",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0023",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quel plat de rue britannique marie un poisson frit dans la pâte ou la chapelure à de grosses frites ?",
+    "correct_answer": "Le fish and chips",
+    "incorrect_answers": [
+      "Le bangers and mash",
+      "Le toad in the hole",
+      "Le bubble and squeak",
+      "Le pudding de morue timide"
+    ],
+    "explanation": "Le fish and chips, plat de restauration rapide d'origine britannique, consiste en un poisson frit dans la pâte ou la chapelure, servi avec des frites.",
+    "source_url": "https://fr.wikipedia.org/wiki/Fish_and_chips",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0024",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quel en-cas associe une saucisse allemande, de Francfort ou de Vienne, à un pain brioché allongé ?",
+    "correct_answer": "Le hot dog",
+    "incorrect_answers": [
+      "Le corn dog",
+      "Le sloppy joe",
+      "Le Reuben",
+      "Un dachshund en pyjama"
+    ],
+    "explanation": "Le hot dog garnit un pain à hot-dog brioché d'une saucisse allemande, de Francfort ou de Vienne ; il est popularisé aux États-Unis.",
+    "source_url": "https://fr.wikipedia.org/wiki/Hot-dog",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0025",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quel sandwich au steak haché doit son nom à un port allemand, avant d'être popularisé aux États-Unis ?",
+    "correct_answer": "Le hamburger",
+    "incorrect_answers": [
+      "Le frankfurter",
+      "Le wiener",
+      "Le pumpernickel",
+      "Le hambourgeois vantard"
+    ],
+    "explanation": "Le hamburger, sandwich d'origine allemande, doit son nom à la ville de Hambourg ; il se compose d'une galette de steak haché dans un pain rond.",
+    "source_url": "https://fr.wikipedia.org/wiki/Hamburger",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0026",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quel plat se prépare en faisant fondre du fromage dans un caquelon, où chaque convive trempe son morceau de pain ?",
+    "correct_answer": "La fondue au fromage",
+    "incorrect_answers": [
+      "La soupe à l'oignon",
+      "La gougère",
+      "Le mont d'or",
+      "La fondue au caoutchouc"
+    ],
+    "explanation": "Principal plat national de la Suisse, la fondue au fromage se présente dans un caquelon où chaque convive trempe son morceau de pain.",
+    "source_url": "https://fr.wikipedia.org/wiki/Fondue_au_fromage",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0027",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quel ragoût de haricots blancs, confit et saucisse est revendiqué par trois villes du Sud-Ouest, dont Castelnaudary ?",
+    "correct_answer": "Le cassoulet",
+    "incorrect_answers": [
+      "Le garbure",
+      "Le pot-au-feu",
+      "Le coq au vin",
+      "Le ragoût des trois mairies"
+    ],
+    "explanation": "Le cassoulet, ragoût de haricots blancs mijoté, est l'objet d'une querelle ancestrale entre Castelnaudary, Carcassonne et Toulouse.",
+    "source_url": "https://fr.wikipedia.org/wiki/Cassoulet",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0028",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle soupe de poissons marseillaise, emblème de la ville, se prépare avec des poissons de roche comme la rascasse ?",
+    "correct_answer": "La bouillabaisse",
+    "incorrect_answers": [
+      "La bourride",
+      "L'anchoïade",
+      "L'aïoli",
+      "Une panade aux méduses"
+    ],
+    "explanation": "Originaire de Marseille, dont elle est un emblème, la bouillabaisse se compose d'une soupe de poissons de roche fraîchement pêchés, dont la rascasse rouge.",
+    "source_url": "https://fr.wikipedia.org/wiki/Bouillabaisse",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0029",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle tarte salée lorraine tient sa garniture d'une migaine, mélange de crème et d'œufs battus, versée sur des lardons ?",
+    "correct_answer": "La quiche lorraine",
+    "incorrect_answers": [
+      "La flamiche",
+      "La pissaladière",
+      "La tourte au munster",
+      "La tarte aux frites"
+    ],
+    "explanation": "La quiche lorraine associe une migaine de crème et d'œufs battus à des lardons ; avant le XIXe siècle, la quiche ne comportait par principe ni lard ni fromage.",
+    "source_url": "https://fr.wikipedia.org/wiki/Quiche_lorraine",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0030",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quel plat de bœuf braisé, mijoté au vin rouge avec oignons grelots, champignons et lardons, est un fleuron de la cuisine française ?",
+    "correct_answer": "Le bœuf bourguignon",
+    "incorrect_answers": [
+      "Le navarin d'agneau",
+      "Le bœuf en daube",
+      "La carbonnade flamande",
+      "Le bœuf à l'accordéon"
+    ],
+    "explanation": "Le bœuf bourguignon, mijoté au vin rouge avec oignons grelots, champignons et lardons, est l'un des plats les plus populaires de France.",
+    "source_url": "https://fr.wikipedia.org/wiki/Bœuf_bourguignon",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0031",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Selon la légende, quelle tarte aux pommes caramélisée fut renversée dans l'hôtel des sœurs Tatin, à Lamotte-Beuvron ?",
+    "correct_answer": "La tarte tatin",
+    "incorrect_answers": [
+      "La tarte normande",
+      "La tarte alsacienne",
+      "Le clafoutis",
+      "La tarte tombée du lit"
+    ],
+    "explanation": "La tarte tatin des sœurs Stéphanie et Caroline Tatin, hôtelières à Lamotte-Beuvron, est une tarte aux pommes caramélisées dont la pâte est disposée au-dessus, puis renversée.",
+    "source_url": "https://fr.wikipedia.org/wiki/Tarte_Tatin",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0032",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quel gâteau feuilleté à la frangipane, partagé pour l'Épiphanie, cache dans sa pâte une fève qui désigne le roi ?",
+    "correct_answer": "La galette des rois",
+    "incorrect_answers": [
+      "La brioche des rois",
+      "Le gâteau basque",
+      "Le kouign-amann",
+      "Un vinyle à la frangipane"
+    ],
+    "explanation": "Dégustée à l'Épiphanie dans la moitié nord de la France, la galette des rois feuilletée à la frangipane cache une fève qui désigne le roi.",
+    "source_url": "https://fr.wikipedia.org/wiki/Galette_des_rois",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0033",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quel dessert de Noël en forme de tronc, roulé et garni de crème au beurre, clôt le réveillon en France ?",
+    "correct_answer": "La bûche de Noël",
+    "incorrect_answers": [
+      "Le pain d'épices",
+      "Le pouding chômeur",
+      "Le strudel aux pommes",
+      "Une bûche à brûler au feu"
+    ],
+    "explanation": "La bûche de Noël, gâteau qui termine le repas de Noël, fut à l'origine une génoise roulée avec de la crème au beurre.",
+    "source_url": "https://fr.wikipedia.org/wiki/Bûche_de_Noël",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0034",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quel plat aux pommes de terre, lardons et reblochon aurait été inventé dans les années 1980 pour favoriser les ventes du fromage ?",
+    "correct_answer": "La tartiflette",
+    "incorrect_answers": [
+      "Le gratin dauphinois",
+      "Le croziflette",
+      "La potée savoyarde",
+      "Un gratin de chaussettes"
+    ],
+    "explanation": "Selon le Dictionnaire amoureux de la gastronomie, la tartiflette aurait été inventée dans les années 1980 par le syndicat du reblochon pour favoriser les ventes du fromage.",
+    "source_url": "https://fr.wikipedia.org/wiki/Tartiflette",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0035",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quel plat originaire de l'Aubrac, à base de purée de pommes de terre et de tome fraîche, était servi par les moines aux pèlerins de Saint-Jacques ?",
+    "correct_answer": "L'aligot",
+    "incorrect_answers": [
+      "La truffade",
+      "Le patranque",
+      "Le millassou",
+      "La purée des moines copistes"
+    ],
+    "explanation": "L'aligot de l'Aubrac, à base de purée de pommes de terre et de tome fraîche, était servi, dit-on, par les moines aux pèlerins de Saint-Jacques-de-Compostelle.",
+    "source_url": "https://fr.wikipedia.org/wiki/Aligot",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0036",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle pâte romaine au guanciale, pecorino et jaunes d'œufs se prépare sans la moindre goutte de crème ?",
+    "correct_answer": "La pasta alla carbonara",
+    "incorrect_answers": [
+      "La pasta alla norma",
+      "La cacio e pepe",
+      "La pasta all'amatriciana",
+      "La pâte à crème sans pâte"
+    ],
+    "explanation": "La pasta alla carbonara, originaire de Rome, associe guanciale, pecorino romano et jaunes d'œufs ; la version traditionnelle italienne ne comporte pas de crème.",
+    "source_url": "https://fr.wikipedia.org/wiki/Pâtes_à_la_carbonara",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0037",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quel petit flan crémeux à la pâte feuilletée fut créé au XIXe siècle dans un monastère de Belém, près de Lisbonne ?",
+    "correct_answer": "Le pastel de nata",
+    "incorrect_answers": [
+      "La crème brûlée",
+      "Le flan pâtissier",
+      "Le pão de ló",
+      "Un moine en pâte feuilletée"
+    ],
+    "explanation": "Le pastel de nata aurait été créé au XIXe siècle par des religieuses du monastère des Hiéronymites, à Belém ; depuis 1837, la Fábrica dos pastéis de Belém vend la recette originale.",
+    "source_url": "https://fr.wikipedia.org/wiki/Pastel_de_nata",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0038",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quel gratin grec superpose des couches de viande de mouton hachée, des tranches d'aubergines et une sauce blanche ?",
+    "correct_answer": "La moussaka",
+    "incorrect_answers": [
+      "Le souvlaki",
+      "La spanakopita",
+      "Le tzatziki",
+      "Le béchamel du Parthénon"
+    ],
+    "explanation": "La moussaka grecque consiste traditionnellement en couches de viande de mouton hachée et de tranches d'aubergines, recouvertes d'une sauce blanche.",
+    "source_url": "https://fr.wikipedia.org/wiki/Moussaka",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0039",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quel plat suisse du Valais doit son nom au geste de racler le fromage fondu près du feu sur l'assiette ?",
+    "correct_answer": "La raclette",
+    "incorrect_answers": [
+      "La fondue valaisanne",
+      "Le vacherin",
+      "Le sérac",
+      "Une scie à fromage suisse"
+    ],
+    "explanation": "La raclette, spécialité du canton du Valais, consiste à faire fondre la surface d'une demi-meule de fromage puis à racler le fromage fondu dans l'assiette.",
+    "source_url": "https://fr.wikipedia.org/wiki/Raclette",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0040",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quel plat de poisson cru mariné au citron vert, symbole de la cuisine péruvienne, est inscrit au patrimoine immatériel de l'UNESCO depuis 2023 ?",
+    "correct_answer": "Le ceviche",
+    "incorrect_answers": [
+      "Le tiradito",
+      "Le poke",
+      "L'escabèche",
+      "Un aquarium citronné"
+    ],
+    "explanation": "Le ceviche, poisson cru « cuit » dans une marinade de citron vert, est inscrit depuis 2023 au patrimoine culturel immatériel de l'humanité par l'UNESCO.",
+    "source_url": "https://fr.wikipedia.org/wiki/Ceviche",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0041",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quel plat de nouilles de riz sautées, devenu plat national thaïlandais, fut promu par le gouvernement après la Seconde Guerre mondiale ?",
+    "correct_answer": "Le pad thaï",
+    "incorrect_answers": [
+      "Le khao pad",
+      "Le som tam",
+      "Le larb",
+      "Un tapis de nouilles mouillé"
+    ],
+    "explanation": "Après la Seconde Guerre mondiale, le gouvernement de Plaek Phibunsongkhram a lancé une campagne pour le pad thaï, afin de réduire la consommation de blé en promouvant les nouilles de riz.",
+    "source_url": "https://fr.wikipedia.org/wiki/Phat_thai",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0042",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Quel petit gâteau bordelais, à la croûte caramélisée et au cœur moelleux, se cuit dans un moule strié de cannelures ?",
+    "correct_answer": "Le cannelé",
+    "incorrect_answers": [
+      "Le financier",
+      "La madeleine",
+      "Le baba au rhum",
+      "Un rouleau de sucre grinçant"
+    ],
+    "explanation": "Le cannelé bordelais, petit cylindre cannelé parfumé au rhum et à la vanille, alterne fine croûte caramélisée et cœur moelleux.",
+    "source_url": "https://fr.wikipedia.org/wiki/Cannelé",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0043",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Quelle galette fine à la farine de pois chiches, dorée au four à bois, se mange chaude et relevée de poivre à Nice ?",
+    "correct_answer": "La socca",
+    "incorrect_answers": [
+      "La farinata",
+      "La cecina",
+      "Les panelle",
+      "Une crêpe de brouillard"
+    ],
+    "explanation": "La socca niçoise, grande galette de farine de pois chiches dorée au four à bois, se mange chaude, éventuellement relevée au poivre.",
+    "source_url": "https://fr.wikipedia.org/wiki/Socca",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0044",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Quel sandwich niçois, dont le nom signifie « pain baigné », réunit anchois, crudités et huile d'olive ?",
+    "correct_answer": "Le pan bagnat",
+    "incorrect_answers": [
+      "La salade niçoise",
+      "Le bocadillo",
+      "Le muffuletta",
+      "Un pain trempé dans le port"
+    ],
+    "explanation": "Le pan bagnat, « pain baigné » en provençal, est le sandwich niçois aux ingrédients de la salade niçoise : anchois, crudités, olives et huile d'olive.",
+    "source_url": "https://fr.wikipedia.org/wiki/Pan_bagnat",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0045",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Quel pudding écossais, fait d'abats de mouton et d'avoine ensachés dans une panse, est servi chaque 25 janvier avec les poèmes de Burns ?",
+    "correct_answer": "Le haggis",
+    "incorrect_answers": [
+      "Le black pudding",
+      "Le faggot",
+      "Le stovies",
+      "Un mouton en kilt farci"
+    ],
+    "explanation": "Le haggis, panse de brebis farcie d'abats de mouton et d'avoine, est célébré le 25 janvier lors de la nuit de Burns, en hommage au poète Robert Burns.",
+    "source_url": "https://fr.wikipedia.org/wiki/Haggis",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0046",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Quels chaussons de pâte farcis, souvent aux pommes de terre ou au fromage, sont des emblèmes de la cuisine polonaise ?",
+    "correct_answer": "Les pierogi",
+    "incorrect_answers": [
+      "Les pelmeni",
+      "Les vareniki",
+      "Le khachapuri",
+      "Des coussins comestibles"
+    ],
+    "explanation": "Les pierogi, plat typique de la cuisine polonaise, sont traditionnellement farcis de pommes de terre et de fromage blanc (pierogi ruskie).",
+    "source_url": "https://fr.wikipedia.org/wiki/Pierogi",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0047",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Quel sandwich de viande cuite sur une broche verticale aurait été vendu pour la première fois à Berlin-Ouest en 1972 ?",
+    "correct_answer": "Le döner kebab",
+    "incorrect_answers": [
+      "Le shawarma",
+      "Le gyros",
+      "L'adana",
+      "Un manège de viande"
+    ],
+    "explanation": "L'origine du döner kebab en sandwich est attribuée à Kadir Nurman, qui l'aurait vendu au Zoologischer Garten de Berlin-Ouest en 1972 ; la viande est cuite sur une broche verticale en forme de cône.",
+    "source_url": "https://fr.wikipedia.org/wiki/Döner_kebab",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0048",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Quel tacos mexicain, hérité du shawarma des immigrants libanais, est cuit sur une rôtisserie verticale nommée « trompo », la toupie ?",
+    "correct_answer": "Le tacos al pastor",
+    "incorrect_answers": [
+      "Le tacos de canasta",
+      "Le tacos de carnitas",
+      "Le tacos barbacoa",
+      "Le tacos au pastèque grillé"
+    ],
+    "explanation": "Le tacos al pastor, importé par les immigrants libanais, se cuit sur une rôtisserie verticale appelée trompo, littéralement « toupie ».",
+    "source_url": "https://fr.wikipedia.org/wiki/Al_pastor",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0049",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Quel ragoût de haricots et de viande de porc, très populaire au Brésil, se sert traditionnellement avec du riz et de la farofa ?",
+    "correct_answer": "La feijoada",
+    "incorrect_answers": [
+      "Le locro",
+      "Le sancocho",
+      "Le pozole",
+      "Un ragoût de confettis"
+    ],
+    "explanation": "La feijoada brésilienne, ragoût de haricots et de viande de porc, se sert traditionnellement avec du riz, de la farofa et des rondelles d'orange.",
+    "source_url": "https://fr.wikipedia.org/wiki/Feijoada",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0050",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Quel sandwich vietnamien, né de la baguette introduite pendant la colonisation française, associe porc, crudités et coriandre ?",
+    "correct_answer": "Le bánh mì",
+    "incorrect_answers": [
+      "Le bánh bao",
+      "Le bánh xèo",
+      "Le phở",
+      "Une baguette à la dérive"
+    ],
+    "explanation": "Le bánh mì tire ses origines de l'époque coloniale française, durant laquelle la baguette fut introduite au Vietnam ; ses ingrédients mêlent viande, carottes, concombre et coriandre.",
+    "source_url": "https://fr.wikipedia.org/wiki/Bánh_mì",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0051",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Quel ravioli japonais est la version frite du jiaozi chinois ?",
+    "correct_answer": "Le gyoza",
+    "incorrect_answers": [
+      "Le mandu",
+      "Le wonton",
+      "Le momo",
+      "Un ravioli égaré du paquet"
+    ],
+    "explanation": "Le jiaozi chinois se déguste aussi au Japon, frit, sous le nom de gyoza, et en Corée sous le nom de mandu.",
+    "source_url": "https://fr.wikipedia.org/wiki/Jiaozi",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0052",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Quel vin de voile du Jura, exclusivement issu du cépage savagnin, est embouteillé dans une bouteille clavelin ?",
+    "correct_answer": "Le vin jaune",
+    "incorrect_answers": [
+      "Le vin de paille",
+      "Le sauternes",
+      "Le xérès",
+      "Le vin d'orage, servi après la pluie"
+    ],
+    "explanation": "Vin blanc sec du Jura, le vin jaune est un vin de voile exclusivement issu du savagnin, embouteillé dans le clavelin, sa bouteille caractéristique.",
+    "source_url": "https://fr.wikipedia.org/wiki/Vin_jaune",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0053",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle boisson alcoolisée anisée, distillée puis diluée, est typique de la Grèce ?",
+    "correct_answer": "L'ouzo",
+    "incorrect_answers": [
+      "Le pastis",
+      "Le raki",
+      "L'arak",
+      "L'eau-de-vie à la réglisse de mon voisin"
+    ],
+    "explanation": "L'ouzo est une boisson anisée grecque fabriquée à partir d'alcool neutre mêlé d'aromates, principalement l'anis, puis distillée et diluée.",
+    "source_url": "https://fr.wikipedia.org/wiki/Ouzo",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0054",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quel thé vert japonais se déguste en poudre très fine, issue de feuilles cultivées à l'ombre ?",
+    "correct_answer": "Le matcha",
+    "incorrect_answers": [
+      "Le sencha",
+      "Le gyokuro",
+      "Le hojicha",
+      "La poussière de théière, recyclée"
+    ],
+    "explanation": "Le matcha est une poudre très fine de thé vert moulu, produite à partir de feuilles d'ombre (le tencha) broyées entre meules de pierre.",
+    "source_url": "https://fr.wikipedia.org/wiki/Matcha",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0055",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle boisson traditionnelle sud-américaine se déguste dans une calebasse à l'aide d'une bombilla, une paille munie d'un filtre ?",
+    "correct_answer": "Le maté",
+    "incorrect_answers": [
+      "Le chicha",
+      "Le rooibos",
+      "Le guarana",
+      "Le jus de bombilla, très filtré"
+    ],
+    "explanation": "Le maté, boisson traditionnelle sud-américaine des cultures guaranies, s'infuse dans une calebasse et se boit à la bombilla, paille filtrante.",
+    "source_url": "https://fr.wikipedia.org/wiki/Maté",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0056",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle boisson fermentée d'origine chinoise naît d'une symbiose de levures et de bactéries plongée dans du thé sucré ?",
+    "correct_answer": "Le kombucha",
+    "incorrect_answers": [
+      "Le kéfir",
+      "Le kvass",
+      "Le cidre",
+      "Le kombu, une algue bien trop salée"
+    ],
+    "explanation": "Le kombucha, boisson légèrement acide d'origine chinoise, provient de la fermentation de thé et de sucre par une symbiose de levures et de bactéries.",
+    "source_url": "https://fr.wikipedia.org/wiki/Kombucha",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0057",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quel apéritif bourguignon mêle crème de cassis et vin blanc, et porte le nom d'un chanoine dijonnais ?",
+    "correct_answer": "Le kir",
+    "incorrect_answers": [
+      "Le picon",
+      "Le spritz",
+      "Le campari",
+      "Le cassis au vin, servi à l'envers"
+    ],
+    "explanation": "Le kir, apéritif bourguignon à base de crème de cassis et de vin blanc aligoté, a été baptisé du nom du chanoine Félix Kir, député-maire de Dijon.",
+    "source_url": "https://fr.wikipedia.org/wiki/Kir",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0058",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Quelle eau-de-vie d'armoise, d'anis vert et de fenouil est restée interdite en France de 1915 à 1988 ?",
+    "correct_answer": "L'absinthe",
+    "incorrect_answers": [
+      "Le pastis",
+      "La chartreuse",
+      "Le génépi",
+      "La fée verte en flacon plastique"
+    ],
+    "explanation": "L'absinthe, eau-de-vie d'armoise, d'anis vert et de fenouil, fut interdite en France par la loi du 16 mars 1915 et n'y fut réautorisée qu'à partir du décret de 1988.",
+    "source_url": "https://fr.wikipedia.org/wiki/Absinthe_(spiritueux)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0059",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle boisson effervescente, semblable au cidre, est obtenue par fermentation du jus de poire ?",
+    "correct_answer": "Le poiré",
+    "incorrect_answers": [
+      "Le cidre",
+      "Le pommeau",
+      "Le calvados",
+      "Le jus du poireau, bien mousseux"
+    ],
+    "explanation": "Le poiré est une boisson effervescente similaire au cidre, obtenue par fermentation du jus de poires à poiré.",
+    "source_url": "https://fr.wikipedia.org/wiki/Poiré",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0060",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Quelle eau-de-vie mexicaine est produite exclusivement à partir de l'agave bleu ?",
+    "correct_answer": "La tequila",
+    "incorrect_answers": [
+      "Le mezcal",
+      "Le pulque",
+      "La cachaça",
+      "Le jus d'agave servi tiède"
+    ],
+    "explanation": "La tequila est une eau-de-vie mexicaine produite exclusivement à partir de l'agave bleu (Agave tequilana), contrairement au mezcal qui accepte d'autres espèces.",
+    "source_url": "https://fr.wikipedia.org/wiki/Tequila",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0061",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quelle boisson chaude à base de rhum, de citron et de sucre fut popularisée par le vice-amiral Edward Vernon en 1740 ?",
+    "correct_answer": "Le grog",
+    "incorrect_answers": [
+      "Le punch",
+      "Le vin chaud",
+      "Le lait de poule",
+      "Le grognon, servi très froid"
+    ],
+    "explanation": "Le grog, fait de rhum allongé d'eau chaude, de citron et de sucre, doit son nom au vice-amiral Edward Vernon, qui le fit distribuer à ses marins en 1740.",
+    "source_url": "https://fr.wikipedia.org/wiki/Grog",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0062",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle céréale, maltée puis séchée au feu de tourbe, donne aux whiskies écossais leur goût fumé ?",
+    "correct_answer": "L'orge",
+    "incorrect_answers": [
+      "Le blé",
+      "Le seigle",
+      "Le maïs",
+      "La tourbe elle-même, bien croquante"
+    ],
+    "explanation": "Le whisky de malt écossais est élaboré à partir d'orge maltée, qui peut être séchée au feu de tourbe, d'où son goût fumé.",
+    "source_url": "https://fr.wikipedia.org/wiki/Whisky",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0063",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle eau-de-vie de Normandie est obtenue par distillation de cidre ?",
+    "correct_answer": "Le calvados",
+    "incorrect_answers": [
+      "L'armagnac",
+      "Le kirsch",
+      "Le framboisier",
+      "Le cidre qui a raté sa retraite"
+    ],
+    "explanation": "Le calvados, familièrement « calva », est une eau-de-vie de Normandie obtenue par distillation de cidre ou de poiré.",
+    "source_url": "https://fr.wikipedia.org/wiki/Calvados_(eau-de-vie)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0064",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle espèce de caféier originaire d'Éthiopie est généralement la plus appréciée des connaisseurs ?",
+    "correct_answer": "L'arabica",
+    "incorrect_answers": [
+      "Le robusta",
+      "Le liberica",
+      "L'excelsa",
+      "Le décaféiné triple, pour bien se réveiller"
+    ],
+    "explanation": "Originaire d'Afrique de l'Est (Éthiopie, Soudan du Sud, Kenya), le Coffea arabica est généralement le plus apprécié des connaisseurs parmi les caféiers.",
+    "source_url": "https://fr.wikipedia.org/wiki/Coffea_arabica",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0065",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quel traitement thermique, par immersion dans l'eau bouillante ou la vapeur, prépare les végétaux avant leur surgélation ?",
+    "correct_answer": "Le blanchiment",
+    "incorrect_answers": [
+      "La pasteurisation",
+      "Le rôtissage",
+      "Le braisage",
+      "Le bronzage, à la chaleur du soleil"
+    ],
+    "explanation": "Le blanchiment d'aliments expose le produit à la chaleur, dans l'eau bouillante ou la vapeur ; il inactive les enzymes d'altération et avive les couleurs des végétaux.",
+    "source_url": "https://fr.wikipedia.org/wiki/Blanchiment_(cuisine)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0066",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle technique de cuisson, créée par Georges Pralus en 1974 pour la maison Troisgros, cuit les aliments dans un bain d'eau à basse température ?",
+    "correct_answer": "La cuisson sous vide",
+    "incorrect_answers": [
+      "La cuisson à l'étouffée",
+      "La cuisson vapeur",
+      "La cuisson basse pression",
+      "La cuisson en apesanteur, pour les plats légers"
+    ],
+    "explanation": "La cuisine sous vide a été créée par le chef français Georges Pralus en 1974 pour le restaurant Troisgros ; elle cuit dans un bain d'eau chauffé avec précision.",
+    "source_url": "https://fr.wikipedia.org/wiki/Cuisine_sous_vide",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0067",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Quel geste du pâtissier, qui plie et abaisse la pâte à six reprises, lui donne 729 couches de beurre ?",
+    "correct_answer": "Le tourage",
+    "incorrect_answers": [
+      "La détrempe",
+      "Le fonçage",
+      "L'abaissage",
+      "Le tour de magie, réveillé à minuit"
+    ],
+    "explanation": "Le tourage plie la pâte en trois à chaque tour ; six tours successifs produisent 729 couches de beurre et 730 feuillets dans une pâte feuilletée classique.",
+    "source_url": "https://fr.wikipedia.org/wiki/Pâte_feuilletée",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0068",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quelle sauce froide est faite d'huile émulsionnée dans un mélange de jaune d'œuf et de vinaigre ou de citron ?",
+    "correct_answer": "La mayonnaise",
+    "incorrect_answers": [
+      "La rémoulade",
+      "La béarnaise",
+      "La hollandaise",
+      "La sauce qui monte, quand le fouet chante"
+    ],
+    "explanation": "La mayonnaise est une sauce froide à base d'huile émulsionnée dans un mélange de jaune d'œuf et de vinaigre ou de jus de citron.",
+    "source_url": "https://fr.wikipedia.org/wiki/Mayonnaise",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0069",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle technique saisit d'abord les aliments, puis les cuit longuement à feu doux dans un récipient fermé ?",
+    "correct_answer": "Le braisage",
+    "incorrect_answers": [
+      "Le pochage",
+      "Le rôtissage",
+      "Le sauté",
+      "La cuisson sous couette, bien calée au four"
+    ],
+    "explanation": "Braiser, c'est saisir les aliments sur toutes leurs faces dans un corps gras très chaud, puis les cuire longuement à feu doux dans un récipient fermé.",
+    "source_url": "https://fr.wikipedia.org/wiki/Braiser",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0070",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle spécialité du sud-ouest de la France cuit la viande lentement, immergée dans sa propre graisse fondue ?",
+    "correct_answer": "Le confit",
+    "incorrect_answers": [
+      "Les rillettes",
+      "La terrine",
+      "Le pâté",
+      "Le canard au parfum, macéré au cologne"
+    ],
+    "explanation": "Le confit, spécialité du sud-ouest de la France, est l'une des plus anciennes techniques de conservation : la viande cuit lentement, immergée dans sa propre graisse fondue.",
+    "source_url": "https://fr.wikipedia.org/wiki/Confit",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0071",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle culture de levures et de bactéries lactiques, née d'un mélange de farine et d'eau, fait lever le pain sans levure industrielle ?",
+    "correct_answer": "Le levain",
+    "incorrect_answers": [
+      "La poolish",
+      "La biga",
+      "La levure chimique",
+      "La pâte gonflée au souffle du boulanger"
+    ],
+    "explanation": "Le levain panaire naît d'une culture symbiotique de bactéries lactiques et de levures qui se développent dans un mélange de farine et d'eau.",
+    "source_url": "https://fr.wikipedia.org/wiki/Levain",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0072",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle technique de conservation expose les aliments à la fumée issue de la combustion du bois ?",
+    "correct_answer": "Le fumage",
+    "incorrect_answers": [
+      "Le grillage",
+      "La torréfaction",
+      "Le séchage",
+      "La fumée de cigarette, pour un goût rebelle"
+    ],
+    "explanation": "Le fumage conserve et aromatise les aliments en les exposant à la fumée ; celle du bois contient des substances fongistatiques qui inhibent moisissures et levures.",
+    "source_url": "https://fr.wikipedia.org/wiki/Fumage",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0073",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Quelle réaction chimique brunit le sucre de table chauffé à plus de 140 °C ?",
+    "correct_answer": "La caramélisation",
+    "incorrect_answers": [
+      "La réaction de Maillard",
+      "La cristallisation",
+      "La sublimation",
+      "Le sucre qui rougit de honte"
+    ],
+    "explanation": "La caramélisation est le brunissement du saccharose : il faut chauffer le sucre de table à plus de 140 °C pour former les produits de caramélisation.",
+    "source_url": "https://fr.wikipedia.org/wiki/Caramélisation",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0074",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quelle préparation fait macérer les aliments dans un liquide assaisonné avant la cuisson ?",
+    "correct_answer": "La marinade",
+    "incorrect_answers": [
+      "La saumure",
+      "Le court-bouillon",
+      "La vinaigrette",
+      "La trempette du poulet, avant sa sieste"
+    ],
+    "explanation": "La marinade fait macérer les aliments dans un liquide agrémenté de condiments, mêlant corps gras et acide, avant la cuisson.",
+    "source_url": "https://fr.wikipedia.org/wiki/Marinade",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0075",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle épice est le fruit d'une orchidée tropicale, dont la fleur est pollinisée à la main depuis le procédé d'Edmond Albius ?",
+    "correct_answer": "La vanille",
+    "incorrect_answers": [
+      "La fève tonka",
+      "La gousse de caroube",
+      "La fleur d'oranger",
+      "La glace à la vanille, cueillie en bâton"
+    ],
+    "explanation": "La vanille est le fruit d'orchidées lianescentes tropicales ; depuis 1841 et le procédé du jeune Edmond Albius, à l'île Bourbon, sa fleur est pollinisée à la main.",
+    "source_url": "https://fr.wikipedia.org/wiki/Vanille",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0076",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Quelle plante japonaise, dont la tige donne une pâte verte très piquante, est le plus souvent remplacée par du raifort bon marché ?",
+    "correct_answer": "Le wasabi",
+    "incorrect_answers": [
+      "La moutarde",
+      "Le gingembre",
+      "Le poivre",
+      "Le purin d'orties, du même vert tonique"
+    ],
+    "explanation": "Le wasabi, de la famille des Brassicacées comme le raifort, sert de condiment en pâte au Japon ; les produits de substitution bon marché sont le plus souvent au raifort.",
+    "source_url": "https://fr.wikipedia.org/wiki/Wasabi",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0077",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quelle pâte lisse de la cuisine orientale est préparée avec des graines de sésame broyées ?",
+    "correct_answer": "Le tahini",
+    "incorrect_answers": [
+      "Le houmous",
+      "La halva",
+      "Le gomasio",
+      "La pâte à modeler sésame, du rayon jouets"
+    ],
+    "explanation": "Le tahini est une crème de sésame, préparation orientale faite de graines de sésame broyées avec un peu d'eau jusqu'à obtenir une pâte lisse.",
+    "source_url": "https://fr.wikipedia.org/wiki/Tahini",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0078",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quel beurre clarifié, originaire du sous-continent indien, sert de matière grasse courante dans la cuisine indienne ?",
+    "correct_answer": "Le ghee",
+    "incorrect_answers": [
+      "Le beurre salé",
+      "Le saindoux",
+      "La margarine",
+      "Le beurre fondu par pure flemme"
+    ],
+    "explanation": "Le ghi, ou ghee, est un beurre clarifié originaire du sous-continent indien, présent également dans d'autres cuisines.",
+    "source_url": "https://fr.wikipedia.org/wiki/Ghi",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0079",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle pâte fermentée japonaise, préparée à partir de soja et de koji, sert de base à une soupe du petit déjeuner traditionnel ?",
+    "correct_answer": "Le miso",
+    "incorrect_answers": [
+      "Le natto",
+      "La shoyu",
+      "Le dashi",
+      "Le machin gris qui flotte, jamais identifié"
+    ],
+    "explanation": "Le miso, pâte fermentée japonaise à base de graines de soja, de riz ou d'orge et de koji, sert de base au miso-shiru du petit déjeuner traditionnel.",
+    "source_url": "https://fr.wikipedia.org/wiki/Miso",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0080",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quelle fécule au goût neutre est extraite des racines du manioc ?",
+    "correct_answer": "Le tapioca",
+    "incorrect_answers": [
+      "La fécule de maïs",
+      "Le sagou",
+      "La semoule",
+      "Les billes de verre, pour la mâche"
+    ],
+    "explanation": "Le tapioca est une fécule issue des racines du manioc amer, toxiques avant traitement ; constitué d'amidon, il a un goût neutre.",
+    "source_url": "https://fr.wikipedia.org/wiki/Tapioca",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0081",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quel fromage italien à pâte filée, protégé par une AOP depuis 1996, est élaboré en Campanie avec du lait de bufflonne ?",
+    "correct_answer": "La mozzarella di bufala",
+    "incorrect_answers": [
+      "La scamorza",
+      "La burrata",
+      "La caciocavallo",
+      "La mozzarella de bison, importée du Far West"
+    ],
+    "explanation": "La mozzarella di bufala campana, fromage à pâte filée élaboré en Campanie, bénéficie du label AOP de l'Union européenne depuis 1996 et est produite avec du lait de bufflonnes.",
+    "source_url": "https://fr.wikipedia.org/wiki/Mozzarella_di_bufala_campana",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0082",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quelle mince couche de cristaux blancs affleure la surface des marais salants, notamment à Guérande ?",
+    "correct_answer": "La fleur de sel",
+    "incorrect_answers": [
+      "Le gros sel",
+      "Le sel de table",
+      "La saumure",
+      "Le sel en fleur, cueilli au printemps"
+    ],
+    "explanation": "La fleur de sel est la mince couche de cristaux blancs qui se forme et affleure la surface des marais salants, comme à Guérande.",
+    "source_url": "https://fr.wikipedia.org/wiki/Fleur_de_sel",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0083",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Quelle épice est cultivée à l'origine dans les îles Banda, en Indonésie ?",
+    "correct_answer": "La muscade",
+    "incorrect_answers": [
+      "Le clou de girofle",
+      "La cannelle",
+      "La cardamome",
+      "La moussade, mélange à base de mousse"
+    ],
+    "explanation": "La noix de muscade est cultivée à l'origine dans les îles Banda, dans l'archipel des Moluques (aujourd'hui en Indonésie) ; son arille séché donne le macis.",
+    "source_url": "https://fr.wikipedia.org/wiki/Noix_de_muscade",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0084",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quelle graine sans gluten, riche en protéines, est une pseudo-céréale cultivée dans les Andes ?",
+    "correct_answer": "Le quinoa",
+    "incorrect_answers": [
+      "Le boulgour",
+      "Le fonio",
+      "Le sarrasin",
+      "La petite graine magique, plantée au hasard"
+    ],
+    "explanation": "Les graines de quinoa, dépourvues de gluten et riches en protéines, proviennent d'une pseudo-céréale cultivée dans les Andes, notamment au Pérou et en Bolivie.",
+    "source_url": "https://fr.wikipedia.org/wiki/Quinoa",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0085",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quel champignon souterrain, dit hypogé, est déniché traditionnellement à l'aide de truies et de mouches truffigènes ?",
+    "correct_answer": "La truffe",
+    "incorrect_answers": [
+      "La morille",
+      "La girolle",
+      "Le cèpe",
+      "La truffe au chocolat, déterrée du placard"
+    ],
+    "explanation": "La truffe est la fructification d'un champignon souterrain (hypogé) ; les caveurs la dénichent traditionnellement avec des truies et des mouches truffigènes.",
+    "source_url": "https://fr.wikipedia.org/wiki/Truffe_(champignon)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "food-fr-0086",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quel vinaigre italien, protégé par une IGP à Modène, est raffiné dans des fûts de tailles décroissantes ?",
+    "correct_answer": "Le vinaigre balsamique",
+    "incorrect_answers": [
+      "Le vinaigre de vin rouge",
+      "Le vinaigre de Xérès",
+      "Le vinaigre de cidre",
+      "Le vinaigre balsamique, vieilli trois minutes chrono"
+    ],
+    "explanation": "Le vinaigre balsamique de Modène, protégé par une IGP, est raffiné dans des fûts de tailles décroissantes et composé d'au moins 20 % de moût de raisin cuit.",
+    "source_url": "https://fr.wikipedia.org/wiki/Vinaigre_balsamique",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0016",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Dans quelle ville autrichienne Wolfgang Amadeus Mozart est-il né en 1756 ?",
+    "correct_answer": "À Salzbourg",
+    "incorrect_answers": [
+      "À Vienne",
+      "À Linz",
+      "À Graz",
+      "Dans un tramway de Vienne"
+    ],
+    "explanation": "Wolfgang Amadeus Mozart, enfant prodige, naît le 27 janvier 1756 à Salzbourg, capitale d'une principauté archiépiscopale. Il s'installe plus tard à Vienne.",
+    "source_url": "https://fr.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0017",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Quel groupe britannique a sorti Bohemian Rhapsody en 1975, sur l'album A Night at the Opera ?",
+    "correct_answer": "Queen",
+    "incorrect_answers": [
+      "The Who",
+      "Led Zeppelin",
+      "Deep Purple",
+      "Les Queenettes de Surbiton"
+    ],
+    "explanation": "Écrite par Freddie Mercury, Bohemian Rhapsody sort en 1975 sur l'album A Night at the Opera du groupe Queen.",
+    "source_url": "https://fr.wikipedia.org/wiki/Bohemian_Rhapsody",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0018",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Qui a composé la musique du Lac des cygnes, ballet créé au Bolchoï de Moscou le 4 mars 1877 ?",
+    "correct_answer": "Piotr Ilitch Tchaïkovski",
+    "incorrect_answers": [
+      "Serge Prokofiev",
+      "Igor Stravinski",
+      "Modeste Moussorgski",
+      "Le chorégraphe, en sifflant"
+    ],
+    "explanation": "Tchaïkovski compose la partition du Lac des cygnes entre 1875 et 1876. Sa création au Théâtre Bolchoï de Moscou a lieu le 4 mars 1877.",
+    "source_url": "https://fr.wikipedia.org/wiki/Le_Lac_des_cygnes",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0019",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Quel compositeur français a écrit Carmen, opéra créé en 1875 d'après une nouvelle de Prosper Mérimée ?",
+    "correct_answer": "Georges Bizet",
+    "incorrect_answers": [
+      "Jules Massenet",
+      "Charles Gounod",
+      "Camille Saint-Saëns",
+      "Le toréro, entre deux chansons"
+    ],
+    "explanation": "L'opéra Carmen de Georges Bizet, créé en 1875 à l'Opéra-Comique de Paris, adapte la nouvelle de Prosper Mérimée.",
+    "source_url": "https://fr.wikipedia.org/wiki/Carmen_(opéra)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0020",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 1,
+    "question": "De quel pays le groupe ABBA, formé à Stockholm, est-il originaire ?",
+    "correct_answer": "La Suède",
+    "incorrect_answers": [
+      "La Norvège",
+      "Le Danemark",
+      "La Finlande",
+      "De la banquise, en traîneau pop"
+    ],
+    "explanation": "ABBA est un groupe suédois de pop originaire de Stockholm. Son nom, acronyme et palindrome, forme les initiales des prénoms de ses quatre membres.",
+    "source_url": "https://fr.wikipedia.org/wiki/ABBA",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0021",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Quel jour de juin la Fête de la musique est-elle célébrée depuis son institution en 1982 ?",
+    "correct_answer": "Le 21 juin",
+    "incorrect_answers": [
+      "Le 1er juin",
+      "Le 14 juin",
+      "Le 30 juin",
+      "Le 32 juin, selon l'ambiance"
+    ],
+    "explanation": "Institutionnalisée par Jack Lang en 1982, la Fête de la musique se tient chaque 21 juin, date qui coïncide le plus souvent avec le solstice d'été.",
+    "source_url": "https://fr.wikipedia.org/wiki/Fête_de_la_musique",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0022",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Dans quelle ville Elvis Presley a-t-il acheté le domaine de Graceland en 1957 ?",
+    "correct_answer": "Memphis",
+    "incorrect_answers": [
+      "Nashville",
+      "Tupelo",
+      "Little Rock",
+      "Au fond du jardin de sa mère"
+    ],
+    "explanation": "Elvis Presley achète Graceland en 1957 et meurt dans cette demeure de Memphis le 16 août 1977. Elle est depuis un lieu de pèlerinage pour ses fans.",
+    "source_url": "https://fr.wikipedia.org/wiki/Graceland",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0023",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Quelle chanteuse française a écrit La Vie en rose en 1945, sur une musique signée Louiguy ?",
+    "correct_answer": "Édith Piaf",
+    "incorrect_answers": [
+      "Dalida",
+      "Barbara",
+      "Juliette Gréco",
+      "La rose, vexée du plagiat"
+    ],
+    "explanation": "Écrite en 1945, La Vie en rose porte une musique signée par le pianiste Marcel Louiguy. Enregistrée en 1947, elle reste la chanson la plus célèbre d'Édith Piaf.",
+    "source_url": "https://fr.wikipedia.org/wiki/Édith_Piaf",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0024",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Dans quelle ville de Louisiane Louis Armstrong est-il né le 4 août 1901 ?",
+    "correct_answer": "À La Nouvelle-Orléans",
+    "incorrect_answers": [
+      "À Bâton-Rouge",
+      "À La Fayette",
+      "À Shreveport",
+      "Dans un cornet du paradis"
+    ],
+    "explanation": "Louis Armstrong naît le 4 août 1901 à La Nouvelle-Orléans. Surnommé Satchmo, ce trompettiste de génie reste l'une des grandes figures du jazz.",
+    "source_url": "https://fr.wikipedia.org/wiki/Louis_Armstrong",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0025",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Combien de cordes compte un violon, jouées à l'archet ?",
+    "correct_answer": "4",
+    "incorrect_answers": [
+      "5",
+      "7",
+      "12",
+      "Une par note du solfège"
+    ],
+    "explanation": "Le violon compte quatre cordes, sol, ré, la et mi, accordées en quintes et jouées à l'archet.",
+    "source_url": "https://fr.wikipedia.org/wiki/Violon",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0026",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Avec quel pays, outre l'Argentine, l'UNESCO a-t-elle inscrit le tango au patrimoine immatériel en 2009 ?",
+    "correct_answer": "L'Uruguay",
+    "incorrect_answers": [
+      "Le Chili",
+      "Le Paraguay",
+      "Le Brésil",
+      "L'Atlantide, pour le rythme"
+    ],
+    "explanation": "Inscrit sur la liste représentative du patrimoine culturel immatériel de l'humanité en 2009, le tango est porté conjointement par l'Argentine et l'Uruguay.",
+    "source_url": "https://fr.wikipedia.org/wiki/Tango_(danse)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0027",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Que signifie l'expression italienne a cappella, employée en musique ?",
+    "correct_answer": "Chanter sans accompagnement instrumental",
+    "incorrect_answers": [
+      "Chanter avec accompagnement d'orgue",
+      "Chanter d'une voix très basse",
+      "Chanter en s'accompagnant soi-même",
+      "Un fromage italien bien affiné"
+    ],
+    "explanation": "A cappella signifie « pour la chapelle » : il désigne un chant exécuté sans accompagnement, comme celui des chœurs de la chapelle Sixtine.",
+    "source_url": "https://fr.wikipedia.org/wiki/A_cappella",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0028",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 2,
+    "question": "En quelle année Pink Floyd a-t-il sorti The Dark Side of the Moon, enregistré aux studios Abbey Road ?",
+    "correct_answer": "En 1973",
+    "incorrect_answers": [
+      "En 1971",
+      "En 1975",
+      "En 1969",
+      "Une nuit sans lune précise"
+    ],
+    "explanation": "Sorti en mars 1973 après un enregistrement aux studios Abbey Road, l'album a passé 958 semaines au total dans le classement Billboard américain.",
+    "source_url": "https://fr.wikipedia.org/wiki/The_Dark_Side_of_the_Moon",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0029",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Dans quelle ville suisse s'est tenue la toute première édition du Concours Eurovision de la chanson en 1956 ?",
+    "correct_answer": "Lugano",
+    "incorrect_answers": [
+      "Genève",
+      "Lausanne",
+      "Zurich",
+      "Au bord de la lagune enchantée"
+    ],
+    "explanation": "La toute première édition du concours a lieu à Lugano en 1956. La Suisse s'impose avec Refrain, interprété par Lys Assia.",
+    "source_url": "https://fr.wikipedia.org/wiki/Concours_Eurovision_de_la_chanson",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0030",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Pour quel pays Céline Dion a-t-elle remporté le Concours Eurovision de la chanson en 1988 ?",
+    "correct_answer": "La Suisse",
+    "incorrect_answers": [
+      "Le Canada",
+      "La France",
+      "Le Luxembourg",
+      "Au nom des caribous du Grand Nord"
+    ],
+    "explanation": "En 1988, Céline Dion remporte l'Eurovision pour la Suisse à Dublin avec Ne partez pas sans moi. La Québécoise défendait donc un drapeau qui n'était pas le sien.",
+    "source_url": "https://fr.wikipedia.org/wiki/Céline_Dion",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0031",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Quel label américain a mis au point le microsillon 33 tours en 1948 ?",
+    "correct_answer": "Columbia Records",
+    "incorrect_answers": [
+      "RCA Victor",
+      "Decca Records",
+      "Capitol Records",
+      "Un label de cire d'abeille"
+    ],
+    "explanation": "Mis au point par les ingénieurs de Columbia Records en 1948, le microsillon 33 1/3 tours s'oppose alors au disque 78 tours.",
+    "source_url": "https://fr.wikipedia.org/wiki/Disque_microsillon",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0032",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 2,
+    "question": "En quelle année le disque compact, développé par Philips et Sony, a-t-il commencé à être commercialisé ?",
+    "correct_answer": "En 1982",
+    "incorrect_answers": [
+      "En 1980",
+      "En 1985",
+      "En 1978",
+      "Le jour où le vinyle a pleuré"
+    ],
+    "explanation": "Développé conjointement par Philips et Sony, le disque compact est commercialisé à partir de décembre 1982, et dès mars 1983 en France.",
+    "source_url": "https://fr.wikipedia.org/wiki/Disque_compact",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0033",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Quel compositeur français a écrit le Boléro, créé en 1928 pour la danseuse Ida Rubinstein ?",
+    "correct_answer": "Maurice Ravel",
+    "incorrect_answers": [
+      "Claude Debussy",
+      "Darius Milhaud",
+      "Albert Roussel",
+      "Le tambour, en numéro de solo"
+    ],
+    "explanation": "Œuvre de commande d'Ida Rubinstein, le Boléro de Maurice Ravel est créé à l'Opéra Garnier le 22 novembre 1928.",
+    "source_url": "https://fr.wikipedia.org/wiki/Boléro_(Ravel)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0034",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Dans quel pays le didjeridoo, instrument à vent traditionnel des Aborigènes, est-il originaire ?",
+    "correct_answer": "L'Australie",
+    "incorrect_answers": [
+      "La Nouvelle-Zélande",
+      "La Papouasie",
+      "L'Indonésie",
+      "Fabriqué par des abeilles musiciennes"
+    ],
+    "explanation": "Le didjeridoo est joué traditionnellement par les Aborigènes du nord de l'Australie, où il est taillé dans l'eucalyptus creusé par les termites.",
+    "source_url": "https://fr.wikipedia.org/wiki/Didjeridoo",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0035",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Quelle chanteuse portugaise, née en 1920, est restée la plus célèbre interprète du fado ?",
+    "correct_answer": "Amália Rodrigues",
+    "incorrect_answers": [
+      "Mariza",
+      "Cristina Branco",
+      "Dulce Pontes",
+      "Une voile de caravelle chantante"
+    ],
+    "explanation": "Amália Rodrigues (1920-1999) a porté le fado bien au-delà des frontières du Portugal, notamment avec les arrangements d'Alain Oulman.",
+    "source_url": "https://fr.wikipedia.org/wiki/Fado",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0036",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Dans quelle ville italienne Antonio Stradivari, dit Stradivarius, a-t-il établi son atelier de lutherie ?",
+    "correct_answer": "Crémone",
+    "incorrect_answers": [
+      "Milan",
+      "Venise",
+      "Brescia",
+      "Dans sa cave, sans autorisation"
+    ],
+    "explanation": "Né en 1644, Antonio Stradivari travaille toute sa vie à Crémone. La forme latine de son nom a donné l'appellation célèbre « stradivarius ».",
+    "source_url": "https://fr.wikipedia.org/wiki/Antonio_Stradivari",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0037",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Dans quel pays Claude Nobs a-t-il fondé le Montreux Jazz Festival en 1967 ?",
+    "correct_answer": "En Suisse",
+    "incorrect_answers": [
+      "En France",
+      "En Autriche",
+      "En Italie",
+      "Au milieu du lac, sur un ponton"
+    ],
+    "explanation": "Fondé en 1967 par Claude Nobs, le Montreux Jazz Festival se déroule chaque été à Montreux, au bord du lac Léman, en Suisse.",
+    "source_url": "https://fr.wikipedia.org/wiki/Montreux_Jazz_Festival",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0038",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 2,
+    "question": "En quelle année Nirvana a-t-il sorti Nevermind, deuxième album du groupe de grunge ?",
+    "correct_answer": "En 1991",
+    "incorrect_answers": [
+      "En 1989",
+      "En 1993",
+      "En 1987",
+      "En 1891, gravé sur cire"
+    ],
+    "explanation": "Nevermind sort le 24 septembre 1991. Porté par Smells Like Teen Spirit, il fait sortir de l'ombre la scène grunge de Seattle.",
+    "source_url": "https://fr.wikipedia.org/wiki/Nevermind",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0039",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Quel duo français de musique électronique, formé en 1993, s'est toujours produit déguisé en robots ?",
+    "correct_answer": "Daft Punk",
+    "incorrect_answers": [
+      "Justice",
+      "Air",
+      "M83",
+      "Deux grille-pains synchronisés"
+    ],
+    "explanation": "Formé par Thomas Bangalter et Guy-Manuel de Homem-Christo, Daft Punk s'est toujours produit en public masqué, portant casques et costumes de robots.",
+    "source_url": "https://fr.wikipedia.org/wiki/Daft_Punk",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0040",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Quel tube de Chuck Berry figure sur le disque d'or The Sounds of Earth embarqué par les sondes Voyager en 1977 ?",
+    "correct_answer": "Johnny B. Goode",
+    "incorrect_answers": [
+      "Maybellene",
+      "Roll Over Beethoven",
+      "Rock and Roll Music",
+      "Un solo de banjo interstellaire"
+    ],
+    "explanation": "Le disque intitulé The Sounds of Earth (« les sons de la Terre »), embarqué en 1977 par les sondes Voyager, inclut Johnny B. Goode de Chuck Berry.",
+    "source_url": "https://fr.wikipedia.org/wiki/Voyager_Golden_Record",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0041",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Quel moine bénédictin a donné aux notes leurs noms, tirés de l'hymne Ut queant laxis ?",
+    "correct_answer": "Guido d'Arezzo",
+    "incorrect_answers": [
+      "Boèce",
+      "Notker le Bègue",
+      "Jean de Murs",
+      "Saint Ut, patron des fausses notes"
+    ],
+    "explanation": "Guido d'Arezzo tire les noms des notes, ut, ré, mi, fa, sol et la, des premières syllabes des demi-vers de l'hymne Ut queant laxis, dédié à saint Jean-Baptiste.",
+    "source_url": "https://fr.wikipedia.org/wiki/Guido_d'Arezzo",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0042",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Quel compositeur français a composé ses trois Gymnopédies pour piano en 1888 ?",
+    "correct_answer": "Erik Satie",
+    "incorrect_answers": [
+      "Claude Debussy",
+      "Gabriel Fauré",
+      "Maurice Ravel",
+      "Un gymnaste des temps modernes"
+    ],
+    "explanation": "Erik Satie compose ses trois Gymnopédies en 1888. Le titre vient du grec ancien et désigne les fêtes où l'on dansait parmi des enfants nus.",
+    "source_url": "https://fr.wikipedia.org/wiki/Erik_Satie",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0043",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Avec quelle chanteuse britannique Serge Gainsbourg enregistre-t-il Je t'aime… moi non plus en 1969 ?",
+    "correct_answer": "Jane Birkin",
+    "incorrect_answers": [
+      "Brigitte Bardot",
+      "Françoise Hardy",
+      "Anna Karina",
+      "Sa voisine du dessous, excédée"
+    ],
+    "explanation": "Enregistrée dès 1967 avec Brigitte Bardot, qui refuse sa publication, la chanson sort finalement en 1969 chantée en duo avec Jane Birkin.",
+    "source_url": "https://fr.wikipedia.org/wiki/Je_t%27aime%E2%80%A6_moi_non_plus",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0044",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Qui a composé la musique de la comédie musicale Les Misérables, créée au Palais des Sports de Paris en 1980 ?",
+    "correct_answer": "Claude-Michel Schönberg",
+    "incorrect_answers": [
+      "Michel Legrand",
+      "Michel Berger",
+      "Alain Boublil",
+      "Victor Hugo, stylo en l'air"
+    ],
+    "explanation": "Créée au Palais des Sports de Paris le 17 septembre 1980, la comédie musicale réunit la musique de Claude-Michel Schönberg et le texte d'Alain Boublil.",
+    "source_url": "https://fr.wikipedia.org/wiki/Les_Misérables_(comédie_musicale)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0045",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Quel musicien nigérian, fondateur de la République de Kalakuta, est considéré comme l'inventeur de l'afrobeat ?",
+    "correct_answer": "Fela Kuti",
+    "incorrect_answers": [
+      "King Sunny Adé",
+      "Manu Dibango",
+      "Youssou N'Dour",
+      "Le batteur du zoo de Lagos"
+    ],
+    "explanation": "Fondateur de la République de Kalakuta au Nigeria, Fela Kuti est considéré comme l'inventeur de l'afrobeat, fusion du jazz, du funk et du highlife ghanéen.",
+    "source_url": "https://fr.wikipedia.org/wiki/Fela_Kuti",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0046",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Quel ballet de Stravinski déclenche un scandale lors de sa création le 29 mai 1913 à Paris ?",
+    "correct_answer": "Le Sacre du printemps",
+    "incorrect_answers": [
+      "L'Oiseau de feu",
+      "Pétrouchka",
+      "Les Noces",
+      "Le Chahut du printemps, en tapage"
+    ],
+    "explanation": "Le Sacre du printemps est créé le 29 mai 1913 au théâtre des Champs-Élysées. Sa création reste célèbre pour le scandale qu'elle a déclenché.",
+    "source_url": "https://fr.wikipedia.org/wiki/Le_Sacre_du_printemps",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0047",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Dans quelle suite pour piano Claude Debussy a-t-il placé son célèbre Clair de lune ?",
+    "correct_answer": "La Suite bergamasque",
+    "incorrect_answers": [
+      "Les Estampes",
+      "Children's Corner",
+      "Les Images",
+      "Dans une suite d'hôtel, sans piano"
+    ],
+    "explanation": "Le Clair de lune est le troisième mouvement de la Suite bergamasque, dont le titre fait écho au poème de Verlaine publié dans Fêtes galantes.",
+    "source_url": "https://fr.wikipedia.org/wiki/Suite_bergamasque",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0048",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 2,
+    "question": "De quel pays Stromae, l'auteur d'Alors on danse, est-il originaire ?",
+    "correct_answer": "La Belgique",
+    "incorrect_answers": [
+      "La France",
+      "Le Rwanda",
+      "Les Pays-Bas",
+      "De la Banquise, en toundra frappée"
+    ],
+    "explanation": "Chanteur belge d'origine rwandaise, Stromae se fait connaître en 2009 avec Alors on danse, extraite de son album Cheese.",
+    "source_url": "https://fr.wikipedia.org/wiki/Stromae",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0049",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Quelle chanteuse américaine fait de Respect, une chanson d'Otis Redding, un hymne féministe en 1967 ?",
+    "correct_answer": "Aretha Franklin",
+    "incorrect_answers": [
+      "Nina Simone",
+      "Etta James",
+      "Diana Ross",
+      "Une dame très, très respectée"
+    ],
+    "explanation": "Aretha Franklin reprend Respect d'Otis Redding et en fait en 1967 un hymne féministe, symbole du combat de la communauté afro-américaine.",
+    "source_url": "https://fr.wikipedia.org/wiki/Aretha_Franklin",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "musi-fr-0050",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Quel groupe britannique a enregistré (I Can't Get No) Satisfaction en mai 1965 ?",
+    "correct_answer": "The Rolling Stones",
+    "incorrect_answers": [
+      "The Beatles",
+      "The Kinks",
+      "The Animals",
+      "L'orchestre de l'école communale"
+    ],
+    "explanation": "Le riff de Satisfaction vient à Keith Richards durant son sommeil, en mai 1965. Le single sort aux États-Unis le 6 juin 1965.",
+    "source_url": "https://fr.wikipedia.org/wiki/(I_Can't_Get_No)_Satisfaction",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
   }
 ]
