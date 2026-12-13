@@ -2,7 +2,8 @@
 // Moves reviewed questions out of questions/pending/ into the shipped bank for
 // their category — recent-news → questions/recent-news.json (en) /
 // questions/fr-recent-news.json (fr), course-materials →
-// questions/course-materials_en.json / questions/course-materials_fr.json —
+// questions/course-materials_en.json / questions/course-materials_fr.json, and
+// the nine general-knowledge categories → questions/general-knowledge_{en,fr}.json —
 // drops the unreviewed ones, deletes the emptied pending files, then runs the
 // validator. A reviewed question whose category and lang have no shipped bank
 // is dropped with a warning. Run on the review branch before merging.
@@ -19,6 +20,15 @@ const PENDING_DIR = join('questions', 'pending')
 const BANKS = {
   'recent-news': { en: join('questions', 'recent-news.json'), fr: join('questions', 'fr-recent-news.json') },
   'course-materials': { en: join('questions', 'course-materials_en.json'), fr: join('questions', 'course-materials_fr.json') },
+  'music': { en: join('questions', 'general-knowledge_en.json'), fr: join('questions', 'general-knowledge_fr.json') },
+  'food-drink': { en: join('questions', 'general-knowledge_en.json'), fr: join('questions', 'general-knowledge_fr.json') },
+  'technology': { en: join('questions', 'general-knowledge_en.json'), fr: join('questions', 'general-knowledge_fr.json') },
+  'science': { en: join('questions', 'general-knowledge_en.json'), fr: join('questions', 'general-knowledge_fr.json') },
+  'arts-literature': { en: join('questions', 'general-knowledge_en.json'), fr: join('questions', 'general-knowledge_fr.json') },
+  'entertainment': { en: join('questions', 'general-knowledge_en.json'), fr: join('questions', 'general-knowledge_fr.json') },
+  'sports-leisure': { en: join('questions', 'general-knowledge_en.json'), fr: join('questions', 'general-knowledge_fr.json') },
+  'geography': { en: join('questions', 'general-knowledge_en.json'), fr: join('questions', 'general-knowledge_fr.json') },
+  'history': { en: join('questions', 'general-knowledge_en.json'), fr: join('questions', 'general-knowledge_fr.json') },
 }
 
 if (!existsSync(PENDING_DIR)) {
