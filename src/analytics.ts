@@ -76,6 +76,7 @@ export const EVENTS = {
   pageView: 'page_view',
   questionShown: 'question_shown',
   questionAnswered: 'question_answered',
+  shareTapped: 'share_tapped',
 } as const
 
 export const PARAMS = {
@@ -89,6 +90,9 @@ export const PARAMS = {
   category: 'category',
   correct: 'correct',
   playerSeat: 'player_seat',
+  resultVariant: 'result_variant',
+  method: 'method',
+  outcome: 'outcome',
 } as const
 
 // A game started (Starter "Start" or game-over rematch): the basic usage
@@ -177,10 +181,32 @@ function questionAnswered(
   })
 }
 
+// The player tapped Share on the game-over modal (SPEC section 3 telemetry
+// amendment, 2026-12-13). One event per tap, fired when the attempt settles
+// so the outcome is real: a cancelled share sheet still counts the tap
+// (outcome "cancelled"), the success bar reads "completed". method says
+// which channel carried (or tried to carry) the text: share_sheet,
+// clipboard, or text_fallback (the selectable-text terminal fallback).
+// result_variant splits solo from multiplayer games. Player-typed names
+// never travel as params — they live only in the user-composed share text
+// the player previews before sending.
+type ShareVariant = 'solo' | 'multiplayer'
+type ShareMethod = 'share_sheet' | 'clipboard' | 'text_fallback'
+type ShareOutcome = 'completed' | 'cancelled' | 'fallback'
+
+function shareTapped(variant: ShareVariant, method: ShareMethod, outcome: ShareOutcome): void {
+  event(EVENTS.shareTapped, {
+    [PARAMS.resultVariant]: variant,
+    [PARAMS.method]: method,
+    [PARAMS.outcome]: outcome,
+  })
+}
+
 export const analytics = {
   gameStart,
   gameResume,
   pageView,
   questionShown,
   questionAnswered,
+  shareTapped,
 }

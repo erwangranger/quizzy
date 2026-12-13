@@ -5,7 +5,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 
 // Documented telemetry list (SPEC section 3 / BACKLOG.md P2)
-const SPEC_EVENTS = ['game_start', 'game_resume', 'page_view', 'question_shown', 'question_answered']
+const SPEC_EVENTS = ['game_start', 'game_resume', 'page_view', 'question_shown', 'question_answered', 'share_tapped']
 const SPEC_PARAMS = [
   'mode',
   'players',
@@ -17,6 +17,9 @@ const SPEC_PARAMS = [
   'category',
   'correct',
   'player_seat',
+  'result_variant',
+  'method',
+  'outcome',
 ]
 
 // Fresh module per test: analytics.ts caches `initialized` and reads the
@@ -100,6 +103,17 @@ describe('analytics', () => {
       [PARAMS.correct]: true,
       [PARAMS.mode]: 'solo',
       [PARAMS.playerSeat]: 1,
+    })
+
+    analytics.shareTapped('solo', 'share_sheet', 'completed')
+    // eventCalls() filters the live dataLayer into a fresh array: re-capture
+    // to see the new entry.
+    expect(eventCalls()).toHaveLength(6)
+    expect(eventCalls()[5][1]).toBe(EVENTS.shareTapped)
+    expect(eventCalls()[5][2]).toEqual({
+      [PARAMS.resultVariant]: 'solo',
+      [PARAMS.method]: 'share_sheet',
+      [PARAMS.outcome]: 'completed',
     })
   })
 

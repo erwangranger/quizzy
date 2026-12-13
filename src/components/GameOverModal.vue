@@ -83,6 +83,67 @@
           <button @click="endNight">{{ t('gameover.night.end') }}</button>
         </div>
       </template>
+      <!-- Share card (t_569c267f): explicit-tap-only. Nothing shares and
+           nothing touches the clipboard until the Share button is tapped;
+           the card previews exactly the text the share carries, composed
+           from the result payload above (score, ranking, category grid,
+           message, URL). Tie handling follows the spec: plain repeated
+           ranks, a pending line while a tie-break question is drawn, never
+           a declared winner. -->
+      <section class="share-card" aria-labelledby="share-card-title">
+        <h3 id="share-card-title">{{ t('share.title') }}</h3>
+        <div class="share-summary">
+          <template v-if="store.solo">
+            <p class="share-score">{{ shareScoreLine }}</p>
+            <ul v-if="shareGrid.length > 0" class="share-grid">
+              <li v-for="cell in shareGrid" :key="cell.category">
+                <span class="emoji" aria-hidden="true">{{ CATEGORY_EMOJI[cell.category] }}</span>
+                <strong class="count">{{ cell.count }}</strong>
+                <span class="cat">{{ categoryLabel(cell.category) }}</span>
+              </li>
+            </ul>
+            <p class="share-message">{{ scoreMessage }}</p>
+          </template>
+          <template v-else>
+            <p v-for="(row, i) in shareStandings" :key="i" class="share-standing">
+              <strong>{{ row.rank }}.</strong>
+              {{ row.name }}
+              · <span :class="row.rank === 1 ? 'pts-high' : ''">{{ t('gameover.points', { points: row.points }) }}</span>
+              · {{ t('gameover.correct', { correct: row.correct, total: store.answeredTotal }) }}
+            </p>
+            <p v-if="shareTie" class="share-standing share-tie">{{ shareTieLine }}</p>
+          </template>
+          <p class="share-url">{{ t('share.cta', { url: shareUrl }) }}</p>
+        </div>
+        <button
+          type="button"
+          class="share-btn"
+          :class="{ 'is-copied': shareCopied }"
+          aria-live="polite"
+          @click="onShare"
+        >
+          <span class="icon" aria-hidden="true">
+            <svg class="glyph-share" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="18" cy="5" r="3" />
+              <circle cx="6" cy="12" r="3" />
+              <circle cx="18" cy="19" r="3" />
+              <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" />
+              <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" />
+            </svg>
+            <svg class="glyph-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12" />
+            </svg>
+          </span>
+          <span class="label">{{ shareCopied ? t('share.copied') : t('share.button') }}</span>
+        </button>
+        <!-- Terminal fallback (clipboard refused or unavailable): the
+             composed text becomes selectable so the player can copy it by
+             hand. No silent catch: the hint says what happened. -->
+        <template v-if="shareFallbackText !== null">
+          <p class="share-fallback-hint" role="status">{{ t('share.fallbackHint') }}</p>
+          <p class="share-fallback" tabindex="0">{{ shareFallbackText }}</p>
+        </template>
+      </section>
       <!-- Restart game buttons -->
       <button @click="newGame(true)">{{ t('gameover.newGame') }}</button>
       <button v-if="!store.solo" @click="newGame(false)">{{ t('gameover.rematch') }}</button>
@@ -91,10 +152,12 @@
 </template>
 
 <script setup lang="ts">
-import { computed, onMounted, ref } from 'vue'
+import { computed, onMounted, onUnmounted, ref } from 'vue'
 import { useGameStore, type Player } from '../store/store'
 import { t, categoryLabel } from '../locales'
 import { nightChampions, nightTotals } from '../night'
+import { analytics } from '../analytics'
+import { appShareUrl, buildShareText, CATEGORY_EMOJI, type ShareCategoryCount } from '../share'
 import type { Category } from '../questions/schema'
 
 const store = useGameStore()
@@ -248,6 +311,150 @@ const afterLabel = computed(() => {
 
 function endNight() {
   store.endNight()
+}
+
+// ---- Share card (t_569c267f) ----
+
+const shareUrl = computed(() => appShareUrl())
+
+// The score line in the same format the modal shows it: "Score: x/y"
+// unweighted, "{points} pts" when Weight by Difficulty is on.
+const shareScoreLine = computed(() => {
+  const points = store.players[0]?.score.total ?? 0
+  return store.setup.weightByDifficulty
+    ? t('gameover.points', { points })
+    : t('gameover.score', { score: points, total: store.answeredTotal })
+})
+
+// Solo emoji grid: same counts the breakdown list shows, as one cell per
+// category with the fixed code emoji.
+const shareGrid = computed<ShareCategoryCount[]>(() => {
+  const counts = store.categoryBreakdown[0]
+  if (!counts) return []
+  return (Object.keys(counts) as Category[]).map((category) => ({
+    category,
+    count: counts[category] ?? 0,
+  }))
+})
+
+interface ShareStandingRow {
+  rank: number
+  name: string
+  points: number
+  correct: number
+}
+
+// Multiplayer standings rows: the same data the ranking renders, with the
+// competition rank (repeated on ties) instead of ordinals.
+const shareStandings = computed<ShareStandingRow[]>(() =>
+  store.ranking.map((entry) => ({
+    rank: entry.rank,
+    name: entry.player.name,
+    points: entry.player.score.total,
+    correct: correctCount(entry.player),
+  })),
+)
+
+// A tie is any rank repeated in the standings.
+const shareTie = computed(() => new Set(store.ranking.map((entry) => entry.rank)).size < store.ranking.length)
+
+// Tie phrasing follows the spec: while a tie-break question is drawn the
+// share shows the pending line; otherwise (permanent tie, e.g. pass-and-play
+// at 0-0) a plain tied-game line. It never declares a winner.
+const shareTieLine = computed(() => (store.tieBreak ? t('share.tiePending') : t('share.tieTied')))
+
+// The exact text the share carries (also the terminal-fallback block's
+// content): what the player previews is what gets sent.
+const shareText = computed(() =>
+  buildShareText({
+    solo: store.solo,
+    scoreLine: shareScoreLine.value,
+    message: scoreMessage.value,
+    grid: shareGrid.value,
+    standings: shareStandings.value,
+    total: store.answeredTotal,
+    tie: shareTie.value,
+    tieBreakPending: store.tieBreak !== null,
+  }),
+)
+
+const shareCopied = ref(false)
+const shareFallbackText = ref<string | null>(null)
+const shareBusy = ref(false)
+let shareCopiedTimer: ReturnType<typeof setTimeout> | undefined
+
+onUnmounted(() => clearTimeout(shareCopiedTimer))
+
+// Clipboard write with every failure class covered (red-team R7): the
+// clipboard API can be missing entirely (insecure context, old webview),
+// which makes a bare .writeText() call throw synchronously, and writeText()
+// can reject. Both funnel to false so the selectable-text block takes over.
+async function copyShareText(text: string): Promise<boolean> {
+  try {
+    if (typeof navigator.clipboard?.writeText !== 'function') return false
+    await navigator.clipboard.writeText(text)
+    return true
+  } catch {
+    return false
+  }
+}
+
+function showShareCopied() {
+  shareCopied.value = true
+  clearTimeout(shareCopiedTimer)
+  shareCopiedTimer = setTimeout(() => {
+    shareCopied.value = false
+  }, 2500)
+}
+
+// One tap = one attempt = one share_tapped event, fired when the attempt
+// settles so the outcome is real. The single-flight guard folds double-taps
+// (and taps during the Copied confirmation) into one attempt, so one
+// gesture can never fire the event twice.
+async function onShare() {
+  if (shareBusy.value || shareCopied.value) return
+  shareBusy.value = true
+  const text = shareText.value
+  const variant = store.solo ? 'solo' : 'multiplayer'
+  let method: 'share_sheet' | 'clipboard' | 'text_fallback'
+  let outcome: 'completed' | 'cancelled' | 'fallback'
+  if (typeof navigator.share === 'function') {
+    method = 'share_sheet'
+    try {
+      await navigator.share({ title: t('app.title'), text })
+      outcome = 'completed'
+    } catch (error) {
+      if ((error as DOMException | undefined)?.name === 'AbortError') {
+        // Player backed out of the sheet: still a tap, not an error.
+        outcome = 'cancelled'
+      } else {
+        // Non-cancel share failure (permission, unsupported data): route
+        // to the clipboard instead of dying, the sheet is not the only
+        // channel.
+        method = 'clipboard'
+        if (await copyShareText(text)) {
+          outcome = 'completed'
+          showShareCopied()
+        } else {
+          method = 'text_fallback'
+          outcome = 'fallback'
+          shareFallbackText.value = text
+        }
+      }
+    }
+  } else {
+    method = 'clipboard'
+    if (await copyShareText(text)) {
+      outcome = 'completed'
+      showShareCopied()
+    } else {
+      method = 'text_fallback'
+      outcome = 'fallback'
+      shareFallbackText.value = text
+    }
+  }
+  analytics.shareTapped(variant, method, outcome)
+  shareBusy.value = false
 }
 
 function newGame(payload: boolean) {
@@ -408,6 +615,159 @@ h3 {
   100% {
     transform: translateY(0);
   }
+}
+
+// Share card (t_569c267f), styles lifted from the approved design mock's
+// share-card.css: token-only theming, one section after the result block,
+// before the New Game / Rematch buttons.
+.share-card {
+  border-top: 1px solid var(--c-shade);
+  margin-top: 2em;
+  padding-top: 1.5em;
+  text-align: center;
+}
+
+.share-card h3 {
+  color: var(--c-accent-strong);
+  margin: 0;
+}
+
+.share-summary {
+  color: var(--c-on-surface);
+  font-size: .95em;
+}
+
+.share-score {
+  color: var(--c-accent-strong);
+  font-size: 1.5em;
+  font-weight: bold;
+  margin: .5em 0;
+}
+
+.share-grid {
+  display: grid;
+  gap: .5em;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  list-style: none;
+  margin: .5em 0;
+  padding: 0;
+}
+
+.share-grid li {
+  align-items: center;
+  background: var(--c-shade);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  font-size: .9em;
+  gap: .15em;
+  justify-content: center;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  padding: .6em .4em;
+}
+
+.share-grid .emoji {
+  font-size: 1.4em;
+  line-height: 1;
+}
+
+.share-grid .count {
+  color: var(--c-on-surface);
+}
+
+.share-grid .cat {
+  color: var(--c-on-surface);
+  opacity: .85;
+}
+
+.share-message {
+  margin: .5em 0 0;
+}
+
+.share-standing {
+  margin: .35em 0;
+}
+
+.share-standing .pts-high {
+  color: var(--c-accent-strong);
+  font-weight: bold;
+}
+
+.share-tie {
+  color: var(--c-on-surface);
+  font-style: italic;
+}
+
+.share-url {
+  color: var(--c-accent-strong);
+  font-weight: bold;
+  margin: .75em 0 0;
+  overflow-wrap: anywhere;
+}
+
+.share-btn {
+  align-items: center;
+  border-radius: 190px;
+  display: inline-flex;
+  font-size: 1.1em;
+  gap: .5em;
+  justify-content: center;
+  margin: .75em 0 0;
+  padding: 1em;
+  width: 100%;
+}
+
+.share-btn .icon {
+  display: inline-flex;
+  height: 1.2em;
+  width: 1.2em;
+}
+
+.share-btn svg {
+  height: 100%;
+  width: 100%;
+}
+
+// Copied confirmation: signal colors swap in, the share glyph becomes a
+// check, and the label flips for ~2.5s (revert timer in the component).
+.share-btn.is-copied {
+  background-color: var(--c-correct);
+  border-color: var(--c-correct);
+  color: var(--c-on-signal);
+}
+
+.share-btn.is-copied .glyph-share {
+  display: none;
+}
+
+.share-btn .glyph-check {
+  display: none;
+}
+
+.share-btn.is-copied .glyph-check {
+  display: block;
+}
+
+// Terminal fallback after a refused/unavailable clipboard copy: the full
+// share text becomes selectable so the player can copy it by hand.
+.share-fallback-hint {
+  color: var(--c-on-surface);
+  font-size: .9em;
+  margin: .75em 0 0;
+}
+
+.share-fallback {
+  background: var(--c-shade);
+  border-radius: 8px;
+  color: var(--c-on-surface);
+  font-size: .9em;
+  margin: .5em 0 0;
+  overflow-wrap: anywhere;
+  padding: .75em 1em;
+  text-align: left;
+  user-select: text;
+  white-space: pre-line;
 }
 
 @media (hover:hover) {
