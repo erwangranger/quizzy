@@ -38,10 +38,12 @@ export function loadAllQuestions(): Question[] {
 const SEEN_KEY = 'quizzy.seen-question-ids'
 const EVICTED_KEY = 'quizzy.evicted-question-ids'
 // Size of the recently-seen window kept in localStorage. Drawing more than
-// this many questions forgets the oldest seen ids (quota tradeoff), so the
-// limit must stay above the largest shipped pool (527 fr questions) with
-// headroom for growth: a window smaller than the pool silently recycles
-// questions the player has answered, without the pool-reset signal.
+// this many questions forgets the oldest seen ids (quota tradeoff). The
+// invariant: SEEN_LIMIT must stay above the largest shipped per-language
+// play pool, so a full pass through any one language's bank never evicts
+// and repeats only begin after a genuine pool reset. The pool grows with
+// every batch, so no size belongs here: questionBank.test.ts measures the
+// shipped banks and fails the suite when a batch outgrows this limit.
 export const SEEN_LIMIT = 1000
 
 // Returns the list of recently seen question IDs from localStorage, wrapped

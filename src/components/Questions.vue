@@ -42,13 +42,28 @@
          hairline, so no action resembles the answer buttons above -->
     <div class="foot">
       <div v-if="store.revealed" class="reveal">
-        <p class="reveal-answer">
-          <strong :lang="currentQuestion.lang">{{ t('reveal.correctAnswer', { answer: currentQuestion.correct_answer }) }}</strong>
-        </p>
-        <p class="reveal-explanation-label">{{ t('reveal.explanation') }}</p>
-        <p class="reveal-explanation" :lang="currentQuestion.lang">{{ currentQuestion.explanation }}</p>
-        <span v-if="currentQuestion.as_of" class="as-of-badge">{{ t('reveal.asOf', { date: formatDate(currentQuestion.as_of) }) }}</span>
-        <a v-if="currentQuestion.source_url" :href="currentQuestion.source_url" target="_blank" rel="noopener noreferrer" class="source-link">{{ t('reveal.source') }}</a>
+        <!-- F3: the reveal announces itself. This wrapper is ONE polite live
+             region carrying the result plus the per-player score (a visually
+             hidden mirror of the tally below, same store expressions, kept
+             in lockstep by a test), so a screen reader hears "Correct
+             answer: X" and the score together, exactly once per reveal. The
+             flag tray's own status messages stay separate regions: they sit
+             outside this wrapper, so a flag action can never re-announce or
+             nest inside the reveal region. aria-atomic="false" keeps mark
+             toggles from re-reading everything: a change reads only the
+             changed line. -->
+        <div class="reveal-result" role="status" aria-atomic="false">
+          <p class="reveal-answer">
+            <strong :lang="currentQuestion.lang">{{ t('reveal.correctAnswer', { answer: currentQuestion.correct_answer }) }}</strong>
+          </p>
+          <p class="reveal-explanation-label">{{ t('reveal.explanation') }}</p>
+          <p class="reveal-explanation" :lang="currentQuestion.lang">{{ currentQuestion.explanation }}</p>
+          <span v-if="currentQuestion.as_of" class="as-of-badge">{{ t('reveal.asOf', { date: formatDate(currentQuestion.as_of) }) }}</span>
+          <a v-if="currentQuestion.source_url" :href="currentQuestion.source_url" target="_blank" rel="noopener noreferrer" class="source-link">{{ t('reveal.source') }}</a>
+          <p v-for="(player, i) in store.players" :key="i" class="sr-only">
+            <strong>{{ player.name }}</strong>: {{ t('gameover.points', { points: player.score.total + store.pendingPoints(i) }) }}
+          </p>
+        </div>
         <!-- Flag this question: reason chips open a prefilled GitHub issue;
              the tap that opens the tray also copies the report to the
              clipboard as a fallback for players without a GitHub account -->
@@ -61,6 +76,10 @@
             </div>
             <p v-if="flagCopied" class="flag-copied" role="status">{{ t('flag.copied') }} 🚩</p>
           </template>
+          <!-- After a reason is picked: the tray closes, so say what happened.
+               window.open with noopener always returns null, so a blocked
+               tab cannot be detected; the clipboard copy is the fallback. -->
+          <p v-if="flagSent" class="flag-sent" role="status">{{ flagCopied ? t('flag.openedCopied') : t('flag.opened') }}</p>
         </div>
         <!-- Quizmaster marks who was right -->
         <div v-if="store.mode === 'quizmaster'" class="marks">
@@ -69,6 +88,7 @@
             v-for="(player, i) in store.players"
             :key="i"
             :class="store.marks[i] ? 'mark-active' : null"
+            :aria-pressed="store.marks[i]"
             @click="store.toggleMark(i)"
           >{{ player.name }}</button>
         </div>
@@ -77,7 +97,7 @@
            while advancing between questions (solo shows one entry) -->
       <div class="tally">
         <p v-for="(player, i) in store.players" :key="i">
-          <strong>{{ player.name }}</strong>: {{ t('gameover.points', { points: player.score.total }) }}
+          <strong>{{ player.name }}</strong>: {{ t('gameover.points', { points: player.score.total + store.pendingPoints(i) }) }}
         </p>
       </div>
       <div class="foot-actions">
@@ -90,8 +110,11 @@
           {{ t('questions.reveal') }}
         </button>
         <!-- Next: scores and advances (quizmaster after marking, pass-and-play
-             and solo after the reveal) -->
-        <button v-if="showNext" class="primary" @click="advance">
+             and solo after the reveal). Receives keyboard focus at the reveal:
+             the disabled answer buttons just dropped focus to the page
+             wrapper, and this hand-off saves keyboard users the re-Tab
+             (see the revealed watch in the script). -->
+        <button v-if="showNext" ref="nextButton" class="primary" @click="advance">
           {{ t('questions.next') }}
         </button>
       </div>
@@ -100,7 +123,7 @@
 </template>
 
 <script setup lang="ts">
-import { computed, ref } from 'vue'
+import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
 import { t, categoryLabel, activeLocale } from '../locales'
 import { useGameStore, type Choice } from '../store/store'
 import { buildQuestionReport, clipboardText } from '../questionReport'
@@ -151,6 +174,27 @@ function pickedWrong(choice: Choice) {
 // pass-and-play and solo after every player has answered.
 const showNext = computed(() => store.revealed)
 
+// F8 focus hand-off: the answer buttons bind :disabled="store.isPaused", so
+// at the reveal the clicked button disables and focus drops to the page
+// wrapper. Keyboard users had to re-Tab from the top of the page every
+// question. Instead, when the reveal opens, focus lands on the Next button:
+// answer -> Enter (focus on Next) -> Enter advances. nextTick first because
+// the button is v-if'd and only exists in the DOM after this re-render.
+// Guard: at the last question next() sets isGameOver and the game-over modal
+// mounts separately, focusing its own dialog; revealed stays true there so
+// this watch does not fire, but if a store path ever sets revealed while the
+// modal is up, the guard keeps the hidden board from stealing focus back out
+// of the dialog.
+const nextButton = ref<HTMLButtonElement | null>(null)
+watch(
+  () => store.revealed,
+  async (revealed) => {
+    if (!revealed || store.isGameOver) return
+    await nextTick()
+    nextButton.value?.focus()
+  },
+)
+
 // While an overlay covers the board (pass-and-play handoff interstitial or
 // the game-over modal), the board must leave the tab order too: inert keeps
 // keyboard and assistive-tech focus away from the hidden Skip / Next / Menu
@@ -168,11 +212,48 @@ const overlayUp = computed(() => {
   )
 })
 
+// F9 keyboard answer shortcuts: digits 1-5 and letters A-E pick the matching
+// answer button (the on-screen A-E labels), as the current player, identical
+// to a tap on it. Guarded exactly like the buttons: inert at the reveal,
+// while paused, when the choices are hidden (quizmaster open-answer play
+// hides them until the reveal) and while an overlay covers the board (the
+// game-over modal or the pass-and-play handoff interstitial: the board
+// wrapper is inert there and shortcuts must not act on the hidden board).
+// Modifier chords, key auto-repeat and events rising from form fields are
+// ignored. Listener rides on window because focus may sit on the page body
+// (the component root is not focusable); removed with the component so the
+// Starter and menu screens never shortcut.
+function shortcutIndex(key: string): number {
+  if (key.length !== 1) return -1
+  const digit = '12345'.indexOf(key)
+  if (digit >= 0) return digit
+  return 'abcde'.indexOf(key.toLowerCase())
+}
+
+function onShortcutKey(event: KeyboardEvent) {
+  if (event.repeat) return
+  if (event.shiftKey || event.altKey || event.ctrlKey || event.metaKey) return
+  const target = event.target
+  if (
+    target instanceof HTMLElement &&
+    target.closest('input, textarea, select, [contenteditable="true"], [contenteditable=""]')
+  ) {
+    return
+  }
+  if (overlayUp.value || store.isPaused || store.revealed || !choicesVisible.value) return
+  const choice = choices.value[shortcutIndex(event.key)]
+  if (choice) answer(choice)
+}
+
+onMounted(() => window.addEventListener('keydown', onShortcutKey))
+onUnmounted(() => window.removeEventListener('keydown', onShortcutKey))
+
 // Flag-this-question: the first tap copies the prefilled report to the
 // clipboard (fallback for players without GitHub) and opens the reason tray;
 // picking a reason opens the prefilled GitHub issue in a new tab.
 const flagOpen = ref(false)
 const flagCopied = ref(false)
+const flagSent = ref(false)
 
 type FlagReason = 'wrongAnswer' | 'badExplanation' | 'stale' | 'deadSource'
 
@@ -203,12 +284,13 @@ function flagWith(key: FlagReason) {
   const report = buildQuestionReport(currentQuestion.value!, reason)
   window.open(report.url, '_blank', 'noopener,noreferrer')
   flagOpen.value = false
-  flagCopied.value = false
+  flagSent.value = true
 }
 
 function resetFlag() {
   flagOpen.value = false
   flagCopied.value = false
+  flagSent.value = false
 }
 
 // Score the round and move on
@@ -380,6 +462,7 @@ h3 {
     background-color: var(--c-reveal);
 }
 
+.flag-sent,
 .flag-copied {
     font-size: 0.75em;
     color: var(--c-accent);
@@ -688,6 +771,33 @@ button.correct {
     margin: 0.8em 0;
     padding: 1em;
     text-align: left;
+}
+
+// F3 status wrapper: the scoped bare-div card rule above leaks onto every
+// child div (the reason .flag/.tally carry explicit resets); the live region
+// must stay invisible on the reveal panel and let the result block's own
+// elements lay out exactly as before the wrapper existed.
+.reveal-result {
+    margin: 0;
+    padding: 0;
+    min-width: 0;
+    border-radius: 0;
+    background: transparent;
+}
+
+// Visually hidden, exposed to assistive tech: the score half of the reveal
+// announcement (see .reveal-result). Clipped to nothing so it cannot shift
+// the panel layout; the visible tally stays the sighted players' copy.
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
 }
 
 .foot-actions {

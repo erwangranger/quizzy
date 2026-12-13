@@ -90,10 +90,25 @@ const palettes = parseThemes()
 const REQUIRED_TOKENS = [
   '--c-bg-start', '--c-bg-end', '--c-gradient', '--c-panel', '--c-reveal',
   '--c-reveal-strong', '--c-ink', '--c-surface', '--c-on-surface', '--c-accent',
-  '--c-btn-accent', '--c-on-accent', '--c-accent-strong', '--c-correct',
+  '--c-btn-accent', '--c-on-accent', '--c-focus', '--c-focus-edge',
+  '--c-accent-strong', '--c-correct',
   '--c-incorrect', '--c-on-signal', '--c-hairline', '--c-glass', '--c-shade',
   '--c-star',
 ]
+
+// Focus indicator compound (F1 follow-up, WCAG 1.4.11): the :focus-visible
+// rule in src/main.scss paints a dark --c-focus stroke plus a white
+// --c-focus-edge halo. --c-focus restates each theme's on-accent value as its
+// own literal token (never a var() alias) so the ring is independent of any
+// other token; these are the pinned literals per scheme.
+const FOCUS_RING: Record<string, { focus: string; edge: string }> = {
+  default: { focus: '#063A5C', edge: '#ffffff' },
+  dark: { focus: '#0b2239', edge: '#ffffff' },
+  contrast: { focus: '#000000', edge: '#ffffff' },
+  ocean: { focus: '#083344', edge: '#ffffff' },
+  sunset: { focus: '#431407', edge: '#ffffff' },
+  grape: { focus: '#2e1065', edge: '#ffffff' },
+}
 
 describe('shipped scheme palettes', () => {
   it('declares exactly the curated schemes, one :root plus one per picker entry', () => {
@@ -196,8 +211,81 @@ describe('shipped scheme palettes', () => {
         expect(lumDiff).toBeGreaterThanOrEqual(0.12)
         expect(hueDiff).toBeGreaterThanOrEqual(30)
       })
+
+      it('pins the compound focus-ring tokens to the accepted literals (F1 follow-up)', () => {
+        const pinned = FOCUS_RING[p.id]
+        expect(pinned, `unknown scheme '${p.id}' in FOCUS_RING`).toBeDefined()
+        expect(t['--c-focus'], `${p.id} --c-focus`).toBe(pinned!.focus)
+        expect(t['--c-focus-edge'], `${p.id} --c-focus-edge`).toBe(pinned!.edge)
+      })
+
+      it('clears 3:1 focus-indicator contrast on every surface (compound)', () => {
+        // The :focus-visible ring presents two strokes (the dark --c-focus
+        // stroke and the white --c-focus-edge halo). Per theme x surface the
+        // carrier max(contrast(focus, S), contrast(edge, S)) must clear 3:1,
+        // and the strokes must clear 3:1 against each other so they always
+        // read as two distinct edges. Surfaces: the two gradient stops,
+        // panel, reveal and the card surface.
+        const surfaces: Array<[string, string]> = [
+          ['bg-start', t['--c-bg-start']],
+          ['bg-end', t['--c-bg-end']],
+          ['panel', t['--c-panel']],
+          ['reveal', t['--c-reveal']],
+          ['surface', t['--c-surface']],
+        ]
+        expect(ratio(t['--c-focus'], t['--c-focus-edge']), 'focus stroke vs edge stroke')
+          .toBeGreaterThanOrEqual(3.0)
+        for (const [name, surface] of surfaces) {
+          const carrier = Math.max(ratio(t['--c-focus'], surface), ratio(t['--c-focus-edge'], surface))
+          expect(carrier, `focus ring vs ${name}`).toBeGreaterThanOrEqual(3.0)
+        }
+      })
     })
   }
+})
+
+// ---- category chips shade backing (F6) ---------------------------------------
+
+// The unselected category chips were the last functional text sitting bare on
+// the page gradient: --c-ink on a transparent background measured 3.76:1 /
+// 3.85:1 against the default scheme's stops, under the 4.5 policy. They now
+// ride the same --c-shade backing as the seg labels and the instructions
+// blurb, whose per-scheme ink-over-shade-composite assertions above guarantee
+// >= 4.5:1 in every shipped scheme. These tests pin the component to that
+// token so a regression to a bare gradient fails CI.
+
+describe('category chips shade backing (F6)', () => {
+  const starter = readFileSync(resolve(process.cwd(), 'src/components/Starter.vue'), 'utf8')
+
+  // Extract a CSS rule body by brace counting (the chips block nests button
+  // and &.on rules, so a regex-to-the-next-} would cut it short).
+  function blockOf(src: string, selector: RegExp): string {
+    const m = src.match(selector)
+    expect(m, `no rule matching ${selector} in Starter.vue`).not.toBeNull()
+    const open = src.indexOf('{', (m as RegExpMatchArray).index!)
+    let depth = 0
+    for (let i = open; i < src.length; i++) {
+      if (src[i] === '{') depth += 1
+      else if (src[i] === '}') {
+        depth -= 1
+        if (depth === 0) return src.slice(open, i + 1)
+      }
+    }
+    return ''
+  }
+
+  it('backs the unselected chips with the shade, never the bare gradient', () => {
+    const buttonRule = blockOf(blockOf(starter, /^\.chips \{/m), /button \{/)
+    expect(buttonRule, 'unselected .chips button background')
+      .toMatch(/background:\s*var\(--c-shade\)/)
+    expect(buttonRule).not.toMatch(/background:\s*(transparent|none)/)
+  })
+
+  it('leaves the selected (.on) chip on the correct signal colors', () => {
+    const onRule = blockOf(blockOf(starter, /^\.chips \{/m), /&\.on \{/)
+    expect(onRule, '.on chip background').toMatch(/background:\s*var\(--c-correct\)/)
+    expect(onRule, '.on chip text color').toMatch(/color:\s*var\(--c-on-signal\)/)
+  })
 })
 
 // ---- picker component ------------------------------------------------------
@@ -348,4 +436,34 @@ describe('THEME_COLORS vs the token file (#26)', () => {
   function t_low(p: Palette): string {
     return p.tokens['--c-bg-end'].toLowerCase()
   }
+})
+
+// ---- keyboard focus visibility (F1 + F1 follow-up) --------------------------
+
+// F1 (a11y triage 0398a05): every interactive control must show a visible
+// keyboard focus indicator. F1 follow-up (WCAG 1.4.11, triage t_f03acecc):
+// that indicator must be the compound ring, the dark --c-focus stroke plus
+// the white --c-focus-edge halo, because no single stroke color clears 3:1
+// against all five surfaces in every theme. These guards fail if the rule
+// loses either stroke, drifts from the approved geometry, or an
+// outline-blanking declaration sneaks back into the global stylesheet.
+describe('main.scss keyboard focus styles (F1 + compound ring)', () => {
+  const scss = readFileSync(resolve(process.cwd(), 'src/main.scss'), 'utf8')
+
+  it('carries a global :focus-visible rule with a solid 3px --c-focus outline', () => {
+    const rule = scss.match(/:focus-visible\s*\{[^}]*\}/)
+    expect(rule).not.toBeNull()
+    expect(rule?.[0]).toMatch(/outline:\s*3px\s+solid\s+var\(--c-focus\)/)
+    expect(rule?.[0]).toMatch(/outline-offset:\s*2px/)
+  })
+
+  it('carries the white --c-focus-edge halo on the same rule', () => {
+    const rule = scss.match(/:focus-visible\s*\{[^}]*\}/)
+    expect(rule).not.toBeNull()
+    expect(rule?.[0]).toMatch(/box-shadow:\s*0\s+0\s+0\s+6px\s+var\(--c-focus-edge\)/)
+  })
+
+  it('blanks no focus outline in the global stylesheet', () => {
+    expect(scss).not.toMatch(/outline:\s*none/)
+  })
 })

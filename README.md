@@ -10,21 +10,19 @@ No account, nothing to install — open the link and play. It works on phones, t
 
 ## What it looks like
 
-Pick how many players, then choose a language, a category, and how many questions you want:
+The whole flow, from setup to game over, as it looks on a phone:
 
-![The Quizzy start screen: choose the number of players, a language, a category, and the number of questions](docs/screenshots/start.png)
+<p align="center">
+  <img src="docs/screenshots/ios/start.png" alt="The Quizzy start screen: choose the number of players, a language, a category, and the number of questions" width="280">
+  <img src="docs/screenshots/ios/question.png" alt="A question with five answer choices" width="280">
+  <img src="docs/screenshots/ios/answer.png" alt="A revealed question showing the correct answer in green, wrong ones in red, and an explanation" width="280">
+  <img src="docs/screenshots/ios/game-over.png" alt="Game over screen showing the final score and a category breakdown" width="280">
+</p>
 
-Answer multiple-choice questions at your own pace:
-
-![A question with five answer choices](docs/screenshots/question.png)
-
-After each answer you instantly see whether you were right, along with a short explanation:
-
-![A revealed question showing the correct answer in green, wrong ones in red, and an explanation](docs/screenshots/answer.png)
-
-When the quiz is over you get your score and a breakdown by category:
-
-![Game over screen showing the final score and a category breakdown](docs/screenshots/game-over.png)
+- **Start:** pick how many players, then choose a language, a category, and how many questions.
+- **Question:** answer multiple-choice questions at your own pace.
+- **Answer:** after each answer you instantly see whether you were right, along with a short explanation.
+- **Game over:** you get your score and a breakdown by category.
 
 ## How to play
 
