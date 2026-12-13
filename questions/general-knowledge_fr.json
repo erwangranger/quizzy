@@ -12728,5 +12728,1145 @@
     "as_of": null,
     "origin": "claude",
     "reviewed": true
+  },
+  {
+    "id": "arts-fr-0109",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Quelle lettre ouverte d'Émile Zola, publiée à la une de L'Aurore le 13 janvier 1898, prend la défense du capitaine Dreyfus ?",
+    "correct_answer": "J'accuse… !",
+    "incorrect_answers": [
+      "Je dénonce... !",
+      "Je proteste... !",
+      "Je réclame... !",
+      "Je m'excuse... ?"
+    ],
+    "explanation": "Publiée à la une de L'Aurore du 13 janvier 1898 sous la forme d'une lettre ouverte au président Félix Faure, « J'accuse… ! » vise l'état-major et prend la défense d'Alfred Dreyfus.",
+    "source_url": "https://fr.wikipedia.org/wiki/J'accuse%E2%80%A6_%21",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0110",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "Quel écrivain français du XVIIe siècle est célèbre pour ses Fables, écrites d'après Ésope et les fabulistes antiques ?",
+    "correct_answer": "Jean de La Fontaine",
+    "incorrect_answers": [
+      "Jean de La Bruyère",
+      "Jean-Baptiste Poquelin",
+      "Jean de Rotrou",
+      "Jean Sans-Terre"
+    ],
+    "explanation": "Jean de La Fontaine, baptisé en 1621, doit sa renommée à ses Fables (1668-1694), écrites en s'inspirant des fabulistes de l'Antiquité gréco-latine, en particulier d'Ésope.",
+    "source_url": "https://fr.wikipedia.org/wiki/Jean_de_La_Fontaine",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0111",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Dans Du côté de chez Swann, quel gâteau trempé dans une infusion déclenche chez le narrateur la mémoire involontaire de Combray ?",
+    "correct_answer": "Une madeleine",
+    "incorrect_answers": [
+      "Un canelé",
+      "Un macaron",
+      "Un petit-beurre",
+      "Une brique au caramel"
+    ],
+    "explanation": "Offerte par la tante Léonie après avoir été trempée dans son infusion de thé ou de tilleul, la petite madeleine déclenche la célèbre scène de la mémoire involontaire.",
+    "source_url": "https://fr.wikipedia.org/wiki/Du_c%C3%B4t%C3%A9_de_chez_Swann",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0112",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Quel roman de Stendhal retrace l'ascension sociale de Julien Sorel, devenu précepteur chez le maire de Verrières ?",
+    "correct_answer": "Le Rouge et le Noir",
+    "incorrect_answers": [
+      "Lucien Leuwen",
+      "La Chartreuse de Parme",
+      "Armance",
+      "Le Rose et le Gris"
+    ],
+    "explanation": "Publié en 1830, ce roman d'apprentissage suit Julien Sorel, jeune homme d'origine provinciale recommandé par l'abbé Chélan pour devenir le précepteur des enfants de M. de Rênal, maire de Verrières.",
+    "source_url": "https://fr.wikipedia.org/wiki/Le_Rouge_et_le_Noir",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0113",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Sous quel titre, en référence à Dante, Honoré de Balzac a-t-il regroupé plus de 90 ouvrages peignant la société française ?",
+    "correct_answer": "La Comédie humaine",
+    "incorrect_answers": [
+      "La Vie parisienne",
+      "Le Théâtre du monde",
+      "La Chronique de France",
+      "La Comédie canine"
+    ],
+    "explanation": "En référence à la Divine Comédie de Dante, Balzac donne à l'ensemble de ses œuvres réunies le titre définitif de La Comédie humaine : plus de 90 ouvrages, du Père Goriot à Eugénie Grandet.",
+    "source_url": "https://fr.wikipedia.org/wiki/La_Com%C3%A9die_humaine",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0114",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "Dans quel roman de Jules Verne le professeur Aronnax parcourt-il les fonds marins à bord du Nautilus ?",
+    "correct_answer": "Vingt mille lieues sous les mers",
+    "incorrect_answers": [
+      "Cinq semaines en ballon",
+      "De la Terre à la Lune",
+      "Le Tour du monde en quatre-vingts jours",
+      "Quatre-vingt-dix-neuf mille lieues dans le ciel"
+    ],
+    "explanation": "Le Nautilus du capitaine Nemo, mystérieux inventeur qui parcourt les fonds des mers, embarque le professeur Aronnax dans ce roman d'aventures publié en 1869-1870.",
+    "source_url": "https://fr.wikipedia.org/wiki/Vingt_Mille_Lieues_sous_les_mers",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0115",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Quel roman de Dostoïevski dépeint l'assassinat d'une vieille prêteuse par l'ancien étudiant Raskolnikov ?",
+    "correct_answer": "Crime et Châtiment",
+    "incorrect_answers": [
+      "L'Idiot",
+      "Les Frères Karamazov",
+      "Les Démons",
+      "Crime et Gourmandise"
+    ],
+    "explanation": "Publié en 1866, Crime et Châtiment dépeint l'assassinat d'une vieille prêteuse sur gage et de sa sœur par Rodion Raskolnikov, ancien étudiant de Saint-Pétersbourg tombé dans la pauvreté.",
+    "source_url": "https://fr.wikipedia.org/wiki/Crime_et_Ch%C3%A2timent",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0116",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "Quel écrivain de la Renaissance conte les exploits du géant Gargantua, père de Pantagruel ?",
+    "correct_answer": "François Rabelais",
+    "incorrect_answers": [
+      "Clément Marot",
+      "Pierre de Ronsard",
+      "Joachim du Bellay",
+      "Rabelais le Petit"
+    ],
+    "explanation": "Publié en 1534 ou 1535, Gargantua de François Rabelais conte les années d'apprentissage et les exploits guerriers du géant, plaidoyer pour une culture humaniste.",
+    "source_url": "https://fr.wikipedia.org/wiki/Gargantua",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0117",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "Quel humaniste du XVIe siècle fait naître un genre littéraire neuf en publiant ses Essais ?",
+    "correct_answer": "Michel de Montaigne",
+    "incorrect_answers": [
+      "Érasme de Rotterdam",
+      "Guillaume Budé",
+      "René Descartes",
+      "Michel de Montechocolat"
+    ],
+    "explanation": "Dans ses Essais, Montaigne se peint lui-même : un genre est né de ce livre où l'intérêt principal passe dans ce portrait de l'auteur.",
+    "source_url": "https://fr.wikipedia.org/wiki/Michel_de_Montaigne",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0118",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Dans quelle pièce d'Edmond Rostand le poète au grand nez écrit-il des billets galants pour Christian, l'amoureux de Roxane ?",
+    "correct_answer": "Cyrano de Bergerac",
+    "incorrect_answers": [
+      "La Princesse Lointaine",
+      "L'Aiglon",
+      "Polyeucte",
+      "Cyrano de Boulogne"
+    ],
+    "explanation": "Comédie dramatique en cinq actes en vers écrite en 1897, Cyrano de Bergerac met en scène Roxane, cousine de Cyrano, et Christian de Neuvillette, à qui le poète au grand nez prête ses mots.",
+    "source_url": "https://fr.wikipedia.org/wiki/Cyrano_de_Bergerac_(Rostand)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0119",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Quel roman d'Alexandre Dumas montre Edmond Dantès s'évader du château d'If, caché dans le linceul de l'abbé Faria ?",
+    "correct_answer": "Le Comte de Monte-Cristo",
+    "incorrect_answers": [
+      "Les Trois Mousquetaires",
+      "Vingt ans après",
+      "La Reine Margot",
+      "Le Comte de Monte-Café"
+    ],
+    "explanation": "Roman-feuilleton publié d'août 1844 à janvier 1846, Le Comte de Monte-Cristo montre Edmond Dantès s'évader du château d'If dans le linceul de l'abbé Faria.",
+    "source_url": "https://fr.wikipedia.org/wiki/Le_Comte_de_Monte-Cristo",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0120",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Quelle romancière de dix-huit ans reçoit le prix des Critiques en 1954 pour son premier roman, Bonjour tristesse ?",
+    "correct_answer": "Françoise Sagan",
+    "incorrect_answers": [
+      "Simone de Beauvoir",
+      "Marguerite Duras",
+      "Elsa Triolet",
+      "Tristesse Bonjour"
+    ],
+    "explanation": "Publié en 1954 chez Julliard, Bonjour tristesse reçoit le prix des Critiques ; François Mauriac qualifie son auteure de « charmant petit monstre de dix-huit ans ».",
+    "source_url": "https://fr.wikipedia.org/wiki/Bonjour_tristesse",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0121",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Quel recueil de Baudelaire, publié en 1857, vaut à son auteur un procès et la censure de six pièces ?",
+    "correct_answer": "Les Fleurs du mal",
+    "incorrect_answers": [
+      "Les Poèmes saturniens",
+      "Les Contemplations",
+      "Les Orientales",
+      "Les Fleurs du lundi"
+    ],
+    "explanation": "Publié le 21 juin 1857, Les Fleurs du mal valent à Baudelaire un procès pour outrage à la morale publique et offense à la morale religieuse ; six pièces jugées immorales restent interdites jusqu'en 1949.",
+    "source_url": "https://fr.wikipedia.org/wiki/Les_Fleurs_du_mal",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0122",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "Les sanglots longs des violons de l'automne ouvrent quel poème de Verlaine devenu, selon une légende tenace, le message codé du Débarquement ?",
+    "correct_answer": "Chanson d'automne",
+    "incorrect_answers": [
+      "Clair de lune",
+      "Mon rêve familier",
+      "Sagesse",
+      "Chanson d'hiver"
+    ],
+    "explanation": "Selon une légende popularisée dans les années 1960 par le journaliste Cornelius Ryan, ce message en deux parties aurait annoncé à la Résistance que le débarquement de Normandie aurait lieu dans les heures suivantes.",
+    "source_url": "https://fr.wikipedia.org/wiki/Chanson_d'automne",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0123",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "Dans quelle ballade François Villon scande-t-il le refrain « Mais où sont les neiges d'antan ? »",
+    "correct_answer": "La Ballade des dames du temps jadis",
+    "incorrect_answers": [
+      "La Ballade des pendus",
+      "Le Testament",
+      "La Ballade de la Grosse Margot",
+      "La Ballade des neiges artificielles"
+    ],
+    "explanation": "La Ballade des dames du temps jadis égrène des figures mythologiques et historiques, de la déesse Flora à l'oréade Écho, avant de scander l'énigmatique refrain « Mais où sont les neiges d'antan ? ».",
+    "source_url": "https://fr.wikipedia.org/wiki/Ballade_des_dames_du_temps_jadis",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0124",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "Quel lac de Savoie, lieu des retrouvailles manquées avec Julie Charles, Lamartine immortalise dans un poème des Méditations poétiques ?",
+    "correct_answer": "Le lac du Bourget",
+    "incorrect_answers": [
+      "Le lac Léman",
+      "Le lac d'Annecy",
+      "Le lac d'Aiguebelette",
+      "Le lac de crème glacée"
+    ],
+    "explanation": "Paru dans les Méditations poétiques en 1820, Le Lac immortalise le lac du Bourget où Julie Charles, muse du poète et épouse du physicien Jacques Charles, n'a pas pu se rendre en août 1817.",
+    "source_url": "https://fr.wikipedia.org/wiki/Le_Lac_(po%C3%A8me)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0125",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "Quel poème d'Éluard est parachuté en 1942 à des milliers d'exemplaires par des avions britanniques au-dessus de la France occupée ?",
+    "correct_answer": "Liberté",
+    "incorrect_answers": [
+      "Au rendez-vous allemand",
+      "Poésie et Vérité",
+      "La Rose et le Réséda",
+      "Liberté conditionnelle"
+    ],
+    "explanation": "Écrit en 1942 pendant l'Occupation, Liberté est repris par la revue gaulliste La France libre puis parachuté par des avions de la Royal Air Force ; il s'achève sur le mot « Liberté ».",
+    "source_url": "https://fr.wikipedia.org/wiki/Libert%C3%A9_(po%C3%A8me)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0126",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "Comment nomme-t-on le vers français de douze syllabes, articulé autour d'une césure ?",
+    "correct_answer": "L'alexandrin",
+    "incorrect_answers": [
+      "Le décasyllabe",
+      "L'octosyllabe",
+      "L'hendécasyllabe",
+      "Le longiligne"
+    ],
+    "explanation": "Composé de deux hémistiches de six syllabes, soit douze au total, l'alexandrin tient son nom d'un poème du Roman d'Alexandre dont tous les vers sont composés de 12 syllabes.",
+    "source_url": "https://fr.wikipedia.org/wiki/Alexandrin",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0127",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "Quel ingénieur dirige la construction de la tour de fer puddlé édifiée pour l'Exposition universelle de 1889 ?",
+    "correct_answer": "Gustave Eiffel",
+    "incorrect_answers": [
+      "Ferdinand de Lesseps",
+      "Gustave Courbet",
+      "Camille Flammarion",
+      "Monsieur de la Tour Eiffel"
+    ],
+    "explanation": "Tour autoportante en fer puddlé, la tour Eiffel fut la vitrine du savoir-faire technique français à l'Exposition universelle de 1889 ; ses concepteurs sont Maurice Koechlin et Émile Nouguier.",
+    "source_url": "https://fr.wikipedia.org/wiki/Tour_Eiffel",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0128",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "Quel style architectural la cathédrale Notre-Dame de Paris, commencée en 1163 sur l'île de la Cité, incarne-t-elle ?",
+    "correct_answer": "Le gothique",
+    "incorrect_answers": [
+      "Le roman",
+      "Le baroque",
+      "L'art néoclassique",
+      "Le bric-à-brac"
+    ],
+    "explanation": "Les travaux de Notre-Dame de Paris débutent en 1163, sous Louis VII le Jeune ; son style gothique en fait l'un des monuments les plus emblématiques de la capitale.",
+    "source_url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_de_Paris",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0129",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Pourquoi l'empereur moghol Shah Jahan a-t-il fait construire le Taj Mahal, mausolée de marbre blanc d'Agra ?",
+    "correct_answer": "En mémoire de son épouse",
+    "incorrect_answers": [
+      "En mémoire de sa mère",
+      "Pour célébrer sa victoire",
+      "Pour marquer son couronnement",
+      "Pour abriter ses chevaux"
+    ],
+    "explanation": "Le Taj Mahal est un mausolée de marbre blanc construit par l'empereur moghol Shah Jahan en mémoire de son épouse Arjumand Bânu Begam, dont le nom « Mumtaz Mahal » signifie « la couronne du palais ».",
+    "source_url": "https://fr.wikipedia.org/wiki/Taj_Mahal",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0130",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Quel architecte danois, encore inconnu hors de son pays, remporte en 1957 le concours de l'Opéra de Sydney ?",
+    "correct_answer": "Jørn Utzon",
+    "incorrect_answers": [
+      "Arne Jacobsen",
+      "Alvar Aalto",
+      "Harry Seidler",
+      "Jørn le Plombier"
+    ],
+    "explanation": "Le Danois Jørn Utzon, inconnu hors de son pays, remporte le concours de 1957 avec des voiles comparées à un voilier ou à un coquillage ; l'Opéra est inauguré le 20 octobre 1973 par la reine Élisabeth II.",
+    "source_url": "https://fr.wikipedia.org/wiki/Op%C3%A9ra_de_Sydney",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0131",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Quel architecte a dessiné la silhouette du musée Guggenheim de Bilbao, assemblage de pierre, de verre et de titane ?",
+    "correct_answer": "Frank Gehry",
+    "incorrect_answers": [
+      "Santiago Calatrava",
+      "Zaha Hadid",
+      "Norman Foster",
+      "Frank le Bricoleur"
+    ],
+    "explanation": "Dessiné par Frank Gehry dans le style qui l'a rendu célèbre, le musée Guggenheim de Bilbao ouvre le 18 octobre 1997 et devient l'un des bâtiments contemporains les plus connus.",
+    "source_url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Guggenheim_(Bilbao)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0132",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Quel architecte a dessiné la pyramide de verre qui abrite l'entrée principale du musée du Louvre ?",
+    "correct_answer": "Ieoh Ming Pei",
+    "incorrect_answers": [
+      "Jean Nouvel",
+      "Renzo Piano",
+      "Richard Rogers",
+      "Ieoh Ming Pile"
+    ],
+    "explanation": "Construite entre 1985 et 1989 dans la cour Napoléon par l'architecte Ieoh Ming Pei, la pyramide du Louvre est inaugurée une première fois par François Mitterrand le 4 mars 1988.",
+    "source_url": "https://fr.wikipedia.org/wiki/Pyramide_du_Louvre",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0133",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Quel château bavarois a inspiré à Walt Disney le château de la Belle au bois dormant de son premier parc ?",
+    "correct_answer": "Neuschwanstein",
+    "incorrect_answers": [
+      "Hohenschwangau",
+      "Linderhof",
+      "Herrenchiemsee",
+      "Bleuschwanstein"
+    ],
+    "explanation": "Walt Disney s'est inspiré de Neuschwanstein, voulu par Louis II de Bavière à partir de 1869, pour le château de la Belle au bois dormant du premier Disneyland, ouvert en 1955 en Californie.",
+    "source_url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Neuschwanstein",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0134",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Quel temple khmer, dédié à Vishnou, est le plus grand du complexe monumental d'Angkor ?",
+    "correct_answer": "Angkor Vat",
+    "incorrect_answers": [
+      "Le Bayon",
+      "Le Baphuon",
+      "Le Ta Prohm",
+      "Le Wok d'or"
+    ],
+    "explanation": "Construit par le roi khmer Suryavarman II au début du XIIe siècle sur un site de 162,6 hectares, Angkor Vat est dédié au dieu Vishnou, rompant avec la tradition Shaiva des rois précédents.",
+    "source_url": "https://fr.wikipedia.org/wiki/Angkor_Vat",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0135",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "Sous quelle dynastie la partie de la Grande Muraille qui part de Shanhaiguan a-t-elle été construite ?",
+    "correct_answer": "La dynastie Ming",
+    "incorrect_answers": [
+      "La dynastie Han",
+      "La dynastie Qin",
+      "La dynastie Tang",
+      "La dynastie des canards laqués"
+    ],
+    "explanation": "On désigne aujourd'hui sous le nom de « Grande Muraille » la partie construite durant la dynastie Ming, qui part de Shanhaiguan, sur le territoire de Qinhuangdao, dans la province du Hebei.",
+    "source_url": "https://fr.wikipedia.org/wiki/Grande_Muraille",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0136",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "Dans quel château voulu par François Ier retrouve-t-on un escalier à double révolution présent dans les dessins de Léonard de Vinci ?",
+    "correct_answer": "Chambord",
+    "incorrect_answers": [
+      "Chenonceau",
+      "Amboise",
+      "Blois",
+      "Château de Sable"
+    ],
+    "explanation": "Parmi les dessins laissés par Léonard de Vinci, mort au Clos Lucé d'Amboise en 1519, figure celui des escaliers à double hélice, caractéristique de l'escalier à double révolution de Chambord.",
+    "source_url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Chambord",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0137",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "Quel architecte florentin remporte en 1418 le concours pour doter la cathédrale de Florence d'une coupole ?",
+    "correct_answer": "Filippo Brunelleschi",
+    "incorrect_answers": [
+      "Léon Battista Alberti",
+      "Arnolfo di Cambio",
+      "Michelozzo",
+      "Filippo la Truelle"
+    ],
+    "explanation": "En 1418, un concours est lancé pour doter la cathédrale Santa Maria del Fiore d'une coupole ; Brunelleschi présente un projet sans échafaudages et élève le dôme et la lanterne entre 1420 et 1436.",
+    "source_url": "https://fr.wikipedia.org/wiki/Filippo_Brunelleschi",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "arts-fr-0138",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "Quel architecte dirige le projet de Brasília, capitale fédérale du Brésil inaugurée le 21 avril 1960 ?",
+    "correct_answer": "Oscar Niemeyer",
+    "incorrect_answers": [
+      "Lúcio Costa",
+      "Le Corbusier",
+      "Paulo Mendes da Rocha",
+      "Oscar de la meilleure ville"
+    ],
+    "explanation": "Le projet de Brasília est dirigé par les architectes Oscar Niemeyer et Lúcio Costa, auteur du plan pilote, tous deux disciples du Corbusier ; la ville est fondée le 21 avril 1960.",
+    "source_url": "https://fr.wikipedia.org/wiki/Brasilia",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0108",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 1,
+    "question": "Combien de vertèbres cervicales une girafe a-t-elle dans le cou ?",
+    "correct_answer": "Sept, comme l'humain",
+    "incorrect_answers": [
+      "Trois, comme le chameau",
+      "Douze, d'où son long cou",
+      "Cinq, comme le chat",
+      "Aucune, son cou est un tuyau"
+    ],
+    "explanation": "La girafe porte le même nombre de vertèbres cervicales que la plupart des autres mammifères, sept : chez elle, chacune mesure environ 40 centimètres de long.",
+    "source_url": "https://fr.wikipedia.org/wiki/Girafe",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0109",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 1,
+    "question": "De quoi le squelette d'un requin est-il fait ?",
+    "correct_answer": "De cartilage",
+    "incorrect_answers": [
+      "D'os",
+      "De chitine",
+      "De corail",
+      "De plastique bleu"
+    ],
+    "explanation": "Le requin n'a pas d'os : son squelette est entièrement formé de cartilage, un tissu souple et plus léger.",
+    "source_url": "https://fr.wikipedia.org/wiki/Requin",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0110",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Comment le grand dauphin dort-il tout en restant attentif à sa respiration ?",
+    "correct_answer": "Un hémisphère cérébral à la fois",
+    "incorrect_answers": [
+      "Les deux hémisphères à la fois",
+      "En apnée d'une traite",
+      "Sans jamais dormir",
+      "En rêvant de sardines"
+    ],
+    "explanation": "Le grand dauphin dort avec un hémisphère cérébral à la fois, un sommeil dit unihémisphérique : la moitié éveillée lui permet de remonter respirer en surface.",
+    "source_url": "https://fr.wikipedia.org/wiki/Grand_dauphin",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0111",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "D'où vient la couleur rose des plumes du flamant ?",
+    "correct_answer": "De son alimentation",
+    "incorrect_answers": [
+      "De sa génétique",
+      "Du soleil tropical",
+      "De son sang",
+      "D'un bain de grenadine"
+    ],
+    "explanation": "La couleur rose des flamants vient des caroténoïdes, pigments rouges et orangés, contenus dans les algues, les crustacés et le plancton dont ils se nourrissent.",
+    "source_url": "https://fr.wikipedia.org/wiki/Flamant_rose",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0112",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Quel arbre de 4 853 ans, nommé Mathusalem, est considéré comme le plus vieil arbre vivant connu du monde ?",
+    "correct_answer": "Le pin de Bristlecone",
+    "incorrect_answers": [
+      "Le séquoia géant",
+      "Le cyprès de Montezuma",
+      "Le baobab africain",
+      "Le sapin de Noël du salon"
+    ],
+    "explanation": "Le pin de Bristlecone nommé Mathusalem, dans les montagnes Blanches de Californie, serait le plus vieil arbre vivant connu : 4 853 ans. Sa localisation exacte reste secrète pour décourager le vandalisme.",
+    "source_url": "https://fr.wikipedia.org/wiki/Pinus_longaeva",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0113",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Combien de temps dure la gestation d'une éléphante ?",
+    "correct_answer": "De 20 à 22 mois",
+    "incorrect_answers": [
+      "De 9 à 12 mois",
+      "De 12 à 15 mois",
+      "De 5 à 8 mois",
+      "De 20 à 22 ans"
+    ],
+    "explanation": "La gestation d'une éléphante est la plus longue de tous les mammifères terrestres : elle dure de 20 à 22 mois.",
+    "source_url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0114",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Par quel dispositif les fourmis et les autres insectes respirent-ils ?",
+    "correct_answer": "Des trachées",
+    "incorrect_answers": [
+      "Des poumons",
+      "Des branchies",
+      "Leur sang",
+      "Des pailles à soda"
+    ],
+    "explanation": "Point de poumons chez l'insecte : la respiration passe par les trachées, des invaginations du tégument qui s'ouvrent à l'extérieur par des spiracles latéraux.",
+    "source_url": "https://fr.wikipedia.org/wiki/Insecte",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0115",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Quelle plante parasite produit la plus grande fleur individuelle connue, pouvant atteindre un mètre de diamètre ?",
+    "correct_answer": "La rafflesia d'Arnold",
+    "incorrect_answers": [
+      "Le lotus sacré",
+      "L'arum titan",
+      "Le tournesol géant",
+      "La pâquerette géante"
+    ],
+    "explanation": "La Rafflesia arnoldii porte la plus grande fleur individuelle connue : jusqu'à un mètre de diamètre pour 11 kg. Son odeur de viande avariée attire les mouches et lui vaut le surnom de fleur cadavre.",
+    "source_url": "https://fr.wikipedia.org/wiki/Rafflesia_arnoldii",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0116",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Avec quel matériau la solidité de la soie d'araignée est-elle couramment comparée ?",
+    "correct_answer": "L'acier",
+    "incorrect_answers": [
+      "Le carton",
+      "Le verre",
+      "Le plomb",
+      "Le nougat"
+    ],
+    "explanation": "La soie d'araignée est réputée aussi solide que l'acier, certains travaux la donnant même cinq fois plus résistante à poids égal.",
+    "source_url": "https://fr.wikipedia.org/wiki/Soie_d%27araign%C3%A9e",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0117",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Quelle méduse d'environ 1 cm peut redevenir polype et échapper ainsi à la mort naturelle ?",
+    "correct_answer": "Turritopsis dohrnii",
+    "incorrect_answers": [
+      "La méduse lune",
+      "La cyanea capillata",
+      "La physalie",
+      "La méduse en plastique"
+    ],
+    "explanation": "Turritopsis dohrnii, dite méduse immortelle, est biologiquement immortelle : elle peut ramener ses cellules au stade de polype et recommencer son cycle de vie.",
+    "source_url": "https://fr.wikipedia.org/wiki/Turritopsis_dohrnii",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0118",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 1,
+    "question": "Quelle est la fosse océanique la plus profonde du monde ?",
+    "correct_answer": "La fosse des Mariannes",
+    "incorrect_answers": [
+      "La fosse de Java",
+      "La fosse de Porto Rico",
+      "La fosse des Kouriles",
+      "La fosse aux lions"
+    ],
+    "explanation": "Le point le plus bas connu de la fosse des Mariannes, le Challenger Deep, atteint 10 984 mètres selon les relevés de 2010 : près de 11 kilomètres d'eau au-dessus du fond.",
+    "source_url": "https://fr.wikipedia.org/wiki/Fosse_des_Mariannes",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0119",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Quel lac est le plus profond du monde, avec 1 642 mètres ?",
+    "correct_answer": "Le lac Baïkal",
+    "incorrect_answers": [
+      "Le lac Tanganyika",
+      "Le lac Titicaca",
+      "Le lac Supérieur",
+      "Le lac de la baignoire"
+    ],
+    "explanation": "Le lac Baïkal, en Sibérie, plonge jusqu'à 1 642 mètres et son volume représente environ 20 % de toute l'eau douce de surface de la planète.",
+    "source_url": "https://fr.wikipedia.org/wiki/Lac_Ba%C3%AFkal",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0120",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Quel volcan équatorien est le point de la surface terrestre le plus éloigné du centre de la Terre ?",
+    "correct_answer": "Le Chimborazo",
+    "incorrect_answers": [
+      "L'Everest",
+      "Le K2",
+      "Le Kilimandjaro",
+      "Le mont en chantilly"
+    ],
+    "explanation": "À cause du renflement équatorial de la planète, le sommet du Chimborazo, à 6 384,4 kilomètres du centre de la Terre, est le point de surface le plus éloigné du centre, devant l'Everest (6 382,6 km).",
+    "source_url": "https://fr.wikipedia.org/wiki/Chimborazo_%28volcan%29",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0121",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 1,
+    "question": "Quelle part de la surface du globe recouvrent les océans ?",
+    "correct_answer": "Environ 71 %",
+    "incorrect_answers": [
+      "Environ 55 %",
+      "Environ 86 %",
+      "Environ 40 %",
+      "Environ 100 %"
+    ],
+    "explanation": "Environ 71 % de la surface du globe est recouverte par les océans : de là vient le surnom de planète bleue.",
+    "source_url": "https://fr.wikipedia.org/wiki/Terre",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0122",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "À quelle vitesse les plaques tectoniques se déplacent-elles en moyenne ?",
+    "correct_answer": "Quelques centimètres par an",
+    "incorrect_answers": [
+      "Quelques mètres par an",
+      "Quelques kilomètres par an",
+      "Quelques mètres par siècle",
+      "À la vitesse d'une fusée"
+    ],
+    "explanation": "Les plaques tectoniques se déplacent de quelques centimètres par an : à cette cadence, les continents ont parcouru des milliers de kilomètres au fil des temps géologiques.",
+    "source_url": "https://fr.wikipedia.org/wiki/Tectonique_des_plaques",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0123",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Un désert se définit par la sécheresse et non par la chaleur : quel est le plus grand désert du monde ?",
+    "correct_answer": "L'Antarctique",
+    "incorrect_answers": [
+      "Le Sahara",
+      "Le désert de Gobi",
+      "Le désert d'Atacama",
+      "Le désert de savon"
+    ],
+    "explanation": "Un désert se définit par la sécheresse, pas par la chaleur : avec des précipitations de l'ordre de 200 mm par an, l'intérieur du continent antarctique constitue le plus grand désert du monde, un désert glacé.",
+    "source_url": "https://fr.wikipedia.org/wiki/Antarctique",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0124",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Quelle structure vivante, longue de plus de 2 300 kilomètres, est la plus grande jamais construite par des organismes ?",
+    "correct_answer": "La Grande Barrière de corail",
+    "incorrect_answers": [
+      "La muraille de Chine",
+      "Le récif de Belize",
+      "Le delta du Nil",
+      "Le château de sable de la plage"
+    ],
+    "explanation": "Visible de l'espace, la Grande Barrière de corail est la plus grande structure vivante biogénique du monde : plus de 2 300 kilomètres de récifs bâtis par des milliards de polypes.",
+    "source_url": "https://fr.wikipedia.org/wiki/Grande_Barri%C3%A8re_de_corail",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0125",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Comment la durée du jour évolue-t-elle, la rotation terrestre ralentissant peu à peu ?",
+    "correct_answer": "Elle s'allonge légèrement",
+    "incorrect_answers": [
+      "Elle se raccourcit",
+      "Elle ne change jamais",
+      "Elle suit les saisons",
+      "Elle fait la sieste le dimanche"
+    ],
+    "explanation": "Le couple retardateur produit par les marées ralentit la rotation de la Terre : la durée du jour s'allonge d'environ 1,3 milliseconde par siècle.",
+    "source_url": "https://fr.wikipedia.org/wiki/Rotation_de_la_Terre",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0126",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Quel flux de particules venu du Soleil déclenche les aurores polaires ?",
+    "correct_answer": "Le vent solaire",
+    "incorrect_answers": [
+      "La pluie de météores",
+      "Les éclipses de Lune",
+      "La lumière des étoiles",
+      "Les barbecues du pôle Nord"
+    ],
+    "explanation": "Les particules chargées du vent solaire sont guidées vers les pôles par le champ magnétique terrestre : en frappant l'atmosphère, elles font briller le ciel d'ovales verts et rouges, les aurores.",
+    "source_url": "https://fr.wikipedia.org/wiki/Aurore_polaire",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0127",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Quel est l'âge de la Terre ?",
+    "correct_answer": "Environ 4,54 milliards d'années",
+    "incorrect_answers": [
+      "Environ 2 milliards d'années",
+      "Environ 13 milliards d'années",
+      "Environ 800 millions d'années",
+      "Environ 6 000 ans"
+    ],
+    "explanation": "D'après la datation radiométrique, la Terre s'est formée il y a 4,54 milliards d'années.",
+    "source_url": "https://fr.wikipedia.org/wiki/Terre",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0128",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 1,
+    "question": "Quel organe du corps humain est réputé pour sa grande capacité de régénération ?",
+    "correct_answer": "Le foie",
+    "incorrect_answers": [
+      "Le cœur",
+      "Le pancréas",
+      "La trachée",
+      "Le foie gras"
+    ],
+    "explanation": "Le foie est réputé pour sa capacité de régénération : ses hépatocytes polyploïdes, pouvant contenir jusqu'à 8 jeux de chromosomes, faciliteraient cette régénérescence.",
+    "source_url": "https://fr.wikipedia.org/wiki/Foie",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0129",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 1,
+    "question": "Quelle est la substance la plus dure du corps humain ?",
+    "correct_answer": "L'émail dentaire",
+    "incorrect_answers": [
+      "L'os du fémur",
+      "Le cartilage",
+      "L'ongle",
+      "L'ongle verni"
+    ],
+    "explanation": "L'émail qui recouvre la couronne des dents est la substance la plus dure du corps humain : il est surtout composé de phosphate et de carbonate de calcium.",
+    "source_url": "https://fr.wikipedia.org/wiki/%C3%89mail_dentaire",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0130",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Combien de jours survit en moyenne un globule rouge humain ?",
+    "correct_answer": "Environ 120 jours",
+    "incorrect_answers": [
+      "Environ 10 jours",
+      "Environ 30 jours",
+      "Environ 400 jours",
+      "Environ 120 ans"
+    ],
+    "explanation": "Un globule rouge circule environ 120 jours avant d'être recyclé, et la moelle osseuse en fabrique de nouveaux en permanence : environ deux millions par seconde.",
+    "source_url": "https://fr.wikipedia.org/wiki/%C3%89rythrocyte",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0131",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Quel vaisseau apporte l'essentiel du sang au foie après un repas ?",
+    "correct_answer": "La veine porte hépatique",
+    "incorrect_answers": [
+      "L'artère hépatique propre",
+      "La veine cave inférieure",
+      "L'artère pulmonaire",
+      "Le robinet de la cuisine"
+    ],
+    "explanation": "En période post-prandiale, environ 70 % du sang du foie provient de la veine porte hépatique, les 30 % restants de l'artère hépatique propre.",
+    "source_url": "https://fr.wikipedia.org/wiki/Foie",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0132",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Quelle surface totale d'échange offrent les poumons humains ?",
+    "correct_answer": "Environ 140 m²",
+    "incorrect_answers": [
+      "Environ 14 m²",
+      "Environ 2 m²",
+      "Environ 500 m²",
+      "Environ 140 cm²"
+    ],
+    "explanation": "La surface totale des poumons destinée aux échanges gazeux est d'environ 140 m², la taille d'un terrain de volley, pliée dans la cage thoracique.",
+    "source_url": "https://fr.wikipedia.org/wiki/Poumon",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0133",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Entre quelles valeurs le pH de l'estomac oscille-t-il ?",
+    "correct_answer": "Entre 1,5 et 5",
+    "incorrect_answers": [
+      "Entre 4 et 7",
+      "Entre 6 et 9",
+      "Entre 5 et 8",
+      "Entre -5 et 0"
+    ],
+    "explanation": "Le pH de l'estomac est compris entre 1,5 pendant la nuit et 5 en début de digestion : les enzymes gastriques ne fonctionnent qu'en milieu acide.",
+    "source_url": "https://fr.wikipedia.org/wiki/Estomac",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0134",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 1,
+    "question": "Quel pigment donne leur couleur à la peau, aux cheveux et aux yeux ?",
+    "correct_answer": "La mélanine",
+    "incorrect_answers": [
+      "La chlorophylle",
+      "La kératine",
+      "L'hémoglobine",
+      "Le colorant alimentaire"
+    ],
+    "explanation": "La mélanine, fabriquée par les mélanocytes, colore la peau, les cheveux et les yeux : sa quantité et son type déterminent les carnations et absorbent une partie des ultraviolets.",
+    "source_url": "https://fr.wikipedia.org/wiki/M%C3%A9lanine",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0135",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Quelle hormone, sécrétée par la glande pinéale en réponse à l'obscurité, est surnommée l'hormone du sommeil ?",
+    "correct_answer": "La mélatonine",
+    "incorrect_answers": [
+      "L'adrénaline",
+      "L'insuline",
+      "La dopamine",
+      "La somnoline"
+    ],
+    "explanation": "La mélatonine, molécule principale de la glande pinéale, est synthétisée surtout la nuit, en réponse à l'absence de lumière : sa production est inhibée par la lumière du jour.",
+    "source_url": "https://fr.wikipedia.org/wiki/M%C3%A9latonine",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0136",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Quelle part des espèces du lac Baïkal est endémique ?",
+    "correct_answer": "Près de la moitié",
+    "incorrect_answers": [
+      "La quasi-totalité",
+      "Environ un cinquième",
+      "Moins de 5 %",
+      "Aucune, elles sont partout"
+    ],
+    "explanation": "Près de la moitié des espèces du lac Baïkal sont endémiques : 87 genres et 11 familles n'existent nulle part ailleurs.",
+    "source_url": "https://fr.wikipedia.org/wiki/Lac_Ba%C3%AFkal",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
+  },
+  {
+    "id": "scie-fr-0137",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Quelle partie de l'os fabrique les cellules du sang ?",
+    "correct_answer": "La moelle osseuse",
+    "incorrect_answers": [
+      "La moelle épinière",
+      "Le périoste",
+      "Le cartilage articulaire",
+      "Le sang en poudre"
+    ],
+    "explanation": "Dans la moelle osseuse naissent chaque jour des centaines de milliards de cellules sanguines : globules rouges, globules blancs et plaquettes. La moelle épinière, elle, appartient au système nerveux.",
+    "source_url": "https://fr.wikipedia.org/wiki/Moelle_osseuse",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": true
   }
 ]

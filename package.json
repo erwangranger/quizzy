@@ -15,6 +15,7 @@
     "preview": "vite preview --config config/vite.config.ts",
     "validate:questions": "node scripts/validate-questions.mjs && python3 scripts/length_tell_audit.py --both public questions",
     "test": "vitest run --config config/vite.config.ts",
+    "test:e2e": "playwright test --config config/playwright.config.ts",
     "test:scripts": "node --test scripts/*.test.mjs",
     "promote:pending": "node scripts/promote-pending.mjs",
     "bank:encode": "node scripts/encode-bank.mjs"
@@ -24,6 +25,7 @@
     "vue": "^3.5.13"
   },
   "devDependencies": {
+    "@playwright/test": "^1.57.0",
     "@tsconfig/node22": "^22.0.0",
     "@types/node": "^24.19.5",
     "@vitejs/plugin-vue": "^6.0.0",
