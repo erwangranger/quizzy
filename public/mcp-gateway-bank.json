@@ -9,8 +9,8 @@
       "A rumor mill, but standardized"
     ],
     "explanation": "MCP is an open protocol enabling integration between LLM applications and external data sources and tools, whether you are building an IDE, a chat interface or a custom AI workflow.",
-    "source_url": "https://modelcontextprotocol.io/specification/2025-06-18",
-    "as_of": "2026-11-07",
+    "source_url": "https://modelcontextprotocol.io/specification/2026-07-28",
+    "as_of": "2026-12-13",
     "difficulty": 1
   },
   {
@@ -23,8 +23,8 @@
       "The one bringing snacks to the meeting"
     ],
     "explanation": "The host is the AI application itself, like an IDE or a desktop assistant. It creates and manages MCP clients, enforces security policies and coordinates the LLM integration.",
-    "source_url": "https://modelcontextprotocol.io/docs/2025-06-18/learn/architecture",
-    "as_of": "2026-11-07",
+    "source_url": "https://modelcontextprotocol.io/docs/learn/architecture",
+    "as_of": "2026-12-13",
     "difficulty": 1
   },
   {
@@ -37,8 +37,8 @@
       "One client, but it believes in itself"
     ],
     "explanation": "Each MCP client maintains a dedicated connection to exactly one server; the host spins up as many clients as it has servers. This keeps security boundaries and capabilities isolated per server.",
-    "source_url": "https://modelcontextprotocol.io/specification/2025-06-18/architecture/index",
-    "as_of": "2026-11-07",
+    "source_url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture",
+    "as_of": "2026-12-13",
     "difficulty": 2
   },
   {
@@ -50,9 +50,9 @@
       "A front end and a back end",
       "The crunchy layer and the soft layer"
     ],
-    "explanation": "The data layer defines the JSON-RPC message protocol, lifecycle and primitives; the transport layer defines how messages travel, covering stdio and Streamable HTTP plus connection setup and authorization.",
-    "source_url": "https://modelcontextprotocol.io/docs/2025-06-18/learn/architecture",
-    "as_of": "2026-11-07",
+    "explanation": "The data layer defines the JSON-RPC message protocol, version and capability discovery, and primitives; the transport layer defines how messages travel, covering stdio and Streamable HTTP plus connection setup and authorization.",
+    "source_url": "https://modelcontextprotocol.io/docs/learn/architecture",
+    "as_of": "2026-12-13",
     "difficulty": 1
   },
   {
@@ -65,8 +65,8 @@
       "Smoke signals, encoded"
     ],
     "explanation": "Both requests and responses are JSON-RPC 2.0 messages, with notifications used when no response is expected. This keeps the data layer independent of whichever transport carries it.",
-    "source_url": "https://modelcontextprotocol.io/docs/2025-06-18/learn/architecture",
-    "as_of": "2026-11-07",
+    "source_url": "https://modelcontextprotocol.io/docs/learn/architecture",
+    "as_of": "2026-12-13",
     "difficulty": 1
   },
   {
@@ -79,8 +79,8 @@
       "Tools, vibes and a mystery third thing"
     ],
     "explanation": "Tools are executable functions the model can call, resources are context data the application can read, and prompts are reusable interaction templates. Clients discover each kind through list methods.",
-    "source_url": "https://modelcontextprotocol.io/docs/2025-06-18/learn/architecture",
-    "as_of": "2026-11-07",
+    "source_url": "https://modelcontextprotocol.io/docs/learn/architecture",
+    "as_of": "2026-12-13",
     "difficulty": 1
   },
   {
@@ -93,7 +93,7 @@
       "Reverse psychology"
     ],
     "explanation": "Sampling lets a server ask the host's AI application for a language model completion, so server authors stay model-independent without bundling an LLM SDK. Elicitation instead asks the human user for input.",
-    "source_url": "https://modelcontextprotocol.io/docs/2025-06-18/learn/architecture",
+    "source_url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture",
     "as_of": "2026-11-07",
     "difficulty": 2
   },
@@ -107,7 +107,7 @@
       "Everyone agrees to disagree"
     ],
     "explanation": "The client sends initialize with its protocol version and capabilities; the server responds with its own. Both sides then know which features, like tools or sampling, the session may use.",
-    "source_url": "https://modelcontextprotocol.io/docs/2025-06-18/learn/architecture",
+    "source_url": "https://modelcontextprotocol.io/specification/2025-11-25/basic/lifecycle",
     "as_of": "2026-11-07",
     "difficulty": 1
   },
@@ -121,8 +121,8 @@
       "Everything; servers are very nosy"
     ],
     "explanation": "The spec's design principles keep servers focused: they receive only necessary contextual information, full conversation history stays with the host, and servers cannot see into other servers.",
-    "source_url": "https://modelcontextprotocol.io/specification/2025-06-18/architecture/index",
-    "as_of": "2026-11-07",
+    "source_url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture",
+    "as_of": "2026-12-13",
     "difficulty": 2
   },
   {
@@ -135,8 +135,8 @@
       "Mandatory on alternating Thursdays"
     ],
     "explanation": "The specification makes authorization OPTIONAL. Servers on HTTP transports should follow the OAuth flow when they support it, while stdio servers should get credentials from their environment instead.",
-    "source_url": "https://modelcontextprotocol.io/specification/2025-06-18/basic/authorization",
-    "as_of": "2026-11-07",
+    "source_url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization/index",
+    "as_of": "2026-12-13",
     "difficulty": 2
   },
   {
@@ -149,8 +149,8 @@
       "Semaphore flags between processes"
     ],
     "explanation": "The stdio transport runs the server as a child process talking over standard streams, with no network overhead. Streamable HTTP is the transport for remote servers serving many clients.",
-    "source_url": "https://modelcontextprotocol.io/docs/2025-06-18/learn/architecture",
-    "as_of": "2026-11-07",
+    "source_url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports",
+    "as_of": "2026-12-13",
     "difficulty": 1
   },
   {
@@ -163,7 +163,7 @@
       "It insists everyone uses the same model"
     ],
     "explanation": "MCP scopes itself to the protocol for context exchange. How an application prompts, manages or orchestrates its model is explicitly outside the protocol's mandate.",
-    "source_url": "https://modelcontextprotocol.io/docs/2025-06-18/learn/architecture",
+    "source_url": "https://modelcontextprotocol.io/docs/learn/architecture",
     "as_of": "2026-11-07",
     "difficulty": 2
   },
@@ -345,8 +345,8 @@
       "Passing tokens like party invites"
     ],
     "explanation": "An MCP server that accepts tokens not issued specifically for it and passes them to downstream APIs is doing token passthrough. The specification forbids it and requires audience validation instead.",
-    "source_url": "https://modelcontextprotocol.io/docs/2025-11-25/tutorials/security/security_best_practices",
-    "as_of": "2026-11-07",
+    "source_url": "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices",
+    "as_of": "2026-12-13",
     "difficulty": 2
   },
   {
@@ -359,8 +359,8 @@
       "Audits hate surprises"
     ],
     "explanation": "Rate limits, validation and monitoring keyed to the token's audience get circumvented, and logs attribute actions to the wrong identity. A stolen token also turns the server into an exfiltration proxy.",
-    "source_url": "https://modelcontextprotocol.io/docs/2025-11-25/tutorials/security/security_best_practices",
-    "as_of": "2026-11-07",
+    "source_url": "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices",
+    "as_of": "2026-12-13",
     "difficulty": 2
   },
   {
@@ -387,8 +387,8 @@
       "A deputy with excellent credentials"
     ],
     "explanation": "With a static client ID at the third-party identity provider plus dynamic client registration, an attacker can reuse the browser's existing consent cookie and redirect the authorization code to themselves.",
-    "source_url": "https://modelcontextprotocol.io/docs/2025-11-25/tutorials/security/security_best_practices",
-    "as_of": "2026-11-07",
+    "source_url": "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices",
+    "as_of": "2026-12-13",
     "difficulty": 3
   },
   {
@@ -415,8 +415,8 @@
       "Scope: yes"
     ],
     "explanation": "Broad tokens enlarge the blast radius of theft and muddy audit trails. The guidance prefers a minimal initial scope with targeted elevation challenges when privileged operations are first attempted.",
-    "source_url": "https://modelcontextprotocol.io/docs/2025-11-25/tutorials/security/security_best_practices",
-    "as_of": "2026-11-07",
+    "source_url": "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices",
+    "as_of": "2026-12-13",
     "difficulty": 2
   },
   {
@@ -541,8 +541,8 @@
       "Ask the server to lower its standards"
     ],
     "explanation": "The 401's WWW-Authenticate header leads to protected resource metadata, which names the authorization servers. The client then runs the standard OAuth 2.1 flow, including PKCE, before retrying.",
-    "source_url": "https://modelcontextprotocol.io/specification/2025-06-18/basic/authorization",
-    "as_of": "2026-11-07",
+    "source_url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization/index",
+    "as_of": "2026-12-13",
     "difficulty": 2
   },
   {
