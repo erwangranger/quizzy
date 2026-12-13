@@ -62,6 +62,8 @@
         type="button"
         :class="store.mode === 'pass-and-play' ? 'on' : null"
         :aria-pressed="store.mode === 'pass-and-play'"
+        :disabled="store.setup.players > PASS_AND_PLAY_MAX"
+        :title="store.setup.players > PASS_AND_PLAY_MAX ? t('starter.passPlayCapped') : undefined"
         @click="store.setMultiplayerMode('pass-and-play')"
         >{{ t('starter.passPlay') }}</button>
       </div>
@@ -195,8 +197,8 @@
 </template>
 
 <script setup lang="ts">
-import { computed, ref } from 'vue'
-import { useGameStore, MAX_PLAYERS, peekSavedGame, type GameSetup } from '../store/store'
+import { computed, ref, watch } from 'vue'
+import { useGameStore, MAX_PLAYERS, PASS_AND_PLAY_MAX, peekSavedGame, type GameSetup } from '../store/store'
 import { t, categoryLabel, customLoadedStatus } from '../locales'
 import { BANK_MAX_BYTES, bankLabel, loadCustomBankParam, loadCustomBankText, presetSetup, setCustomBank, type CustomBankResult } from '../customBank'
 import { categoryCounts } from '../questions/questionBank'
@@ -218,13 +220,19 @@ function diffOn(level: Difficulty | undefined): boolean {
   return (store.setup.difficulty ?? null) === (level ?? null)
 }
 
-const questionCounts = [5, 10, 15, 20]
-// A chip is a surface that can fill the largest offered game from its full
-// pool (issue #147): the visibility gate below is the largest game length the
-// game offers, so every chip shown can serve every count promised. Derived
-// from questionCounts so the threshold and the offered counts stay one
-// source of truth.
-const CHIP_MIN_POOL = Math.max(...questionCounts)
+// Game lengths. BASE_COUNTS are offered in every mode; QUIZMASTER_COUNTS
+// serve hosted quiz nights (30/40-question games, answers on paper) and are
+// offered only in quizmaster mode AND only when the pool the current
+// selection can actually draw (language + categories + difficulty) fills
+// them: a chip that promises 40 must never draw fewer.
+const BASE_COUNTS = [5, 10, 15, 20]
+const QUIZMASTER_COUNTS = [30, 40]
+// Category chip visibility gate (issue #147): a chip renders only when the
+// category's FULL unfiltered per-language pool can fill the largest game
+// offered in EVERY mode (the BASE_COUNTS max, still 20). The quizmaster-only
+// 30/40 are gated separately on the live selection pool below, so pools that
+// serve the base 20 keep their chips even when they cannot serve 40.
+const CHIP_MIN_POOL = Math.max(...BASE_COUNTS)
 const maxPlayers = MAX_PLAYERS
 // Read once on mount; starting a new game discards the save
 const saved = ref(peekSavedGame())
@@ -361,6 +369,33 @@ const catCounts = computed(() => {
   void store.bankEpoch
   return categoryCounts(store.setup.lang, store.setup.difficulty)
 })
+
+// Offered game lengths (host pack): the base list in every mode, plus the
+// quizmaster-only 30/40 when the pool the CURRENT selection can draw fills
+// them. The supply mirrors the draw filter exactly (catCounts is per
+// category under lang + difficulty, summed over the selected categories, or
+// over every category when the selection is empty, the same "All plays
+// everything" rule the All chip's label uses).
+const questionCounts = computed<number[]>(() => {
+  if (store.mode !== 'quizmaster') return BASE_COUNTS
+  const selection = store.setup.categories
+  const supply = (selection.length === 0
+    ? Object.values(catCounts.value)
+    : selection.map((category) => catCounts.value[category] ?? 0)
+  ).reduce((sum, n) => sum + n, 0)
+  return [...BASE_COUNTS, ...QUIZMASTER_COUNTS.filter((n) => n <= supply)]
+})
+
+// The offered list can shrink under a selected count: a mode change, a
+// category deselection, a difficulty that drops the pool below 30/40, or a
+// bank change. A count chip that vanished must not keep promising its
+// number silently (Start would draw a game the UI never offered), so the
+// setup count falls back to the largest still-offered count at or below it.
+watch(questionCounts, (counts) => {
+  if (counts.includes(store.setup.count)) return
+  const fallback = [...counts].reverse().find((n) => n <= store.setup.count)
+  store.setSetup({ count: fallback ?? counts[counts.length - 1] })
+}, { immediate: true })
 
 // Visibility gate input: the category's FULL unfiltered per-language pool
 // (categoryCounts with no difficulty argument). Under a difficulty filter

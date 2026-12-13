@@ -1,6 +1,6 @@
 import { defineStore, getActivePinia, type Pinia } from 'pinia'
 import type { Category, Difficulty, Lang, Question } from '../questions/schema'
-import { drawQuestions, getCategories, resetSeenQuestions } from '../questions/questionBank'
+import { drawQuestions, drawTieBreakQuestion, getCategories, resetSeenQuestions } from '../questions/questionBank'
 import { analytics } from '../analytics'
 import { setLocale, t, restoreLang } from '../locales'
 
@@ -96,13 +96,24 @@ interface State {
   setup: GameSetup
   poolReset: boolean
   wakeLockSentinel: WakeLockSentinel | null
+  // Quizmaster game over with several teams sharing rank 1: one extra
+  // question drawn outside the played pool, shown in the game-over modal
+  // for the host to read aloud. Null in every other situation (untied
+  // game, pass-and-play, or a pool with nothing left to draw).
+  tieBreak: GameQuestion | null
   // Bumped when a custom bank loads at runtime (Starter paste/upload): the
   // bank lives outside pinia's reactivity, so derived getters that read it
   // (categories) need a reactive nudge to recompute.
   bankEpoch: number
 }
 
-export const MAX_PLAYERS = 4
+// Roster caps. MAX_PLAYERS is the overall cap and applies to quizmaster
+// games: a hosted quiz night runs up to 8 teams that answer on paper, so the
+// roster can hold them. PASS_AND_PLAY_MAX caps the shared-phone modes (solo
+// and pass-and-play) at four: those answers happen on this device, where
+// name rows and dot rows stop being usable past four.
+export const MAX_PLAYERS = 8
+export const PASS_AND_PLAY_MAX = 4
 
 const PLAYERS_KEY = 'quizzy.player-names'
 const SAVED_GAME_KEY = 'quizzy.saved-game'
@@ -157,6 +168,26 @@ function seededShuffle<T>(items: T[], seedText: string): T[] {
   return arr
 }
 const LETTERS = ['A', 'B', 'C', 'D', 'E'] as const
+
+// One drawn bank question → the game's shape: choices shuffled with the
+// seeded Fisher-Yates (seed on the id) so the correct answer keeps its
+// letter across players, devices and locales. Shared by the game draw and
+// the game-over tie-break draw, which must render like any other question.
+function toGameQuestion(q: Question): GameQuestion {
+  // Paired en/fr translations (id vs id with "-fr-") produce the same
+  // order, so the correct answer keeps its letter in both locales.
+  const ordered = seededShuffle(
+    [q.correct_answer, ...q.incorrect_answers],
+    q.lang === 'fr' ? q.id.replace('-fr-', '-') : q.id,
+  )
+  const choices: Choice[] = ordered.map((text, index) => ({
+    text,
+    answer: text === q.correct_answer,
+    letter: LETTERS[index],
+    classes: { correct: false, incorrect: false },
+  }))
+  return { ...q, choices }
+}
 
 // Boot restore as a store-level API (kept from the github-side #23 fix; the
 // absorbed ui-issues regression pins it). Thin wrapper over the locales
@@ -298,6 +329,7 @@ export const useGameStore = defineStore('game', {
     },
     poolReset: false, // seen-question pool was exhausted on the last draw
     wakeLockSentinel: null,
+    tieBreak: null,
     bankEpoch: 0,
   }),
   getters: {
@@ -363,6 +395,10 @@ export const useGameStore = defineStore('game', {
     },
     setMultiplayerMode(mode: 'quizmaster' | 'pass-and-play') {
       if (this.players.length < 2) return
+      // Pass-and-play shares one phone: above its cap the switch is refused
+      // (the Starter disables the button; rosters are never silently
+      // trimmed to make the mode fit).
+      if (mode === 'pass-and-play' && this.setup.players > PASS_AND_PLAY_MAX) return
       this.mode = mode
     },
     setSetup(payload: Partial<GameSetup>) {
@@ -377,6 +413,14 @@ export const useGameStore = defineStore('game', {
           this.mode = 'solo'
         } else if (this.mode === 'solo') {
           this.mode = 'pass-and-play'
+        }
+        // The shared-phone modes stop at PASS_AND_PLAY_MAX: above the cap
+        // only quizmaster can play (teams answer on paper), so a roster
+        // grown past the cap is lifted out of pass-and-play. This runs
+        // after the solo branch on purpose: solo → 6 players passes through
+        // pass-and-play and lands on quizmaster in the same call.
+        if (count > PASS_AND_PLAY_MAX && this.mode === 'pass-and-play') {
+          this.mode = 'quizmaster'
         }
         this.players = loadPlayerNames(count)
       }
@@ -490,6 +534,7 @@ export const useGameStore = defineStore('game', {
         this.isGameOver = true
         clearSavedGame()
         this.releaseWakeLock()
+        this.prepareTieBreak()
       } else {
         this.incrementRound()
       }
@@ -511,9 +556,30 @@ export const useGameStore = defineStore('game', {
         this.isGameOver = true
         clearSavedGame()
         this.releaseWakeLock()
+        this.prepareTieBreak()
       } else {
         this.incrementRound()
       }
+    },
+    // Quizmaster game over with several teams sharing rank 1: a hosted
+    // night needs a winner, so draw ONE tie-break question from outside the
+    // played pool (never a question this game used) for the host to read
+    // aloud while the tied teams answer on paper. The scores and the shared
+    // rank stay untouched: the host calls the winner. Pass-and-play keeps
+    // the plain shared-rank display, and so does a pool with nothing left
+    // to draw (tieBreak stays null and the modal shows the tie as-is).
+    prepareTieBreak() {
+      this.tieBreak = null
+      if (this.mode !== 'quizmaster') return
+      if (this.ranking.filter((entry) => entry.rank === 1).length < 2) return
+      const drawn = drawTieBreakQuestion({
+        lang: this.setup.lang,
+        categories: this.setup.categories,
+        difficulty: this.setup.difficulty,
+        excludeIds: this.questions.map((q) => q.id),
+      })
+      if (!drawn) return
+      this.tieBreak = toGameQuestion(drawn)
     },
     incrementRound() {
       this.round += 1
@@ -573,6 +639,7 @@ export const useGameStore = defineStore('game', {
       this.hiddenChoices = saved.hiddenChoices
       this.isPaused = saved.isPaused
       this.poolReset = saved.poolReset
+      this.tieBreak = null
       this.isGameOver = false
       this.currentView = 'app-game-board'
       this.requestWakeLock()
@@ -631,6 +698,7 @@ export const useGameStore = defineStore('game', {
       this.revealed = false
       this.marks = []
       this.hiddenChoices = false
+      this.tieBreak = null
       this.players = this.players.map((p) => ({ name: p.name, score: { history: [], total: 0 } }))
       this.poolReset = false
       clearSavedGame()
@@ -663,22 +731,7 @@ export const useGameStore = defineStore('game', {
       sanitizeSetupCategories(this.setup)
       const { questions, poolReset } = drawQuestions(this.setup)
       this.poolReset = poolReset
-      this.questions = questions.map((q) => {
-        // Seed on the id: paired en/fr translations (id vs id with "-fr-")
-        // produce the same order, so the correct answer keeps its letter
-        // in both locales.
-        const ordered = seededShuffle(
-          [q.correct_answer, ...q.incorrect_answers],
-          q.lang === 'fr' ? q.id.replace('-fr-', '-') : q.id,
-        )
-        const choices: Choice[] = ordered.map((text, index) => ({
-          text,
-          answer: text === q.correct_answer,
-          letter: LETTERS[index],
-          classes: { correct: false, incorrect: false },
-        }))
-        return { ...q, choices }
-      })
+      this.questions = questions.map(toGameQuestion)
       this.currentView = this.questions.length > 0 ? 'app-game-board' : 'app-intro'
       this.round = 0
       this.answering = 0
@@ -687,6 +740,9 @@ export const useGameStore = defineStore('game', {
       this.marks = []
       this.hiddenChoices = this.setup.hideChoices && this.mode === 'quizmaster'
       this.isPaused = false
+      // A fresh game never carries a tie-break (resetGame already cleared
+      // it on the rematch path; this covers direct startGame calls).
+      this.tieBreak = null
       // A bare startGame() (rematch from the game-over modal) must not
       // resurrect the modal over the new game.
       this.isGameOver = false
