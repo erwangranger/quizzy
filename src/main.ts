@@ -14,6 +14,14 @@ import App from './App.vue'
 import { loadCustomBankParam, setCustomBank, presetSetup } from './customBank'
 import { activeLocale, restoreLang, syncDocumentLocale } from './locales'
 import { useGameStore } from './store/store'
+import { revealIconsWhenReady } from './fontGate'
+
+// Icon-font gate (design review t_6e958c63): main.scss holds .material-icons
+// at size 0 until html carries .icons-ready. Start lifting it as early as
+// possible; the gate module reveals only once the Material Icons face is
+// confirmed available, so the raw ligature words never paint on a first
+// visit.
+void revealIconsWhenReady(document)
 
 const pinia = createPinia()
 

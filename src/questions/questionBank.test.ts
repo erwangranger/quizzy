@@ -24,11 +24,11 @@ describe('questionBank', () => {
     resetSeenQuestions()
   })
 
-  it('loads 1779 reviewed questions from questions/*.json', () => {
+  it('loads 1879 reviewed questions from questions/*.json', () => {
     const all = loadAllQuestions()
-    expect(all).toHaveLength(1779)
+    expect(all).toHaveLength(1879)
     expect(all.every((q) => q.reviewed)).toBe(true)
-    expect(all.filter((q) => q.lang === 'en')).toHaveLength(969)
+    expect(all.filter((q) => q.lang === 'en')).toHaveLength(1069)
     expect(all.filter((q) => q.lang === 'fr')).toHaveLength(810)
   })
 
@@ -133,15 +133,18 @@ describe('questionBank', () => {
 
   it('caps draws at the available pool size per language', () => {
     const enPool = loadAllQuestions().filter((q) => q.lang === 'en').length
-    const { questions, poolReset } = drawQuestions({ lang: 'en', categories: [], count: 1000 })
+    // Ask for more than the pool holds: the draw must cap at the pool size
+    // regardless of how large the bank grows.
+    const overDraw = enPool + 500
+    const { questions, poolReset } = drawQuestions({ lang: 'en', categories: [], count: overDraw })
     expect(questions).toHaveLength(enPool)
     // An over-draw of a full pool takes every question fresh.
     expect(poolReset).toBe(false)
-    const second = drawQuestions({ lang: 'en', categories: [], count: 1000 })
+    const second = drawQuestions({ lang: 'en', categories: [], count: overDraw })
     // The immediate redraw has no unseen questions left.
     expect(second.poolReset).toBe(true)
     const frPool = loadAllQuestions().filter((q) => q.lang === 'fr').length
-    const fr = drawQuestions({ lang: 'fr', categories: [], count: 1000 })
+    const fr = drawQuestions({ lang: 'fr', categories: [], count: frPool + 500 })
     expect(fr.questions).toHaveLength(frPool)
     expect(fr.questions.every((q) => q.lang === 'fr')).toBe(true)
   })
@@ -200,6 +203,12 @@ describe('questionBank', () => {
     // Draw all but one en question so the post-reset draw must intersect
     // the first draw's 5 questions.
     const enPool = loadAllQuestions().filter((q) => q.lang === 'en').length
+    // Fill the seen window explicitly: the seen store keeps only the last
+    // SEEN_LIMIT ids, so a draw-all-but-one larger than the window forgets
+    // ids for window-size reasons, not reset reasons. The whole-pool draw
+    // below must fit inside the window (the SEEN_LIMIT invariant test
+    // fails first if a batch outgrows it).
+    expect(enPool - 1).toBeLessThanOrEqual(SEEN_LIMIT)
     const third = drawQuestions({ lang: 'en', categories: [], count: enPool - 1 })
     const overlapAfterReset = first.questions.filter((q) => third.questions.some((s) => s.id === q.id))
     // All but one of 161 drawn excludes at most one of the first draw's 5.
