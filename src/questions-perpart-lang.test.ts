@@ -87,6 +87,19 @@ describe('per-part lang on drawn question text (WCAG 3.1.2)', () => {
     expect(wrapper.find('h2').text()).toBe('Quelle est la capitale de la France ?')
   })
 
+  it('marks every answer choice text with the question lang while the page language differs', () => {
+    setLocale('fr')
+    document.documentElement.lang = 'fr'
+    seedStore(enQuestion)
+    const wrapper = mount(Questions)
+
+    const spans = wrapper.findAll('.choice-text')
+    expect(spans).toHaveLength(4)
+    for (const span of spans) expect(span.attributes('lang')).toBe('en')
+    // Letter tags stay unmarked: they are not answer text
+    for (const letter of wrapper.findAll('.letter')) expect(letter.attributes('lang')).toBeUndefined()
+  })
+
   it('marks the reveal answer and explanation with the question lang (en question, fr page)', async () => {
     setLocale('fr')
     document.documentElement.lang = 'fr'

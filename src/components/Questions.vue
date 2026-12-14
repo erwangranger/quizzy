@@ -19,7 +19,7 @@
       <li v-for="(choice, i) in choices" :key="i">
         <button :disabled="store.isPaused" :class="choice.classes" @click="answer(choice)">
           <span class="letter">{{ choice.letter }}</span>
-          <span class="choice-text">{{ choice.text }}</span>
+          <span class="choice-text" :lang="currentQuestion.lang">{{ choice.text }}</span>
           <!-- Verdict marks + player names at the reveal (scheme 3):
                drawn ✓ on the correct answer, ✗ on picked wrong answers,
                each participant's name stacked on the pill they chose -->
