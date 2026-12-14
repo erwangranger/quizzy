@@ -9,10 +9,13 @@ on:
   pull_request:
   workflow_dispatch:
 
+# Workflow default is read-only. Only the `deploy` job, which runs solely on
+# main pushes, gets the Pages + OIDC grants. `build` and `smoke` run PR code
+# (pull_request trigger), so they must never hold pages:write or id-token:write.
+# configure-pages (enablement off) and upload-pages-artifact make no Pages API
+# write, so `build` needs only contents:read.
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 # Pull-request builds run in their own concurrency lane so they can never
 # cancel an in-flight production deploy; main pushes keep the shared
@@ -24,6 +27,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
@@ -86,6 +91,8 @@ jobs:
   smoke:
     needs: build
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
@@ -104,6 +111,13 @@ jobs:
 
       - name: Install Playwright Chromium (browser only; no root on this runner)
         run: npx playwright install chromium
+
+      # Integrity gate for the vendored shared libraries below: every file listed
+      # in SHA256SUMS must match its recorded hash (and exist) before
+      # LD_LIBRARY_PATH can load it. Fails the job on any mismatch or absence.
+      - name: Verify vendored Chromium libraries (sha256)
+        working-directory: .ci/chromium-libs
+        run: sha256sum -c --strict SHA256SUMS
 
       - name: Serve the build on a fresh origin
         run: |
@@ -131,6 +145,10 @@ jobs:
     # every push-to-main run.
     if: github.event_name == 'push' && contains(github.server_url, 'github.com')
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
