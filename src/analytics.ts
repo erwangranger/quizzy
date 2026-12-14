@@ -9,6 +9,41 @@
 // owner approval for usage counts, question IDs and per-question
 // correct/incorrect counts. No backend, no accounts, no cookies beyond what
 // GA4 sets for its own measurement.
+//
+// Consent (decision 2026-12-14, option B, EU/Quebec): opt-in. gtag is not
+// loaded and nothing is sent until the visitor taps Accept on the consent
+// banner (src/components/ConsentBanner.vue). Declining, or ignoring the
+// banner, keeps analytics off. Events that happen before an Accept are
+// dropped, not queued. The choice is stored in localStorage under
+// CONSENT_KEY; it is read at call time, so a later Decline stops events
+// without a reload.
+
+export const CONSENT_KEY = 'quizzy.analytics-consent'
+
+type Consent = 'granted' | 'denied'
+
+// Session fallback when localStorage is unavailable (private mode, quota):
+// the choice then holds until the page is closed.
+let memoryConsent: Consent | null = null
+
+function storedConsent(): Consent | null {
+  try {
+    const raw = window.localStorage.getItem(CONSENT_KEY)
+    if (raw === 'granted' || raw === 'denied') return raw
+  } catch {
+    // fall through to the session fallback
+  }
+  return memoryConsent
+}
+
+function writeConsent(value: Consent): void {
+  memoryConsent = value
+  try {
+    window.localStorage.setItem(CONSENT_KEY, value)
+  } catch {
+    // Storage unavailable: the session fallback above keeps the choice.
+  }
+}
 
 interface GtagParams {
   [key: string]: string | number | boolean | undefined
@@ -26,11 +61,11 @@ let initialized = false
 
 // Inject the gtag bootstrap exactly once, async and non-blocking. Safe to
 // call repeatedly; only the first call does anything. Without a measurement
-// ID nothing is injected.
+// ID, or without an Accept on record, nothing is injected and the flag stays
+// unset so a later Accept can still load it.
 function load(): void {
-  if (initialized) return
+  if (initialized || !MEASUREMENT_ID || storedConsent() !== 'granted') return
   initialized = true
-  if (!MEASUREMENT_ID) return
   const w = window as WindowWithGtag
   w.dataLayer = w.dataLayer || []
   // gtag() queues its arguments object onto dataLayer; works before the
@@ -56,7 +91,7 @@ function load(): void {
 // Generic event push. No-op when analytics is disabled or the gtag queue is
 // missing (script blocked) — analytics failures must never break the game.
 function event(name: string, params: GtagParams = {}): void {
-  if (!MEASUREMENT_ID) return
+  if (!MEASUREMENT_ID || storedConsent() !== 'granted') return
   const w = window as WindowWithGtag
   if (typeof w.gtag !== 'function') return
   try {
@@ -205,4 +240,22 @@ export const analytics = {
   questionShown,
   questionAnswered,
   shareTapped,
+}
+
+// Consent for the consent banner. needed() is true only when GA is configured
+// (a build with a measurement ID) and the visitor has not chosen yet.
+// grant() records the choice and loads gtag now, so the page_view GA sends on
+// config covers the current screen. deny() records the choice and sends
+// nothing from here on.
+export const consent = {
+  needed(): boolean {
+    return Boolean(MEASUREMENT_ID) && storedConsent() === null
+  },
+  grant(): void {
+    writeConsent('granted')
+    load()
+  },
+  deny(): void {
+    writeConsent('denied')
+  },
 }

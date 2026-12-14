@@ -20,7 +20,13 @@ test.beforeEach(async ({ page }) => {
   // Checklist section 0.4: a persisted save hijacks the start flow and the
   // language persists; clear before every navigation (runs before the app's
   // own scripts on each document).
-  await page.addInitScript(() => window.localStorage.clear())
+  // The analytics consent banner (opt-in, decision 2026-12-14) sits over the
+  // bottom of the viewport on a first visit. These smoke tests cover game UI,
+  // so they record a Decline up front; e2e/consent.spec.ts covers the banner.
+  await page.addInitScript(() => {
+    window.localStorage.clear()
+    window.localStorage.setItem('quizzy.analytics-consent', 'denied')
+  })
 })
 
 // Checklist section 0.3: bust service workers and every cache key on arrival.
