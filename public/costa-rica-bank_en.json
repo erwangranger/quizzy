@@ -1093,5 +1093,215 @@
     "as_of": "2026-12-13",
     "difficulty": 2,
     "id": "costa-rica-0073"
+  },
+  {
+    "question": "For how long must a Canadian's passport be valid when entering Costa Rica?",
+    "correct_answer": "For the entire length of your stay",
+    "incorrect_answers": [
+      "Only on the day you arrive",
+      "Three months after departure",
+      "Six months after you arrive",
+      "One full year from the date of entry"
+    ],
+    "explanation": "Canada's official Costa Rica travel advice says a regular Canadian passport must be valid for the duration of your stay. Your airline may apply stricter validity rules, so check with it too.",
+    "source_url": "https://travel.gc.ca/destinations/costa-rica",
+    "as_of": "2026-12-14",
+    "difficulty": 2,
+    "id": "costa-rica-0074"
+  },
+  {
+    "question": "What can happen if you overstay the period granted on your Costa Rican entry stamp?",
+    "correct_answer": "Deportation and a 5 to 10 year re-entry ban",
+    "incorrect_answers": [
+      "A small daily fine only",
+      "Nothing, if you tell the airport staff at departure",
+      "A USD 1,000 fee and a written warning",
+      "Mandatory extra stay in a hotel"
+    ],
+    "explanation": "Immigration sets the stay at entry; tourists can be granted up to 180 days. Canada's travel advice says overstaying can lead to deportation and a re-entry ban of 5 to 10 years.",
+    "source_url": "https://travel.gc.ca/destinations/costa-rica",
+    "as_of": "2026-12-14",
+    "difficulty": 2,
+    "id": "costa-rica-0075"
+  },
+  {
+    "question": "How common are car break-ins and theft in Costa Rica, according to Canada's travel advice?",
+    "correct_answer": "Very common, and rental vehicles are a favoured target",
+    "incorrect_answers": [
+      "Rare, and mostly limited to San José",
+      "Unheard of in rental cars",
+      "Only a problem after dark in national parks",
+      "Impossible if the doors are locked"
+    ],
+    "explanation": "Canada's advice says car break-ins and vehicle theft are very common throughout Costa Rica, with rental and luxury vehicles a target of choice. Never leave valuables in sight, even in the trunk.",
+    "source_url": "https://travel.gc.ca/destinations/costa-rica",
+    "as_of": "2026-12-14",
+    "difficulty": 1,
+    "id": "costa-rica-0076"
+  },
+  {
+    "question": "On what day of the week does Christmas Day fall in 2026?",
+    "correct_answer": "Friday",
+    "incorrect_answers": [
+      "Thursday",
+      "Saturday",
+      "Sunday",
+      "Monday"
+    ],
+    "explanation": "25 December 2026 is a Friday and is a mandatory paid national holiday in Costa Rica. New Year's Day 2027 also falls on a Friday, so both holidays create long weekends.",
+    "source_url": "https://noticiascostarica.cr/guias/feriados-que-quedan-2026-y-como-se-pagan",
+    "as_of": "2026-12-14",
+    "difficulty": 1,
+    "id": "costa-rica-0077"
+  },
+  {
+    "question": "If you work on 25 December in Costa Rica, how must the day be paid?",
+    "correct_answer": "Double pay",
+    "incorrect_answers": [
+      "Same as a normal working day",
+      "Only if the employer agrees to it",
+      "Not paid at all",
+      "Time off in lieu, with no extra pay"
+    ],
+    "explanation": "25 December is a mandatory paid holiday. If you work it, you are owed double pay for that day; one guide gives the example of a CRC 20,000 daily wage becoming CRC 40,000 for the day.",
+    "source_url": "https://noticiascostarica.cr/guias/feriados-que-quedan-2026-y-como-se-pagan",
+    "as_of": "2026-12-14",
+    "difficulty": 2,
+    "id": "costa-rica-0078"
+  },
+  {
+    "question": "Are 24 and 31 December official national holidays in Costa Rica?",
+    "correct_answer": "No, both are normal working days unless an employer decides otherwise",
+    "incorrect_answers": [
+      "Yes, both are mandatory paid national holidays for everyone",
+      "Yes, but only 24 December is paid as a national holiday",
+      "Only 31 December is a holiday, and only in the public sector",
+      "Yes, both are closed for all businesses by national law"
+    ],
+    "explanation": "Christmas Eve (24 December) and New Year's Eve (31 December) are not official holidays. They are working days unless an employer decides otherwise. Christmas Day and New Year's Day are the mandatory paid ones.",
+    "source_url": "https://noticiascostarica.cr/guias/feriados-que-quedan-2026-y-como-se-pagan",
+    "as_of": "2026-12-14",
+    "difficulty": 2,
+    "id": "costa-rica-0079"
+  },
+  {
+    "question": "Which holiday falls on 1 December in Costa Rica and is not mandatory-paid?",
+    "correct_answer": "Día de la Abolición del Ejército",
+    "incorrect_answers": [
+      "Christmas Day, which is mandatory-paid",
+      "New Year's Day, which is mandatory-paid",
+      "Independence Day, celebrated each September",
+      "Mother's Day, celebrated in August"
+    ],
+    "explanation": "1 December is the Día de la Abolición del Ejército (Abolition of the Army). It is not mandatory-paid: if you work it you get ordinary pay, and employers paying weekly or daily wages need not pay it when it is not worked.",
+    "source_url": "https://noticiascostarica.cr/guias/feriados-que-quedan-2026-y-como-se-pagan",
+    "as_of": "2026-12-14",
+    "difficulty": 2,
+    "id": "costa-rica-0080"
+  },
+  {
+    "question": "What is Noche Buena in Costa Rica?",
+    "correct_answer": "Christmas Eve, the main family night",
+    "incorrect_answers": [
+      "Christmas Day lunch with extended family",
+      "A New Year's Eve street party in San José",
+      "A beach festival held in Guanacaste",
+      "The annual parade through San José"
+    ],
+    "explanation": "Noche Buena is Christmas Eve, the main event for many Costa Rican families, usually a late dinner. The 25th is typically a slower day with family visits or beach barbecues.",
+    "source_url": "https://tresmares.co/guides/christmas-in-costa-rica",
+    "as_of": "2026-12-14",
+    "difficulty": 1,
+    "id": "costa-rica-0081"
+  },
+  {
+    "question": "What is the midnight Mass on Christmas Eve in Costa Rica called?",
+    "correct_answer": "Misa de Gallo",
+    "incorrect_answers": [
+      "Misa de Pascua",
+      "Misa del Sol",
+      "Misa de Reyes",
+      "Misa de la Aurora"
+    ],
+    "explanation": "The Misa de Gallo is the midnight Mass, a key part of Christmas Eve for many families. It usually follows the late dinner on 24 December.",
+    "source_url": "https://tresmares.co/guides/christmas-in-costa-rica",
+    "as_of": "2026-12-14",
+    "difficulty": 2,
+    "id": "costa-rica-0082"
+  },
+  {
+    "question": "Who traditionally brings children's gifts at Christmas in Costa Rica?",
+    "correct_answer": "The Niño Dios (Baby Jesus)",
+    "incorrect_answers": [
+      "Santa Claus",
+      "The Three Kings",
+      "Three Wise Men on 6 January",
+      "Saint Nicholas, from Spain"
+    ],
+    "explanation": "Families commonly tell children that the Niño Dios, not Santa, brings the gifts. Santa is not the traditional gift-giver in Costa Rica.",
+    "source_url": "https://tresmares.co/guides/christmas-in-costa-rica",
+    "as_of": "2026-12-14",
+    "difficulty": 2,
+    "id": "costa-rica-0083"
+  },
+  {
+    "question": "What is usually added to a sit-down restaurant bill in Costa Rica?",
+    "correct_answer": "A 10% service charge",
+    "incorrect_answers": [
+      "A 20% tip requested by the staff",
+      "Nothing, tipping is never included",
+      "A 5% government tax only",
+      "A mandatory 15% gratuity added on the card"
+    ],
+    "explanation": "Most sit-down restaurants add a 10% service charge (servicio) to the bill, plus 13% tax. That service charge is your standard tip, so an extra tip is for exceptional service.",
+    "source_url": "https://truetripcosts.com/costa-rica/tipping",
+    "as_of": "2026-12-14",
+    "difficulty": 1,
+    "id": "costa-rica-0084"
+  },
+  {
+    "question": "What is the general sales tax (IVA) rate on most purchases in Costa Rica?",
+    "correct_answer": "13%",
+    "incorrect_answers": [
+      "5%",
+      "10%",
+      "15%",
+      "18%"
+    ],
+    "explanation": "The general sales tax, the IVA, is 13% on most purchases in Costa Rica. Restaurant bills show it separately from the 10% service charge.",
+    "source_url": "https://truetripcosts.com/costa-rica/tipping",
+    "as_of": "2026-12-14",
+    "difficulty": 2,
+    "id": "costa-rica-0085"
+  },
+  {
+    "question": "What is a typical tip for hotel housekeeping in Costa Rica?",
+    "correct_answer": "USD 1 to 2 per day",
+    "incorrect_answers": [
+      "USD 20 per day, paid in cash",
+      "Nothing, it is never expected",
+      "10% of the room rate",
+      "USD 50 per stay, paid in advance"
+    ],
+    "explanation": "Truetripcosts suggests USD 1 to 2 a day for housekeeping and USD 1 to 2 per bag for porters. Tips are an appreciated part of income for hotel staff.",
+    "source_url": "https://truetripcosts.com/costa-rica/tipping",
+    "as_of": "2026-12-14",
+    "difficulty": 1,
+    "id": "costa-rica-0086"
+  },
+  {
+    "question": "By when must employers pay the aguinaldo, the year-end bonus, in Costa Rica?",
+    "correct_answer": "Within the first twenty days of December",
+    "incorrect_answers": [
+      "On 25 December, with Christmas pay",
+      "By 31 December, the last day of the year",
+      "Only at the end of the 12-month period",
+      "Within the first week of January"
+    ],
+    "explanation": "The aguinaldo is a mandatory year-end bonus equal to one twelfth of wages earned from 1 December to 30 November. The MTSS says employers must pay it within the first twenty days of December.",
+    "source_url": "https://www.mtss.go.cr/temas-laborales",
+    "as_of": "2026-12-14",
+    "difficulty": 2,
+    "id": "costa-rica-0087"
   }
 ]
