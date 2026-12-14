@@ -276,7 +276,9 @@ async function fetchBankJson(url: string): Promise<unknown> {
     }
     return JSON.parse(await readBodyWithCap(res, BANK_MAX_BYTES))
   } catch (e) {
-    if (controller.signal.aborted) throw new Error(`timed out after ${BANK_FETCH_TIMEOUT_MS / 1000}s`)
+    if (controller.signal.aborted) {
+      throw new Error(`timed out after ${BANK_FETCH_TIMEOUT_MS / 1000}s`, { cause: e })
+    }
     throw e
   } finally {
     clearTimeout(timer)
