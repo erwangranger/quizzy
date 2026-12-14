@@ -14,7 +14,7 @@ Let `DATE` be today's date (`YYYY-MM-DD`).
 
 ## 1. Preflight
 - `git status --porcelain`. If there is any output, abort: "working tree is dirty — not touching it."
-- The Gitea remote is named `gitea` (not `origin`; `origin` is GitHub). `git fetch gitea main`, then `git switch -c course/SLUG-DATE gitea/main`. Check `git branch --list course/SLUG-DATE` and `git ls-remote --heads gitea course/SLUG-DATE`. If either prints anything, abort: "course/SLUG-DATE already exists — this run already happened."
+- GitHub (`origin`) is the only remote. `git fetch origin main`, then `git switch -c course/SLUG-DATE origin/main`. Check `git branch --list course/SLUG-DATE` and `git ls-remote --heads origin course/SLUG-DATE`. If either prints anything, abort: "course/SLUG-DATE already exists — this run already happened."
 - Resolve `source`: a local path is read directly; a URL is downloaded to a scratch directory first (never committed). Text-extract PDFs (e.g. `pdftotext`, or a Python `pypdf` one-liner) and keep the extracted text for grounding and for the review checks in step 5. Note the material's public URL when it has one — it becomes every question's `source_url`.
 
 ## 2. Context
@@ -38,7 +38,7 @@ Let `DATE` be today's date (`YYYY-MM-DD`).
 
 ## 6. Commit and open the PR
 - `git add questions/pending/ && git commit -m "chore(questions): pending course-material questions (SLUG, DATE)"`.
-- `git push -u gitea course/SLUG-DATE`, then open a PR on the Gitea instance to `main` titled "chore(questions): course-material questions (SLUG, DATE)". Unattended: use the Gitea API exactly as the news recipe does (`curl` against `$GITEA_URL/api/v1/repos/hermes/quizzy/pulls` with `GITEA_TOKEN`, never echoed). Attended: opening the compare URL the push prints is fine. The body has:
+- `git push -u origin course/SLUG-DATE`. If the push fails, abort: "push to origin failed — no push access to GitHub." Then open a PR against `main` with `gh pr create --repo erwangranger/quizzy --base main --head course/SLUG-DATE --title "chore(questions): course-material questions (SLUG, DATE)" --body-file .git/course-pr-body.md` (`.git/` is never committed). Keep the PR URL `gh` prints. Never enable auto-merge; a human merges it. The body has:
   - The material: title, author/institution if known, URL (or the note that it was a local file).
   - One table: `id | question | answer | difficulty`, plus the passage each question is grounded in (short quote or slide reference).
   - A "Dropped" list: each dropped question's id, text and the validator error.

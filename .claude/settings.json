@@ -2,16 +2,17 @@
   "permissions": {
     "allow": [
       "Bash(git status:*)",
-      "Bash(git fetch gitea:*)",
+      "Bash(git fetch origin:*)",
       "Bash(git switch:*)",
       "Bash(git branch:*)",
       "Bash(git add questions/pending/:*)",
-      "Bash(git push -u gitea news/*)",
-      "Bash(git push -u gitea course/*)",
-      "Bash(git ls-remote --heads gitea)",
-      "Bash(git ls-remote --heads gitea news/*)",
-      "Bash(git ls-remote --heads gitea course/*)",
-      "Bash(curl -fsS -X POST:*)",
+      "Bash(git push -u origin news/*)",
+      "Bash(git push -u origin course/*)",
+      "Bash(git ls-remote --heads origin)",
+      "Bash(git ls-remote --heads origin news/*)",
+      "Bash(git ls-remote --heads origin course/*)",
+      "Bash(gh auth status:*)",
+      "Bash(gh pr create:*)",
       "Bash(npm run validate:questions:*)",
       "Bash(node scripts/news-context.mjs:*)",
       "Bash(pdftotext:*)",
@@ -21,7 +22,8 @@
       "WebFetch",
       "Write(questions/pending/**)",
       "Edit(questions/pending/**)",
-      "Write(.git/news-pr-payload.json)",
+      "Write(.git/news-pr-body.md)",
+      "Write(.git/course-pr-body.md)",
       "Skill(quizzy-question-crafting)"
     ]
   }

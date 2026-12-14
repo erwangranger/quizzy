@@ -78,10 +78,10 @@ Trigger: anyone (player report, countersign, later review) reports a shipped que
    - Preferred: correct the question in place (re-anchor answer, stem, and explanation to what the source actually says) when the source supports a correction.
    - Otherwise: delete the question from `questions/general-knowledge_<lang>.json`. Deletion is the honest default when a correction would need new sourcing.
    - Update the count pins in `src/questions/questionBank.test.ts` (total and per-language) in the same PR.
-   - Gates: `npm test`, `npm run validate:questions` at 0 warnings, `npm run build`. PR off main, never a direct push to main; auto-merge lands it on green CI.
+   - Gates: `npm test`, `npm run validate:questions` at 0 warnings, `npm run build`. PR off main, never a direct push to main; a human merges it after green CI. Never enable auto-merge.
    - Check the mirrored twin (sibling language, same fact) in the same PR when one exists.
 3. Fast lane: when the wrong fact is about to surface in a live demo, the PR may delete first and correct later (the correction re-enters through normal authoring as a new question). Both steps still go through PRs.
-4. Ship verification: a Gitea merge does not ship the site; the live app updates only on the user-side GitHub sync. After that sync, follow `docs/qa/runtime-checklist.md` section B, and prove the removal by grepping the served bundle for a string only the old build contains. State the cache caveat in the receipt: players keep the old precache until they accept the service-worker update, so the wrong fact can resurface from cache after deploy; that is expected, not a failed takedown.
+4. Ship verification: a PR merge does not ship the site; the live app updates only on the user-side GitHub sync. After that sync, follow `docs/qa/runtime-checklist.md` section B, and prove the removal by grepping the served bundle for a string only the old build contains. State the cache caveat in the receipt: players keep the old precache until they accept the service-worker update, so the wrong fact can resurface from cache after deploy; that is expected, not a failed takedown.
 5. Ledger: one row per takedown on the campaign card (t_b5c4bfef): id, date, verdict, action (fixed or deleted), PR.
 
 ## 7. Transition
