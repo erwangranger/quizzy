@@ -11,7 +11,8 @@
     ],
     "explanation": "Une affirmation de la forme si P alors Q ne trébuche que sur P sans Q. La carte D doit cacher un nombre pair, et le 3 ne doit pas cacher de D. Les cartes K et 8 ne prouvent rien dans un sens ni dans l’autre.",
     "lang": "fr",
-    "difficulty": 3
+    "difficulty": 3,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0002",
@@ -25,7 +26,8 @@
     ],
     "explanation": "La pluie garantit une rue mouillée, mais une rue mouillée ne garantit pas la pluie : un camion de nettoyage, une conduite qui cède ou la rosée peuvent l’expliquer. Affirmer le conséquent, c’est renverser un si-alors.",
     "lang": "fr",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0003",
@@ -39,7 +41,8 @@
     ],
     "explanation": "Toutes les infirmières sont certifiées ne dit rien des autres personnes certifiées ni des autres services. Cela écarte un seul cas : une infirmière sans certification. La réciproque et l’inverse ne s’ensuivent pas.",
     "lang": "fr",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0004",
@@ -53,7 +56,8 @@
     ],
     "explanation": "L’indice 2 découle déjà de l’indice 1 puisqu’il n’existe que trois boîtes ; il n’apporte rien. Les deux indices restent compatibles avec le bleu comme avec le vert, donc l’élimination pure ne tranche pas.",
     "lang": "fr",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0005",
@@ -67,7 +71,8 @@
     ],
     "explanation": "Une affirmation universelle sur un ensemble vide est vacuellement vraie : aucun dragon n’échappe au turquoise, puisqu’il n’y a aucun dragon. Le nombre de dragons non turquoise est zéro, et la jardinière a dit vrai.",
     "lang": "fr",
-    "difficulty": 3
+    "difficulty": 3,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0006",
@@ -81,7 +86,8 @@
     ],
     "explanation": "La relation plus grand que est transitive : si A dépasse B et B dépasse C, alors A dépasse C. Aucune autre conclusion, écarts exacts compris, ne découle des deux seuls faits.",
     "lang": "fr",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0007",
@@ -95,7 +101,8 @@
     ],
     "explanation": "En logique courante, ou signifie l’un ou l’autre ou les deux ; un ou exclusif signifie l’un mais pas les deux. Le serveur a écarté la double commande que la lecture inclusive autorisait.",
     "lang": "fr",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0008",
@@ -109,7 +116,8 @@
     ],
     "explanation": "Si Al était chevalier, sa déclaration serait vraie et le ferait menteur, ce qui est impossible. Al ment donc : ils ne sont pas tous les deux menteurs. Comme Al en est un, Ben est le chevalier.",
     "lang": "fr",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0009",
@@ -123,7 +131,8 @@
     ],
     "explanation": "Finir l’assiette était la condition de la permission. Être autorisé n’équivaut pas à être servi, et la promesse ne forçait aucun dessert à paraître. Une permission n’est pas une livraison.",
     "lang": "fr",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0010",
@@ -137,7 +146,8 @@
     ],
     "explanation": "Les deux règles sont nécessaires : en manquer une seule disqualifie. Nia échoue sur l’âge, Omar sur le permis, et Priya seule satisfait aux deux.",
     "lang": "fr",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0011",
@@ -151,7 +161,8 @@
     ],
     "explanation": "Ce qu’un garde dit de l’autre ressort inversé exactement une fois, donc toujours faux. Prenez le contraire de la porte nommée. Les questions sur eux-mêmes ne produisent aucune inversion fiable.",
     "lang": "fr",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0012",
@@ -165,7 +176,8 @@
     ],
     "explanation": "Tous les P sont des Q ne donne pas que tous les Q sont des P. Les poètes sont dans les rêveurs, mais les rêveurs incluent bien d’autres gens, donc la converse échoue.",
     "lang": "fr",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0013",
@@ -179,7 +191,8 @@
     ],
     "explanation": "Pas les deux n’interdit que le cas où les deux travaillent. Ana seule, Ben seul et aucun des deux restent compatibles avec la règle. De Morgan : non (A et B) égale non A ou non B, et le ou inclut le cas personne.",
     "lang": "fr",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0014",
@@ -193,7 +206,8 @@
     ],
     "explanation": "Demandez-vous s’il se rase lui-même : si oui, la règle l’interdit ; si non, la règle l’exige. Les deux lectures échouent, donc le cadre lui-même est impossible.",
     "lang": "fr",
-    "difficulty": 3
+    "difficulty": 3,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0015",
@@ -207,7 +221,8 @@
     ],
     "explanation": "Votre premier choix gagne une fois sur trois ; la voiture est derrière une des autres portes deux fois sur trois. Le présentateur révélant toujours une chèvre, échanger encaisse ce deux tiers. Garder conserve un tiers.",
     "lang": "fr",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0016",
@@ -221,7 +236,8 @@
     ],
     "explanation": "Sur 100000 personnes, environ 100 sont malades et 99 d’entre elles testent positif. Sur les 99900 saines, environ 1 pour cent, soit 999, testent aussi positif. Les faux positifs dépassent les vrais d’environ dix pour un.",
     "lang": "fr",
-    "difficulty": 3
+    "difficulty": 3,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0017",
@@ -235,7 +251,8 @@
     ],
     "explanation": "À 23 personnes, on compte 253 paires, chacune avec une chance sur 365 de coïncider. Ces chances s’empilent vite, et la probabilité d’au moins un anniversaire commun dépasse une moitié dès 23 invités.",
     "lang": "fr",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0018",
@@ -249,7 +266,8 @@
     ],
     "explanation": "Parmi un million d’habitants, attendez-vous à un innocent correspondant par hasard, et le coupable correspond aussi : un individu correspondant est donc à peu près autant suspect qu’innocent. Le 1 sur 1000000 est un taux de faux positifs, non une probabilité d’innocence après correspondance.",
     "lang": "fr",
-    "difficulty": 3
+    "difficulty": 3,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0019",
@@ -263,7 +281,8 @@
     ],
     "explanation": "Les quatre ordres de naissance équiprobables sont GG, GF, FG et FF. Au moins un garçon laisse GG, GF et FG, et un seul donne deux garçons : la probabilité vaut un tiers.",
     "lang": "fr",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0020",
@@ -277,7 +296,8 @@
     ],
     "explanation": "Chaque lancer d’une pièce équitable est indépendant : la chance de face reste une moitié malgré la série. Le sophisme du joueur prête une mémoire aux événements qui n’en ont pas.",
     "lang": "fr",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0021",
@@ -291,7 +311,8 @@
     ],
     "explanation": "Toute employée de banque féministe est une employée de banque : l’option simple couvre plus de cas et ne peut jamais être moins probable. Ajouter des détails ne fait que rétrécir une probabilité. Le portrait vivant nous le fait oublier.",
     "lang": "fr",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0022",
@@ -305,7 +326,8 @@
     ],
     "explanation": "L’espérance vaut le lot fois la chance de gagner : 12000 fois 1 sur 10000, soit environ 1,2 pièce, contre un coût de 2. C’est cet écart qui fait du billet un pari perdant en moyenne, quelle que soit la noblesse de la cause.",
     "lang": "fr",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0023",
@@ -319,7 +341,8 @@
     ],
     "explanation": "Les pannes indépendantes se multiplient : 1 sur 10 fois 1 sur 10 donne 1 sur 100. Voilà pourquoi la redondance fonctionne, et pourquoi l’hypothèse d’indépendance compte tant quand elle est fausse.",
     "lang": "fr",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0024",
@@ -333,7 +356,8 @@
     ],
     "explanation": "Les petits échantillons s’écartent davantage de cinquante-cinquante. Une journée de 15 naissances peut facilement compter 10 ou 11 garçons, alors que 45 naissances restent proches de la moyenne. Les ratios extrêmes appartiennent aux petits groupes.",
     "lang": "fr",
-    "difficulty": 3
+    "difficulty": 3,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0025",
@@ -347,7 +371,8 @@
     ],
     "explanation": "Risque relatif et risque absolu racontent deux histoires. Doubler 2 sur 10000 donne 4 sur 10000, soit 2 cas de plus par 10000 personnes. Les titres adorent le doublement ; les décisions ont besoin du taux de base.",
     "lang": "fr",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0026",
@@ -361,7 +386,8 @@
     ],
     "explanation": "Savoir que l’aînée est une fille fixe une naissance ; il ne reste que le cadet, un simple pile ou face. Cela diffère du cas où l’on apprend seulement qu’au moins une est une fille, qui laisse trois ordres possibles et pousse la réponse à un tiers.",
     "lang": "fr",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0027",
@@ -375,7 +401,8 @@
     ],
     "explanation": "Sur d’immenses nombres d’essais, la moyenne converge vers l’espérance : le mince avantage par mise devient un profit agrégé fiable. Une seule nuit reste dominée par la variance, ce qui permet au casino d’absorber ses mauvaises soirées.",
     "lang": "fr",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0028",
@@ -389,7 +416,8 @@
     ],
     "explanation": "Le taux global mélange des compositions de cas inégales : A traite surtout des cas légers, ce qui laisse son avantage coexister avec des résultats inférieurs dans chaque groupe. Pour un patient d’un groupe connu, seul le taux du groupe compte. Ce renversement est le paradoxe de Simpson.",
     "lang": "fr",
-    "difficulty": 3
+    "difficulty": 3,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0029",
@@ -418,7 +446,8 @@
     ],
     "explanation": "Les coûts irrécupérables sont perdus quelle que soit la suite, seuls les coûts et bénéfices futurs comptent. Rester pour justifier le passé dépense simplement davantage la seule ressource qu’elle ne peut renouveler.",
     "lang": "fr",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0031",
@@ -432,7 +461,8 @@
     ],
     "explanation": "L’ancrage : les jugements numériques dérivent vers la valeur de départ qui flotte dans l’air, même manifestement arbitraire. Le rempart consiste à estimer soi-même avant d’entendre le chiffre d’autrui.",
     "lang": "fr",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0032",
@@ -446,7 +476,8 @@
     ],
     "explanation": "L’heuristique de disponibilité : on juge les probabilités selon la facilité avec laquelle des exemples viennent à l’esprit, et la couverture spectaculaire en fournit en masse. Les morts mémorables éclipsent les taux de base, on fuit donc le mode le plus sûr.",
     "lang": "fr",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0033",
@@ -460,7 +491,8 @@
     ],
     "explanation": "Les tests de même forme ne produisent que des oui : ils ne peuvent pas séparer votre règle favorite, par exemple croître de deux, de la règle plus large de tout triplet croissant. Seul un test prédit faux peut départager. Préférer les tests gentils, c’est le biais de confirmation.",
     "lang": "fr",
-    "difficulty": 3
+    "difficulty": 3,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0034",
@@ -474,7 +506,8 @@
     ],
     "explanation": "Les deux descriptions sont numériquement identiques, mais la formulation positive paraît plus sûre que celle en perte. Les choix suivent la formulation autant que les faits, d’où l’importance de l’effet de cadrage en médecine comme en droit.",
     "lang": "fr",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0035",
@@ -488,7 +521,8 @@
     ],
     "explanation": "Supériorité illusoire : chacun surestime sa propre compétence, et les moins habiles se surestiment le plus. La moyenne des auto-évaluations peut excéder la moyenne réelle, car elle mesure la confiance, non l’habileté.",
     "lang": "fr",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0036",
@@ -502,7 +536,8 @@
     ],
     "explanation": "L’aversion aux pertes : la douleur de perdre l’emporte sur le plaisir d’un gain égal. D’où la prudence pour les gains, en verrouillant les 500 certains, et la prise de risque pour les pertes, en jouant pour échapper à la perte certaine.",
     "lang": "fr",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0037",
@@ -531,7 +566,8 @@
     ],
     "explanation": "Le sophisme de la planification : la vue interne mise sur un projet qui se déroule sans accroc, quand la vue externe de projets semblables prédit bien plus long. La distribution des passés bat le récit optimiste.",
     "lang": "fr",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0039",
@@ -545,7 +581,8 @@
     ],
     "explanation": "Le biais rétrospectif : une fois le résultat connu, il semble avoir été inévitable de tout temps. Le supporter ne ment pas tant qu’il relit son incertitude passée à la lumière de l’issue qu’il possède désormais.",
     "lang": "fr",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0040",
@@ -559,7 +596,8 @@
     ],
     "explanation": "La moyenne additionne tous les revenus : une valeur gigantesque l’entraîne violemment vers le haut. La médiane est le foyer du milieu, qu’aucun nouveau venu seul ne déplace. Voilà pourquoi la médiane fait la une des statistiques de revenu.",
     "lang": "fr",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0041",
@@ -573,7 +611,8 @@
     ],
     "explanation": "Comparez chaque geste à chaque réponse du partenaire. Si l’autre se tait, avouer donne la liberté plutôt qu’1 an ; si l’autre avoue, avouer donne 5 ans plutôt que 10. Avouer gagne dans les deux cas, donc il domine, même si le silence mutuel servait mieux les deux.",
     "lang": "fr",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0042",
@@ -587,7 +626,8 @@
     ],
     "explanation": "Chacun garde tout le bénéfice de sa vache et ne paie qu’un quart du coût : le surpâturage est rationnel pour chacun et ruineux pour tous. C’est la tragédie des communs : l’incitation privée dépasse l’optimum collectif.",
     "lang": "fr",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0043",
@@ -601,7 +641,8 @@
     ],
     "explanation": "Les points focaux de Schelling : sans communication, chacun converge vers l’option qui se détache comme évidente. Grand Central à midi est la réponse que les New-Yorkais citent le plus, donc chacun raisonne que l’autre y sera.",
     "lang": "fr",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0044",
@@ -615,7 +656,8 @@
     ],
     "explanation": "On échange de l’argent contre de l’équité : un petit gain certain est plus insupportable que rien quand il encode une part insultante. La crainte de ce refus maintient les offres vers cinquante-cinquante, donc le refus coûteux garde une logique sociale.",
     "lang": "fr",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0045",
@@ -629,7 +671,8 @@
     ],
     "explanation": "A domine strictement C : dans tous les scénarios, elle rapporte davantage, donc C ne peut jamais être la meilleure réponse. Un joueur rationnel élimine d’abord les options dominées, quelles que soient ses conjectures sur l’adversaire.",
     "lang": "fr",
-    "difficulty": 3
+    "difficulty": 3,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0046",
@@ -643,7 +686,8 @@
     ],
     "explanation": "L’aversion à l’ambiguïté d’Ellsberg : quelle que soit la couleur, l’urne inconnue peut s’avérer favorable ou funeste, et on fuit le risque non quantifiable. La théorie des probabilités autorise pourtant des paris équivalents : la préférence dénonce une répulsion pour les cotes inconnues elles-mêmes.",
     "lang": "fr",
-    "difficulty": 3
+    "difficulty": 3,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0047",
@@ -657,7 +701,8 @@
     ],
     "explanation": "La chaleur pousse à la fois vers le marchand de glaces et vers l’eau, si bien que les deux séries bougent ensemble sans que l’une cause l’autre. Un facteur confondant explique la corrélation ; celle-ci n’établit pas la causalité.",
     "lang": "fr",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0048",
@@ -671,7 +716,8 @@
     ],
     "explanation": "Le raisonnement post hoc : parce que B a suivi A, A aurait causé B. Le coq ne fait pas lever le soleil, et la tisane peut coïncider avec une guérison naturelle. Les deux cas exigent un groupe de comparaison avant tout crédit.",
     "lang": "fr",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0049",
@@ -685,7 +731,8 @@
     ],
     "explanation": "Le biais de l’utilisateur en bonne santé : la salle n’ajoute pas seulement de l’exercice, elle sélectionne des gens qui font déjà attention à leur santé, mangent bien et consultent. L’adhésion corrèle avec la santé en partie parce que ceux qui la recherchent s’inscrivent.",
     "lang": "fr",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0050",
@@ -699,7 +746,8 @@
     ],
     "explanation": "Le bras contrôle mesure la guérison due à l’attente et au cours naturel. Seul le dépassement de ce seuil s’attribue au médicament, et l’aveugle empêche les croyances de contaminer la mesure. Voilà ce qu’un bras placebo autorise réellement à inférer.",
     "lang": "fr",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-fr-0051",

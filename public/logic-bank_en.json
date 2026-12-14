@@ -11,7 +11,8 @@
     ],
     "explanation": "A claim of the form if P then Q can only be broken by P without Q. The D card must hide an even number, and the 3 card must not hide a D. The K and 8 cards can say nothing either way.",
     "lang": "en",
-    "difficulty": 3
+    "difficulty": 3,
+    "origin": "original"
   },
   {
     "id": "logic-0002",
@@ -25,7 +26,8 @@
     ],
     "explanation": "Rain guarantees a wet street, but a wet street does not guarantee rain: a street cleaner, a burst pipe or morning dew could explain it. Affirming the consequent is the error of reversing an if-then.",
     "lang": "en",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-0003",
@@ -39,7 +41,8 @@
     ],
     "explanation": "All nurses are certified says nothing about who else is certified, and nothing about other wards. It only rules out one case: a nurse without certification. The converse and inverse do not follow.",
     "lang": "en",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-0004",
@@ -53,7 +56,8 @@
     ],
     "explanation": "Clue 2 is already implied by clue 1 plus the fact that only three boxes exist, so it adds nothing. Both clues are consistent with the prize being in blue or in green, so pure elimination cannot settle it.",
     "lang": "en",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-0005",
@@ -67,7 +71,8 @@
     ],
     "explanation": "A universal claim over an empty set is vacuously true: no dragon fails to be teal, because there is no dragon at all. The number of non-teal dragons is zero, and the gardener still spoke truly.",
     "lang": "en",
-    "difficulty": 3
+    "difficulty": 3,
+    "origin": "original"
   },
   {
     "id": "logic-0006",
@@ -81,7 +86,8 @@
     ],
     "explanation": "Taller-than is transitive: if A beats B and B beats C, then A beats C. No other conclusion, including exact gaps or middles, follows from the two facts alone.",
     "lang": "en",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-0007",
@@ -95,7 +101,8 @@
     ],
     "explanation": "In everyday logic or means one or possibly both; an exclusive or means one but not both. The waiter has ruled out taking both, which the plain inclusive reading would have allowed.",
     "lang": "en",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-0008",
@@ -109,7 +116,8 @@
     ],
     "explanation": "If Al were a knight his claim would be true, making him a knave — impossible. So Al lies: not both are knaves. Since Al is one, Ben must be the knight.",
     "lang": "en",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-0009",
@@ -123,7 +131,8 @@
     ],
     "explanation": "Finishing the plate was offered as the condition for permission. Being permitted is not the same as being served, and the promise said nothing forcing dessert to appear. A licence is not a delivery.",
     "lang": "en",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-0010",
@@ -137,7 +146,8 @@
     ],
     "explanation": "Both rules are necessary: missing either one disqualifies. Nia fails the age rule, Omar fails the licence rule, and only Priya satisfies both.",
     "lang": "en",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-0011",
@@ -151,7 +161,8 @@
     ],
     "explanation": "Whatever one guard says the other would answer comes out inverted exactly once, so it is always false. Take the opposite of whatever door is named. Asking about themselves never produces a reliable inversion.",
     "lang": "en",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-0012",
@@ -165,7 +176,8 @@
     ],
     "explanation": "All P are Q does not give all Q are P. Poets land inside the dreamers, but dreamers include everyone else who dreams, so the converse fails. Spotting the reversal is the whole task.",
     "lang": "en",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-0013",
@@ -179,7 +191,8 @@
     ],
     "explanation": "Not both only forbids the single case where both work. Ana alone, Ben alone and neither are all consistent with the rule. De Morgan: not (A and B) equals not A or not B, and or includes the neither case.",
     "lang": "en",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-0014",
@@ -193,7 +206,8 @@
     ],
     "explanation": "Ask whether the barber shaves himself: if yes, the rule forbids it, and if no, the rule demands it. Both readings fail, so the setup itself is impossible.",
     "lang": "en",
-    "difficulty": 3
+    "difficulty": 3,
+    "origin": "original"
   },
   {
     "id": "logic-0015",
@@ -207,7 +221,8 @@
     ],
     "explanation": "Your first pick wins one time in three, and the car sits behind one of the other doors two times in three. The host always reveals a goat, so switching collects that two-thirds chance. Staying keeps one-third.",
     "lang": "en",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-0016",
@@ -221,7 +236,8 @@
     ],
     "explanation": "In 100000 people, about 100 are sick and about 99 of them test positive. Of the 99900 healthy, about 1 percent, roughly 999, also test positive. False positives outnumber true positives about ten to one.",
     "lang": "en",
-    "difficulty": 3
+    "difficulty": 3,
+    "origin": "original"
   },
   {
     "id": "logic-0017",
@@ -235,7 +251,8 @@
     ],
     "explanation": "With 23 people there are 253 pairs, and each pair has a 1 in 365 chance of matching. Those pair-chances pile up quickly, and the probability of at least one shared birthday first passes half at 23 guests.",
     "lang": "en",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-0018",
@@ -249,7 +266,8 @@
     ],
     "explanation": "Expect about one innocent resident to match by chance among a million, and the culprit also matches, so a matching person is about as likely innocent as guilty. The 1 in 1000000 figure is the false-positive rate, not the probability of innocence given a match.",
     "lang": "en",
-    "difficulty": 3
+    "difficulty": 3,
+    "origin": "original"
   },
   {
     "id": "logic-0019",
@@ -263,7 +281,8 @@
     ],
     "explanation": "The four equally likely birth orders are BB, BG, GB and GG. At least one boy leaves BB, BG and GB, and only BB has two boys, so the probability is one third.",
     "lang": "en",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-0020",
@@ -277,7 +296,8 @@
     ],
     "explanation": "Each flip of a fair coin is independent, so the chance of heads stays at one half no matter the streak. The gambler's fallacy reads memory into memoryless events.",
     "lang": "en",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-0021",
@@ -291,7 +311,8 @@
     ],
     "explanation": "Every feminist bank teller is a bank teller, so the plain teller option covers more cases and can never be less likely. Adding detail can only shrink a probability, never grow it. The vivid profile tempts us to forget that.",
     "lang": "en",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-0022",
@@ -305,7 +326,8 @@
     ],
     "explanation": "Expected value is the prize times your winning chance: 12000 times 1 in 10000, about 1.2 coins, against a cost of 2. The gap is what makes it a losing bet on average, however worthy the cause.",
     "lang": "en",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-0023",
@@ -319,7 +341,8 @@
     ],
     "explanation": "Independent failures multiply: 1 in 10 times 1 in 10 gives 1 in 100. This is why redundant systems work, and why the assumption of independence matters when it is false.",
     "lang": "en",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-0024",
@@ -333,7 +356,8 @@
     ],
     "explanation": "Small samples wander further from fifty-fifty. A day of 15 births can easily land at 10 or 11 boys, while 45 births cluster near the average. Extreme ratios belong to small groups, a core statistical instinct.",
     "lang": "en",
-    "difficulty": 3
+    "difficulty": 3,
+    "origin": "original"
   },
   {
     "id": "logic-0025",
@@ -347,7 +371,8 @@
     ],
     "explanation": "Relative and absolute risk tell different stories. Doubling 2 in 10000 gives 4 in 10000, an extra 2 cases per 10000 people. Headlines love the doubling; decisions need the base rate.",
     "lang": "en",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-0026",
@@ -361,7 +386,8 @@
     ],
     "explanation": "Knowing the older child is a girl fixes one birth, leaving only the younger one uncertain, a plain coin flip. This differs from learning merely that at least one is a girl, which leaves three possible orders and pushes the answer to one third.",
     "lang": "en",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-0027",
@@ -375,7 +401,8 @@
     ],
     "explanation": "Averages over huge numbers of trials settle onto the expected value, so the small per-bet edge becomes a reliable aggregate profit. A single night is dominated by variance, which is exactly why casinos can afford short-term losses.",
     "lang": "en",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-0028",
@@ -389,7 +416,8 @@
     ],
     "explanation": "The overall rate blends unequal case mixes: A treats mostly mild cases, so its headline edge can coexist with worse results in every group. For a patient in a known group, only that group rate matters. This reversal is Simpson's paradox.",
     "lang": "en",
-    "difficulty": 3
+    "difficulty": 3,
+    "origin": "original"
   },
   {
     "id": "logic-0029",
@@ -418,7 +446,8 @@
     ],
     "explanation": "Sunk costs are irrecoverable no matter what she does next, so only future costs and benefits are rational inputs. Staying to justify the past simply spends more of the one resource she cannot renew.",
     "lang": "en",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-0031",
@@ -432,7 +461,8 @@
     ],
     "explanation": "Anchoring: numeric judgments drift toward whatever starting value is in the air, even an obviously arbitrary one. The defence is to form your own estimate before hearing anyone else's number.",
     "lang": "en",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-0032",
@@ -446,7 +476,8 @@
     ],
     "explanation": "The availability heuristic: likelihoods are judged by how easily examples come to mind, and dramatic coverage supplies them in bulk. Memorable deaths crowd out base rates, so people flee the safer mode of travel.",
     "lang": "en",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-0033",
@@ -460,7 +491,8 @@
     ],
     "explanation": "Same-shape tests can only produce yeses, so they cannot separate your pet rule, say ascending by two, from the broader rule any ascending triple. A test that should fail under your hypothesis can discriminate. Preferring friendly tests is confirmation bias.",
     "lang": "en",
-    "difficulty": 3
+    "difficulty": 3,
+    "origin": "original"
   },
   {
     "id": "logic-0034",
@@ -474,7 +506,8 @@
     ],
     "explanation": "The two descriptions are numerically identical, yet positive framing feels safer than loss framing. Choices track the wording as much as the facts, which is why framing effects matter in medicine and law.",
     "lang": "en",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-0035",
@@ -488,7 +521,8 @@
     ],
     "explanation": "Illusory superiority: people inflate their own competence, and the least skilled overrate themselves most. The average self-rating can exceed the average skill, since ratings measure confidence, not ability.",
     "lang": "en",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-0036",
@@ -502,7 +536,8 @@
     ],
     "explanation": "Loss aversion: the pain of losing looms larger than the pleasure of an equal gain. That makes people risk-averse for gains, locking in the sure 500, and risk-seeking for losses, gambling to dodge a sure 500.",
     "lang": "en",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-0037",
@@ -531,7 +566,8 @@
     ],
     "explanation": "The planning fallacy: inside-view plans lean on the current project going smoothly, while the outside view of similar past projects predicts far longer. Distributional evidence beats optimistic story-telling.",
     "lang": "en",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-0039",
@@ -545,7 +581,8 @@
     ],
     "explanation": "Hindsight bias: once the result is known, it feels as if it was inevitable all along. The fan is not lying so much as misreading his earlier uncertainty through the outcome he now possesses.",
     "lang": "en",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-0040",
@@ -559,7 +596,8 @@
     ],
     "explanation": "The mean adds every income, so one gigantic value drags it up dramatically. The median is the middle household, and no single newcomer can shift that position. This is why medians headline income statistics.",
     "lang": "en",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-0041",
@@ -573,7 +611,8 @@
     ],
     "explanation": "Compare moves against each response of the partner. If the other stays silent, confessing means walking rather than 1 year; if the other confesses, confessing means 5 years rather than 10. Confessing wins in both cases, which makes it dominant, even though mutual silence would serve both better.",
     "lang": "en",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-0042",
@@ -587,7 +626,8 @@
     ],
     "explanation": "Each farmer keeps the full benefit of her extra cow and pays only a quarter of its cost, so overgrazing is individually rational and collectively ruinous. Tragedy of the commons: private incentives overshoot the shared optimum.",
     "lang": "en",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-0043",
@@ -601,7 +641,8 @@
     ],
     "explanation": "Schelling focal points: when communication is impossible, people converge on options that stand out as obvious. Grand Central at noon is the candidate New Yorkers most often name, so each side reasons the other will be there.",
     "lang": "en",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-0044",
@@ -615,7 +656,8 @@
     ],
     "explanation": "People trade money for fairness: a small sure gain feels worse than nothing when it encodes an insultingly small share. The threat of such rejection keeps offers nearer fifty-fifty, so the costly refusal has social logic.",
     "lang": "en",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-0045",
@@ -629,7 +671,8 @@
     ],
     "explanation": "A strictly dominates C: in every scenario it pays more, so C can never be the best reply. A rational player eliminates dominated options first, whatever guesses she makes about the opponent.",
     "lang": "en",
-    "difficulty": 3
+    "difficulty": 3,
+    "origin": "original"
   },
   {
     "id": "logic-0046",
@@ -643,7 +686,8 @@
     ],
     "explanation": "Ellsberg ambiguity aversion: whichever color you name, the unknown urn could be fine or terrible, and people shun the unquantifiable risk. Strict probability theory says the two bets can be worth the same, so the preference exposes a distaste for unknown odds themselves.",
     "lang": "en",
-    "difficulty": 3
+    "difficulty": 3,
+    "origin": "original"
   },
   {
     "id": "logic-0047",
@@ -657,7 +701,8 @@
     ],
     "explanation": "Hot weather sends people both to the ice-cream stand and into the water, so the two series move together without one causing the other. A confounder explains the correlation; the classic warning is that it does not establish causation.",
     "lang": "en",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-0048",
@@ -671,7 +716,8 @@
     ],
     "explanation": "Post hoc reasoning: because B followed A, A must have caused B. The rooster does not raise the sun, and the tea may coincide with natural recovery. Both cases need a comparison group before credit is assigned.",
     "lang": "en",
-    "difficulty": 1
+    "difficulty": 1,
+    "origin": "original"
   },
   {
     "id": "logic-0049",
@@ -685,7 +731,8 @@
     ],
     "explanation": "Healthy-user bias: the gym does not only add exercise, it selects for people who already exercise, eat well and see doctors. The membership correlates with health partly because health-seeking people join, not purely because of what happens inside.",
     "lang": "en",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-0050",
@@ -699,7 +746,8 @@
     ],
     "explanation": "The control arm measures recovery from expectation and natural course. Only improvement beyond that baseline is attributable to the drug, and blinding keeps belief from leaking into measurement. That is what a placebo arm actually licenses you to infer.",
     "lang": "en",
-    "difficulty": 2
+    "difficulty": 2,
+    "origin": "original"
   },
   {
     "id": "logic-0051",
