@@ -239,18 +239,24 @@ export function restoreLanguage(pinia?: Pinia): void {
 // sync with the 'player.default' locale keys.
 function loadPlayerNames(count: number): Player[] {
   const fallback = Array.from({ length: count }, (_, i) => t('player.default', { n: i + 1 }))
-  let names: string[] = []
+  // Positional: a blank or non-string entry keeps its slot and takes that
+  // slot's default. Filtering blanks out first would shift later names left.
+  let names: unknown[] = []
   try {
     const raw = window.localStorage.getItem(PLAYERS_KEY)
     const parsed: unknown = raw ? JSON.parse(raw) : []
-    names = Array.isArray(parsed) ? parsed.filter((n): n is string => typeof n === 'string' && n.trim() !== '') : []
+    names = Array.isArray(parsed) ? parsed : []
   } catch {
     names = []
   }
-  return Array.from({ length: count }, (_, i) => ({
-    name: names[i] ?? fallback[i],
-    score: { history: [] as ScoreHistory[], total: 0 },
-  }))
+  return Array.from({ length: count }, (_, i) => {
+    const saved = names[i]
+    const name = typeof saved === 'string' && saved.trim() !== '' ? saved : fallback[i]
+    return {
+      name,
+      score: { history: [] as ScoreHistory[], total: 0 },
+    }
+  })
 }
 
 function savePlayerNames(players: Player[]): void {

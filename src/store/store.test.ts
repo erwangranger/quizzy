@@ -186,6 +186,48 @@ describe('useGameStore', () => {
     expect(next.players.map((p) => p.name)).toEqual(['Ada', 'Player 2'])
   })
 
+  // QA F3: a blank saved name must keep its slot, not shift later names left.
+  it('round-trips a blank middle name: [Ann, "", Cy] keeps Cy in slot 3 (QA F3)', () => {
+    const store = useGameStore()
+    store.setSetup({ players: 3 })
+    store.renamePlayer(0, 'Ann')
+    store.renamePlayer(1, '')
+    store.renamePlayer(2, 'Cy')
+    expect(JSON.parse(storage.get('quizzy.player-names') ?? '[]')).toEqual(['Ann', '', 'Cy'])
+    setActivePinia(createPinia())
+    const next = useGameStore()
+    next.setSetup({ players: 3 })
+    expect(next.players.map((p) => p.name)).toEqual(['Ann', 'Player 2', 'Cy'])
+  })
+
+  it('reloads a saved [Ann, "", Cy] as [Ann, Player 2, Cy] (QA F3)', () => {
+    storage.set('quizzy.player-names', JSON.stringify(['Ann', '', 'Cy']))
+    const store = useGameStore()
+    store.setSetup({ players: 3 })
+    expect(store.players.map((p) => p.name)).toEqual(['Ann', 'Player 2', 'Cy'])
+  })
+
+  it('reloads an all-blank saved roster as the default names by slot (QA F3)', () => {
+    storage.set('quizzy.player-names', JSON.stringify(['', '   ', '']))
+    const store = useGameStore()
+    store.setSetup({ players: 3 })
+    expect(store.players.map((p) => p.name)).toEqual(['Player 1', 'Player 2', 'Player 3'])
+  })
+
+  it('reloads a trailing blank without shifting earlier names (QA F3)', () => {
+    storage.set('quizzy.player-names', JSON.stringify(['Ann', 'Bo', '']))
+    const store = useGameStore()
+    store.setSetup({ players: 3 })
+    expect(store.players.map((p) => p.name)).toEqual(['Ann', 'Bo', 'Player 3'])
+  })
+
+  it('treats a non-string saved entry as blank for its slot only (QA F3)', () => {
+    storage.set('quizzy.player-names', JSON.stringify(['Ann', null, 'Cy']))
+    const store = useGameStore()
+    store.setSetup({ players: 3 })
+    expect(store.players.map((p) => p.name)).toEqual(['Ann', 'Player 2', 'Cy'])
+  })
+
   it('persists the language choice on setSetup — store and key move together (UX F13)', () => {
     setLocale('en')
     storage.clear()
