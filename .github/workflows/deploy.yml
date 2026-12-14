@@ -61,10 +61,9 @@ jobs:
         run: npm run build
 
       # Pages upload only on main pushes on github.com: the Pages API and the
-      # artifact runtime do not exist on Gitea, where both steps would fail,
-      # so they are gated to the github.com host and skipped (not failed)
-      # there. pull_request builds are the pre-merge gate and must not touch
-      # the Pages artifact.
+      # artifact runtime exist only on github.com, so both steps are gated to
+      # that host and skipped (not failed) elsewhere. pull_request builds are
+      # the pre-merge gate and must not touch the Pages artifact.
       - if: github.event_name == 'push' && contains(github.server_url, 'github.com')
         uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5.0.0
 
@@ -82,7 +81,7 @@ jobs:
   # Chromium comes from Playwright's own download (--with-deps pulls the
   # shared libraries); the launch flags --no-sandbox --disable-dev-shm-usage
   # match the pod's launch contract. Runs on both hosts like the build job;
-  # deploy/auto-merge gating is unchanged for now (issue #163 notes the
+  # deploy gating is unchanged for now (issue #163 notes the
   # tighten-to-merge follow-up as a separate policy decision).
   smoke:
     needs: build
@@ -128,8 +127,8 @@ jobs:
   deploy:
     needs: build
     # GitHub Pages is a github.com-only service (Pages runtime + id-token);
-    # on Gitea this job can never succeed, so it is gated to github.com and
-    # skipped there instead of failing every push-to-main run.
+    # the job is gated to github.com and skipped elsewhere instead of failing
+    # every push-to-main run.
     if: github.event_name == 'push' && contains(github.server_url, 'github.com')
     runs-on: ubuntu-latest
     environment:
@@ -138,86 +137,3 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4.0.5
-
-  # 2026-12-12 ruling (Erwan): the human consent gate is retired. Reaching
-  # this job on a pull_request event means the validate/test/build lane is
-  # green for this exact head commit, so merge the PR now. The merge runs
-  # with a real user token from a repo secret: the job token merged the git
-  # state fine but left the PR row stale (merged flag never persisted).
-  #
-  # Gitea-only job (2026-12-12 ruling: gate it, never remove it). It POSTs
-  # to the Gitea PR-merge REST API ({"Do":"merge"}) with AUTOMERGE_TOKEN, a
-  # secret that exists only on Gitea; on github.com neither the endpoint
-  # shape nor the secret exists.
-  #
-  # The gate is written inverted (skip on github.com) because of a Gitea
-  # Actions quirk, verified empirically on this instance on 2026-12-12
-  # (probe runs 165-173, PR #105): a job that has `needs:` gets its job-level
-  # `if` evaluated by the server with a reduced github context in which
-  # github.server_url is NOT populated (github.event_name is; step-level and
-  # needs-less job-level ifs do have server_url). A positive gitea gate
-  # (contains(server_url, '<gitea-host>')) therefore always evaluates false
-  # on needs-jobs and would silently disable this job on gitea. The inverted
-  # form evaluates true on gitea under BOTH context models (reduced: server_url
-  # empty; full: cluster URL never contains 'github.com') and false on
-  # github.com, where the full documented context always carries server_url.
-  auto-merge:
-    needs: build
-    if: "github.event_name == 'pull_request' && !contains(github.server_url, 'github.com')"
-    permissions:
-      contents: read
-    runs-on: ubuntu-latest
-    steps:
-      - name: Merge the PR now that CI is green
-        env:
-          GITEA_TOKEN: ${{ secrets.AUTOMERGE_TOKEN }}
-          PR_NUMBER: ${{ github.event.pull_request.number }}
-        run: |
-          set -u
-          api="${GITHUB_SERVER_URL%/}/api/v1/repos/${GITHUB_REPOSITORY}/pulls/${PR_NUMBER}/merge"
-          post() {
-            curl -sS -o /tmp/merge-resp.json -w '%{http_code}' -X POST \
-              -H "Authorization: token ${GITEA_TOKEN}" \
-              -H "Content-Type: application/json" \
-              -d '{"Do":"merge"}' "$api"
-          }
-          code=$(post) || code=000
-          if [ "$code" = "405" ]; then sleep 15; code=$(post) || code=000; fi
-          case "$code" in
-            200) echo "PR #${PR_NUMBER} merged (CI green).";;
-            405) echo "PR #${PR_NUMBER} left unmerged: $(cat /tmp/merge-resp.json)"; exit 1;;
-            *)   echo "merge POST failed (HTTP ${code}): $(cat /tmp/merge-resp.json)"; exit 1;;
-          esac
-
-      # Merge receipt: after the merge POST lands, leave a one-line comment
-      # on the PR so a lane merge is visible without API access. Best-effort
-      # by design: the merge has already happened, so a comment failure must
-      # never fail this job or block the merge, hence continue-on-error plus
-      # a failure-tolerant, time-boxed curl. Receipt only runs when the
-      # merge step succeeded (steps stop after a failure).
-      - name: Post the merge receipt comment (best-effort)
-        continue-on-error: true
-        env:
-          GITEA_TOKEN: ${{ secrets.AUTOMERGE_TOKEN }}
-          PR_NUMBER: ${{ github.event.pull_request.number }}
-          RUN_ID: ${{ github.run_id }}
-        run: |
-          set -u
-          run_id="${RUN_ID:-${GITHUB_RUN_ID:-unknown}}"
-          api="${GITHUB_SERVER_URL%/}/api/v1/repos/${GITHUB_REPOSITORY}/issues/${PR_NUMBER}/comments"
-          if [ "$run_id" = "unknown" ]; then
-            body="Auto-merged by the CI-green lane"
-          else
-            body="Auto-merged by the CI-green lane, run ${run_id} (${GITHUB_SERVER_URL%/}/${GITHUB_REPOSITORY}/actions/runs/${run_id})"
-          fi
-          code=$(curl -sS --connect-timeout 10 -m 30 \
-            -o /tmp/receipt-resp.json -w '%{http_code}' -X POST \
-            -H "Authorization: token ${GITEA_TOKEN}" \
-            -H "Content-Type: application/json" \
-            -d "$(printf '{"body":"%s"}' "$body")" \
-            "$api") || code=000
-          if [ "$code" = "200" ]; then
-            echo "receipt comment posted on PR #${PR_NUMBER}"
-          else
-            echo "receipt comment failed (HTTP ${code}): $(cat /tmp/receipt-resp.json 2>/dev/null || true)"
-          fi

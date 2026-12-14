@@ -11,10 +11,10 @@ Arguments (optional, `key=value`): `count` per language (default 10), `days` of 
 Let `DATE` be today's date (`YYYY-MM-DD`) and `STAMP` the same without dashes (`YYYYMMDD`).
 
 ## 1. Setup checks
-- The task environment must export `GITEA_URL` (the Gitea instance base URL, e.g. `http://gitea.example:3000`) and `GITEA_TOKEN` (an access token with at least `write:repository`). Never print or log the token. Probe the API: `curl -fsS -H "Authorization: token $GITEA_TOKEN" "$GITEA_URL/api/v1/user" >/dev/null`. If either variable is unset or the probe fails, abort: "Gitea API not reachable — GITEA_URL and GITEA_TOKEN must be set in the environment and the token must be valid."
-- The Gitea remote is named `gitea` (not `origin`; `origin` is GitHub, where the release line lives). `git ls-remote --heads gitea`. If it fails, abort: "no push access to gitea — check the git credentials for the Gitea remote."
+- The GitHub CLI must be authenticated for github.com with rights to push branches and open PRs on `erwangranger/quizzy`: `gh auth status`. Never print or log the token. If it fails, abort: "GitHub CLI not authenticated — run `gh auth login` or set `GH_TOKEN` with contents and pull-requests write."
+- `git ls-remote --heads origin` (GitHub is the only remote). If it fails, abort: "no push access to origin — check the git credentials for GitHub."
 - `git status --porcelain`. If there is any output, abort: "working tree is dirty — not touching it."
-- `git fetch gitea main`, then `git switch -c news/DATE gitea/main`. This works both in the main checkout and in a scheduled-task worktree, where `main` can't be checked out. Check `git branch --list news/DATE` and `git ls-remote --heads gitea news/DATE`. If either prints anything, abort: "news/DATE already exists — this week's run already happened."
+- `git fetch origin main`, then `git switch -c news/DATE origin/main`. This works both in the main checkout and in a scheduled-task worktree, where `main` can't be checked out. Check `git branch --list news/DATE` and `git ls-remote --heads origin news/DATE`. If either prints anything, abort: "news/DATE already exists — this week's run already happened."
 
 ## 2. Context
 - Load the `quizzy-question-crafting` skill and follow it for every question.
@@ -42,15 +42,13 @@ Let `DATE` be today's date (`YYYY-MM-DD`) and `STAMP` the same without dashes (`
 
 ## 6. Commit and open the PR
 - `git add questions/pending && git commit -m "chore(questions): pending news questions DATE"` and end the message with a blank line followed by `Co-Authored-By: Claude <noreply@anthropic.com>`.
-- `git push -u gitea news/DATE`. If the push fails, abort: "push to gitea failed — no push access to the Gitea remote."
-- Write `.git/news-pr-payload.json` (`.git/` is never committed): a JSON object with `"title"`, `"head"`, `"base"` and `"body"`. `"title"` is `chore(questions): new current-events questions (DATE)`, `"head"` is `news/DATE`, `"base"` is `main`, and `"body"` is the markdown PR body below as one JSON string. The body has:
+- `git push -u origin news/DATE`. If the push fails, abort: "push to origin failed — no push access to GitHub."
+- Write the PR body to `.git/news-pr-body.md` (`.git/` is never committed). The body has:
   - One table per language: `id | question | answer | source`, with the source as a markdown link.
   - A "Dropped" list: each dropped question's id, text and the validator error.
   - The review steps: edit questions in the PR, set `reviewed: true` on the ones to keep, run `npm run promote:pending`, commit, merge.
   - Shelf life: pending files unmerged after 4 weeks are dropped, not promoted.
-- Create the PR with the Gitea API (plain curl, no extra CLI; the token stays in the header and is never echoed):
-  `curl -fsS -X POST -H "Authorization: token $GITEA_TOKEN" -H "Content-Type: application/json" -d @.git/news-pr-payload.json "$GITEA_URL/api/v1/repos/hermes/quizzy/pulls"`
-  From the response, keep `number` and `html_url`. If the call fails, print the response body (it does not contain the token) and abort: "PR creation via the Gitea API failed."
+- Create the PR against GitHub: `gh pr create --repo erwangranger/quizzy --base main --head news/DATE --title "chore(questions): new current-events questions (DATE)" --body-file .git/news-pr-body.md`. Keep the PR URL that `gh` prints. If the call fails, print its error output and abort: "PR creation via gh failed." Never enable auto-merge on the PR; a human merges it.
 
 ## 7. Clean up
 - `git switch -` to return to the branch you started on. Final message: the PR URL, the counts per language and the dropped count.

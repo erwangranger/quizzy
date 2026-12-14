@@ -76,19 +76,13 @@ The site deploys to GitHub Pages automatically on every push to `main`.
 
 ## Remotes
 
-Two copies of this repo are kept in step by hand (they are not automatic mirrors):
+GitHub (`origin`, `erwangranger/quizzy`) is the only remote. It holds `main`, tags, release-please, the GitHub Pages deploy, and every PR (news and course-material batches included).
 
-| Remote | Host | Role |
-| --- | --- | --- |
-| `origin` | GitHub (`erwangranger/quizzy`) | Release line: `main`, tags, release-please, GitHub Pages deploy. |
-| `gitea` | Gitea (`hermes/quizzy` on the instance in `GITEA_URL`) | Working line: where the weekly news and course-material PRs land and get auto-merged on green CI. |
+Work goes through branches and pull requests. Nothing is merged by automation: PRs are never auto-merged, and auto-merge is never enabled. A human merges after review.
 
 ```bash
-git remote add gitea "$GITEA_URL/hermes/quizzy.git"   # once, if gitea isn't already configured
-git fetch origin && git fetch gitea
+git fetch origin
 ```
-
-The two `main`s descend from the Gitea history, not from the squashed GitHub import. The shared commit graph runs up to `3dc4eb2` (the merge base). Both `main`s carry the Gitea-merged code changes (the PR #120 About fix reached GitHub via cherry-pick, keeping the Gitea PR number in the changelog). What differs is release artifacts and process: GitHub `main` additionally carries the squashed `Import/gitea main (#34)` commit as a redundant merge parent, the release-please line (0.8.0+, tag `quizzy-v0.8.0`) and the README/remotes documentation; Gitea `main` lacks those. Neither `main` fast-forwards onto the other. Before syncing, compare `git log origin/main..gitea/main` and `git log gitea/main..origin/main` to see what is missing on each side. Cherry-pick or merge by change; never replay one history onto the other.
 
 ## Custom question banks
 
@@ -117,8 +111,8 @@ A Claude Code Desktop scheduled task on the owner's laptop writes about 10 Engli
 
 **One-time setup**
 
-1. On the Gitea instance, create an access token with the **write:repository** scope (Settings → Applications → Generate New Token) and note the instance base URL (for example `http://gitea.example:3000`).
-2. Make sure the environment the scheduled task inherits exports both values: `GITEA_URL` (the instance base URL) and `GITEA_TOKEN` (the token). The recipe reads the token from the environment only, never from a file in the repo, and never prints it. Git push access to the Gitea remote (`gitea`) is the second half of the preflight: `git ls-remote --heads gitea` must succeed under the same credentials.
+1. Authenticate the GitHub CLI on the laptop for `github.com` (`gh auth login`), with push and pull-request rights on `erwangranger/quizzy`. The recipe reads the credentials from `gh` (or `GH_TOKEN` in the environment) and never prints them.
+2. Confirm the preflight: `gh auth status` and `git ls-remote --heads origin` must both succeed under the same credentials the scheduled task inherits.
 3. In the Claude desktop app's Code tab, go to **Scheduled** → **New task** → **Set up manually**:
    - Name: `quizzy-news`.
    - Schedule: weekly, Monday 09:00.
