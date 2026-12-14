@@ -1,5 +1,6 @@
 import { defineStore, getActivePinia, type Pinia } from 'pinia'
 import type { Category, Difficulty, Lang, Question } from '../questions/schema'
+import { validateQuestion } from '../questions/schema'
 import {
   countDrawable,
   drawQuestions,
@@ -290,7 +291,11 @@ export function peekSavedGame(): SavedGame | null {
       !data.setup ||
       !Array.isArray(data.playerChoices) ||
       !Array.isArray(data.marks) ||
-      !data.questions.every((q) => Array.isArray(q?.choices))
+      !data.questions.every((q) => Array.isArray(q?.choices)) ||
+      // Shape checks above do not vet question content: a hand-edited or
+      // corrupt question (3 distractors, empty text) would reach the reveal.
+      // Discard the whole save rather than resume a game with a broken item.
+      !data.questions.every((q) => validateQuestion(q).length === 0)
     ) {
       clearSavedGame()
       return null

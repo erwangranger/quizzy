@@ -841,6 +841,27 @@ describe('useGameStore', () => {
       expect(useGameStore().resumeGame()).toBe(false)
     })
 
+    it('discards a save whose question fails validation, not only shape checks (L6)', () => {
+      const store = useGameStore()
+      store.startGame()
+      const good = JSON.parse(storage.get(KEY)!)
+      // Shape-valid (choices is an array, the game is well-formed) but the
+      // question breaks the schema: 3 distractors, not the required 4.
+      const broken = structuredClone(good)
+      broken.questions[1].incorrect_answers = broken.questions[1].incorrect_answers.slice(0, 3)
+      storage.set(KEY, JSON.stringify(broken))
+      expect(peekSavedGame()).toBeNull()
+      expect(storage.has(KEY)).toBe(false)
+
+      // An unplayable question in an otherwise good save is not resumed either.
+      storage.set(
+        KEY,
+        JSON.stringify({ ...good, questions: [{ ...good.questions[0], question: '' }, ...good.questions.slice(1)] }),
+      )
+      expect(peekSavedGame()).toBeNull()
+      expect(storage.has(KEY)).toBe(false)
+    })
+
     it('resumes a save with an unknown setup.lang instead of crashing t()', () => {
       const store = useGameStore()
       store.startGame()

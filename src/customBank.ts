@@ -8,6 +8,7 @@
 // that makes a question playable — exactly 4 incorrect answers, unique ids,
 // explanation rules — is strict: invalid items are dropped and logged, never
 // shipped half-broken.
+import { shallowRef } from 'vue'
 import type { Lang, Question } from './questions/schema'
 import { validateQuestion, type ValidationIssue } from './questions/schema'
 // The bundled pool's id/text index, for the cross-pool uniqueness gate (#44):
@@ -51,6 +52,45 @@ export interface CustomBankResult {
   // null for pasted decks (no filename): the category chip reads plain
   // "Custom", matching inline ?bank= decks
   name: string | null
+  // True for a ?bank= http(s) URL: its host is not the app's own, so the deck
+  // is gated (see gateForBank). Relative and inline decks are false.
+  remote: boolean
+}
+
+// Host of an http(s) URL, or null when it does not parse. Shown in the remote
+// deck gate and beside each Source link of a custom-deck question.
+export function hostOf(url: string): string | null {
+  try {
+    return new URL(url).hostname || null
+  } catch {
+    return null
+  }
+}
+
+// The blocking gate in front of a remote deck (t_fcf9a351): an 'ack' gate names
+// the host the deck came from until the player plays it; an 'error' gate shows
+// why a remote deck failed, and offers only a way out, never a game. Session
+// state: a reload shows the gate again.
+export type BankGate = { kind: 'ack'; host: string } | { kind: 'error'; source: string; errors: string[] }
+
+export const bankGate = shallowRef<BankGate | null>(null)
+
+export function acknowledgeBankGate(): void {
+  bankGate.value = null
+}
+
+// The gate a loaded result calls for, or null when the deck needs none (no
+// ?bank=, or a relative or inline deck). A remote deck with no playable
+// questions gets an error gate even when no error line was recorded, so a
+// failure is never silent.
+export function gateForBank(result: CustomBankResult | null): BankGate | null {
+  if (!result || !result.remote) return null
+  if (result.questions.length > 0) {
+    const host = hostOf(result.source)
+    return host ? { kind: 'ack', host } : { kind: 'error', source: result.source, errors: ['not a valid bank URL'] }
+  }
+  const errors = result.errors.length > 0 ? result.errors : ['deck has no playable questions']
+  return { kind: 'error', source: result.source, errors }
 }
 
 // Label under the "custom" category: the bank's file or URL basename,
@@ -186,10 +226,11 @@ export async function loadCustomBankText(text: string, name: string | null = nul
       errors: [`deck is not valid JSON: ${(e as Error).message}`],
       source,
       name: name ? bankLabel(name) : null,
+      remote: false,
     }
   }
   const normalized = normalizeCustomBank(data, await bundledPoolIndexLoaded())
-  return { ...normalized, source, name: name ? bankLabel(name) : null }
+  return { ...normalized, source, name: name ? bankLabel(name) : null, remote: false }
 }
 
 // Streams the response body as text, bailing out once more than maxBytes have
@@ -252,9 +293,18 @@ export async function loadCustomBankParam(href: string = window.location.href): 
   const value = param.trim()
   let data: unknown
   let source: string
-  const fail = (errors: string[]): CustomBankResult => ({ questions: [], errors, source, name: bankLabel(source) })
+  let remote = false
+  const fail = (errors: string[]): CustomBankResult => ({
+    questions: [],
+    errors,
+    source,
+    name: bankLabel(source),
+    remote,
+  })
   if (BANK_URL.test(value)) {
     source = value
+    remote = true
+    if (hostOf(value) === null) return fail([`not a valid bank URL: ${value}`])
     try {
       data = await fetchBankJson(value)
     } catch (e) {
@@ -276,7 +326,7 @@ export async function loadCustomBankParam(href: string = window.location.href): 
     }
   }
   const normalized = normalizeCustomBank(data, await bundledPoolIndexLoaded())
-  return { ...normalized, source, name: bankLabel(source) }
+  return { ...normalized, source, name: bankLabel(source), remote }
 }
 
 // Preset setup for a loaded custom bank: the bank's language, the custom

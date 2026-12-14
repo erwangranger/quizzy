@@ -11,7 +11,7 @@ import './main.scss'
 import './styles/themes.css'
 import './analytics' // side effects only; the binding was unused
 import App from './App.vue'
-import { loadCustomBankParam, setCustomBank, presetSetup } from './customBank'
+import { bankGate, gateForBank, loadCustomBankParam, setCustomBank, presetSetup } from './customBank'
 import { activeLocale, restoreLang, syncDocumentLocale } from './locales'
 import { useGameStore } from './store/store'
 import { revealIconsWhenReady } from './fontGate'
@@ -36,6 +36,9 @@ const lang = restoreLang()
 if (lang !== 'en') useGameStore(pinia).setSetup({ lang })
 
 const bankResult = await loadCustomBankParam()
+// A remote deck is gated before anything plays (BankGate in App.vue): the
+// host must be acknowledged, or the load error shown with no game offered.
+bankGate.value = gateForBank(bankResult)
 if (bankResult && bankResult.questions.length > 0) {
   setCustomBank(bankResult.questions, bankResult.name)
   const preset = presetSetup(bankResult.questions)

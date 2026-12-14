@@ -25,7 +25,9 @@
 
       <!-- Primary page components -->
       <transition name="fade" mode="out-in">
-        <Intro v-if="store.currentView === 'app-intro'" />
+        <!-- A remote ?bank= deck is gated before any view mounts (t_fcf9a351) -->
+        <BankGate v-if="gateShow" key="bank-gate" />
+        <Intro v-else-if="store.currentView === 'app-intro'" />
         <GameBoard v-else-if="store.currentView === 'app-game-board' && !store.isGameOver" />
       </transition>
 
@@ -44,12 +46,15 @@ import Intro from './components/Intro.vue'
 import { usePwaUpdate } from './composables/usePwaUpdate'
 import UpdatePrompt from './components/UpdatePrompt.vue'
 import ConsentBanner from './components/ConsentBanner.vue'
+import BankGate from './components/BankGate.vue'
+import { bankGate } from './customBank'
 import { useGameStore } from './store/store'
 import { t } from './locales'
 import { analytics } from './analytics'
-import { watch } from 'vue'
+import { computed, watch } from 'vue'
 
 const store = useGameStore()
+const gateShow = computed(() => bankGate.value !== null)
 const { promptShow, promptDismiss, updateSW } = usePwaUpdate()
 
 // Virtual page_view per in-app screen transition (intro ↔ game board) and
