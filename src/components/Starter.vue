@@ -165,12 +165,24 @@
       </div>
     </div>
     <!-- Zero-match filter: Start is disabled and this explains why -->
-    <p v-if="!store.hasQuestions" class="no-match" role="status">
+    <!-- The selected language's bank is fetched on demand: Start waits for it,
+         and a failed fetch offers a retry instead of a misleading no-match -->
+    <p v-if="store.bankLoading" class="no-match" role="status">{{ t('starter.bankLoading') }}</p>
+    <p v-else-if="store.bankError" class="no-match" role="alert">
+      {{ t('starter.bankError') }}
+      <button type="button" class="bank-retry" @click="store.loadBank(store.setup.lang)">
+        {{ t('starter.bankRetry') }}
+      </button>
+    </p>
+    <!-- Zero-match filter: Start is disabled and this explains why -->
+    <p v-else-if="!store.hasQuestions" class="no-match" role="status">
       {{ t('starter.noMatch') }}
       <small>{{ t('starter.noMatchHint') }}</small>
     </p>
     <!-- Launch button: clearly differentiated primary action, always last -->
-    <button class="start" :disabled="!store.hasQuestions" @click="startGame">{{ t('starter.start') }}</button>
+    <button class="start" :disabled="!store.hasQuestions || store.bankLoading || store.bankError" @click="startGame">
+      {{ t('starter.start') }}
+    </button>
 
     <!-- Custom banks: the shipped one-click banks plus the bring-your-own
          loader, folded by default below the launch button (owner request) so
@@ -379,7 +391,7 @@ async function onFile(event: Event) {
     if (file.size > BANK_MAX_BYTES) {
       failed(`file is too large (${file.size} bytes; limit ${BANK_MAX_BYTES})`)
     } else {
-      applyDeck(loadCustomBankText(await file.text(), file.name))
+      applyDeck(await loadCustomBankText(await file.text(), file.name))
     }
   } catch (e) {
     failed((e as Error).message)
@@ -388,10 +400,10 @@ async function onFile(event: Event) {
   }
 }
 
-function loadPasted() {
+async function loadPasted() {
   const text = deckText.value.trim()
   if (!text) return
-  applyDeck(loadCustomBankText(text))
+  applyDeck(await loadCustomBankText(text))
 }
 
 // Category multi-select chips carry their live supply count ("Geography (12)"),

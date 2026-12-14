@@ -10,7 +10,7 @@
 import { ref } from 'vue'
 import { customQuizzes } from './shippedBanks'
 import { normalizeCustomBank } from './customBank'
-import { bundledPoolIndex } from './questions/bundled'
+import { bundledPoolIndexLoaded } from './questions/bundled'
 
 // file -> playable question count; null while unknown (not yet fetched, or
 // the fetch/parse failed). Reactive so chip labels re-render as counts land.
@@ -38,7 +38,9 @@ export function bankCountLabel(name: string, file: string): string {
 export async function loadBankCounts(): Promise<void> {
   if (requested) return
   requested = true
-  const pool = bundledPoolIndex()
+  // Counts must match what a click loads, and that check runs against every
+  // bundled language, so wait for both banks before normalizing.
+  const pool = await bundledPoolIndexLoaded()
   await Promise.all(
     customQuizzes.map(async (quiz) => {
       counts.value[quiz.file] = null

@@ -2,7 +2,7 @@
   <div id="about-panel" class="about-panel">
     <!-- Version line stays flush against its tag: a leading newline would render as a space. -->
     <!-- prettier-ignore -->
-    <p class="version">v{{ version }} · {{ t('about.contentUpdated', { date: contentDate }) }}<template v-if="newsHorizonDate"> · {{ t('about.newsHorizon', { date: newsHorizonDate }) }}</template> · {{ t('about.questionCount', { n: bankSize }) }}</p>
+    <p class="version">v{{ version }} · {{ t('about.contentUpdated', { date: contentDate }) }}<template v-if="newsHorizonDate"> · {{ t('about.newsHorizon', { date: newsHorizonDate }) }}</template><template v-if="bankSize !== null"> · {{ t('about.questionCount', { n: bankSize }) }}</template></p>
     <ul class="links">
       <li>
         <a href="https://github.com/erwangranger/quizzy" target="_blank" rel="noopener noreferrer" class="link-light">{{
@@ -60,28 +60,44 @@
 declare const __APP_VERSION__: string
 declare const __CONTENT_DATE__: string
 
-import { computed } from 'vue'
+import { computed, onMounted, ref } from 'vue'
 import { t, activeLocale } from '../locales'
 import { useGameStore } from '../store/store'
 import { SCHEMES, applyScheme, loadScheme } from '../theme'
-import { bundledQuestions, newsHorizon } from '../questions/bundled'
+import { bundledQuestions, loadAllBundledBanks, newsHorizon } from '../questions/bundled'
 
 const store = useGameStore()
 const version = __APP_VERSION__
 const contentDate = __CONTENT_DATE__
 
 // The default bank's true size, straight from the bundled pool (the same
-// reviewed, in-date set drawQuestions plays) at render time. Never hardcoded:
-// adding or removing questions changes this number on the next build.
-const bankSize = bundledQuestions().length
+// reviewed, in-date set drawQuestions plays). The count covers both languages,
+// so opening About fetches the bank the active language does not hold yet; the
+// segment stays hidden until both are in and the count is real, never a number
+// computed from a partial pool. Never hardcoded: adding or removing questions
+// changes this number on the next build.
+const bankSize = ref<number | null>(null)
+onMounted(async () => {
+  try {
+    await loadAllBundledBanks()
+    bankSize.value = bundledQuestions().length
+    store.noteBankChanged()
+  } catch (e) {
+    console.warn(`About: question counts unavailable: ${(e as Error).message}`)
+  }
+})
 
 // News horizon (#148): the as_of of the newest shipped news question, per
 // language. newsHorizon reads the raw reviewed pool (stale items included),
 // so the segment ages when coverage ages instead of freezing at the
 // staleness cutoff. Computed over activeLocale so the line re-renders in
 // the active language on switch, like every other t() segment; hidden
-// entirely for a language with no news questions.
-const newsHorizonDate = computed(() => newsHorizon(activeLocale.value))
+// entirely for a language with no news questions. bankEpoch is read so the
+// line recomputes once the banks it reads have loaded.
+const newsHorizonDate = computed(() => {
+  void store.bankEpoch
+  return newsHorizon(activeLocale.value)
+})
 
 // Color scheme picker (issue #23): the value comes from the data-attribute
 // the pre-paint script set, so the select always shows the active scheme.

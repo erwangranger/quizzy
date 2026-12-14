@@ -6,7 +6,7 @@
 // return value. The real data path (disk max as_of) is pinned in
 // questions/bundled.test.ts.
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
-import { enableAutoUnmount, mount } from '@vue/test-utils'
+import { enableAutoUnmount, flushPromises, mount } from '@vue/test-utils'
 import { nextTick } from 'vue'
 import { createPinia, setActivePinia } from 'pinia'
 import About from './components/About.vue'
@@ -31,8 +31,10 @@ describe('About news horizon segment (#148)', () => {
     horizonState.value = '2026-12-11'
   })
 
-  it('renders the segment in en between the content date and the question count', () => {
+  it('renders the segment in en between the content date and the question count', async () => {
     const wrapper = mount(About)
+    // The question count appears once About has loaded both banks.
+    await flushPromises()
     const line = wrapper.find('.version').text()
     expect(line).toContain('questions updated')
     expect(line).toContain('news through 2026-12-11')
@@ -53,9 +55,10 @@ describe('About news horizon segment (#148)', () => {
     expect(line).toContain('questions mises à jour le')
   })
 
-  it('hides the segment when the language has no news horizon', () => {
+  it('hides the segment when the language has no news horizon', async () => {
     horizonState.value = null
     const wrapper = mount(About)
+    await flushPromises()
     const line = wrapper.find('.version').text()
     expect(line).not.toContain('news through')
     // The rest of the meta line survives intact: version, content date, count

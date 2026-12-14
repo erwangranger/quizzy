@@ -44,6 +44,12 @@ if (bankResult && bankResult.questions.length > 0) {
   console.warn(`Custom bank failed to load (${bankResult.source}): ${bankResult.errors.join('; ')}`)
 }
 
+// Mount only once the selected language's question bank is in memory: the
+// first Starter render must already see its pool. A failed fetch does not
+// block the app; the Starter shows the error with a retry.
+const store = useGameStore(pinia)
+await store.loadBank(store.setup.lang)
+
 // A11y (UX review F2): <html lang> and the tab title follow the active locale
 // from boot on — screen readers switch pronunciation rules on lang, so a
 // French session must never keep lang="en". immediate applies the boot locale

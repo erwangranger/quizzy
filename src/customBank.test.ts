@@ -439,9 +439,9 @@ describe('custom-bank collisions with the bundled pool (#44)', () => {
     expect(questions).toHaveLength(2)
   })
 
-  it('loadCustomBankText feeds the bundled pool in: colliding items are dropped with an error line', () => {
+  it('loadCustomBankText feeds the bundled pool in: colliding items are dropped with an error line', async () => {
     const bundled = loadAllQuestions()[0]
-    const result = loadCustomBankText(
+    const result = await loadCustomBankText(
       JSON.stringify([
         bankQuestion({ id: bundled.id }),
         bankQuestion({ id: 'own-0001', question: 'Entirely fresh ask?' }),

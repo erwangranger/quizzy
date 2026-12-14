@@ -8,7 +8,7 @@
 // that state (tapping All, deselecting the last picked category, switching
 // language) lands visibly on it.
 import { afterEach, beforeEach, describe, expect, it } from 'vitest'
-import { enableAutoUnmount, mount, type DOMWrapper, type VueWrapper } from '@vue/test-utils'
+import { enableAutoUnmount, flushPromises, mount, type DOMWrapper, type VueWrapper } from '@vue/test-utils'
 import { createPinia, setActivePinia } from 'pinia'
 import Starter from './components/Starter.vue'
 import { useGameStore } from './store/store'
@@ -177,6 +177,7 @@ describe('Starter All categories chip', () => {
     ])
     await wrapper.find('textarea').setValue(deck)
     await wrapper.find('button.custom-load').trigger('click')
+    await flushPromises()
 
     expect(store.setup.categories).toEqual(['custom'])
     expect(allChip(wrapper).classes()).not.toContain('on')
