@@ -1,0 +1,22 @@
+{
+  "_comment": "DRAFT, needs owner approval. Exact hostnames only (no substring or suffix matching). Used by scripts/bank_scan.mjs to raise an advisory HOST-NOT-ALLOWLISTED flag on question source_url values. Sources: outlets and primary sources named in .claude/commands/news-questions.md (section 3) and Wikipedia, which the question-crafting skill names as the default source. Adding a host here is a reviewed change; see docs/REVIEWER-CHECKLIST.md.",
+  "hosts": [
+    "en.wikipedia.org",
+    "fr.wikipedia.org",
+    "www.reuters.com",
+    "apnews.com",
+    "www.bbc.com",
+    "www.bbc.co.uk",
+    "www.cbc.ca",
+    "ici.radio-canada.ca",
+    "www.theguardian.com",
+    "www.lemonde.fr",
+    "www.npr.org",
+    "www.nasa.gov",
+    "science.nasa.gov",
+    "www.esa.int",
+    "www.nature.com",
+    "www.nobelprize.org",
+    "www.unesco.org"
+  ]
+}

@@ -129,7 +129,7 @@ Runs only fire while the app is open and the Mac is awake. A run missed in the l
 
 **Reviewing a PR**
 
-1. Check each question against its source link. Edit wording in the pending files, and set `reviewed: true` on the ones to keep.
+1. Check each question against its source link (checklist: [`docs/REVIEWER-CHECKLIST.md`](docs/REVIEWER-CHECKLIST.md); `node scripts/bank_scan.mjs .` flags non-allowlisted source hosts). Edit wording in the pending files, and set `reviewed: true` on the ones to keep.
 2. `npm run promote:pending`: reviewed questions move into their shipped bank (`questions/recent-news.json` / `questions/fr-recent-news.json` for news, `questions/course-materials_en.json` / `questions/course-materials_fr.json` for course material, `questions/general-knowledge_en.json` / `questions/general-knowledge_fr.json` for the nine general-knowledge categories). The run validates the post-promotion state in memory before writing anything, and a pending file is deleted only once every question in it was promoted; questions still awaiting review stay behind in the file. A reviewed question whose category and language have no shipped bank aborts the run with a non-zero exit and changes nothing.
 3. Commit and merge. Unreviewed questions never ship. News questions older than 18 months drop out of play automatically.
 

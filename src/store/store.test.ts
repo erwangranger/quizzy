@@ -444,13 +444,13 @@ describe('useGameStore', () => {
       categories: ['geography', 'history', 'science', 'arts-literature', 'entertainment', 'sports-leisure'],
     })
     store.startGame()
-    // Difficulty 1 and 2 questions exist in the sample pool
-    const easy = store.questions.findIndex((q) => q.difficulty === 1)
-    const hard = store.questions.findIndex((q) => q.difficulty === 2)
-    expect(easy).toBeGreaterThanOrEqual(0)
-    expect(hard).toBeGreaterThanOrEqual(0)
-    store.score(0, store.questions[easy].difficulty)
-    store.score(1, store.questions[hard].difficulty)
+    // The draw is random, so a 12-question game is not guaranteed to contain
+    // both difficulty 1 and 2 (that assumption made this test flaky). Pin one
+    // of each on the first two drawn questions instead.
+    store.questions[0] = { ...store.questions[0], difficulty: 1 }
+    store.questions[1] = { ...store.questions[1], difficulty: 2 }
+    store.score(0, store.questions[0].difficulty!)
+    store.score(1, store.questions[1].difficulty!)
     expect(store.players[0].score.total).toBe(1)
     expect(store.players[1].score.total).toBe(2)
   })
