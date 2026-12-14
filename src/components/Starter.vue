@@ -53,7 +53,7 @@
     </div>
 
     <!-- Multiplayer: quizmaster vs pass-and-play (segmented, 2+ players only) -->
-    <div class="seg-row" v-if="store.setup.players >= 2">
+    <div v-if="store.setup.players >= 2" class="seg-row">
       <span class="seg-label">{{ t('starter.mode') }}</span>
       <div class="seg" role="group" :aria-label="t('starter.mode')">
         <button
@@ -95,7 +95,7 @@
     </div>
 
     <!-- Quizmaster open-answer toggle -->
-    <label class="toggle" v-if="store.mode === 'quizmaster'">
+    <label v-if="store.mode === 'quizmaster'" class="toggle">
       <input
         type="checkbox"
         :checked="store.setup.hideChoices"

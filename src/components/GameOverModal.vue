@@ -31,8 +31,8 @@
               </span>
               — {{ t('gameover.correct', { correct: correctCount(entry.player), total: store.answeredTotal }) }}
             </h2>
-            <ul class="breakdown" v-if="breakdownText(entry.player).length > 0">
-              <li v-for="(line, i) in breakdownText(entry.player)" :key="i">{{ line }}</li>
+            <ul v-if="breakdownText(entry.player).length > 0" class="breakdown">
+              <li v-for="(line, j) in breakdownText(entry.player)" :key="j">{{ line }}</li>
             </ul>
           </li>
         </ol>

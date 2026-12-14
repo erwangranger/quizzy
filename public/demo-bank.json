@@ -1,27 +1,42 @@
 [
   {
+    "id": "demo-0001",
     "question": "What is the capital of France?",
     "correct_answer": "Paris",
-    "incorrect_answers": ["London", "Berlin", "Madrid", "The one with the baguette tower"]
+    "incorrect_answers": ["London", "Berlin", "Madrid", "The one with the baguette tower"],
+    "explanation": "Paris has been the seat of French government for centuries and hosts the national institutions. Its historic centre sits on the Seine.",
+    "source_url": "https://en.wikipedia.org/wiki/Paris"
   },
   {
+    "id": "demo-0002",
     "question": "What is 2 + 2?",
     "correct_answer": "4",
-    "incorrect_answers": ["3", "5", "22", "Eleven, if you ask nicely"]
+    "incorrect_answers": ["3", "5", "22", "Eleven, if you ask nicely"],
+    "explanation": "Adding two and two gives four, the first sum most people learn to count. Addition is the basic operation of arithmetic.",
+    "source_url": "https://en.wikipedia.org/wiki/Addition"
   },
   {
+    "id": "demo-0003",
     "question": "Which animal says moo?",
     "correct_answer": "Cow",
-    "incorrect_answers": ["Dog", "Cat", "Duck", "The one reading over your shoulder"]
+    "incorrect_answers": ["Dog", "Cat", "Duck", "The one reading over your shoulder"],
+    "explanation": "Cattle make a low, long call called lowing, used to keep in touch with the herd and their calves. Dogs, cats and ducks make different sounds.",
+    "source_url": "https://en.wikipedia.org/wiki/Cattle"
   },
   {
+    "id": "demo-0004",
     "question": "How many days are in a week?",
     "correct_answer": "7",
-    "incorrect_answers": ["5", "10", "12", "Depends how rough the Monday was"]
+    "incorrect_answers": ["5", "10", "12", "Depends how rough the Monday was"],
+    "explanation": "The seven-day week goes back to ancient Babylonian astronomy, where seven days matched the visible celestial bodies. The system spread through much of the world from there.",
+    "source_url": "https://en.wikipedia.org/wiki/Week"
   },
   {
+    "id": "demo-0005",
     "question": "What colour is a ripe banana?",
     "correct_answer": "Yellow",
-    "incorrect_answers": ["Blue", "Purple", "Polka dot", "Beige, but confident"]
+    "incorrect_answers": ["Blue", "Purple", "Polka dot", "Beige, but confident"],
+    "explanation": "As bananas ripen, chlorophyll breaks down and the yellow pigments underneath show through. Brown spots appear as ripening continues.",
+    "source_url": "https://en.wikipedia.org/wiki/Banana"
   }
 ]

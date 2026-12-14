@@ -17,7 +17,7 @@
     "test": "vitest run --config config/vite.config.ts",
     "test:e2e": "playwright test --config config/playwright.config.ts",
     "test:scripts": "node --test scripts/*.test.mjs",
-    "lint": "eslint --config config/eslint.config.js .",
+    "lint": "eslint --config config/eslint.config.js --max-warnings 0 .",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "promote:pending": "node scripts/promote-pending.mjs",
