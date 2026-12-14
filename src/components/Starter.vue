@@ -369,6 +369,7 @@ async function loadShippedBank(file: string) {
       errors: ['bank fetch failed: no bank parameter'],
       source: file,
       name: bankLabel(file),
+      remote: false,
     },
   )
 }
@@ -386,7 +387,7 @@ async function onFile(event: Event) {
   }
   if (!file) return
   const failed = (message: string) =>
-    applyDeck({ questions: [], errors: [message], source: file.name, name: bankLabel(file.name) })
+    applyDeck({ questions: [], errors: [message], source: file.name, name: bankLabel(file.name), remote: false })
   try {
     if (file.size > BANK_MAX_BYTES) {
       failed(`file is too large (${file.size} bytes; limit ${BANK_MAX_BYTES})`)

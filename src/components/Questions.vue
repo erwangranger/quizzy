@@ -79,6 +79,8 @@
             class="source-link"
             >{{ t('reveal.source') }}</a
           >
+          <!-- Custom decks may link anywhere: name the link's host beside it (t_fcf9a351) -->
+          <span v-if="sourceHost" class="source-host">{{ sourceHost }}</span>
           <p v-for="(player, i) in store.players" :key="i" class="sr-only">
             <strong>{{ player.name }}</strong>:
             {{ t('gameover.points', { points: player.score.total + store.pendingPoints(i) }) }}
@@ -153,11 +155,18 @@
 import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
 import { t, categoryLabel, activeLocale } from '../locales'
 import { useGameStore, type Choice } from '../store/store'
+import { hostOf } from '../customBank'
 import { buildQuestionReport, clipboardText } from '../questionReport'
 
 const store = useGameStore()
 
 const currentQuestion = computed(() => store.questions[store.round])
+// Host of the Source link on a custom-deck question; null for built-in
+// questions, which keep their existing Source link unchanged.
+const sourceHost = computed(() => {
+  const q = currentQuestion.value
+  return q && q.category === 'custom' && q.source_url ? hostOf(q.source_url) : null
+})
 const choices = computed(() => currentQuestion.value?.choices ?? [])
 
 // Quizmaster open-answer play hides the choices until the reveal; otherwise
@@ -500,6 +509,14 @@ div {
   font-size: 0.75em;
   color: var(--c-label);
   margin-top: 0.15em;
+}
+
+.source-host {
+  display: inline-block;
+  margin-left: 0.25em;
+  font-size: 0.85em;
+  opacity: 0.8;
+  word-break: break-all;
 }
 
 .source-link {

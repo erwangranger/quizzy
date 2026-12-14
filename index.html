@@ -3,6 +3,10 @@
 
 <head>
   <meta charset="utf-8">
+  <!-- The sha256 hash pins the inline bootstrap script below. Editing that script
+       changes its hash: update this policy too (src/csp.test.ts recomputes it and
+       fails CI until the two match). ?bank= remote fetches need connect-src https:. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-VXYv9OuRv8g9sqf/orUhFcWh0G/2dLTJJPxl+fu6Gjo=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src 'self' https://*.google-analytics.com https://www.googletagmanager.com https:; img-src 'self' data: https://www.googletagmanager.com">
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <meta name="description" content="A single or multiplayer (local) quiz game.">
   <meta name="theme-color" content="#1187d6">
