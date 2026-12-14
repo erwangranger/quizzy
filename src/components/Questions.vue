@@ -17,7 +17,7 @@
     <h2 :lang="currentQuestion.lang">{{ currentQuestion.question }}</h2>
     <ul v-if="choicesVisible" :class="{ revealed: store.revealed }">
       <li v-for="(choice, i) in choices" :key="i">
-        <button @click="answer(choice)" :disabled="store.isPaused" :class="choice.classes">
+        <button :disabled="store.isPaused" :class="choice.classes" @click="answer(choice)">
           <span class="letter">{{ choice.letter }}</span>
           <span class="choice-text">{{ choice.text }}</span>
           <!-- Verdict marks + player names at the reveal (scheme 3):
@@ -38,7 +38,7 @@
               </svg>
             </span>
             <span class="stack">
-              <span v-for="(player, i) in pickers(choice)" :key="i" class="ptag" :class="choice.answer ? 'ok' : null">{{
+              <span v-for="(player, j) in pickers(choice)" :key="j" class="ptag" :class="choice.answer ? 'ok' : null">{{
                 player.name
               }}</span>
             </span>

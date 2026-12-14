@@ -1,9 +1,9 @@
 <template>
   <div>
     <div
-      class="droplet-container"
       v-for="(player, p) in store.players"
       :key="p"
+      class="droplet-container"
       :class="store.players.length > 1 ? 'multi' : 'single'"
     >
       <!-- Row label: with the roster cap lifted to 8 quizmaster teams, a
@@ -11,7 +11,7 @@
            marks pills and the tally carry names; this strip must too).
            Solo keeps no label: one row, nothing to tell apart. -->
       <span v-if="store.players.length > 1" class="who">{{ player.name }}</span>
-      <i class="droplet" v-for="(drop, i) in quantity" :key="i" :class="player.score.history[i]"></i>
+      <i v-for="(drop, i) in quantity" :key="i" class="droplet" :class="player.score.history[i]"></i>
     </div>
   </div>
 </template>

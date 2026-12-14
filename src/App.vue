@@ -9,8 +9,8 @@
       @click="store.aboutToggle()"
     >
       <transition name="fade" mode="out-in">
-        <i class="material-icons icon-menu" v-if="!store.aboutShow" key="menu" aria-hidden="true">menu</i>
-        <i class="material-icons icon-close" v-else key="close" aria-hidden="true">close</i>
+        <i v-if="!store.aboutShow" key="menu" class="material-icons icon-menu" aria-hidden="true">menu</i>
+        <i v-else key="close" class="material-icons icon-close" aria-hidden="true">close</i>
       </transition>
     </button>
 

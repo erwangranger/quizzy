@@ -182,6 +182,16 @@ function seededShuffle<T>(items: T[], seedText: string): T[] {
 }
 const LETTERS = ['A', 'B', 'C', 'D', 'E'] as const
 
+// Pending end-of-animation timer for starPowerOn. Kept outside reactive state
+// so a re-trigger or resetGame can cancel it instead of leaking it.
+let starPowerTimer: ReturnType<typeof setTimeout> | null = null
+function clearStarPowerTimer() {
+  if (starPowerTimer !== null) {
+    clearTimeout(starPowerTimer)
+    starPowerTimer = null
+  }
+}
+
 // One drawn bank question → the game's shape: choices shuffled with the
 // seeded Fisher-Yates (seed on the id) so the correct answer keeps its
 // letter across players, devices and locales. Shared by the game draw and
@@ -775,12 +785,16 @@ export const useGameStore = defineStore('game', {
       // modal's New Game discards storage separately via discardNight).
       this.night = null
       this.nightEnded = null
+      clearStarPowerTimer()
+      this.starPower = false
       clearSavedGame()
       this.releaseWakeLock()
     },
     starPowerOn() {
+      clearStarPowerTimer()
       this.starPower = true
-      setTimeout(() => {
+      starPowerTimer = setTimeout(() => {
+        starPowerTimer = null
         this.starPower = false
       }, 1600)
     },

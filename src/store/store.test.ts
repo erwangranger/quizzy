@@ -22,6 +22,56 @@ Object.defineProperty(window, 'localStorage', {
   },
 })
 
+describe('starPowerOn timer', () => {
+  beforeEach(() => {
+    storage.clear()
+    setCustomBank([])
+    setActivePinia(createPinia())
+    vi.useFakeTimers()
+  })
+
+  afterEach(() => {
+    vi.useRealTimers()
+  })
+
+  it('stays lit for the full 1600ms after a single trigger', () => {
+    const store = useGameStore()
+    store.starPowerOn()
+    expect(store.starPower).toBe(true)
+    vi.advanceTimersByTime(1599)
+    expect(store.starPower).toBe(true)
+    vi.advanceTimersByTime(1)
+    expect(store.starPower).toBe(false)
+  })
+
+  it('a second trigger restarts the 1600ms window instead of ending early', () => {
+    const store = useGameStore()
+    store.starPowerOn()
+    vi.advanceTimersByTime(1000)
+    store.starPowerOn()
+    // The first timer would have fired at t=1600; it must have been cleared.
+    vi.advanceTimersByTime(1000)
+    expect(store.starPower).toBe(true)
+    vi.advanceTimersByTime(600)
+    expect(store.starPower).toBe(false)
+    expect(vi.getTimerCount()).toBe(0)
+  })
+
+  it('resetGame mid-animation clears the timer and the overlay', () => {
+    const store = useGameStore()
+    store.starPowerOn()
+    vi.advanceTimersByTime(500)
+    store.resetGame()
+    expect(store.starPower).toBe(false)
+    expect(vi.getTimerCount()).toBe(0)
+    // Re-triggering after a reset still works normally.
+    store.starPowerOn()
+    expect(store.starPower).toBe(true)
+    vi.advanceTimersByTime(1600)
+    expect(store.starPower).toBe(false)
+  })
+})
+
 describe('useGameStore', () => {
   beforeEach(() => {
     storage.clear()

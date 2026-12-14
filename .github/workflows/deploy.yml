@@ -51,7 +51,7 @@ jobs:
 
       # Lint and formatting gate: any ESLint error or unformatted file fails
       # this job (and so blocks the build lane), per the exit codes of the
-      # two commands. Warnings from lint do not fail the job.
+      # two commands. The lint script runs with --max-warnings 0, so warnings fail the job too.
       - name: Lint and format check
         run: |
           npm run lint
