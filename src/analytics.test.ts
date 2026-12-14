@@ -59,9 +59,10 @@ describe('analytics', () => {
   })
 
   it('emits exactly the documented event names and param keys', async () => {
-    const { analytics, EVENTS, PARAMS } = await freshAnalytics({
+    const { analytics, consent, EVENTS, PARAMS } = await freshAnalytics({
       VITE_GA_MEASUREMENT_ID: 'G-TEST-ID',
     })
+    consent.grant() // analytics is opt-in: send only after an Accept
 
     analytics.gameStart('solo', 1, 10)
     analytics.gameResume('quizmaster', 2, 3)
@@ -124,7 +125,8 @@ describe('analytics', () => {
   })
 
   it('clamps over-long custom-bank question ids to the GA4 100-char value limit (#51)', async () => {
-    const { analytics, PARAMS } = await freshAnalytics({ VITE_GA_MEASUREMENT_ID: 'G-TEST-ID' })
+    const { analytics, consent, PARAMS } = await freshAnalytics({ VITE_GA_MEASUREMENT_ID: 'G-TEST-ID' })
+    consent.grant()
 
     // Two long ids that share their first 100+ characters: naive GA4
     // truncation would collapse them onto one bucket.
@@ -146,11 +148,123 @@ describe('analytics', () => {
   })
 
   it('injects the gtag bootstrap exactly once per page load', async () => {
-    const { analytics } = await freshAnalytics({ VITE_GA_MEASUREMENT_ID: 'G-TEST-ID' })
+    const { analytics, consent } = await freshAnalytics({ VITE_GA_MEASUREMENT_ID: 'G-TEST-ID' })
+    consent.grant()
 
     analytics.gameStart('solo', 1, 10)
     analytics.questionShown('geo-0001', 'geography')
 
     expect(document.querySelectorAll('script[src*="googletagmanager"]')).toHaveLength(1)
+  })
+})
+
+// Opt-in consent (decision 2026-12-14, option B). Nothing loads or sends
+// until an explicit Accept; a Decline keeps it off for good.
+describe('analytics consent (opt-in)', () => {
+  beforeEach(() => {
+    ;(window as GtagWindow).dataLayer = []
+    window.localStorage.clear()
+  })
+
+  afterEach(() => {
+    window.localStorage.clear()
+    vi.unstubAllEnvs()
+    vi.resetModules()
+    document.querySelectorAll('script[src*="googletagmanager"]').forEach((s) => s.remove())
+  })
+
+  it('loads nothing and sends nothing before any choice is made', async () => {
+    const { analytics, consent } = await freshAnalytics({ VITE_GA_MEASUREMENT_ID: 'G-TEST-ID' })
+
+    analytics.gameStart('solo', 1, 10)
+    analytics.pageView('app-game-board')
+    analytics.questionShown('geo-0001', 'geography')
+
+    expect(eventCalls()).toHaveLength(0)
+    expect(document.querySelector('script[src*="googletagmanager"]')).toBeNull()
+    expect(consent.needed()).toBe(true)
+  })
+
+  it('stays off after Decline, across later game starts and a fresh load', async () => {
+    const first = await freshAnalytics({ VITE_GA_MEASUREMENT_ID: 'G-TEST-ID' })
+    first.consent.deny()
+    first.analytics.gameStart('solo', 1, 10)
+    first.analytics.questionAnswered('geo-0001', true, 'solo', 1)
+
+    expect(eventCalls()).toHaveLength(0)
+    expect(document.querySelector('script[src*="googletagmanager"]')).toBeNull()
+    expect(window.localStorage.getItem('quizzy.analytics-consent')).toBe('denied')
+    expect(first.consent.needed()).toBe(false)
+
+    // Reload: the stored Decline still holds, so the banner stays hidden.
+    const reloaded = await freshAnalytics({ VITE_GA_MEASUREMENT_ID: 'G-TEST-ID' })
+    reloaded.analytics.gameStart('solo', 1, 10)
+    expect(eventCalls()).toHaveLength(0)
+    expect(document.querySelector('script[src*="googletagmanager"]')).toBeNull()
+    expect(reloaded.consent.needed()).toBe(false)
+  })
+
+  it('loads gtag on Accept and sends events from then on', async () => {
+    const { analytics, consent, EVENTS } = await freshAnalytics({ VITE_GA_MEASUREMENT_ID: 'G-TEST-ID' })
+
+    consent.grant()
+    expect(document.querySelectorAll('script[src*="googletagmanager"]')).toHaveLength(1)
+    expect(window.localStorage.getItem('quizzy.analytics-consent')).toBe('granted')
+    expect(consent.needed()).toBe(false)
+
+    analytics.gameStart('solo', 1, 10)
+    expect(eventCalls()).toHaveLength(1) // gtag 'config' is not an event entry
+    expect(eventCalls()[0][1]).toBe(EVENTS.gameStart)
+  })
+
+  it('an Accept survives a reload and loads gtag on the next game start', async () => {
+    const first = await freshAnalytics({ VITE_GA_MEASUREMENT_ID: 'G-TEST-ID' })
+    first.consent.grant()
+    document.querySelectorAll('script[src*="googletagmanager"]').forEach((s) => s.remove())
+
+    const reloaded = await freshAnalytics({ VITE_GA_MEASUREMENT_ID: 'G-TEST-ID' })
+    expect(reloaded.consent.needed()).toBe(false)
+    reloaded.analytics.gameStart('solo', 1, 10)
+    expect(document.querySelectorAll('script[src*="googletagmanager"]')).toHaveLength(1)
+  })
+
+  it('stops sending as soon as the visitor declines, without a reload', async () => {
+    const { analytics, consent } = await freshAnalytics({ VITE_GA_MEASUREMENT_ID: 'G-TEST-ID' })
+    consent.grant()
+    analytics.gameStart('solo', 1, 10)
+    const sentBefore = eventCalls().length
+
+    consent.deny()
+    analytics.questionShown('geo-0001', 'geography')
+    expect(eventCalls()).toHaveLength(sentBefore)
+  })
+
+  it('never asks and never loads without a measurement ID', async () => {
+    const { analytics, consent } = await freshAnalytics()
+
+    expect(consent.needed()).toBe(false)
+    consent.grant()
+    analytics.gameStart('solo', 1, 10)
+    expect(document.querySelector('script[src*="googletagmanager"]')).toBeNull()
+    expect(eventCalls()).toHaveLength(0)
+  })
+
+  it('still records a choice when localStorage is unavailable (session fallback)', async () => {
+    const { analytics, consent } = await freshAnalytics({ VITE_GA_MEASUREMENT_ID: 'G-TEST-ID' })
+    const setItem = vi.spyOn(Storage.prototype, 'setItem').mockImplementation(() => {
+      throw new Error('quota')
+    })
+    const getItem = vi.spyOn(Storage.prototype, 'getItem').mockImplementation(() => {
+      throw new Error('denied')
+    })
+    try {
+      consent.grant()
+      analytics.gameStart('solo', 1, 10)
+      expect(eventCalls().length).toBeGreaterThan(0)
+      expect(consent.needed()).toBe(false)
+    } finally {
+      setItem.mockRestore()
+      getItem.mockRestore()
+    }
   })
 })

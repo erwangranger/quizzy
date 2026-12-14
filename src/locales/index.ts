@@ -141,6 +141,11 @@ export const en = {
   'message.10': 'Holy snikes!! A perfect score! Excellent work.',
   'update.prompt': 'New version available — tap to refresh',
   'update.refresh': 'Refresh',
+  'consent.label': 'Analytics consent',
+  'consent.text':
+    'Quizzy uses Google Analytics to count games and questions. It loads only if you accept; declining keeps it off.',
+  'consent.accept': 'Accept',
+  'consent.decline': 'Decline',
 } as const
 
 export const fr: Record<keyof typeof en, string> = {
@@ -282,6 +287,11 @@ export const fr: Record<keyof typeof en, string> = {
   'message.10': 'Saperlipopette !! Un score parfait ! Excellent travail.',
   'update.prompt': 'Nouvelle version disponible — actualisez',
   'update.refresh': 'Actualiser',
+  'consent.label': 'Consentement aux statistiques',
+  'consent.text':
+    'Quizzy utilise Google Analytics pour compter les parties et les questions. Il ne se charge que si vous acceptez; si vous refusez, il reste désactivé.',
+  'consent.accept': 'Accepter',
+  'consent.decline': 'Refuser',
 }
 
 const messages: Record<Locale, Record<keyof typeof en, string>> = { en, fr }

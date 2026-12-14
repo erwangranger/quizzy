@@ -32,6 +32,7 @@
       <GameOverModal v-if="store.isGameOver" />
     </main>
     <UpdatePrompt v-if="promptShow" @dismiss="promptDismiss" @refresh="onRefresh" />
+    <ConsentBanner />
   </div>
 </template>
 
@@ -42,6 +43,7 @@ import GameOverModal from './components/GameOverModal.vue'
 import Intro from './components/Intro.vue'
 import { usePwaUpdate } from './composables/usePwaUpdate'
 import UpdatePrompt from './components/UpdatePrompt.vue'
+import ConsentBanner from './components/ConsentBanner.vue'
 import { useGameStore } from './store/store'
 import { t } from './locales'
 import { analytics } from './analytics'
