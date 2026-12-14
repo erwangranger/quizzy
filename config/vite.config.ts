@@ -111,7 +111,11 @@ export default defineConfig({
   test: {
     environment: 'jsdom',
     include: ['src/**/*.{test,spec}.ts'],
-    // Preloads the question banks (they load over fetch, not as imports).
-    setupFiles: ['src/test-setup-banks.ts'],
+    // vmThreads keeps per-file isolation but builds jsdom once per worker
+    // instead of once per file (jsdom setup was ~48-55% of tracked time).
+    pool: 'vmThreads',
+    // Seeds Math.random for every test file (see src/test-setup.ts), then
+    // preloads the question banks (they load over fetch, not as imports).
+    setupFiles: ['src/test-setup.ts', 'src/test-setup-banks.ts'],
   },
 })
