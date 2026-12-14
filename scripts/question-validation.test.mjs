@@ -421,14 +421,72 @@ test('launcher gate: source-exempt banks contribute texts but not ids', () => {
   const dir = makeLauncherSandbox({
     launched: ["{ name: 'Logic', file: 'logic-bank_en.json' }"],
     banks: {
-      'logic-bank_en.json': [question('musi-0001', poolQuestion.question, { source_url: null })],
+      'logic-bank_en.json': [question('musi-0001', poolQuestion.question, { source_url: null, origin: 'original' })],
     },
   })
   const r = runLauncherGate(dir, { seenIds, seenTexts })
   assert.equal(r.launcherBanks, 1)
   assert.equal(r.errors.length, 1, r.errors.join('; '))
   assert.match(r.errors[0], /duplicate question text \(also musi-0001\)/)
-  assert.ok(r.logs.some((l) => l.includes('(source_url exempt)')))
+  assert.ok(r.logs.some((l) => l.includes('(ids exempt)')))
+})
+
+test('launcher gate: logic banks are not source-exempt; unmarked items fail', () => {
+  const dir = makeLauncherSandbox({
+    launched: ["{ name: 'Logic', file: 'logic-bank_en.json' }"],
+    banks: {
+      'logic-bank_en.json': [
+        question('logic-0001', 'Which card must be turned over to test the rule?', { source_url: null }),
+      ],
+    },
+  })
+  const r = runLauncherGate(dir)
+  assert.equal(r.errors.length, 1, r.errors.join('; '))
+  assert.match(
+    r.errors[0],
+    /logic-bank_en\.json \[logic-0001\]: source_url must be an absolute http\(s\) URL, got null/,
+  )
+})
+
+test('launcher gate: an item with origin "original" and no source_url passes', () => {
+  const dir = makeLauncherSandbox({
+    launched: ["{ name: 'Test bank', file: 'test-bank.json' }"],
+    banks: {
+      'test-bank.json': [
+        question('musi-0001', 'Which river flows through Vienna?', { origin: 'original', source_url: null }),
+      ],
+    },
+  })
+  const r = runLauncherGate(dir)
+  assert.equal(r.launcherQuestions, 1)
+  assert.equal(r.errors.length, 0, r.errors.join('; '))
+})
+
+test('launcher gate: an item with neither origin "original" nor source_url fails', () => {
+  const dir = makeLauncherSandbox({
+    launched: ["{ name: 'Test bank', file: 'test-bank.json' }"],
+    banks: {
+      'test-bank.json': [
+        question('musi-0001', 'Which river flows through Vienna?', { origin: 'human', source_url: null }),
+      ],
+    },
+  })
+  const r = runLauncherGate(dir)
+  assert.equal(r.errors.length, 1, r.errors.join('; '))
+  assert.match(r.errors[0], /test-bank\.json \[musi-0001\]: source_url must be an absolute http\(s\) URL, got null/)
+})
+
+test('launcher gate: an item with a source_url passes', () => {
+  const dir = makeLauncherSandbox({
+    launched: ["{ name: 'Test bank', file: 'test-bank.json' }"],
+    banks: {
+      'test-bank.json': [
+        question('musi-0001', 'Which river flows through Vienna?', { source_url: 'https://example.com/vienna' }),
+      ],
+    },
+  })
+  const r = runLauncherGate(dir)
+  assert.equal(r.errors.length, 0, r.errors.join('; '))
 })
 
 test('launcher gate: fully-exempt banks are skipped without field gating', () => {

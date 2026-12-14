@@ -400,9 +400,11 @@ export function gateLauncherBanks({ seenIds, seenTexts, fail, log }) {
     ['demo-bank.json', 'demos mechanics, not content'],
     ['sample-bank.json', 'demos mechanics, not content'],
   ])
+  // ID-exempt only: the source_url gate is per item for every bank (an item
+  // needs an http(s) source_url or origin "original"), so no file is skipped.
   const SOURCE_EXEMPT = new Map([
-    ['logic-bank_en.json', 'self-contained reasoning puzzles, nothing to cite'],
-    ['logic-bank_fr.json', 'self-contained reasoning puzzles, nothing to cite'],
+    ['logic-bank_en.json', 'logic ids are not checked against the question pool'],
+    ['logic-bank_fr.json', 'logic ids are not checked against the question pool'],
   ])
 
   const jsonFiles = (dir) =>
@@ -465,7 +467,9 @@ export function gateLauncherBanks({ seenIds, seenTexts, fail, log }) {
             fail(file, id, 'options must be single-line (no newlines)')
           if (![1, 2, 3].includes(q.difficulty))
             fail(file, id, `difficulty must be 1, 2 or 3, got ${JSON.stringify(q.difficulty)}`)
-          if (!SOURCE_EXEMPT.has(file) && (typeof q.source_url !== 'string' || !/^https?:\/\//.test(q.source_url))) {
+          // origin: 'original' is the explicit marker for items with no external source.
+          const hasSourceUrl = typeof q.source_url === 'string' && /^https?:\/\//.test(q.source_url)
+          if (!hasSourceUrl && q.origin !== 'original') {
             fail(file, id, `source_url must be an absolute http(s) URL, got ${JSON.stringify(q.source_url ?? null)}`)
           }
           if (typeof q.question === 'string') {
@@ -478,9 +482,7 @@ export function gateLauncherBanks({ seenIds, seenTexts, fail, log }) {
             else seenIds.set(q.id, file)
           }
         })
-        log(
-          `Launcher bank ${file}: gated ${data.length} question(s)${SOURCE_EXEMPT.has(file) ? ' (source_url exempt)' : ''}`,
-        )
+        log(`Launcher bank ${file}: gated ${data.length} question(s)${SOURCE_EXEMPT.has(file) ? ' (ids exempt)' : ''}`)
       }
       for (const f of jsonFiles(PUBLIC_DIR)) {
         const base = f.split('/').pop()
