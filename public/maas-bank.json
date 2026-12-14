@@ -8,7 +8,7 @@
       "A load balancer spreading inference traffic across clusters",
       "A sentient Envoy filter that approves requests on vibes"
     ],
-    "explanation": "MaaS fronts model serving with a single gateway: Authorino validates sk-oai-* API keys and Limitador enforces subscription rate limits before requests reach KServe/vLLM models or proxied external APIs. It trains nothing and it is not a chat UI.",
+    "explanation": "MaaS fronts model serving with a single gateway: Authorino enforces the auth policy and calls maas-api to validate sk-oai-* API keys, and Limitador enforces subscription rate limits before requests reach KServe/vLLM models or proxied external APIs. It trains nothing and it is not a chat UI.",
     "source_url": "https://rh-aiservices-bu.github.io/CAI-Field-Manual-MaaS/maas/reference/architecture/",
     "difficulty": 2
   },
@@ -148,7 +148,7 @@
     "incorrect_answers": [
       "Limitador, before counting your tokens",
       "The vLLM pod serving the model",
-      "PostgreSQL, by matching your key hash",
+      "PostgreSQL, which stores the key's hash and subscription binding",
       "The janitor, on the way out"
     ],
     "explanation": "Authorino intercepts each request via the model's MaaSAuthPolicy and calls the maas-api validate endpoint. Limitador only enforces the rate limits after the key checks out.",
