@@ -7,6 +7,7 @@ import {
   getCategories,
   resetSeenQuestions,
 } from '../questions/questionBank'
+import { loadBundledBank } from '../questions/bundled'
 import { analytics } from '../analytics'
 import { setLocale, t, restoreLang } from '../locales'
 import { clearNightStorage, recordGame, type NightSession } from '../night'
@@ -118,7 +119,16 @@ interface State {
   // bank lives outside pinia's reactivity, so derived getters that read it
   // (categories) need a reactive nudge to recompute.
   bankEpoch: number
+  // A language's question bank is being fetched (Start waits on it), or the
+  // latest fetch failed (the Starter offers a retry).
+  bankLoading: boolean
+  bankError: boolean
 }
+
+// Counts bank loads so only the most recent one owns the loading flags: a
+// switch to another language while a fetch is in flight must not clear the
+// flag the newer fetch still needs.
+let bankRequest = 0
 
 // Roster caps. MAX_PLAYERS is the overall cap and applies to quizmaster
 // games: a hosted quiz night runs up to 8 teams that answer on paper, so the
@@ -354,6 +364,8 @@ export const useGameStore = defineStore('game', {
     nightEnded: null, // frozen standings after End Night, for the crowning view
     tieBreak: null,
     bankEpoch: 0,
+    bankLoading: false,
+    bankError: false,
   }),
   getters: {
     // Solo when exactly one player is on the roster; the mode follows the
@@ -426,6 +438,23 @@ export const useGameStore = defineStore('game', {
     noteBankChanged() {
       this.bankEpoch += 1
     },
+    // Fetches one language's question bank (memoized: a loaded language
+    // returns at once) and recomputes the bank-derived getters. Failures set
+    // bankError instead of throwing, so the Starter can offer a retry.
+    async loadBank(lang: Lang): Promise<void> {
+      const request = ++bankRequest
+      this.bankLoading = true
+      this.bankError = false
+      try {
+        await loadBundledBank(lang)
+      } catch (e) {
+        console.warn(`question bank (${lang}) failed to load: ${(e as Error).message}`)
+        if (request === bankRequest) this.bankError = true
+      } finally {
+        if (request === bankRequest) this.bankLoading = false
+        this.noteBankChanged()
+      }
+    },
     // Points the current round will add for one player, so the reveal screen
     // can show the score including the answer just given. Scoring itself
     // still happens in next(), since quizmaster marks stay editable until then.
@@ -449,8 +478,12 @@ export const useGameStore = defineStore('game', {
     },
     setSetup(payload: Partial<GameSetup>) {
       const playersChanged = payload.players !== undefined && payload.players !== this.setup.players
+      const langChanged = payload.lang !== undefined && payload.lang !== this.setup.lang
       Object.assign(this.setup, payload)
       if (payload.lang) setLocale(payload.lang)
+      // A new language brings its question bank in (only that language's files
+      // are fetched). Start waits on bankLoading until it lands.
+      if (langChanged && payload.lang) void this.loadBank(payload.lang)
       if (playersChanged) {
         const count = this.setup.players
         // Mode follows the player count: one player is solo, two or more

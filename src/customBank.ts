@@ -12,7 +12,7 @@ import type { Lang, Question } from './questions/schema'
 import { validateQuestion, type ValidationIssue } from './questions/schema'
 // The bundled pool's id/text index, for the cross-pool uniqueness gate (#44):
 // a bank item colliding with a bundled question is dropped with an error line.
-import { bundledPoolIndex, poolCollision, type PoolIndex } from './questions/bundled'
+import { bundledPoolIndexLoaded, poolCollision, type PoolIndex } from './questions/bundled'
 
 export const BANK_PARAM = 'bank'
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/
@@ -175,7 +175,7 @@ export function normalizeCustomBank(input: unknown, pool?: PoolIndex): { questio
 // normalization failures come back as errors, never thrown — an invalid deck
 // must never blank the Starter. Pasted decks carry no filename, so their
 // category label reads plain "Custom"; uploaded ones are named after the file.
-export function loadCustomBankText(text: string, name: string | null = null): CustomBankResult {
+export async function loadCustomBankText(text: string, name: string | null = null): Promise<CustomBankResult> {
   const source = name ?? 'pasted deck'
   let data: unknown
   try {
@@ -188,7 +188,7 @@ export function loadCustomBankText(text: string, name: string | null = null): Cu
       name: name ? bankLabel(name) : null,
     }
   }
-  const normalized = normalizeCustomBank(data, bundledPoolIndex())
+  const normalized = normalizeCustomBank(data, await bundledPoolIndexLoaded())
   return { ...normalized, source, name: name ? bankLabel(name) : null }
 }
 
@@ -275,7 +275,7 @@ export async function loadCustomBankParam(href: string = window.location.href): 
       return fail(['inline bank is not valid base64url JSON'])
     }
   }
-  const normalized = normalizeCustomBank(data, bundledPoolIndex())
+  const normalized = normalizeCustomBank(data, await bundledPoolIndexLoaded())
   return { ...normalized, source, name: bankLabel(source) }
 }
 

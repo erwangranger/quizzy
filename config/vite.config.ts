@@ -111,5 +111,7 @@ export default defineConfig({
   test: {
     environment: 'jsdom',
     include: ['src/**/*.{test,spec}.ts'],
+    // Preloads the question banks (they load over fetch, not as imports).
+    setupFiles: ['src/test-setup-banks.ts'],
   },
 })

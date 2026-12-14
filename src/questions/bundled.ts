@@ -1,13 +1,100 @@
 import type { Lang, Question } from './schema'
 import { validateQuestion } from './schema'
 
-// Question bank built at compile time from questions/*.json via Vite glob
-// import. Only reviewed questions make it into the build, so unreviewed
-// generated questions can live in the repo without shipping to players.
+// Question banks are shipped as hashed JSON assets (Vite `?url`), not as JS
+// modules. Each bank is fetched by language on demand (loadBundledBank) and
+// parsed with JSON.parse, so the bank data stays out of the main JS chunk
+// that every visit parses. The service worker precaches every bank file
+// (workbox globPatterns include json), so offline play keeps both languages.
+// Only reviewed questions make it into the build, so unreviewed generated
+// questions can live in the repo without shipping to players.
 // The pool lives in its own module so both consumers can import it without a
 // cycle: questionBank merges it into the play pool, and the custom-bank
 // loader (customBank.ts) drops bank items colliding with it (#44).
-const modules = import.meta.glob('/questions/*.json', { eager: true }) as Record<string, { default: unknown[] }>
+const bankUrls = import.meta.glob('/questions/*.json', { query: '?url', import: 'default', eager: true }) as Record<
+  string,
+  string
+>
+
+// The language each shipped bank file holds. Loading is per language, so this
+// table decides what a language switch fetches. questions.test.ts fails when a
+// file in questions/ is missing here, and when an item's lang disagrees with
+// the file that holds it.
+export const BANK_LANG: Record<string, Lang> = {
+  'general-knowledge_en.json': 'en',
+  'general-knowledge_fr.json': 'fr',
+  'recent-news.json': 'en',
+  'fr-recent-news.json': 'fr',
+  'course-materials_fr.json': 'fr',
+}
+
+// Raw items of each fetched bank file, keyed by its glob path. Validation runs
+// when the derived views are built, so an invalid item is dropped and logged
+// exactly as before.
+const loadedFiles = new Map<string, unknown[]>()
+// One in-flight load per language: concurrent callers share it. A failed load
+// clears its entry, so the next call retries.
+const inFlight = new Map<Lang, Promise<void>>()
+
+function fileOf(path: string): string {
+  return path.split('/').pop() ?? path
+}
+
+function pathsFor(lang: Lang): string[] {
+  return Object.keys(bankUrls)
+    .filter((path) => BANK_LANG[fileOf(path)] === lang)
+    .sort()
+}
+
+// True once every bank file for the language is in memory.
+export function isBundledBankLoaded(lang: Lang): boolean {
+  return pathsFor(lang).every((path) => loadedFiles.has(path))
+}
+
+async function fetchBankFile(path: string): Promise<void> {
+  if (loadedFiles.has(path)) return
+  const res = await fetch(bankUrls[path])
+  if (!res.ok) throw new Error(`question bank ${fileOf(path)} failed to load (HTTP ${res.status})`)
+  const data: unknown = await res.json()
+  if (!Array.isArray(data)) throw new Error(`question bank ${fileOf(path)} is not an array`)
+  loadedFiles.set(path, data)
+}
+
+// Loads every bank file of one language. Resolves once they are all in memory;
+// rejects with the first failure, leaving the language unloaded so a retry
+// fetches again.
+export function loadBundledBank(lang: Lang): Promise<void> {
+  if (isBundledBankLoaded(lang)) return Promise.resolve()
+  const pending = inFlight.get(lang)
+  if (pending) return pending
+  const load = Promise.all(pathsFor(lang).map(fetchBankFile))
+    .then(() => {
+      invalidateViews()
+    })
+    .finally(() => {
+      inFlight.delete(lang)
+    })
+  inFlight.set(lang, load)
+  return load
+}
+
+export function loadAllBundledBanks(): Promise<void> {
+  return Promise.all((['en', 'fr'] as Lang[]).map(loadBundledBank)).then(() => undefined)
+}
+
+// Loaded files in path order: the derived pool keeps one order regardless of
+// which language arrived first.
+function loadedEntries(): [string, unknown[]][] {
+  return [...loadedFiles.entries()].sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
+}
+
+// Drops every memoized view: a newly loaded bank changes what they hold.
+function invalidateViews(): void {
+  cachedPool = null
+  cachedIndex = null
+  cachedRawPool = null
+  cachedHorizons = null
+}
 
 // Recent news stops being recent: news questions whose as_of is older than
 // this many months are left out of play. Override with VITE_NEWS_MAX_AGE_MONTHS.
@@ -44,9 +131,9 @@ let cachedIndex: PoolIndex | null = null
 export function bundledQuestions(): Question[] {
   if (cachedPool) return cachedPool
   const valid: Question[] = []
-  for (const [path, mod] of Object.entries(modules)) {
+  for (const [path, items] of loadedEntries()) {
     const file = path.split('/').pop() ?? path
-    for (const item of mod.default) {
+    for (const item of items) {
       const issues = validateQuestion(item)
       if (issues.length > 0) {
         console.warn(`questions/${file}: dropping invalid question [${issues[0].id}]: ${issues[0].message}`)
@@ -67,6 +154,19 @@ export function bundledPoolIndex(pool: Question[] = bundledQuestions()): PoolInd
   if (pool !== cachedPool) return buildPoolIndex(pool)
   if (cachedIndex === null) cachedIndex = buildPoolIndex(pool)
   return cachedIndex
+}
+
+// The index for collision checks against every language. It loads any bank not
+// yet in memory first, so a custom bank is never checked against a partial
+// pool. If a bank fetch fails the index stays partial; the draw-time gate in
+// loadAllQuestions still drops a colliding item, so the invariant holds.
+export async function bundledPoolIndexLoaded(): Promise<PoolIndex> {
+  try {
+    await loadAllBundledBanks()
+  } catch (e) {
+    console.warn(`question banks not fully loaded: ${(e as Error).message}`)
+  }
+  return bundledPoolIndex()
 }
 
 function buildPoolIndex(pool: Question[]): PoolIndex {
@@ -104,9 +204,9 @@ let cachedHorizons: Partial<Record<Lang, string | null>> | null = null
 function rawBundledPool(): Question[] {
   if (cachedRawPool) return cachedRawPool
   const valid: Question[] = []
-  for (const [path, mod] of Object.entries(modules)) {
+  for (const [path, items] of loadedEntries()) {
     const file = path.split('/').pop() ?? path
-    for (const item of mod.default) {
+    for (const item of items) {
       const issues = validateQuestion(item)
       if (issues.length > 0) {
         console.warn(`questions/${file}: dropping invalid question [${issues[0].id}]: ${issues[0].message}`)

@@ -7,7 +7,7 @@
 // switch, a custom-bank load (the bankEpoch reactivity path), and a
 // language switch.
 import { afterEach, beforeEach, describe, expect, it } from 'vitest'
-import { enableAutoUnmount, mount } from '@vue/test-utils'
+import { enableAutoUnmount, flushPromises, mount } from '@vue/test-utils'
 import { createPinia, setActivePinia } from 'pinia'
 import Starter from './components/Starter.vue'
 import { useGameStore } from './store/store'
@@ -139,6 +139,7 @@ describe('Starter category chip counts', () => {
     ])
     await wrapper.find('textarea').setValue(deck)
     await wrapper.find('button.custom-load').trigger('click')
+    await flushPromises()
 
     // The custom chip appears with the loaded bank's real count, and the
     // bundled chips are still counted from the same pool.

@@ -107,6 +107,7 @@ describe('Starter custom deck loader', () => {
 
     await wrapper.find('textarea').setValue(validDeck)
     await wrapper.find('button.custom-load').trigger('click')
+    await flushPromises()
 
     const status = wrapper.find('.custom-status')
     expect(status.classes()).toContain('ok')
@@ -146,6 +147,7 @@ describe('Starter custom deck loader', () => {
 
     await wrapper.find('textarea').setValue(validDeck)
     await wrapper.find('button.custom-load').trigger('click')
+    await flushPromises()
 
     expect(chipTexts(wrapper)).toContain('Custom (2)')
   })
@@ -157,6 +159,7 @@ describe('Starter custom deck loader', () => {
 
     await wrapper.find('textarea').setValue('{not json')
     await wrapper.find('button.custom-load').trigger('click')
+    await flushPromises()
 
     const status = wrapper.find('.custom-status')
     expect(status.classes()).toContain('bad')
@@ -172,6 +175,7 @@ describe('Starter custom deck loader', () => {
 
     await wrapper.find('textarea').setValue('{"question": "lone object"}')
     await wrapper.find('button.custom-load').trigger('click')
+    await flushPromises()
 
     expect(wrapper.find('.custom-status').classes()).toContain('bad')
     expect(wrapper.find('.custom-errors').text()).toContain('must be an array')
@@ -185,6 +189,7 @@ describe('Starter custom deck loader', () => {
 
     await wrapper.find('textarea').setValue(deck)
     await wrapper.find('button.custom-load').trigger('click')
+    await flushPromises()
 
     expect(wrapper.find('.custom-status').classes()).toContain('ok')
     expect(wrapper.find('.custom-status').text()).toBe(customLoadedStatus(1))
@@ -200,6 +205,7 @@ describe('Starter custom deck loader', () => {
 
     await wrapper.find('textarea').setValue('[]')
     await wrapper.find('button.custom-load').trigger('click')
+    await flushPromises()
 
     const status = wrapper.find('.custom-status')
     // The truthful count, not the generic "No questions loaded"
@@ -215,10 +221,12 @@ describe('Starter custom deck loader', () => {
 
     await wrapper.find('textarea').setValue(validDeck)
     await wrapper.find('button.custom-load').trigger('click')
+    await flushPromises()
     expect(getCustomBank()).toHaveLength(2)
 
     await wrapper.find('textarea').setValue('[not json]')
     await wrapper.find('button.custom-load').trigger('click')
+    await flushPromises()
 
     expect(wrapper.find('.custom-status').classes()).toContain('bad')
     expect(getCustomBank()).toHaveLength(0)
@@ -253,11 +261,13 @@ describe('Starter custom deck loader', () => {
     ])
     await wrapper.find('textarea').setValue(frDeck)
     await wrapper.find('button.custom-load').trigger('click')
+    await flushPromises()
     expect(store.setup.lang).toBe('fr')
     expect(store.setup.count).toBe(2) // deck preset applied
 
     await wrapper.find('textarea').setValue('[not json]')
     await wrapper.find('button.custom-load').trigger('click')
+    await flushPromises()
 
     // The old cleanup only reset categories, leaving lang 'fr' and count 2
     // in place; the full pre-deck setup must come back.
@@ -526,6 +536,7 @@ describe('Starter shipped-bank section', () => {
 
     await wrapper.find('textarea').setValue(validDeck)
     await wrapper.find('button.custom-load').trigger('click')
+    await flushPromises()
     expect(getCustomBank()).toHaveLength(2)
 
     const original = installFetch(() => Promise.resolve(new Response('nope', { status: 404 })))

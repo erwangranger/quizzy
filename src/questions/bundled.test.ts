@@ -72,20 +72,26 @@ describe('bundled pool memoization (#135)', () => {
     expect(poolCollision(q, bundledPoolIndex())).toBe('id')
   })
 
-  it('validates the full bank once, never again until reset', () => {
-    bundledQuestions()
+  it('validates the full bank once, never again until reset', async () => {
+    // The vitest setup preloads the banks through bundled.ts before this file's
+    // schema mock applies, so this test takes a fresh module graph: the mocked
+    // validator is then the one the bank's validation calls.
+    vi.resetModules()
+    const fresh = await import('./bundled')
+    await fresh.loadAllBundledBanks()
+    fresh.bundledQuestions()
     const afterFirst = validateCalls.n
     // One full-bank validation minimum; every shipped question went through
     // the validator exactly on this first build.
     expect(afterFirst).toBeGreaterThanOrEqual(1300)
     // The exact loop the finding calls out: reactive getter, chip counts,
     // draws, sanitize — dozens of loadAllQuestions() rounds per session.
-    for (let i = 0; i < 50; i++) bundledQuestions()
+    for (let i = 0; i < 50; i++) fresh.bundledQuestions()
     expect(validateCalls.n).toBe(afterFirst)
     // The reset valve must actually re-validate (the cache is a cache, not
     // a frozen module).
-    resetBundledPool()
-    bundledQuestions()
+    fresh.resetBundledPool()
+    fresh.bundledQuestions()
     expect(validateCalls.n).toBeGreaterThan(afterFirst)
   })
 })
