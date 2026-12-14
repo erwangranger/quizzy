@@ -31,7 +31,7 @@
       "Legion of Honour",
       "The Order of the DeLorean"
     ],
-    "explanation": "Fox, born in Edmonton and raised in Vancouver, has been one of the most visible funders of Parkinson's research since going public with his diagnosis. The Companion rank is the highest level of the Order of Canada, and the ceremony took place at Rideau Hall.",
+    "explanation": "Fox, born in Edmonton and raised in Burnaby, near Vancouver, has been one of the most visible funders of Parkinson's research since going public with his diagnosis. The Companion rank is the highest level of the Order of Canada, and the ceremony took place at Rideau Hall.",
     "source_url": "https://www.lapresse.ca/actualites/national/2026-10-02/acteur-et-militant-contre-la-maladie-de-parkinson/michael-j-fox-est-promu-au-sein-de-l-ordre-du-canada.php",
     "as_of": "2026-10-02",
     "origin": "claude",
@@ -1010,7 +1010,7 @@
     "lang": "en",
     "category": "recent-news",
     "difficulty": 3,
-    "question": "In September 2026, the LUX-ZEPLIN experiment reported the most compelling hint of dark matter yet: a single particle event recorded in a tank of which liquid element, buried under a South Dakota gold mine?",
+    "question": "In September 2026, the LUX-ZEPLIN experiment reported what Berkeley Lab called the most compelling hint of dark matter the experiment has reported to date: a single particle event recorded in a tank of which liquid element, buried under a South Dakota gold mine?",
     "correct_answer": "Xenon",
     "incorrect_answers": [
       "Argon",
@@ -1018,7 +1018,7 @@
       "Krypton",
       "Liquid suspense"
     ],
-    "explanation": "The detector holds 10 tons of ultrapure liquid xenon nearly a mile underground. One unexplained event had only about a 0.5 percent chance of coming from known backgrounds, below the 5-sigma threshold needed to claim a discovery.",
+    "explanation": "The detector holds about 10 tonnes of ultrapure liquid xenon in total (7 tonnes active, plus 2 tonnes in the skin veto), nearly a mile underground. One unexplained event had only about a 0.5 percent chance of coming from known backgrounds, below the 5-sigma threshold needed to claim a discovery.",
     "source_url": "https://www.brown.edu/news/2026-09-01/lz-dark-matter-results",
     "as_of": "2026-09-01",
     "origin": "claude",
