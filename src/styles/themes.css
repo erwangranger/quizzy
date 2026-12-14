@@ -9,11 +9,14 @@
            --c-reveal, --c-on-surface on --c-surface, --c-on-signal on
            --c-correct and --c-incorrect, --c-on-accent on --c-btn-accent,
            --c-accent-strong on --c-surface
+  - 4.5:1  small metadata text (--c-label: category, difficulty, reveal
+           label, as-of, flag lead/sent) on --c-panel AND --c-reveal; the
+           0.75-0.8em labels are not large text, so they get the full 4.5
   - 4.5:1  functional text on the page gradient must ride the --c-shade
            backing (seg labels, the instructions blurb); asserted against
            the shade composited over EACH gradient stop
   - 3.0:1  large text on the bare page gradient (the h1 header, 2em/900:
-           WCAG large-text threshold) and metadata --c-accent on --c-panel
+           WCAG large-text threshold)
   - 3.0:1  focus indicator compound: for every theme x surface, at least one
            of --c-focus / --c-focus-edge clears 3:1 vs the surface, and
            --c-focus vs --c-focus-edge clears 3:1 (the :focus-visible ring
@@ -36,6 +39,7 @@
     --c-surface: #ffffff;
     --c-on-surface: #0277BD;
     --c-accent: #8FD9FF; /* accent-colored text on dark surfaces */
+    --c-label: #f5fcff; /* small metadata text: >= 4.5 on --c-panel and --c-reveal */
     --c-btn-accent: #4FC3F7; /* interactive accent backgrounds and borders */
     --c-on-accent: #063A5C;
     --c-focus: #063A5C; /* focus ring stroke, WCAG 1.4.11 compound (see header) */
@@ -62,6 +66,7 @@
     --c-surface: #e8eef9;
     --c-on-surface: #14263f;
     --c-accent: #7cc7ff;
+    --c-label: #7cc7ff; /* small metadata text: >= 4.5 on --c-panel and --c-reveal */
     --c-btn-accent: #7cc7ff;
     --c-on-accent: #0b2239;
     --c-focus: #0b2239; /* focus ring stroke, WCAG 1.4.11 compound (see header) */
@@ -88,6 +93,7 @@
     --c-surface: #ffffff;
     --c-on-surface: #000000;
     --c-accent: #ffeb3b;
+    --c-label: #ffeb3b; /* small metadata text: >= 4.5 on --c-panel and --c-reveal */
     --c-btn-accent: #ffeb3b;
     --c-on-accent: #000000;
     --c-focus: #000000; /* focus ring stroke, WCAG 1.4.11 compound (see header) */
@@ -114,6 +120,7 @@
     --c-surface: #f0f9ff;
     --c-on-surface: #0c4a6e;
     --c-accent: #a5f3fc;
+    --c-label: #c8f6fd; /* small metadata text: >= 4.5 on --c-panel and --c-reveal */
     --c-btn-accent: #67e8f9;
     --c-on-accent: #083344;
     --c-focus: #083344; /* focus ring stroke, WCAG 1.4.11 compound (see header) */
@@ -140,6 +147,7 @@
     --c-surface: #fff7ed;
     --c-on-surface: #7c2d12;
     --c-accent: #fdba74;
+    --c-label: #fdc68b; /* small metadata text: >= 4.5 on --c-panel and --c-reveal */
     --c-btn-accent: #fdba74;
     --c-on-accent: #431407;
     --c-focus: #431407; /* focus ring stroke, WCAG 1.4.11 compound (see header) */
@@ -166,6 +174,7 @@
     --c-surface: #f5f3ff;
     --c-on-surface: #4c1d95;
     --c-accent: #d8b4fe;
+    --c-label: #e0c6fe; /* small metadata text: >= 4.5 on --c-panel and --c-reveal */
     --c-btn-accent: #c4b5fd;
     --c-on-accent: #2e1065;
     --c-focus: #2e1065; /* focus ring stroke, WCAG 1.4.11 compound (see header) */

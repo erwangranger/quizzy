@@ -363,7 +363,7 @@ div {
   font-size: 1.17em;
   font-weight: bold;
   margin: 1em 0;
-  color: var(--c-accent);
+  color: var(--c-label);
 }
 
 .difficulty {
@@ -378,15 +378,15 @@ div {
   margin-left: 0.5em;
 
   &[data-level='1'] {
-    color: var(--c-accent);
+    color: var(--c-label);
   }
 
   &[data-level='2'] {
-    color: var(--c-accent);
+    color: var(--c-label);
   }
 
   &[data-level='3'] {
-    color: var(--c-accent);
+    color: var(--c-label);
   }
 }
 
@@ -412,7 +412,7 @@ div {
   letter-spacing: 0.08em;
   text-transform: uppercase;
   margin: 1em 0 0.25em;
-  color: var(--c-accent);
+  color: var(--c-label);
 }
 
 // Flag this question: quiet action below the Source link. The .reveal scoped
@@ -429,7 +429,7 @@ div {
 .flag-lead {
   font-size: 0.8em;
   margin: 0.5em 0 0.25em;
-  color: var(--c-accent);
+  color: var(--c-label);
 }
 
 .flag {
@@ -441,7 +441,8 @@ div {
   border: 0;
   border-radius: 0;
   color: var(--c-ink);
-  opacity: 0.6;
+  // Full opacity: the old 0.6 dim put the label below 4.5:1 on --c-reveal
+  opacity: 1;
   font-size: 0.7em;
   font-family: 'Quicksand', sans-serif;
   // Tap-target pass (issue #86): measured 85x24; the 44px box-sizing strip
@@ -490,14 +491,14 @@ div {
 .flag-sent,
 .flag-copied {
   font-size: 0.75em;
-  color: var(--c-accent);
+  color: var(--c-label);
   margin: 0.5em 0 0;
 }
 
 .as-of-badge {
   display: block;
   font-size: 0.75em;
-  color: var(--c-accent);
+  color: var(--c-label);
   margin-top: 0.15em;
 }
 
@@ -864,7 +865,8 @@ button.correct {
   border: 0;
   border-radius: 0;
   color: var(--c-ink);
-  opacity: 0.75;
+  // Full opacity: the old 0.75 dim put the label below 4.5:1 on --c-panel
+  opacity: 1;
   font-size: 0.85em;
   font-family: 'Quicksand', sans-serif;
   // Tap-target pass (issue #86): height was already 44 but Skip measured

@@ -2,10 +2,13 @@
 // 1. Contrast: the six shipped palettes in src/styles/_themes.scss are parsed
 //    and every WCAG pair is asserted programmatically — nothing about the
 //    schemes is eyeballed. Policy: 4.5 for functional text on solid surfaces,
-//    3.0 for large/metadata text (ink on the page gradient, accent on panel),
+//    3.0 for large text (ink on the page gradient), 4.5 for small metadata text,
 //    1.2 for graphic separation, and correct-vs-incorrect must separate by
 //    ratio >= 1.5, luminance gap >= .12 and hue gap >= 30deg (the
 //    colorblind-safe axis; the marks also differ by drawn icon).
+//    Small metadata text (--c-label, 0.75-0.8em, never large text) is 4.5 on
+//    BOTH the panel and the reveal card (WCAG 1.4.3, live axe on main).
+//    Only the large header text (ink on the bare gradient) keeps the 3.0 floor.
 // 2. Component: the About picker switches the root data-scheme live and
 //    persists to localStorage; an unknown stored value falls back to default.
 //    index.html is guarded so the pre-paint script and SCHEME_KEY stay in
@@ -113,6 +116,7 @@ const REQUIRED_TOKENS = [
   '--c-surface',
   '--c-on-surface',
   '--c-accent',
+  '--c-label',
   '--c-btn-accent',
   '--c-on-accent',
   '--c-focus',
@@ -188,8 +192,9 @@ describe('shipped scheme palettes', () => {
         expect(ratio(t['--c-on-signal'], t['--c-incorrect'])).toBeGreaterThanOrEqual(4.5)
         expect(ratio(t['--c-on-accent'], t['--c-btn-accent'])).toBeGreaterThanOrEqual(4.5)
         expect(ratio(t['--c-accent-strong'], t['--c-surface'])).toBeGreaterThanOrEqual(4.5)
-        // large/metadata text: 3.0
-        expect(ratio(t['--c-accent'], t['--c-panel'])).toBeGreaterThanOrEqual(3.0)
+        // small metadata text (--c-label, 0.75-0.8em): 4.5 on both surfaces it sits on
+        expect(ratio(t['--c-label'], t['--c-panel']), 'label on panel').toBeGreaterThanOrEqual(4.5)
+        expect(ratio(t['--c-label'], t['--c-reveal']), 'label on reveal').toBeGreaterThanOrEqual(4.5)
       })
 
       it('keeps large header text readable on the bare gradient (>= 3.0)', () => {
@@ -346,6 +351,46 @@ describe('toggle label shade backing', () => {
     // gradient, so pin the count and force a conscious test update.
     const spans = [...starter.matchAll(/<span class="toggle-label">/g)].length
     expect(spans, 'toggle label spans carrying the shade-backed class').toBe(2)
+  })
+})
+
+// ---- small metadata text on the question and reveal cards (WCAG 1.4.3) ------
+
+// Category label, difficulty badge, reveal explanation label, as-of badge and
+// the flag lead/sent lines are 0.75-0.8em, so they are not large text and need
+// 4.5:1. They ride --c-label (asserted per scheme above on both the panel and
+// the reveal card). The buttons that sit on those cards (Skip, Main Menu, Flag)
+// must keep full ink: a dimming opacity drops them under 4.5 on their own.
+// These guards pin the component to that token so a regression fails CI.
+
+describe('small metadata text on the question and reveal cards (WCAG 1.4.3)', () => {
+  const questions = readFileSync(resolve(process.cwd(), 'src/components/Questions.vue'), 'utf8')
+
+  const LABEL_RULES: Array<[string, RegExp]> = [
+    ['.category-label', /^\.category-label \{/m],
+    ['.difficulty', /^\.difficulty \{/m],
+    ['.reveal-explanation-label', /^\.reveal-explanation-label \{/m],
+    ['.as-of-badge', /^\.as-of-badge \{/m],
+    ['.flag-lead', /^\.flag-lead \{/m],
+    ['.flag-sent, .flag-copied', /^\.flag-sent,/m],
+  ]
+
+  for (const [name, selector] of LABEL_RULES) {
+    it(`colors ${name} with --c-label, never the accent`, () => {
+      const rule = blockOf(questions, selector)
+      expect(rule, `${name} color`).toMatch(/color:\s*var\(--c-label\)/)
+      expect(rule, `${name} must not use --c-accent`).not.toMatch(/var\(--c-accent\)/)
+    })
+  }
+
+  it('keeps the Skip, Main Menu and Flag buttons at full opacity', () => {
+    for (const [name, selector] of [
+      ['.text-btn', /^\.text-btn \{/m],
+      ['.flag-btn', /^\.flag-btn \{/m],
+    ] as const) {
+      const rule = blockOf(questions, selector)
+      expect(rule, `${name} opacity`).not.toMatch(/opacity:\s*0?\.\d/)
+    }
   })
 })
 
