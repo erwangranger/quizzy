@@ -17,7 +17,7 @@ Two folders per corpus, both git-ignored (append `<dir>/` to `.gitignore`):
 | `<corpus>-source/` | Downloaded originals, untouched |
 | `<corpus>-extracted/` | One `.md` per input + `<Doc>_artifacts/*.png` |
 
-Download with `curl -L -o "<dir>/<name>" "<url>"`, keeping the user's file names.
+Download with `wget -O "<dir>/<name>" "<url>"`, keeping the user's file names.
 
 ## Conversion
 
@@ -56,9 +56,7 @@ docling convert --from pdf --to md --image-export-mode referenced \
 2. Every internal image link resolves after percent-decoding; zero required
    (`http`-prefixed hits are external hyperlinks, not images):
    ```bash
-   grep -ho '](\([^)]*\))' *.md | tr -d ']()' | grep -v '^http' | sort -u | python3 -c "
-   import sys, urllib.parse, os
-   broken = [l.strip() for l in sys.stdin if not os.path.exists(urllib.parse.unquote(l.strip()))]
-   print('BROKEN:', len(broken)); [print(p) for p in broken]"
+   grep -ho '](\([^)]*\))' *.md | tr -d ']()' | grep -v '^http' | sort -u | while IFS= read -r l; do p=$(printf '%b' "$(printf '%s' "$l" | sed 's/%/\\x/g')"); [ -e "$p" ] || echo "BROKEN: $p"; done
    ```
+   No output means no broken links. Run it under bash; dash (`sh`) ignores `\x` in `printf %b` and reports false positives.
 3. Spot-read one `.md`: headings, tables, and at least one image link present.
