@@ -19568,5 +19568,480 @@
     "as_of": null,
     "origin": "claude",
     "reviewed": true
+  },
+  {
+    "id": "musi-0089",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Which composer wrote the ballet The Rite of Spring, whose 1913 Paris premiere provoked a near-riot?",
+    "correct_answer": "Igor Stravinsky",
+    "incorrect_answers": [
+      "Sergei Prokofiev",
+      "Maurice Ravel",
+      "Claude Debussy",
+      "A very loud metronome"
+    ],
+    "explanation": "The Rite of Spring, composed by Igor Stravinsky for the Ballets Russes, premiered in Paris on 29 May 1913 to a famously rowdy reception.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Rite_of_Spring",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0090",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Which musical genre grew out of New Orleans in the early twentieth century?",
+    "correct_answer": "Jazz",
+    "incorrect_answers": [
+      "Bluegrass",
+      "Disco",
+      "Reggae",
+      "Marching-band polka"
+    ],
+    "explanation": "Jazz originated in the African-American communities of New Orleans in the late 19th and early 20th centuries.",
+    "source_url": "https://en.wikipedia.org/wiki/Jazz",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0091",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "What is the name of the Italian term meaning 'gradually getting louder'?",
+    "correct_answer": "Crescendo",
+    "incorrect_answers": [
+      "Diminuendo",
+      "Staccato",
+      "Rallentando",
+      "Loudly-ish"
+    ],
+    "explanation": "Crescendo is the musical direction for a gradual increase in volume; diminuendo is its opposite.",
+    "source_url": "https://en.wikipedia.org/wiki/Crescendo",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0092",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Which instrument did the jazz musician Charlie Parker play?",
+    "correct_answer": "Alto saxophone",
+    "incorrect_answers": [
+      "Trumpet",
+      "Double bass",
+      "Clarinet",
+      "The kitchen sink"
+    ],
+    "explanation": "Charlie Parker, a founder of bebop, was best known as an alto saxophonist.",
+    "source_url": "https://en.wikipedia.org/wiki/Charlie_Parker",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0093",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Which Beethoven symphony ends with a choral finale setting Schiller's 'Ode to Joy'?",
+    "correct_answer": "The Ninth",
+    "incorrect_answers": [
+      "The Fifth",
+      "The Third",
+      "The Seventh",
+      "The Unfinished one"
+    ],
+    "explanation": "Beethoven's Symphony No. 9 (1824) was the first major symphony to include solo voices and chorus, in its finale setting Schiller's 'Ode to Joy'.",
+    "source_url": "https://en.wikipedia.org/wiki/Symphony_No._9_(Beethoven)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0094",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Which Russian composer wrote the opera Boris Godunov?",
+    "correct_answer": "Modest Mussorgsky",
+    "incorrect_answers": [
+      "Nikolai Rimsky-Korsakov",
+      "Alexander Borodin",
+      "Pyotr Tchaikovsky",
+      "A tsar with a ghostwriter"
+    ],
+    "explanation": "Modest Mussorgsky composed Boris Godunov, based on Pushkin's play, with the original version completed in 1869.",
+    "source_url": "https://en.wikipedia.org/wiki/Boris_Godunov_(opera)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-0089",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "From which plant is tequila distilled?",
+    "correct_answer": "Blue agave",
+    "incorrect_answers": [
+      "Sugar cane",
+      "Prickly pear",
+      "Maize",
+      "A very confused cactus"
+    ],
+    "explanation": "Tequila is made from the fermented juice of the blue Weber agave, mainly in the Mexican state of Jalisco.",
+    "source_url": "https://en.wikipedia.org/wiki/Tequila",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-0090",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which nut is the main ingredient of marzipan?",
+    "correct_answer": "Almond",
+    "incorrect_answers": [
+      "Pistachio",
+      "Hazelnut",
+      "Cashew",
+      "Peanut butter's fancy aunt"
+    ],
+    "explanation": "Marzipan is a confection of sugar or honey and almond meal.",
+    "source_url": "https://en.wikipedia.org/wiki/Marzipan",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-0091",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Which Italian cheese is traditionally used in authentic tiramisu?",
+    "correct_answer": "Mascarpone",
+    "incorrect_answers": [
+      "Ricotta",
+      "Gorgonzola",
+      "Provolone",
+      "Whipped moonlight"
+    ],
+    "explanation": "Tiramisu's creamy layer is made with mascarpone, a soft Italian cream cheese from Lombardy.",
+    "source_url": "https://en.wikipedia.org/wiki/Tiramisu",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-0092",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "What is the Japanese seaweed sheet used to wrap sushi rolls called?",
+    "correct_answer": "Nori",
+    "incorrect_answers": [
+      "Wakame",
+      "Kombu",
+      "Dulse",
+      "Sea lettuce's pen pal"
+    ],
+    "explanation": "Nori is dried edible seaweed, pressed into sheets and used to wrap maki sushi and onigiri.",
+    "source_url": "https://en.wikipedia.org/wiki/Nori",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-0093",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Which Spanish cold soup is made from raw blended tomatoes, peppers, cucumber, garlic and olive oil?",
+    "correct_answer": "Gazpacho",
+    "incorrect_answers": [
+      "Salmorejo",
+      "Fabada",
+      "Pisto",
+      "Soup that forgot to be hot"
+    ],
+    "explanation": "Gazpacho is an Andalusian cold soup of blended raw vegetables; salmorejo is a thicker, bread-based tomato cream.",
+    "source_url": "https://en.wikipedia.org/wiki/Gazpacho",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0089",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "What does the 'HT' in HTTP stand for?",
+    "correct_answer": "HyperText",
+    "incorrect_answers": [
+      "HighTech",
+      "HyperTransfer",
+      "HostTerminal",
+      "Hot Tea"
+    ],
+    "explanation": "HTTP stands for HyperText Transfer Protocol, the foundation of data exchange on the Web.",
+    "source_url": "https://en.wikipedia.org/wiki/HTTP",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0090",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which company created the Java programming language?",
+    "correct_answer": "Sun Microsystems",
+    "incorrect_answers": [
+      "Microsoft",
+      "Oracle Corporation",
+      "Borland",
+      "A coffee roaster"
+    ],
+    "explanation": "Java was developed at Sun Microsystems, led by James Gosling, and first released in 1995.",
+    "source_url": "https://en.wikipedia.org/wiki/Java_(programming_language)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0091",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "What does the 'S' stand for in the encryption protocol acronym SSL?",
+    "correct_answer": "Secure",
+    "incorrect_answers": [
+      "Standard",
+      "Signal",
+      "Session",
+      "Squirrel"
+    ],
+    "explanation": "SSL stands for Secure Sockets Layer, the predecessor of TLS.",
+    "source_url": "https://en.wikipedia.org/wiki/Transport_Layer_Security",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0092",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "In which year was the first iPhone released?",
+    "correct_answer": "2007",
+    "incorrect_answers": [
+      "2005",
+      "2009",
+      "2003",
+      "Next Tuesday"
+    ],
+    "explanation": "Apple's first iPhone went on sale in the United States on 29 June 2007.",
+    "source_url": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "geo-0129",
+    "lang": "en",
+    "category": "geography",
+    "difficulty": 2,
+    "question": "Which river flows through Baghdad?",
+    "correct_answer": "Tigris",
+    "incorrect_answers": [
+      "Euphrates",
+      "Jordan",
+      "Nile",
+      "The Baghdad Bypass"
+    ],
+    "explanation": "Baghdad stands on the banks of the Tigris River.",
+    "source_url": "https://en.wikipedia.org/wiki/Baghdad",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "geo-0130",
+    "lang": "en",
+    "category": "geography",
+    "difficulty": 3,
+    "question": "Which strait separates the island of Sicily from mainland Italy?",
+    "correct_answer": "Strait of Messina",
+    "incorrect_answers": [
+      "Strait of Bonifacio",
+      "Strait of Otranto",
+      "Strait of Gibraltar",
+      "The Pasta Passage"
+    ],
+    "explanation": "The Strait of Messina is a narrow channel between Sicily and the Italian peninsula's toe.",
+    "source_url": "https://en.wikipedia.org/wiki/Strait_of_Messina",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-0129",
+    "lang": "en",
+    "category": "history",
+    "difficulty": 2,
+    "question": "Which treaty of 1648 ended the Thirty Years' War?",
+    "correct_answer": "Peace of Westphalia",
+    "incorrect_answers": [
+      "Treaty of Versailles",
+      "Peace of Augsburg",
+      "Treaty of Utrecht",
+      "The Treaty of Many Sighs"
+    ],
+    "explanation": "The Peace of Westphalia (1648) comprised the treaties of Osnabrück and Münster that ended the Thirty Years' War.",
+    "source_url": "https://en.wikipedia.org/wiki/Peace_of_Westphalia",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-0130",
+    "lang": "en",
+    "category": "history",
+    "difficulty": 1,
+    "question": "Which ancient civilization built the pyramids at Giza?",
+    "correct_answer": "Ancient Egyptians",
+    "incorrect_answers": [
+      "Romans",
+      "Mayans",
+      "Babylonians",
+      "Very patient aliens"
+    ],
+    "explanation": "The Giza pyramids were built by the ancient Egyptians during the Fourth Dynasty, around 2600-2500 BCE.",
+    "source_url": "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-0131",
+    "lang": "en",
+    "category": "history",
+    "difficulty": 3,
+    "question": "Which English king signed Magna Carta in 1215?",
+    "correct_answer": "King John",
+    "incorrect_answers": [
+      "Henry II",
+      "Richard I",
+      "Edward I",
+      "John the Mild-Mannered"
+    ],
+    "explanation": "King John sealed Magna Carta at Runnymede in June 1215.",
+    "source_url": "https://en.wikipedia.org/wiki/Magna_Carta",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-0138",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Which organ in the human body produces insulin?",
+    "correct_answer": "Pancreas",
+    "incorrect_answers": [
+      "Liver",
+      "Kidney",
+      "Spleen",
+      "The appendix, moonlighting"
+    ],
+    "explanation": "Insulin is produced by beta cells in the pancreatic islets.",
+    "source_url": "https://en.wikipedia.org/wiki/Insulin",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0137",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Which Gothic novel, subtitled 'The Modern Prometheus', was first published anonymously in 1818?",
+    "correct_answer": "Frankenstein",
+    "incorrect_answers": [
+      "Dracula",
+      "The Strange Case of Dr Jekyll and Mr Hyde",
+      "The Castle of Otranto",
+      "A very tall monster's diary"
+    ],
+    "explanation": "Mary Shelley's Frankenstein; or, The Modern Prometheus was first published anonymously in 1818.",
+    "source_url": "https://en.wikipedia.org/wiki/Frankenstein",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0138",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "Which novel, written between 1928 and 1940, follows the devil and his entourage, including a giant black cat, on a visit to Soviet Moscow?",
+    "correct_answer": "The Master and Margarita",
+    "incorrect_answers": [
+      "Doctor Zhivago",
+      "Dead Souls",
+      "Fathers and Sons",
+      "Cat Dinner in Moscow"
+    ],
+    "explanation": "Mikhail Bulgakov wrote The Master and Margarita between 1928 and 1940; it was first published in 1966-67.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Master_and_Margarita",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0123",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which director made the 1975 film Jaws?",
+    "correct_answer": "Steven Spielberg",
+    "incorrect_answers": [
+      "George Lucas",
+      "Francis Ford Coppola",
+      "Ridley Scott",
+      "The shark's agent"
+    ],
+    "explanation": "Jaws, released in 1975, was directed by Steven Spielberg.",
+    "source_url": "https://en.wikipedia.org/wiki/Jaws_(film)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0124",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 3,
+    "question": "Which film won the first Academy Award for Best Picture, at the ceremony held in 1929?",
+    "correct_answer": "Wings",
+    "incorrect_answers": [
+      "Sunrise",
+      "The Jazz Singer",
+      "Metropolis",
+      "Gone with the Silent Wind"
+    ],
+    "explanation": "Wings (1927) won the Outstanding Picture award at the first Academy Awards ceremony in 1929.",
+    "source_url": "https://en.wikipedia.org/wiki/Wings_(1927_film)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
   }
 ]
