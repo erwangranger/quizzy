@@ -66,7 +66,7 @@ Quizzy is built with Vue 3, Pinia, TypeScript, Vite and SCSS. Questions live as 
 
 **Prerequisites** (for the development setup below):
 
-- **Node.js 22.22 or newer** — the version CI runs (`.nvmrc` pins `22.22`). `package.json` sets `engines.node` to `>=22.12`, which is looser than CI.
+- **Node.js 22.22.2 or newer** — the version CI runs (`.nvmrc` pins `22.22.2`). `package.json` sets `engines.node` to `^22.22.2`, matching CI.
 - **python3** — required by `npm run validate:questions`, which runs `scripts/length_tell_audit.py`. No minimum Python version is pinned in the repo; the script uses only the standard library. No other npm script calls python3.
 
 ```bash
