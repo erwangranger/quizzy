@@ -1303,5 +1303,455 @@
     "as_of": "2026-12-14",
     "difficulty": 2,
     "id": "costa-rica-0087"
+  },
+  {
+    "question": "On which day of the week is Manuel Antonio National Park closed?",
+    "correct_answer": "Tuesday",
+    "incorrect_answers": [
+      "Monday",
+      "Wednesday",
+      "Sunday",
+      "Friday"
+    ],
+    "explanation": "As of December 2026, SINAC lists the park as open Wednesday to Monday from 7:00 to 15:00 and closed on Tuesdays. Plan Christmas-week visits around the closure.",
+    "source_url": "https://www.sinac.go.cr/EN-US/ac/acopac/pnma/pages/default.aspx",
+    "as_of": "2026-12-15",
+    "difficulty": 1,
+    "id": "costa-rica-0088"
+  },
+  {
+    "question": "How do you get an entry ticket for Manuel Antonio National Park?",
+    "correct_answer": "Online through SINAC's website",
+    "incorrect_answers": [
+      "At the gate booth on the day",
+      "From vendors on the access road",
+      "At any Banco Nacional branch",
+      "From the Quepos tourist office"
+    ],
+    "explanation": "As of December 2026, SINAC says tickets are only obtained through its online services site, and each ticket is valid for one entry. You must show your identity document with the ticket at the gate.",
+    "source_url": "https://www.sinac.go.cr/EN-US/ac/acopac/pnma/pages/default.aspx",
+    "as_of": "2026-12-15",
+    "difficulty": 1,
+    "id": "costa-rica-0089"
+  },
+  {
+    "question": "Which of these does SINAC forbid you to bring into Manuel Antonio National Park?",
+    "correct_answer": "Beach umbrellas and hammocks",
+    "incorrect_answers": [
+      "A reusable water bottle",
+      "Closed-toe walking shoes",
+      "Your passport or ID card",
+      "A swimsuit and towel"
+    ],
+    "explanation": "SINAC's rules ban umbrellas, balls, tents and hammocks, plus pets, alcohol and food or drinks outside the park's stated exceptions. Reusable bottles are fine: there are refill fountains on the trails.",
+    "source_url": "https://www.sinac.go.cr/EN-US/ac/acopac/pnma/pages/default.aspx",
+    "as_of": "2026-12-15",
+    "difficulty": 2,
+    "id": "costa-rica-0090"
+  },
+  {
+    "question": "On Manuel Antonio's beaches, SINAC warns visitors not to sit in the shade of which toxic tree?",
+    "correct_answer": "The manzanillo",
+    "incorrect_answers": [
+      "The coconut palm",
+      "The guanacaste tree",
+      "The ceiba",
+      "The mango tree"
+    ],
+    "explanation": "The manzanillo tree on the beach is toxic: SINAC asks you not to sit in its shade and not to touch or eat its fruit.",
+    "source_url": "https://www.sinac.go.cr/EN-US/ac/acopac/pnma/pages/default.aspx",
+    "as_of": "2026-12-15",
+    "difficulty": 2,
+    "id": "costa-rica-0091"
+  },
+  {
+    "question": "In Manuel Antonio National Park, which two animals are known for raiding visitors' bags for food?",
+    "correct_answer": "White-faced capuchins and raccoons",
+    "incorrect_answers": [
+      "Sloths and green iguanas",
+      "Toucans and tree frogs",
+      "Tapirs and white-tailed deer",
+      "Bats and hermit crabs"
+    ],
+    "explanation": "Capuchins and raccoons learned to raid bags after years of being fed. Feeding wildlife is illegal in Costa Rica, so keep bags zipped and eat only in the fenced area.",
+    "source_url": "https://www.costaricadaytrip.com/guides/manuel-antonio/manuel-antonio-national-park-rules",
+    "as_of": "2026-12-15",
+    "difficulty": 2,
+    "id": "costa-rica-0092"
+  },
+  {
+    "question": "Can you swim in the Río Celeste inside Tenorio Volcano National Park?",
+    "correct_answer": "No, entering the river is not allowed",
+    "incorrect_answers": [
+      "Yes, but only in the waterfall pool",
+      "Yes, if a licensed guide is present",
+      "Only at Laguna Azul before noon",
+      "Yes, anywhere along the main trail"
+    ],
+    "explanation": "SINAC's rules for the park say 'No se permite ingresar al río': entering the river is not permitted. The park also bans single-use plastics, pets, drones and alcohol.",
+    "source_url": "https://sinac.go.cr/es/ac/acat/pnvt/paginas/default.aspx",
+    "as_of": "2026-12-15",
+    "difficulty": 1,
+    "id": "costa-rica-0093"
+  },
+  {
+    "question": "What is the last entry time at Tenorio Volcano National Park, home of the Río Celeste?",
+    "correct_answer": "2:00 pm",
+    "incorrect_answers": [
+      "10:00 am",
+      "12:00 noon",
+      "4:00 pm",
+      "6:00 pm"
+    ],
+    "explanation": "As of December 2026, SINAC admits visitors from 8:00 to 14:00, lets them stay until 16:00 and caps the park at 1,200 people a day. The full trail is about 6 km and 3 hours, and tickets are sold online only.",
+    "source_url": "https://sinac.go.cr/es/ac/acat/pnvt/paginas/default.aspx",
+    "as_of": "2026-12-15",
+    "difficulty": 2,
+    "id": "costa-rica-0094"
+  },
+  {
+    "question": "How do you pay the entry fee at Arenal Volcano National Park, according to SINAC?",
+    "correct_answer": "At the park booth, by card only",
+    "incorrect_answers": [
+      "Online only, booked in advance",
+      "At the park booth, cash only",
+      "Through your hotel, no walk-ins",
+      "At a La Fortuna bank, cash only"
+    ],
+    "explanation": "As of December 2026, SINAC has no online sales for Arenal Volcano National Park: you buy tickets at the park booth on the day, and only credit or debit cards are accepted, no cash.",
+    "source_url": "https://www.sinac.go.cr/ES/ac/ACAHN/pnva/Paginas/comprar.aspx",
+    "as_of": "2026-12-15",
+    "difficulty": 2,
+    "id": "costa-rica-0095"
+  },
+  {
+    "question": "Roughly how many steps lead down to the base of La Fortuna Waterfall?",
+    "correct_answer": "About 530",
+    "incorrect_answers": [
+      "About 50",
+      "About 150",
+      "About 1,500",
+      "About 3,000"
+    ],
+    "explanation": "The self-guided route has about 530 steps down, and the same back up, to a pool where you can swim. As of December 2026 the site opens daily 7:00 to 17:00, with 16:00 the recommended last entry.",
+    "source_url": "https://www.cataratalafortuna.com/la-fortuna-waterfall-hike",
+    "as_of": "2026-12-15",
+    "difficulty": 2,
+    "id": "costa-rica-0096"
+  },
+  {
+    "question": "What vehicle does the Guanacaste Conservation Area say you need to reach Playa Naranjo in Santa Rosa, even in the dry season?",
+    "correct_answer": "A high-clearance 4x4",
+    "incorrect_answers": [
+      "Any car; the road is paved",
+      "A sedan with new tires",
+      "Only the park shuttle bus",
+      "A two-wheel-drive van"
+    ],
+    "explanation": "The 12 km gravel track from Santa Rosa headquarters needs four-wheel drive even in the dry season, and it closes from September to early December. As of December 2026, day visits need an online reservation (100 people a day) and the sector closes on Tuesdays.",
+    "source_url": "https://www.acguanacaste.ac.cr/turismo/sector-santa-rosa/playa-naranjo-sector-santa-rosa",
+    "as_of": "2026-12-15",
+    "difficulty": 2,
+    "id": "costa-rica-0097"
+  },
+  {
+    "question": "What is the strong dry-season wind that funnels into Bahía Salinas called?",
+    "correct_answer": "The Papagayo",
+    "incorrect_answers": [
+      "The Mistral",
+      "The Chinook",
+      "The Santa Ana",
+      "The Sirocco"
+    ],
+    "explanation": "The Papagayo is a gap wind: trade winds squeeze through the low gap at the Nicaraguan lakes and out over the Pacific. It is strongest from mid-December to March and often blows through the night, with mornings usually calmest.",
+    "source_url": "https://windmaster.app/blog/kitesurfing-in-costa-rica",
+    "as_of": "2026-12-15",
+    "difficulty": 2,
+    "id": "costa-rica-0098"
+  },
+  {
+    "question": "Around Bahía Salinas, where are the only fuel station and the nearest cash machines?",
+    "correct_answer": "In the town of La Cruz",
+    "incorrect_answers": [
+      "In the village of El Jobo",
+      "At Playa Copal",
+      "At Puerto Soley harbour",
+      "On Isla Bolaños"
+    ],
+    "explanation": "La Cruz is the supply town, with supermarkets, pharmacies, cash machines and the only fuel station. West of it on the bay there is no fuel, bank or pharmacy, so fill the tank and get cash there or in Liberia.",
+    "source_url": "https://windmaster.app/blog/kitesurfing-in-costa-rica",
+    "as_of": "2026-12-15",
+    "difficulty": 2,
+    "id": "costa-rica-0099"
+  },
+  {
+    "question": "Isla Bolaños, in Bahía Salinas, is a refuge for the nesting colonies of which seabird?",
+    "correct_answer": "Magnificent frigatebirds",
+    "incorrect_answers": [
+      "Scarlet macaws",
+      "Resplendent quetzals",
+      "Keel-billed toucans",
+      "Harpy eagles"
+    ],
+    "explanation": "The refuge, created in 1981 and part of Santa Rosa National Park, protects one of the few known frigatebird nesting sites in Costa Rica, plus brown pelicans. There are no facilities; you watch the birds from a boat hired at Puerto Soley.",
+    "source_url": "https://ict.go.cr/flipbook/guias/flip-en/GUIA_GUANACASTE_NORTE/files/basic-html/page87.html",
+    "as_of": "2026-12-15",
+    "difficulty": 2,
+    "id": "costa-rica-0100"
+  },
+  {
+    "question": "At a Costa Rican gas station, who pumps the fuel?",
+    "correct_answer": "An attendant",
+    "incorrect_answers": [
+      "You, at a self-serve pump",
+      "The rental company agent",
+      "A prepaid card machine",
+      "Nobody; you swap canisters"
+    ],
+    "explanation": "Stations are full-service: stay in the car and ask for 'lleno con regular, por favor' for a full tank of regular. Watch that the pump starts at zero, and tipping is not expected for fuel alone.",
+    "source_url": "https://ticotravel.com/costa-rica-gas-stations-an-in-depth-guide/",
+    "as_of": "2026-12-15",
+    "difficulty": 1,
+    "id": "costa-rica-0101"
+  },
+  {
+    "question": "At Costa Rican fuel pumps, which grade is the premium gasoline?",
+    "correct_answer": "Súper",
+    "incorrect_answers": [
+      "Regular",
+      "Diésel",
+      "Plus 91",
+      "Extra"
+    ],
+    "explanation": "Súper is the 95-octane premium grade; regular, also labelled Plus 91, is what most rental cars take. Fuel prices are set nationally, so every station charges the same.",
+    "source_url": "https://ticotravel.com/costa-rica-gas-stations-an-in-depth-guide/",
+    "as_of": "2026-12-15",
+    "difficulty": 2,
+    "id": "costa-rica-0102"
+  },
+  {
+    "question": "Which rental-car coverage is mandatory for all drivers in Costa Rica?",
+    "correct_answer": "Third-party liability (TPL)",
+    "incorrect_answers": [
+      "Collision damage waiver (CDW)",
+      "Glass and tire protection",
+      "Roadside assistance",
+      "Total theft protection"
+    ],
+    "explanation": "Rental firms state that government traffic rules require third-party liability, which is charged on top of the daily rate unless included. It is the only required coverage; damage cover for the car (LDW) can be declined with a letter from your card issuer.",
+    "source_url": "https://europcar.co.cr/en/insurance-and-coverage-options",
+    "as_of": "2026-12-15",
+    "difficulty": 2,
+    "id": "costa-rica-0103"
+  },
+  {
+    "question": "How long may a Canadian drive in Costa Rica on a valid Canadian driver's licence?",
+    "correct_answer": "Up to 180 days, or the stay on the entry stamp",
+    "incorrect_answers": [
+      "Only 30 days, then a local licence is needed",
+      "Not at all without an international permit",
+      "Only 90 days, whatever the entry stamp says",
+      "One year from the licence's issue date"
+    ],
+    "explanation": "Canada's travel advice says a valid Canadian licence works for up to 180 days or the length of stay granted on your entry stamp, so keep the stamped passport handy when driving.",
+    "source_url": "https://travel.gc.ca/destinations/costa-rica",
+    "as_of": "2026-12-15",
+    "difficulty": 2,
+    "id": "costa-rica-0104"
+  },
+  {
+    "question": "A traffic officer asks you to pay a fine in cash on the spot. What does Canada's travel advice say?",
+    "correct_answer": "Fines are paid at COSEVI or a bank, not on the spot",
+    "incorrect_answers": [
+      "Pay in cash at once to avoid having the car towed",
+      "Pay the officer in US dollars and ask for a receipt",
+      "Pay at your rental office within 24 hours only",
+      "Fines can only be paid at the airport on departure"
+    ],
+    "explanation": "Traffic fines do not have to be paid on the spot; you pay them at COSEVI, the road safety council, or at a bank. If an officer asks you for money, you can complain to the tourism board.",
+    "source_url": "https://travel.gc.ca/destinations/costa-rica",
+    "as_of": "2026-12-15",
+    "difficulty": 2,
+    "id": "costa-rica-0105"
+  },
+  {
+    "question": "After a car accident in Costa Rica, what should you do with your vehicle?",
+    "correct_answer": "Leave it in place until the authorities arrive",
+    "incorrect_answers": [
+      "Move it to the shoulder and continue your trip",
+      "Drive it straight to the rental company office",
+      "Take it to the nearest repair garage at once",
+      "Leave the scene and report it the next day"
+    ],
+    "explanation": "Canada's advice is not to move the vehicle, to stay at the scene and to call 911. Automatic speed cameras are also common, and tickets can arrive by mail.",
+    "source_url": "https://travel.gc.ca/destinations/costa-rica",
+    "as_of": "2026-12-15",
+    "difficulty": 1,
+    "id": "costa-rica-0106"
+  },
+  {
+    "question": "Which roadside theft trick does UK travel advice warn drivers about in Costa Rica?",
+    "correct_answer": "Slashing a tyre, then robbing you while 'helping'",
+    "incorrect_answers": [
+      "Selling fake parking permits at national parks",
+      "Charging fake tolls on rural gravel roads",
+      "Swapping your fuel cap for a broken one",
+      "Posing as rental staff to collect your deposit"
+    ],
+    "explanation": "Thieves slash a tyre and offer to help change it while an accomplice steals from the car. UK advice also says not to stop for strangers signalling for help and never to leave luggage in a parked car.",
+    "source_url": "https://www.gov.uk/foreign-travel-advice/costa-rica/print",
+    "as_of": "2026-12-15",
+    "difficulty": 2,
+    "id": "costa-rica-0107"
+  },
+  {
+    "question": "What does the US State Department advise about driving a 4x4 through a river crossing in Costa Rica?",
+    "correct_answer": "Avoid water of unknown depth",
+    "incorrect_answers": [
+      "Cross fast to keep momentum",
+      "Any 4x4 can cross waist-deep",
+      "Cross only at night when it is low",
+      "Deflate the tyres and drive through"
+    ],
+    "explanation": "The State Department warns that even a small amount of moving water can make a vehicle unstable, and that flash floods occur. Some places are reachable only by 4x4, so ask your hotel about road conditions.",
+    "source_url": "https://travel.state.gov/en/international-travel/travel-advisories/costa-rica.html",
+    "as_of": "2026-12-15",
+    "difficulty": 1,
+    "id": "costa-rica-0108"
+  },
+  {
+    "question": "At the Tárcoles River bridge on Route 34, can you feed the crocodiles?",
+    "correct_answer": "No, it is illegal and can bring a fine",
+    "incorrect_answers": [
+      "Yes, with chicken sold on the bridge",
+      "Yes, but only from the Croc Skywalk",
+      "Only with a licensed river guide",
+      "Yes, fish is fine but not meat"
+    ],
+    "explanation": "Wild American crocodiles, some 4 to 5 m long, gather below the bridge on the drive toward Jacó and Manuel Antonio. Park off the bridge, take your valuables, and never go down to the riverbank.",
+    "source_url": "https://www.costaricatravelplanner.com/blog/crocodile-bridge-costa-rica/",
+    "as_of": "2026-12-15",
+    "difficulty": 1,
+    "id": "costa-rica-0109"
+  },
+  {
+    "question": "UK travel advice links methanol poisoning in Costa Rica to cheap brands of which drinks?",
+    "correct_answer": "Spirits such as vodka and guaro",
+    "incorrect_answers": [
+      "Imported craft beers in bottles",
+      "Fresh fruit batidos from sodas",
+      "Hot drip coffee from a chorreador",
+      "Coconut water sold at beaches"
+    ],
+    "explanation": "Deaths and serious illness have been caused by spirits laced with methanol, apparently by criminal gangs making cheap brands. Methanol cannot be detected by taste or smell, so be careful with spirit-based drinks.",
+    "source_url": "https://www.gov.uk/foreign-travel-advice/costa-rica/print",
+    "as_of": "2026-12-15",
+    "difficulty": 2,
+    "id": "costa-rica-0110"
+  },
+  {
+    "question": "As of late 2026, the CDC flags an outbreak of which mosquito-borne disease in northwest Costa Rica?",
+    "correct_answer": "Chikungunya",
+    "incorrect_answers": [
+      "Yellow fever",
+      "West Nile virus",
+      "Japanese encephalitis",
+      "Lyme disease"
+    ],
+    "explanation": "The CDC's Level 2 notice, updated 30 July 2026, covers a chikungunya outbreak in northwest Costa Rica, which includes Guanacaste. Use repellent, long sleeves and screened rooms; the CDC also recommends vaccination for the outbreak area.",
+    "source_url": "https://wwwnc.cdc.gov/travel/notices/level2/chikungunya-costa-rica",
+    "as_of": "2026-12-15",
+    "difficulty": 2,
+    "id": "costa-rica-0111"
+  },
+  {
+    "question": "According to the CDC, in which two provinces is malaria transmission present in Costa Rica?",
+    "correct_answer": "Alajuela and Limón",
+    "incorrect_answers": [
+      "Guanacaste and Puntarenas",
+      "San José and Cartago",
+      "Heredia and Cartago",
+      "Puntarenas and San José"
+    ],
+    "explanation": "The CDC lists malaria in Alajuela and Limón, with rare to no transmission elsewhere. La Fortuna lies in Alajuela province, so ask a travel clinic whether you need preventive medicine.",
+    "source_url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/costa-rica",
+    "as_of": "2026-12-15",
+    "difficulty": 3,
+    "id": "costa-rica-0112"
+  },
+  {
+    "question": "How do Air Canada and Air Transat passengers pay Costa Rica's USD 29 air departure tax?",
+    "correct_answer": "It is already in the ticket price",
+    "incorrect_answers": [
+      "In cash at the departure gate",
+      "At a bank the day before flying",
+      "At the rental-car return desk",
+      "Online through SINAC's website"
+    ],
+    "explanation": "Since 2015 many airlines, including Air Canada and Air Transat, have collected the USD 29 departure tax in the ticket. Travellers on other carriers pay it at the airport with their passport.",
+    "source_url": "https://www.sjoairport.com/information/?lang=en",
+    "as_of": "2026-12-15",
+    "difficulty": 2,
+    "id": "costa-rica-0113"
+  },
+  {
+    "question": "Will a Canadian phone charger plug straight into a Costa Rican wall socket?",
+    "correct_answer": "Yes: types A and B at 120 V, as in Canada",
+    "incorrect_answers": [
+      "No: Costa Rica uses European type C at 230 V",
+      "No: Costa Rica uses British type G at 230 V",
+      "Only with a converter to 220 V and 50 Hz",
+      "No: only USB outlets are found in Costa Rica"
+    ],
+    "explanation": "Costa Rica uses US-style type A and B sockets at 120 V and 60 Hz, the same as Canada, so no adapter is needed. Some outlets are ungrounded two-pin type A, so a three-pin plug may not fit.",
+    "source_url": "https://www.worldstandards.eu/electricity/plug-voltage-by-country/costa-rica/",
+    "as_of": "2026-12-15",
+    "difficulty": 1,
+    "id": "costa-rica-0114"
+  },
+  {
+    "question": "What does Costa Rica's Central Bank require to use SINPE Móvil, the phone-number payment system?",
+    "correct_answer": "A colones account at a local bank plus a mobile line",
+    "incorrect_answers": [
+      "Any foreign credit card added to a free app",
+      "A US dollar account and a valid passport",
+      "A Canadian debit card with tap-to-pay",
+      "Only a prepaid Costa Rican SIM card"
+    ],
+    "explanation": "SINPE Móvil links a mobile number to a colones account at a Costa Rican financial entity; numbers cannot be linked to dollar accounts. Without such an account you cannot send SINPE payments, so carry colones cash and a card.",
+    "source_url": "https://www.bccr.fi.cr/cr/en/payments-system/sinpe-services/services-for-individuals/sinpe-movil.html",
+    "as_of": "2026-12-15",
+    "difficulty": 2,
+    "id": "costa-rica-0115"
+  },
+  {
+    "question": "A Tico tells you the place is '200 metros al norte' of the church. What does that usually mean?",
+    "correct_answer": "About two blocks north",
+    "incorrect_answers": [
+      "About two kilometres north",
+      "About two blocks south",
+      "Two minutes' drive north",
+      "About twenty blocks north"
+    ],
+    "explanation": "Costa Rican directions count from landmarks, and a block is treated as 100 metres whatever its real length, so 50 metres means half a block. Many homes are not numbered.",
+    "source_url": "https://ticotimes.net/2021/11/07/what-does-a-street-address-look-like-in-costa-rica",
+    "as_of": "2026-12-15",
+    "difficulty": 1,
+    "id": "costa-rica-0116"
+  },
+  {
+    "question": "What rain pattern does Costa Rica's weather institute (IMN) assign to the Northern Zone around Arenal?",
+    "correct_answer": "Caribbean: rainy all year, least in Feb to Apr",
+    "incorrect_answers": [
+      "Pacific: almost no rain from December to April",
+      "Desert: under 300 mm of rain in a typical year",
+      "Monsoon: all the rain falls in July and August",
+      "Alpine: snow showers in December and January"
+    ],
+    "explanation": "IMN places the Northern Zone in the Caribbean rain regime, with cold fronts bringing rain around the turn of the year. Unlike Guanacaste, expect showers around La Fortuna in late December.",
+    "source_url": "https://www.imn.ac.cr/documents/10179/31165/ZonaNorte.pdf/c08ed9c6-3d27-4f76-a20a-7cac913fb6d8",
+    "as_of": "2026-12-15",
+    "difficulty": 2,
+    "id": "costa-rica-0117"
   }
 ]
