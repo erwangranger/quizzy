@@ -20043,5 +20043,480 @@
     "as_of": null,
     "origin": "claude",
     "reviewed": false
+  },
+  {
+    "id": "musi-0095",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "To which instrument family does the oboe belong?",
+    "correct_answer": "Woodwind",
+    "incorrect_answers": [
+      "Brass",
+      "Strings",
+      "Percussion",
+      "The reedy-cheese family"
+    ],
+    "explanation": "The oboe is a double-reed woodwind instrument.",
+    "source_url": "https://en.wikipedia.org/wiki/Oboe",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0096",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "What Italian musical term means to gradually get louder?",
+    "correct_answer": "Crescendo",
+    "incorrect_answers": [
+      "Diminuendo",
+      "Staccato",
+      "Legato",
+      "Fortissimo-ish soon"
+    ],
+    "explanation": "A crescendo is a gradual increase in loudness.",
+    "source_url": "https://en.wikipedia.org/wiki/Crescendo",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0097",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Which singer is widely known as the 'Queen of Soul'?",
+    "correct_answer": "Aretha Franklin",
+    "incorrect_answers": [
+      "Diana Ross",
+      "Whitney Houston",
+      "Tina Turner",
+      "Queen Latifah's mum"
+    ],
+    "explanation": "Aretha Franklin earned the nickname Queen of Soul during the 1960s.",
+    "source_url": "https://en.wikipedia.org/wiki/Aretha_Franklin",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0098",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Which Austrian composer wrote the opera The Marriage of Figaro?",
+    "correct_answer": "Wolfgang Amadeus Mozart",
+    "incorrect_answers": [
+      "Joseph Haydn",
+      "Franz Schubert",
+      "Ludwig van Beethoven",
+      "Figaro himself"
+    ],
+    "explanation": "The Marriage of Figaro premiered in Vienna in 1786 with music by Mozart.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Marriage_of_Figaro_(opera)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0099",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Which Hungarian composer and virtuoso pianist wrote the Hungarian Rhapsodies?",
+    "correct_answer": "Franz Liszt",
+    "incorrect_answers": [
+      "Béla Bartók",
+      "Zoltán Kodály",
+      "Johannes Brahms",
+      "Count Pianola"
+    ],
+    "explanation": "Franz Liszt composed 19 Hungarian Rhapsodies for piano.",
+    "source_url": "https://en.wikipedia.org/wiki/Hungarian_Rhapsodies_(Liszt)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-0094",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Which grain is the main ingredient of the Japanese drink sake?",
+    "correct_answer": "Rice",
+    "incorrect_answers": [
+      "Barley",
+      "Wheat",
+      "Millet",
+      "Fermented sushi"
+    ],
+    "explanation": "Sake is an alcoholic drink brewed from fermented rice.",
+    "source_url": "https://en.wikipedia.org/wiki/Sake",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-0095",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which vegetable is fermented to make traditional sauerkraut?",
+    "correct_answer": "Cabbage",
+    "incorrect_answers": [
+      "Turnip",
+      "Cucumber",
+      "Beetroot",
+      "Sad lettuce"
+    ],
+    "explanation": "Sauerkraut is finely cut raw cabbage fermented by lactic acid bacteria.",
+    "source_url": "https://en.wikipedia.org/wiki/Sauerkraut",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-0096",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which brined cheese is traditionally served in a Greek salad?",
+    "correct_answer": "Feta",
+    "incorrect_answers": [
+      "Halloumi",
+      "Manchego",
+      "Provolone",
+      "Fetching cheddar"
+    ],
+    "explanation": "Feta is a brined white cheese from Greece, made from sheep's milk or a sheep and goat milk mix.",
+    "source_url": "https://en.wikipedia.org/wiki/Feta",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-0097",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which spice, harvested from the stigmas of a crocus flower, is among the most expensive in the world by weight?",
+    "correct_answer": "Saffron",
+    "incorrect_answers": [
+      "Vanilla",
+      "Cardamom",
+      "Turmeric",
+      "Ground gold dust"
+    ],
+    "explanation": "Saffron comes from the dried stigmas of Crocus sativus and is labour-intensive to harvest.",
+    "source_url": "https://en.wikipedia.org/wiki/Saffron",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-0098",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "In which country did the cocktail caipirinha originate?",
+    "correct_answer": "Brazil",
+    "incorrect_answers": [
+      "Peru",
+      "Cuba",
+      "Mexico",
+      "The Cocktail Republic"
+    ],
+    "explanation": "The caipirinha, made with cachaça, sugar and lime, is Brazil's national cocktail.",
+    "source_url": "https://en.wikipedia.org/wiki/Caipirinha",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0093",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "What does the abbreviation USB stand for?",
+    "correct_answer": "Universal Serial Bus",
+    "incorrect_answers": [
+      "Universal Standard Bridge",
+      "Unified Serial Backbone",
+      "Universal Storage Block",
+      "Ultra Speedy Banana"
+    ],
+    "explanation": "USB stands for Universal Serial Bus, a standard for connecting peripherals.",
+    "source_url": "https://en.wikipedia.org/wiki/USB",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0094",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "What does the abbreviation HTML stand for?",
+    "correct_answer": "HyperText Markup Language",
+    "incorrect_answers": [
+      "HyperText Machine Language",
+      "High Transfer Markup Logic",
+      "HyperLink Mapping Language",
+      "Hot Tea, More Laughs"
+    ],
+    "explanation": "HTML is the standard markup language for documents displayed in a web browser.",
+    "source_url": "https://en.wikipedia.org/wiki/HTML",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0095",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Who invented the World Wide Web in 1989 while working at CERN?",
+    "correct_answer": "Tim Berners-Lee",
+    "incorrect_answers": [
+      "Vint Cerf",
+      "Marc Andreessen",
+      "Robert Kahn",
+      "A spider named Charlotte"
+    ],
+    "explanation": "Tim Berners-Lee proposed the World Wide Web at CERN in 1989.",
+    "source_url": "https://en.wikipedia.org/wiki/Tim_Berners-Lee",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0096",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which programming language was created by Guido van Rossum and first released in 1991?",
+    "correct_answer": "Python",
+    "incorrect_answers": [
+      "Ruby",
+      "Perl",
+      "Lua",
+      "Monty's own dialect"
+    ],
+    "explanation": "Guido van Rossum created Python, first released in 1991.",
+    "source_url": "https://en.wikipedia.org/wiki/Python_(programming_language)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0097",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Which Finnish student began developing the Linux kernel in 1991?",
+    "correct_answer": "Linus Torvalds",
+    "incorrect_answers": [
+      "Richard Stallman",
+      "Ken Thompson",
+      "Andrew Tanenbaum",
+      "A Finnish penguin"
+    ],
+    "explanation": "Linus Torvalds announced the Linux kernel project in August 1991 while a student at the University of Helsinki.",
+    "source_url": "https://en.wikipedia.org/wiki/Linus_Torvalds",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-0123",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "Which racquet sport is played with a shuttlecock?",
+    "correct_answer": "Badminton",
+    "incorrect_answers": [
+      "Squash",
+      "Tennis",
+      "Table tennis",
+      "Birdie ping-pong"
+    ],
+    "explanation": "Badminton is played with a feathered or plastic shuttlecock.",
+    "source_url": "https://en.wikipedia.org/wiki/Badminton",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-0124",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Which city hosted the 2016 Summer Olympics?",
+    "correct_answer": "Rio de Janeiro",
+    "incorrect_answers": [
+      "Buenos Aires",
+      "Madrid",
+      "Sydney",
+      "Atlantis Beach"
+    ],
+    "explanation": "Rio de Janeiro hosted the 2016 Summer Olympics, the first held in South America.",
+    "source_url": "https://en.wikipedia.org/wiki/2016_Summer_Olympics",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-0125",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "In which sport is the Stanley Cup awarded?",
+    "correct_answer": "Ice hockey",
+    "incorrect_answers": [
+      "Lacrosse",
+      "Curling",
+      "Baseball",
+      "Underwater polo"
+    ],
+    "explanation": "The Stanley Cup is the championship trophy of the National Hockey League.",
+    "source_url": "https://en.wikipedia.org/wiki/Stanley_Cup",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-0126",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "Which country won the first Rugby World Cup in 1987?",
+    "correct_answer": "New Zealand",
+    "incorrect_answers": [
+      "Australia",
+      "South Africa",
+      "England",
+      "The Land of the Long Scrum"
+    ],
+    "explanation": "New Zealand beat France 29-9 in the 1987 final at Eden Park.",
+    "source_url": "https://en.wikipedia.org/wiki/1987_Rugby_World_Cup",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0125",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "At which fictional school does Harry Potter study magic?",
+    "correct_answer": "Hogwarts",
+    "incorrect_answers": [
+      "Beauxbatons",
+      "Durmstrang",
+      "Ilvermorny",
+      "Warthogs Academy"
+    ],
+    "explanation": "Harry Potter attends Hogwarts School of Witchcraft and Wizardry.",
+    "source_url": "https://en.wikipedia.org/wiki/Hogwarts",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0126",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Who directed the 1975 thriller Jaws?",
+    "correct_answer": "Steven Spielberg",
+    "incorrect_answers": [
+      "George Lucas",
+      "Ridley Scott",
+      "Francis Ford Coppola",
+      "A very large fish"
+    ],
+    "explanation": "Steven Spielberg directed Jaws, widely seen as the first summer blockbuster.",
+    "source_url": "https://en.wikipedia.org/wiki/Jaws_(film)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0127",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 3,
+    "question": "Which Japanese director made the 1954 film Seven Samurai?",
+    "correct_answer": "Akira Kurosawa",
+    "incorrect_answers": [
+      "Yasujiro Ozu",
+      "Kenji Mizoguchi",
+      "Hiroshi Teshigahara",
+      "Seven different directors"
+    ],
+    "explanation": "Seven Samurai (1954) was directed by Akira Kurosawa.",
+    "source_url": "https://en.wikipedia.org/wiki/Seven_Samurai",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "geo-0131",
+    "lang": "en",
+    "category": "geography",
+    "difficulty": 3,
+    "question": "Which country has Ouagadougou as its capital?",
+    "correct_answer": "Burkina Faso",
+    "incorrect_answers": [
+      "Burundi",
+      "Mali",
+      "Niger",
+      "Upper Atlantis"
+    ],
+    "explanation": "Ouagadougou is the capital and largest city of Burkina Faso.",
+    "source_url": "https://en.wikipedia.org/wiki/Ouagadougou",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-0132",
+    "lang": "en",
+    "category": "history",
+    "difficulty": 1,
+    "question": "Which of the Seven Wonders of the Ancient World still largely survives today?",
+    "correct_answer": "The Great Pyramid of Giza",
+    "incorrect_answers": [
+      "The Colossus of Rhodes",
+      "The Hanging Gardens of Babylon",
+      "The Lighthouse of Alexandria",
+      "The Pharaoh's garden shed"
+    ],
+    "explanation": "The Great Pyramid of Giza is the oldest of the Seven Wonders and the only one still largely intact.",
+    "source_url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-0139",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Which planet in our solar system has the shortest orbit around the Sun?",
+    "correct_answer": "Mercury",
+    "incorrect_answers": [
+      "Venus",
+      "Mars",
+      "Earth",
+      "Pluto's cousin"
+    ],
+    "explanation": "Mercury orbits the Sun in about 88 Earth days.",
+    "source_url": "https://en.wikipedia.org/wiki/Mercury_(planet)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
   }
 ]
