@@ -20043,5 +20043,480 @@
     "as_of": null,
     "origin": "claude",
     "reviewed": false
+  },
+  {
+    "id": "musi-fr-0092",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Quel instrument à vent à réserve d'air est l'emblème de la musique traditionnelle écossaise ?",
+    "correct_answer": "La cornemuse",
+    "incorrect_answers": [
+      "L'accordéon",
+      "L'harmonica",
+      "La flûte de pan",
+      "Le saxophone à poche"
+    ],
+    "explanation": "La cornemuse écossaise (Great Highland Bagpipe) utilise un sac qui fait office de réserve d'air et alimente des tuyaux sonores.",
+    "source_url": "https://fr.wikipedia.org/wiki/Cornemuse",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0093",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quel fromage est traditionnellement utilisé sur une pizza Margherita ?",
+    "correct_answer": "La mozzarella",
+    "incorrect_answers": [
+      "Le cheddar",
+      "Le roquefort",
+      "L'emmental",
+      "Le fromage de lune"
+    ],
+    "explanation": "La pizza Margherita napolitaine est garnie de tomate, de basilic et de mozzarella, aux couleurs du drapeau italien.",
+    "source_url": "https://fr.wikipedia.org/wiki/Pizza_Margherita",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0094",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Quel type de pâtes tire son nom italien d'une expression signifiant « petits vers » ?",
+    "correct_answer": "Les vermicelles",
+    "incorrect_answers": [
+      "Les spaghettis",
+      "Les farfalles",
+      "Les penne",
+      "Les tagliatelles"
+    ],
+    "explanation": "Vermicelli signifie « petits vers » en italien, en référence à leur finesse ; les spaghettis, eux, sont des « petites ficelles ».",
+    "source_url": "https://fr.wikipedia.org/wiki/Vermicelle",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0093",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Qui a cofondé Microsoft avec Bill Gates en 1975 ?",
+    "correct_answer": "Paul Allen",
+    "incorrect_answers": [
+      "Steve Wozniak",
+      "Steve Ballmer",
+      "Gordon Moore",
+      "Larry Ellison"
+    ],
+    "explanation": "Bill Gates et Paul Allen ont fondé Microsoft en avril 1975 à Albuquerque, au Nouveau-Mexique.",
+    "source_url": "https://fr.wikipedia.org/wiki/Microsoft",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0094",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Quel superordinateur d'IBM a battu le champion du monde d'échecs Garry Kasparov en 1997 ?",
+    "correct_answer": "Deep Blue",
+    "incorrect_answers": [
+      "Watson",
+      "Deep Thought",
+      "Big Blue Junior",
+      "AlphaGo"
+    ],
+    "explanation": "Deep Blue a battu Garry Kasparov 3,5 à 2,5 lors d'un match disputé à New York en mai 1997.",
+    "source_url": "https://fr.wikipedia.org/wiki/Deep_Blue",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0125",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Quelle ville a accueilli les Jeux olympiques d'été de 2016 ?",
+    "correct_answer": "Rio de Janeiro",
+    "incorrect_answers": [
+      "Londres",
+      "Pékin",
+      "Tokyo",
+      "Brasilia"
+    ],
+    "explanation": "Les Jeux olympiques d'été de 2016 se sont déroulés à Rio de Janeiro, au Brésil, du 5 au 21 août.",
+    "source_url": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d%27%C3%A9t%C3%A9_de_2016",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0126",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "Dans quelle ville le Comité international olympique a-t-il été fondé en 1894 ?",
+    "correct_answer": "Paris",
+    "incorrect_answers": [
+      "Athènes",
+      "Lausanne",
+      "Londres",
+      "Genève"
+    ],
+    "explanation": "Le CIO a été fondé le 23 juin 1894 à Paris, à l'initiative de Pierre de Coubertin ; son siège est à Lausanne depuis 1915.",
+    "source_url": "https://fr.wikipedia.org/wiki/Comit%C3%A9_international_olympique",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "geo-fr-0132",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 2,
+    "question": "Sur quel continent se trouve le désert du Kalahari ?",
+    "correct_answer": "L'Afrique",
+    "incorrect_answers": [
+      "L'Asie",
+      "L'Amérique du Sud",
+      "L'Australie",
+      "L'Atlantide"
+    ],
+    "explanation": "Le Kalahari est une vaste région semi-aride d'Afrique australe, qui s'étend sur le Botswana, la Namibie et l'Afrique du Sud.",
+    "source_url": "https://fr.wikipedia.org/wiki/D%C3%A9sert_du_Kalahari",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "geo-fr-0133",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 3,
+    "question": "Dans quel pays se trouve le site archéologique nabatéen de Pétra ?",
+    "correct_answer": "La Jordanie",
+    "incorrect_answers": [
+      "La Syrie",
+      "L'Égypte",
+      "Le Liban",
+      "L'Irak"
+    ],
+    "explanation": "Pétra, ancienne capitale des Nabatéens connue pour ses monuments taillés dans le grès rose, est située dans le sud de la Jordanie.",
+    "source_url": "https://fr.wikipedia.org/wiki/P%C3%A9tra",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-fr-0132",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 2,
+    "question": "Quel traité a officiellement mis fin à l'état de guerre entre l'Allemagne et les Alliés après la Première Guerre mondiale, en 1919 ?",
+    "correct_answer": "Le traité de Versailles",
+    "incorrect_answers": [
+      "Le traité de Trianon",
+      "Le traité de Sèvres",
+      "Le traité de Rome",
+      "Le traité de Saint-Germain-en-Laye"
+    ],
+    "explanation": "Le traité de Versailles a été signé le 28 juin 1919 dans la galerie des Glaces ; les autres traités concernaient d'autres pays vaincus.",
+    "source_url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Versailles_(1919)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-fr-0140",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "Quel écrivain français a reçu le prix Nobel de littérature en 1957 ?",
+    "correct_answer": "Albert Camus",
+    "incorrect_answers": [
+      "Jean-Paul Sartre",
+      "André Gide",
+      "François Mauriac",
+      "André Malraux"
+    ],
+    "explanation": "Albert Camus a reçu le prix Nobel de littérature en 1957 ; Gide l'avait reçu en 1947 et Mauriac en 1952.",
+    "source_url": "https://fr.wikipedia.org/wiki/Albert_Camus",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-fr-0093",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Quel chanteur américain est surnommé « le Roi du rock and roll » ?",
+    "correct_answer": "Elvis Presley",
+    "incorrect_answers": [
+      "Chuck Berry",
+      "Little Richard",
+      "Jerry Lee Lewis",
+      "Roi Lion Jr."
+    ],
+    "explanation": "Elvis Presley (1935-1977) est surnommé « The King of Rock and Roll » pour son rôle central dans la popularisation du rock.",
+    "source_url": "https://fr.wikipedia.org/wiki/Elvis_Presley",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-fr-0094",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Quel compositeur français a écrit l'œuvre orchestrale « La Mer », achevée en 1905 ?",
+    "correct_answer": "Claude Debussy",
+    "incorrect_answers": [
+      "Maurice Ravel",
+      "Gabriel Fauré",
+      "Erik Satie",
+      "Camille Saint-Saëns"
+    ],
+    "explanation": "La Mer, trois esquisses symphoniques pour orchestre, est une œuvre de Claude Debussy créée en 1905.",
+    "source_url": "https://fr.wikipedia.org/wiki/La_Mer_(Debussy)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-fr-0095",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Dans quel pays l'opéra est-il né, à la fin du XVIe siècle ?",
+    "correct_answer": "L'Italie",
+    "incorrect_answers": [
+      "La France",
+      "L'Allemagne",
+      "L'Autriche",
+      "L'Espagne"
+    ],
+    "explanation": "L'opéra est né en Italie, à Florence, vers 1600, avec des œuvres comme Euridice de Jacopo Peri.",
+    "source_url": "https://fr.wikipedia.org/wiki/Op%C3%A9ra",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0095",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quel aliment sucré les abeilles produisent-elles à partir du nectar des fleurs ?",
+    "correct_answer": "Le miel",
+    "incorrect_answers": [
+      "Le sirop d'érable",
+      "Le nougat",
+      "Le caramel",
+      "La gelée de lune"
+    ],
+    "explanation": "Les abeilles butinent le nectar des fleurs et le transforment en miel, qu'elles stockent dans les alvéoles de la ruche.",
+    "source_url": "https://fr.wikipedia.org/wiki/Miel",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0096",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "De quel pays la feta, fromage de brebis en saumure, est-elle originaire ?",
+    "correct_answer": "La Grèce",
+    "incorrect_answers": [
+      "L'Italie",
+      "La Suisse",
+      "Le Danemark",
+      "La France"
+    ],
+    "explanation": "La feta est un fromage grec bénéficiant d'une appellation d'origine protégée au sein de l'Union européenne.",
+    "source_url": "https://fr.wikipedia.org/wiki/F%C3%A9ta",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0095",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Quelle entreprise américaine a lancé l'iPhone en 2007 ?",
+    "correct_answer": "Apple",
+    "incorrect_answers": [
+      "Samsung",
+      "Nokia",
+      "Sony",
+      "Pomme Industries"
+    ],
+    "explanation": "Apple a présenté l'iPhone en janvier 2007 ; il est commercialisé en juin de la même année.",
+    "source_url": "https://fr.wikipedia.org/wiki/IPhone",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0096",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Quel informaticien néerlandais a créé le langage de programmation Python ?",
+    "correct_answer": "Guido van Rossum",
+    "incorrect_answers": [
+      "James Gosling",
+      "Bjarne Stroustrup",
+      "Dennis Ritchie",
+      "Yukihiro Matsumoto"
+    ],
+    "explanation": "Guido van Rossum a créé Python à la fin des années 1980 ; la première version publique date de 1991.",
+    "source_url": "https://fr.wikipedia.org/wiki/Python_(langage)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0127",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "Dans quel sport utilise-t-on un volant ?",
+    "correct_answer": "Le badminton",
+    "incorrect_answers": [
+      "Le tennis",
+      "Le squash",
+      "Le golf",
+      "Le curling"
+    ],
+    "explanation": "Le badminton se joue avec une raquette et un volant, aussi appelé « moineau » en France.",
+    "source_url": "https://fr.wikipedia.org/wiki/Badminton",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0128",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Quel nageur américain a remporté huit médailles d'or aux Jeux olympiques de Pékin en 2008 ?",
+    "correct_answer": "Michael Phelps",
+    "incorrect_answers": [
+      "Ryan Lochte",
+      "Mark Spitz",
+      "Ian Thorpe",
+      "Michael Poisson"
+    ],
+    "explanation": "Michael Phelps a remporté huit médailles d'or à Pékin en 2008, un record pour une seule édition des Jeux.",
+    "source_url": "https://fr.wikipedia.org/wiki/Michael_Phelps",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-fr-0125",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Quel personnage de dessin animé vit dans un ananas au fond de la mer ?",
+    "correct_answer": "Bob l'éponge",
+    "incorrect_answers": [
+      "Nemo",
+      "Dory",
+      "Sébastien le crabe",
+      "Capitaine Crochet"
+    ],
+    "explanation": "Dans la série Bob l'éponge, le héros vit dans un ananas à Bikini Bottom.",
+    "source_url": "https://fr.wikipedia.org/wiki/Bob_l%27%C3%A9ponge",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-fr-0126",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Quel cinéaste a réalisé « Le Fabuleux Destin d'Amélie Poulain » (2001) ?",
+    "correct_answer": "Jean-Pierre Jeunet",
+    "incorrect_answers": [
+      "Luc Besson",
+      "Michel Gondry",
+      "François Ozon",
+      "Claude Lelouch"
+    ],
+    "explanation": "Le Fabuleux Destin d'Amélie Poulain est un film de Jean-Pierre Jeunet sorti en 2001, avec Audrey Tautou.",
+    "source_url": "https://fr.wikipedia.org/wiki/Le_Fabuleux_Destin_d%27Am%C3%A9lie_Poulain",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-fr-0127",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Quel acteur incarne le capitaine Jack Sparrow dans la saga « Pirates des Caraïbes » ?",
+    "correct_answer": "Johnny Depp",
+    "incorrect_answers": [
+      "Orlando Bloom",
+      "Brad Pitt",
+      "Tom Cruise",
+      "Jack Sparrow Jr."
+    ],
+    "explanation": "Johnny Depp interprète Jack Sparrow dans les films Pirates des Caraïbes depuis 2003.",
+    "source_url": "https://fr.wikipedia.org/wiki/Pirates_des_Cara%C3%AFbes",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-fr-0133",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 1,
+    "question": "Quel roi de France était surnommé le « Roi-Soleil » ?",
+    "correct_answer": "Louis XIV",
+    "incorrect_answers": [
+      "Louis XIII",
+      "Louis XVI",
+      "François Ier",
+      "Henri IV"
+    ],
+    "explanation": "Louis XIV (1638-1715), qui a régné soixante-douze ans, était surnommé le Roi-Soleil.",
+    "source_url": "https://fr.wikipedia.org/wiki/Louis_XIV",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0139",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 1,
+    "question": "Combien de pattes possède une araignée ?",
+    "correct_answer": "Huit",
+    "incorrect_answers": [
+      "Six",
+      "Dix",
+      "Quatre",
+      "Douze"
+    ],
+    "explanation": "Les araignées sont des arachnides et ont huit pattes, contrairement aux insectes qui en ont six.",
+    "source_url": "https://fr.wikipedia.org/wiki/Araign%C3%A9e",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
   }
 ]
