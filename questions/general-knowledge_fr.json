@@ -19568,5 +19568,480 @@
     "as_of": null,
     "origin": "claude",
     "reviewed": true
+  },
+  {
+    "id": "musi-fr-0086",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Quel pays est le berceau de la samba, danse et genre musical emblématique du carnaval de Rio ?",
+    "correct_answer": "Le Brésil",
+    "incorrect_answers": [
+      "L'Argentine",
+      "Cuba",
+      "Le Portugal",
+      "Le Sambastan"
+    ],
+    "explanation": "La samba est un genre musical et une danse nés au Brésil, issus des traditions afro-brésiliennes ; elle est indissociable du carnaval de Rio.",
+    "source_url": "https://fr.wikipedia.org/wiki/Samba",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-fr-0087",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Quel compositeur italien du baroque a écrit « Les Quatre Saisons » ?",
+    "correct_answer": "Antonio Vivaldi",
+    "incorrect_answers": [
+      "Arcangelo Corelli",
+      "Tomaso Albinoni",
+      "Claudio Monteverdi",
+      "Antonio Banderas"
+    ],
+    "explanation": "Les Quatre Saisons sont quatre concertos pour violon composés par Antonio Vivaldi vers 1720 et publiés en 1725.",
+    "source_url": "https://fr.wikipedia.org/wiki/Les_Quatre_Saisons_(Vivaldi)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-fr-0088",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Quel instrument à cordes frottées est le plus grave et le plus grand de l'orchestre symphonique ?",
+    "correct_answer": "La contrebasse",
+    "incorrect_answers": [
+      "Le violoncelle",
+      "L'alto",
+      "La harpe",
+      "Le gros violon de Tonton Gérard"
+    ],
+    "explanation": "La contrebasse est le plus grave des instruments à cordes frottées de l'orchestre symphonique moderne ; elle mesure environ 1,80 m.",
+    "source_url": "https://fr.wikipedia.org/wiki/Contrebasse",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-fr-0089",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Qui a composé l'opéra « Carmen », créé à Paris en 1875 ?",
+    "correct_answer": "Georges Bizet",
+    "incorrect_answers": [
+      "Jacques Offenbach",
+      "Charles Gounod",
+      "Jules Massenet",
+      "Carmen Électra"
+    ],
+    "explanation": "Carmen est un opéra-comique de Georges Bizet sur un livret de Meilhac et Halévy, créé à l'Opéra-Comique le 3 mars 1875.",
+    "source_url": "https://fr.wikipedia.org/wiki/Carmen_(op%C3%A9ra)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-fr-0090",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Quel poète et chansonnier québécois a écrit « Mon pays », dont le refrain dit « mon pays ce n'est pas un pays, c'est l'hiver » ?",
+    "correct_answer": "Gilles Vigneault",
+    "incorrect_answers": [
+      "Félix Leclerc",
+      "Jean-Pierre Ferland",
+      "Claude Léveillée",
+      "Bonhomme Hiver"
+    ],
+    "explanation": "« Mon pays » est une chanson de Gilles Vigneault écrite en 1964 pour le film La Neige a fondu sur la Manicouagan.",
+    "source_url": "https://fr.wikipedia.org/wiki/Gilles_Vigneault",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-fr-0091",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Quel compositeur, devenu presque sourd, a achevé en 1824 la Neuvième Symphonie, qui se conclut par l'« Ode à la joie » ?",
+    "correct_answer": "Ludwig van Beethoven",
+    "incorrect_answers": [
+      "Johannes Brahms",
+      "Franz Schubert",
+      "Anton Bruckner",
+      "Ludwig van Bételgeuse"
+    ],
+    "explanation": "La Neuvième Symphonie de Beethoven, créée à Vienne en 1824, est la première symphonie majeure à intégrer des voix, sur l'ode de Schiller.",
+    "source_url": "https://fr.wikipedia.org/wiki/Symphonie_no_9_de_Beethoven",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0087",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quel fromage grec à base de lait de brebis garnit traditionnellement la salade grecque ?",
+    "correct_answer": "La feta",
+    "incorrect_answers": [
+      "Le halloumi",
+      "Le manchego",
+      "Le pecorino",
+      "Le fromage de chèvre-danseur"
+    ],
+    "explanation": "La feta est un fromage grec en saumure, fabriqué avec du lait de brebis, éventuellement mêlé de lait de chèvre ; elle bénéficie d'une AOP.",
+    "source_url": "https://fr.wikipedia.org/wiki/Feta",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0088",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quel fruit constitue l'ingrédient principal du guacamole ?",
+    "correct_answer": "L'avocat",
+    "incorrect_answers": [
+      "La banane plantain",
+      "La papaye",
+      "La mangue",
+      "Le cornichon sauvage"
+    ],
+    "explanation": "Le guacamole est une sauce mexicaine préparée à partir de chair d'avocat écrasée, avec oignon, piment, coriandre et citron vert.",
+    "source_url": "https://fr.wikipedia.org/wiki/Guacamole",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0089",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle épice, issue des stigmates d'une fleur de crocus, compte parmi les plus chères au monde au poids ?",
+    "correct_answer": "Le safran",
+    "incorrect_answers": [
+      "Le curcuma",
+      "La vanille",
+      "Le paprika",
+      "Le poivre de la cuisine de ma tante"
+    ],
+    "explanation": "Le safran est obtenu à partir des stigmates séchés de Crocus sativus ; il faut plusieurs milliers de fleurs pour obtenir 10 grammes.",
+    "source_url": "https://fr.wikipedia.org/wiki/Safran_(%C3%A9pice)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0090",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quel légume sec est l'ingrédient principal du houmous ?",
+    "correct_answer": "Le pois chiche",
+    "incorrect_answers": [
+      "La lentille",
+      "Le haricot blanc",
+      "La fève",
+      "Le petit pois de poche"
+    ],
+    "explanation": "Le houmous est une purée de pois chiches, assaisonnée de tahini (pâte de sésame), de citron, d'ail et d'huile d'olive.",
+    "source_url": "https://fr.wikipedia.org/wiki/Houmous",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0091",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Dans quel pays le kimchi, du chou fermenté pimenté, est-il un plat national emblématique ?",
+    "correct_answer": "La Corée",
+    "incorrect_answers": [
+      "Le Japon",
+      "La Thaïlande",
+      "Le Vietnam",
+      "Le Kimchistan"
+    ],
+    "explanation": "Le kimchi est un plat coréen de légumes lactofermentés, le plus souvent du chou chinois, assaisonné notamment de piment.",
+    "source_url": "https://fr.wikipedia.org/wiki/Kimchi",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0092",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Quelle molécule est principalement responsable du piquant du piment ?",
+    "correct_answer": "La capsaïcine",
+    "incorrect_answers": [
+      "La pipérine",
+      "L'allicine",
+      "La caféine",
+      "La piquantine"
+    ],
+    "explanation": "La capsaïcine est le principal composé responsable de la sensation de brûlure du piment ; la pipérine, elle, est celle du poivre.",
+    "source_url": "https://fr.wikipedia.org/wiki/Capsa%C3%AFcine",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0087",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Que désigne le sigle USB, utilisé pour brancher clés, claviers et disques ?",
+    "correct_answer": "Universal Serial Bus",
+    "incorrect_answers": [
+      "Unified Storage Box",
+      "Ultra Speed Binary",
+      "Universal System Backup",
+      "Une Super Branche"
+    ],
+    "explanation": "USB signifie Universal Serial Bus, un standard de connexion série introduit au milieu des années 1990.",
+    "source_url": "https://fr.wikipedia.org/wiki/Universal_Serial_Bus",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0088",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Combien de bits comporte un octet ?",
+    "correct_answer": "8",
+    "incorrect_answers": [
+      "4",
+      "16",
+      "10",
+      "Un bit de trop"
+    ],
+    "explanation": "Un octet est un ensemble de huit bits, ce qui permet de représenter 256 valeurs différentes.",
+    "source_url": "https://fr.wikipedia.org/wiki/Octet",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0089",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Qui a lancé en 1991 le développement du noyau Linux ?",
+    "correct_answer": "Linus Torvalds",
+    "incorrect_answers": [
+      "Richard Stallman",
+      "Dennis Ritchie",
+      "Bill Joy",
+      "Linus et son ami Snoopy"
+    ],
+    "explanation": "Le Finlandais Linus Torvalds a annoncé en août 1991 le développement d'un noyau libre, devenu Linux.",
+    "source_url": "https://fr.wikipedia.org/wiki/Linus_Torvalds",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0090",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Que signifie le « S » de HTTPS, le protocole sécurisant la navigation web ?",
+    "correct_answer": "Secure (sécurisé)",
+    "incorrect_answers": [
+      "Server (serveur)",
+      "Speed (rapide)",
+      "Standard",
+      "Super (génial)"
+    ],
+    "explanation": "HTTPS est HTTP sécurisé : il chiffre les échanges entre navigateur et site grâce à TLS.",
+    "source_url": "https://fr.wikipedia.org/wiki/HyperText_Transfer_Protocol_Secure",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0091",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Quel chercheur britannique du CERN a proposé en 1989 le système qui allait devenir le World Wide Web ?",
+    "correct_answer": "Tim Berners-Lee",
+    "incorrect_answers": [
+      "Vint Cerf",
+      "Alan Turing",
+      "Bob Kahn",
+      "Tim Burton"
+    ],
+    "explanation": "En mars 1989, Tim Berners-Lee a proposé au CERN un système d'hypertexte, à l'origine du Web.",
+    "source_url": "https://fr.wikipedia.org/wiki/Tim_Berners-Lee",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0092",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Quel algorithme de chiffrement à clé publique, publié en 1977, doit son nom aux initiales de ses trois inventeurs ?",
+    "correct_answer": "RSA",
+    "incorrect_answers": [
+      "AES",
+      "DES",
+      "SHA",
+      "RIP"
+    ],
+    "explanation": "RSA tire son nom de Rivest, Shamir et Adleman, qui l'ont décrit en 1977 ; il repose sur la difficulté de factoriser de grands entiers.",
+    "source_url": "https://fr.wikipedia.org/wiki/Chiffrement_RSA",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "geo-fr-0130",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 2,
+    "question": "Quel détroit sépare l'Espagne du Maroc et relie la Méditerranée à l'océan Atlantique ?",
+    "correct_answer": "Le détroit de Gibraltar",
+    "incorrect_answers": [
+      "Le détroit du Bosphore",
+      "Le détroit de Messine",
+      "Le détroit des Dardanelles",
+      "Le détroit de Gibraltarax"
+    ],
+    "explanation": "Large d'environ 14 km à son point le plus étroit, le détroit de Gibraltar sépare l'Europe et l'Afrique.",
+    "source_url": "https://fr.wikipedia.org/wiki/D%C3%A9troit_de_Gibraltar",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "geo-fr-0131",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 3,
+    "question": "Quel désert d'Asie centrale s'étend sur le sud de la Mongolie et le nord de la Chine ?",
+    "correct_answer": "Le désert de Gobi",
+    "incorrect_answers": [
+      "Le désert du Taklamakan",
+      "Le désert de Thar",
+      "Le désert de Kyzylkum",
+      "Le désert de Gobelins"
+    ],
+    "explanation": "Le Gobi couvre environ 1,3 million de km² entre la Mongolie et la Chine ; c'est un désert froid.",
+    "source_url": "https://fr.wikipedia.org/wiki/D%C3%A9sert_de_Gobi",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-fr-0131",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 3,
+    "question": "Quels traités signés en 1648 ont mis fin à la guerre de Trente Ans ?",
+    "correct_answer": "Les traités de Westphalie",
+    "incorrect_answers": [
+      "Les traités de Utrecht",
+      "Les traités de Vienne",
+      "Les traités de Tordesillas",
+      "Les traités de Trente-Neuf"
+    ],
+    "explanation": "Les traités de Westphalie, signés à Münster et Osnabrück en 1648, ont mis fin à la guerre de Trente Ans.",
+    "source_url": "https://fr.wikipedia.org/wiki/Trait%C3%A9s_de_Westphalie",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0138",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Quelle planète du système solaire met plus de temps à tourner sur elle-même qu'à faire le tour du Soleil ?",
+    "correct_answer": "Vénus",
+    "incorrect_answers": [
+      "Mercure",
+      "Mars",
+      "Neptune",
+      "Pluton, par flemme"
+    ],
+    "explanation": "Vénus tourne sur elle-même en environ 243 jours terrestres, contre environ 225 pour son année.",
+    "source_url": "https://fr.wikipedia.org/wiki/V%C3%A9nus_(plan%C3%A8te)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-fr-0139",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Quel écrivain russe est l'auteur du roman « Crime et Châtiment » ?",
+    "correct_answer": "Fiodor Dostoïevski",
+    "incorrect_answers": [
+      "Léon Tolstoï",
+      "Anton Tchekhov",
+      "Nicolas Gogol",
+      "Raskolnikov"
+    ],
+    "explanation": "Crime et Châtiment, publié en 1866, est un roman de Fiodor Dostoïevski dont le héros est l'étudiant Raskolnikov.",
+    "source_url": "https://fr.wikipedia.org/wiki/Crime_et_Ch%C3%A2timent",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0123",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Combien de joueurs d'une même équipe sont sur le terrain en volley-ball ?",
+    "correct_answer": "6",
+    "incorrect_answers": [
+      "5",
+      "7",
+      "9",
+      "12, avec la fanfare"
+    ],
+    "explanation": "Une équipe de volley-ball aligne six joueurs sur le terrain, répartis en trois à l'avant et trois à l'arrière.",
+    "source_url": "https://fr.wikipedia.org/wiki/Volley-ball",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0124",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Dans quelle ville se sont tenus les premiers Jeux olympiques modernes, en 1896 ?",
+    "correct_answer": "Athènes",
+    "incorrect_answers": [
+      "Paris",
+      "Londres",
+      "Olympie",
+      "Sparte-sur-Mer"
+    ],
+    "explanation": "Les premiers Jeux olympiques modernes ont eu lieu à Athènes, en Grèce, du 6 au 15 avril 1896.",
+    "source_url": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d%27%C3%A9t%C3%A9_de_1896",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
   }
 ]
