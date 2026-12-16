@@ -20993,5 +20993,480 @@
     "as_of": null,
     "origin": "claude",
     "reviewed": false
+  },
+  {
+    "id": "geo-0133",
+    "lang": "en",
+    "category": "geography",
+    "difficulty": 1,
+    "question": "Buenos Aires stands on the Río de la Plata estuary in which South American country?",
+    "correct_answer": "Argentina",
+    "incorrect_answers": [
+      "Uruguay",
+      "Chile",
+      "Paraguay",
+      "Tangoland"
+    ],
+    "explanation": "Buenos Aires is Argentina's capital and largest city, and it is widely known as the birthplace of the tango.",
+    "source_url": "https://en.wikipedia.org/wiki/Buenos_Aires",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "geo-0134",
+    "lang": "en",
+    "category": "geography",
+    "difficulty": 2,
+    "question": "Which small landlocked country lies in the Pyrenees between France and Spain?",
+    "correct_answer": "Andorra",
+    "incorrect_answers": [
+      "Monaco",
+      "Liechtenstein",
+      "San Marino",
+      "The Principality of Narnia"
+    ],
+    "explanation": "Andorra is a principality of roughly 468 square kilometres, and Catalan is its only official language.",
+    "source_url": "https://en.wikipedia.org/wiki/Andorra",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "geo-0135",
+    "lang": "en",
+    "category": "geography",
+    "difficulty": 2,
+    "question": "Which is the largest city in Switzerland by population?",
+    "correct_answer": "Zurich",
+    "incorrect_answers": [
+      "Geneva",
+      "Bern",
+      "Basel",
+      "Cuckoo Clock City"
+    ],
+    "explanation": "Zurich is Switzerland's largest city, yet the federal government sits in Bern.",
+    "source_url": "https://en.wikipedia.org/wiki/Zürich",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "geo-0136",
+    "lang": "en",
+    "category": "geography",
+    "difficulty": 2,
+    "question": "Which Himalayan kingdom is nicknamed the Land of the Thunder Dragon?",
+    "correct_answer": "Bhutan",
+    "incorrect_answers": [
+      "Nepal",
+      "Laos",
+      "Mongolia",
+      "The Land of Many Thimbles"
+    ],
+    "explanation": "Its capital, Thimphu, is often said to be a capital city with no traffic lights.",
+    "source_url": "https://en.wikipedia.org/wiki/Thimphu",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-0134",
+    "lang": "en",
+    "category": "history",
+    "difficulty": 2,
+    "question": "Who became the first Chancellor of the German Empire after its unification in 1871?",
+    "correct_answer": "Otto von Bismarck",
+    "incorrect_answers": [
+      "Helmuth von Moltke",
+      "Paul von Hindenburg",
+      "Klemens von Metternich",
+      "Otto von Biscuit"
+    ],
+    "explanation": "Bismarck, the Prussian minister-president who engineered unification, held the chancellorship until Wilhelm II dismissed him in 1890.",
+    "source_url": "https://en.wikipedia.org/wiki/Otto_von_Bismarck",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-0135",
+    "lang": "en",
+    "category": "history",
+    "difficulty": 1,
+    "question": "Which Roman general crossed the Rubicon river in 49 BC, sparking a civil war?",
+    "correct_answer": "Julius Caesar",
+    "incorrect_answers": [
+      "Pompey",
+      "Mark Antony",
+      "Marcus Brutus",
+      "Julius Salad"
+    ],
+    "explanation": "Caesar's crossing defied the Senate's order to disband his army, and crossing the Rubicon now means passing a point of no return.",
+    "source_url": "https://en.wikipedia.org/wiki/Rubicon",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-0136",
+    "lang": "en",
+    "category": "history",
+    "difficulty": 2,
+    "question": "Which Peruvian city, whose name is often translated from Quechua as navel of the world, was the heart of the Inca Empire?",
+    "correct_answer": "Cusco",
+    "incorrect_answers": [
+      "Lima",
+      "Arequipa",
+      "Trujillo",
+      "Couscous"
+    ],
+    "explanation": "Cusco served as the capital of the Inca Empire until the Spanish conquest in 1533.",
+    "source_url": "https://en.wikipedia.org/wiki/Cusco",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-0137",
+    "lang": "en",
+    "category": "history",
+    "difficulty": 2,
+    "question": "Which dynasty built the Forbidden City in Beijing?",
+    "correct_answer": "The Ming dynasty",
+    "incorrect_answers": [
+      "The Qing dynasty",
+      "The Tang dynasty",
+      "The Han dynasty",
+      "Ming the Merciless"
+    ],
+    "explanation": "Built under the Yongle Emperor and completed in 1420, the palace complex housed 24 emperors of the Ming and Qing dynasties.",
+    "source_url": "https://en.wikipedia.org/wiki/Forbidden_City",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-0141",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 1,
+    "question": "Which part of a plant or animal cell contains most of its DNA?",
+    "correct_answer": "The nucleus",
+    "incorrect_answers": [
+      "The ribosome",
+      "The Golgi apparatus",
+      "The vacuole",
+      "The cell's mailbox"
+    ],
+    "explanation": "The nucleus is enclosed by a double membrane, although mitochondria and chloroplasts also carry small amounts of their own DNA.",
+    "source_url": "https://en.wikipedia.org/wiki/Cell_nucleus",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-0142",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Which astronomer's 1543 book On the Revolutions of the Heavenly Spheres proposed that the Earth orbits the Sun?",
+    "correct_answer": "Nicolaus Copernicus",
+    "incorrect_answers": [
+      "Galileo Galilei",
+      "Johannes Kepler",
+      "Ptolemy",
+      "Nicolaus Copperpot"
+    ],
+    "explanation": "The heliocentric model appeared in the year of Copernicus's death, and Kepler and Galileo later built on it.",
+    "source_url": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-0143",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 2,
+    "question": "What is the SI unit of force?",
+    "correct_answer": "The newton",
+    "incorrect_answers": [
+      "The joule",
+      "The watt",
+      "The pascal",
+      "One angry apple"
+    ],
+    "explanation": "One newton is the force needed to accelerate a one kilogram mass by one metre per second squared.",
+    "source_url": "https://en.wikipedia.org/wiki/Newton_(unit)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-0144",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 1,
+    "question": "Which type of blood vessel carries blood away from the heart?",
+    "correct_answer": "Arteries",
+    "incorrect_answers": [
+      "Veins",
+      "Capillaries",
+      "Venules",
+      "Tiny blood highways"
+    ],
+    "explanation": "Arteries usually carry oxygen-rich blood, with the pulmonary artery as the exception: it carries oxygen-poor blood to the lungs.",
+    "source_url": "https://en.wikipedia.org/wiki/Artery",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0139",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "The 1952 novella The Old Man and the Sea, about the fisherman Santiago, is the work of which American author?",
+    "correct_answer": "Ernest Hemingway",
+    "incorrect_answers": [
+      "John Steinbeck",
+      "William Faulkner",
+      "Jack London",
+      "Ernest Hemingwaffle"
+    ],
+    "explanation": "The story of the fisherman Santiago and a giant marlin won Hemingway the 1953 Pulitzer Prize for Fiction, and he received the Nobel Prize in Literature in 1954.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Old_Man_and_the_Sea",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0140",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "Which Netherlandish painter created the triptych The Garden of Earthly Delights?",
+    "correct_answer": "Hieronymus Bosch",
+    "incorrect_answers": [
+      "Pieter Bruegel the Elder",
+      "Jan van Eyck",
+      "Rembrandt",
+      "Hieronymus Botch"
+    ],
+    "explanation": "Painted around 1490 to 1510, the triptych is displayed in the Museo del Prado in Madrid.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0141",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "Which French poet published the 1857 collection Les Fleurs du mal?",
+    "correct_answer": "Charles Baudelaire",
+    "incorrect_answers": [
+      "Arthur Rimbaud",
+      "Paul Verlaine",
+      "Stéphane Mallarmé",
+      "Charles Boulangerie"
+    ],
+    "explanation": "Les Fleurs du mal (The Flowers of Evil) led to a trial for obscenity, and six of its poems were banned until 1949.",
+    "source_url": "https://en.wikipedia.org/wiki/Les_Fleurs_du_mal",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0131",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Which 2007 Pixar film features a rat named Remy who dreams of becoming a chef in Paris?",
+    "correct_answer": "Ratatouille",
+    "incorrect_answers": [
+      "Monsters, Inc.",
+      "Cars",
+      "Brave",
+      "Pizza Rat Returns"
+    ],
+    "explanation": "Directed by Brad Bird, the film won the Academy Award for Best Animated Feature.",
+    "source_url": "https://en.wikipedia.org/wiki/Ratatouille_(film)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0132",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Who directed the original 1977 film Star Wars?",
+    "correct_answer": "George Lucas",
+    "incorrect_answers": [
+      "Steven Spielberg",
+      "Francis Ford Coppola",
+      "Ridley Scott",
+      "Yoda, from memory"
+    ],
+    "explanation": "Lucas founded the visual effects company Industrial Light & Magic to create the effects for the film.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0133",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "In which 1984 science fiction film does a cyborg assassin say \"I'll be back\"?",
+    "correct_answer": "The Terminator",
+    "incorrect_answers": [
+      "RoboCop",
+      "Predator",
+      "Blade Runner",
+      "I, Toaster"
+    ],
+    "explanation": "Arnold Schwarzenegger played the T-800 in James Cameron's film, and the line became his catchphrase.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Terminator",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-0131",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "How many players does a baseball team have on the field at one time?",
+    "correct_answer": "Nine",
+    "incorrect_answers": [
+      "Eleven",
+      "Eight",
+      "Twelve",
+      "Nine, plus a hot dog vendor"
+    ],
+    "explanation": "The defence fields a pitcher, a catcher, four infielders and three outfielders.",
+    "source_url": "https://en.wikipedia.org/wiki/Baseball",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-0132",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "In which sport do teams from Europe and the United States compete for the Ryder Cup?",
+    "correct_answer": "Golf",
+    "incorrect_answers": [
+      "Tennis",
+      "Polo",
+      "Sailing",
+      "Competitive napping"
+    ],
+    "explanation": "The team match play event began in 1927, and a European side replaced Great Britain and Ireland in 1979.",
+    "source_url": "https://en.wikipedia.org/wiki/Ryder_Cup",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-0133",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "Which Ethiopian runner won the 1960 Olympic marathon in Rome while running barefoot?",
+    "correct_answer": "Abebe Bikila",
+    "incorrect_answers": [
+      "Haile Gebrselassie",
+      "Kenenisa Bekele",
+      "Emil Zátopek",
+      "Bare Foot Freddie"
+    ],
+    "explanation": "Bikila won in a world best time and defended the title in Tokyo in 1964, that time wearing shoes.",
+    "source_url": "https://en.wikipedia.org/wiki/Abebe_Bikila",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0105",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Which French composer is best known for the opera Carmen?",
+    "correct_answer": "Georges Bizet",
+    "incorrect_answers": [
+      "Giuseppe Verdi",
+      "Giacomo Puccini",
+      "Charles Gounod",
+      "Carmen's agent"
+    ],
+    "explanation": "Carmen premiered at the Opéra-Comique in Paris in 1875, and Bizet died only three months later.",
+    "source_url": "https://en.wikipedia.org/wiki/Carmen",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-0104",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Which single-celled fungus ferments the sugars in bread dough, releasing the gas that makes it rise?",
+    "correct_answer": "Yeast",
+    "incorrect_answers": [
+      "Baking soda",
+      "Gluten",
+      "Lactose",
+      "Tiny bread elves"
+    ],
+    "explanation": "The common baker's yeast Saccharomyces cerevisiae turns sugars into carbon dioxide and ethanol.",
+    "source_url": "https://en.wikipedia.org/wiki/Baker's_yeast",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0103",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "What does the acronym RAM stand for in computing?",
+    "correct_answer": "Random Access Memory",
+    "incorrect_answers": [
+      "Readily Accessible Memory",
+      "Rapid Action Module",
+      "Remote Access Machine",
+      "Really Annoying Machine"
+    ],
+    "explanation": "RAM is volatile memory, so its contents are lost when power is cut, unlike storage on an SSD.",
+    "source_url": "https://en.wikipedia.org/wiki/Random-access_memory",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0104",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which entrepreneur founded Amazon in 1994 as an online bookstore?",
+    "correct_answer": "Jeff Bezos",
+    "incorrect_answers": [
+      "Pierre Omidyar",
+      "Jack Ma",
+      "Larry Ellison",
+      "Jeff the Bookworm"
+    ],
+    "explanation": "Bezos first called the company Cadabra, as in abracadabra, before renaming it Amazon.",
+    "source_url": "https://en.wikipedia.org/wiki/Amazon_(company)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
   }
 ]
