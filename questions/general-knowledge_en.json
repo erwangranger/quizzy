@@ -21468,5 +21468,480 @@
     "as_of": null,
     "origin": "claude",
     "reviewed": false
+  },
+  {
+    "id": "geo-0137",
+    "lang": "en",
+    "category": "geography",
+    "difficulty": 2,
+    "question": "Which desert covers most of Botswana?",
+    "correct_answer": "Kalahari Desert",
+    "incorrect_answers": [
+      "Namib Desert",
+      "Gobi Desert",
+      "Karoo",
+      "A very patient sandbox"
+    ],
+    "explanation": "The Kalahari is a semi-arid sandy savanna rather than a true desert, and it also spreads into Namibia and South Africa. It is home to the Okavango Delta, a vast inland wetland.",
+    "source_url": "https://en.wikipedia.org/wiki/Kalahari_Desert",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "geo-0138",
+    "lang": "en",
+    "category": "geography",
+    "difficulty": 2,
+    "question": "In which country is the historic city of Timbuktu located?",
+    "correct_answer": "Mali",
+    "incorrect_answers": [
+      "Niger",
+      "Mauritania",
+      "Chad",
+      "Atlantis, but drier"
+    ],
+    "explanation": "Timbuktu rose to fame as a medieval centre of trade and Islamic scholarship, famed for its manuscripts. It sits on the southern edge of the Sahara.",
+    "source_url": "https://en.wikipedia.org/wiki/Timbuktu",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "geo-0139",
+    "lang": "en",
+    "category": "geography",
+    "difficulty": 3,
+    "question": "Which is the smallest country on mainland Africa by area?",
+    "correct_answer": "The Gambia",
+    "incorrect_answers": [
+      "Eswatini",
+      "Rwanda",
+      "Djibouti",
+      "Pocket Africa"
+    ],
+    "explanation": "The Gambia is a narrow strip of land that follows the Gambia River and is almost entirely surrounded by Senegal. Smaller African countries such as Seychelles are islands.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Gambia",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "geo-0140",
+    "lang": "en",
+    "category": "geography",
+    "difficulty": 1,
+    "question": "Victoria Falls, on the border of Zambia and Zimbabwe, lies on which river?",
+    "correct_answer": "Zambezi River",
+    "incorrect_answers": [
+      "Nile River",
+      "Congo River",
+      "Limpopo River",
+      "The Gravy River"
+    ],
+    "explanation": "The local name for the falls is Mosi-oa-Tunya, meaning the smoke that thunders. The Zambezi is Africa's fourth-longest river.",
+    "source_url": "https://en.wikipedia.org/wiki/Victoria_Falls",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-0138",
+    "lang": "en",
+    "category": "history",
+    "difficulty": 2,
+    "question": "Which French scholar announced in 1822 that he had deciphered Egyptian hieroglyphs?",
+    "correct_answer": "Jean-François Champollion",
+    "incorrect_answers": [
+      "Thomas Young",
+      "Auguste Mariette",
+      "Howard Carter",
+      "Cleopatra's tax accountant"
+    ],
+    "explanation": "Champollion built on the Rosetta Stone, which carries the same decree in hieroglyphic, Demotic and Greek. His key insight was that hieroglyphs record sounds as well as ideas.",
+    "source_url": "https://en.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Champollion",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-0139",
+    "lang": "en",
+    "category": "history",
+    "difficulty": 1,
+    "question": "In which year did the Chernobyl nuclear disaster occur?",
+    "correct_answer": "1986",
+    "incorrect_answers": [
+      "1979",
+      "1991",
+      "1983",
+      "Sometime next Thursday"
+    ],
+    "explanation": "Reactor number 4 exploded during a safety test on 26 April 1986 in the Soviet Union, in what is now Ukraine. It is one of only two accidents rated at the maximum severity on the International Nuclear Event Scale.",
+    "source_url": "https://en.wikipedia.org/wiki/Chernobyl_disaster",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-0140",
+    "lang": "en",
+    "category": "history",
+    "difficulty": 1,
+    "question": "In which US city did Rosa Parks refuse to give up her bus seat in 1955?",
+    "correct_answer": "Montgomery",
+    "incorrect_answers": [
+      "Birmingham",
+      "Selma",
+      "Atlanta",
+      "Bus Stop City"
+    ],
+    "explanation": "Her arrest on 1 December 1955 sparked the Montgomery bus boycott, which lasted over a year. It ended after the Supreme Court ruled bus segregation unconstitutional.",
+    "source_url": "https://en.wikipedia.org/wiki/Rosa_Parks",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-0145",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 1,
+    "question": "What is the name of the green pigment that plants use to capture sunlight for photosynthesis?",
+    "correct_answer": "Chlorophyll",
+    "incorrect_answers": [
+      "Melanin",
+      "Carotene",
+      "Keratin",
+      "Plant sunscreen, SPF 5000"
+    ],
+    "explanation": "Chlorophyll absorbs mostly red and blue light and reflects green, which is why leaves look green. Many leaves only show autumn colours once it breaks down.",
+    "source_url": "https://en.wikipedia.org/wiki/Chlorophyll",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-0146",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 1,
+    "question": "Which is the longest bone in the human body?",
+    "correct_answer": "Femur",
+    "incorrect_answers": [
+      "Tibia",
+      "Humerus",
+      "Fibula",
+      "The funny bone, obviously"
+    ],
+    "explanation": "The femur, or thigh bone, makes up roughly a quarter of a person's height. It is also the strongest bone in the body.",
+    "source_url": "https://en.wikipedia.org/wiki/Femur",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-0147",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Which SI unit is used to measure energy?",
+    "correct_answer": "Joule",
+    "incorrect_answers": [
+      "Watt",
+      "Newton",
+      "Pascal",
+      "The kilo-snack"
+    ],
+    "explanation": "One joule is the work done by a force of one newton moving an object one metre. The unit is named after the English physicist James Prescott Joule.",
+    "source_url": "https://en.wikipedia.org/wiki/Joule",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-0148",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Which English scientist discovered electromagnetic induction in 1831?",
+    "correct_answer": "Michael Faraday",
+    "incorrect_answers": [
+      "James Clerk Maxwell",
+      "Alessandro Volta",
+      "Humphry Davy",
+      "Faraday McCage"
+    ],
+    "explanation": "Faraday showed that a changing magnetic field can generate an electric current, the principle behind electric generators and transformers. Maxwell later turned his ideas into mathematical equations.",
+    "source_url": "https://en.wikipedia.org/wiki/Michael_Faraday",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-0149",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Which French chemist and microbiologist developed the first rabies vaccine in 1885?",
+    "correct_answer": "Louis Pasteur",
+    "incorrect_answers": [
+      "Antoine Lavoisier",
+      "Marie Curie",
+      "Claude Bernard",
+      "Louis Pasta"
+    ],
+    "explanation": "Pasteur's team tested the vaccine on nine-year-old Joseph Meister, who had been bitten by a rabid dog and survived. He also gave his name to pasteurisation.",
+    "source_url": "https://en.wikipedia.org/wiki/Louis_Pasteur",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0142",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Which Charles Dickens novel begins with the line It was the best of times, it was the worst of times?",
+    "correct_answer": "A Tale of Two Cities",
+    "incorrect_answers": [
+      "Great Expectations",
+      "Hard Times",
+      "Bleak House",
+      "A Tale of Two Pizzas"
+    ],
+    "explanation": "Published in 1859, the novel is set in London and Paris around the French Revolution. It is among the best-selling novels ever written.",
+    "source_url": "https://en.wikipedia.org/wiki/A_Tale_of_Two_Cities",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0143",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "Which pop artist is famous for his 1962 paintings of Campbell's Soup cans?",
+    "correct_answer": "Andy Warhol",
+    "incorrect_answers": [
+      "Roy Lichtenstein",
+      "Jasper Johns",
+      "Keith Haring",
+      "Soupy Sales, the painter"
+    ],
+    "explanation": "Warhol painted 32 canvases, one for each soup flavour sold at the time. The series is a landmark of the pop art movement.",
+    "source_url": "https://en.wikipedia.org/wiki/Campbell%27s_Soup_Cans",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0134",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which 2000 film directed by Ridley Scott and starring Russell Crowe won the Academy Award for Best Picture?",
+    "correct_answer": "Gladiator",
+    "incorrect_answers": [
+      "Traffic",
+      "Chocolat",
+      "Erin Brockovich",
+      "Lion King, Roman Edition"
+    ],
+    "explanation": "Crowe also won Best Actor for playing the Roman general Maximus. The film was nominated for 12 Oscars and won five.",
+    "source_url": "https://en.wikipedia.org/wiki/Gladiator_(2000_film)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0135",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Which director made the 1968 science-fiction film 2001: A Space Odyssey?",
+    "correct_answer": "Stanley Kubrick",
+    "incorrect_answers": [
+      "Ridley Scott",
+      "George Lucas",
+      "Steven Spielberg",
+      "HAL 9000, unsupervised"
+    ],
+    "explanation": "The film's story was co-written with author Arthur C. Clarke and its special effects won an Oscar. Its famous computer, HAL 9000, remains an icon of cinema.",
+    "source_url": "https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey_(film)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-0134",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "Which sport uses three weapons called the foil, the épée and the sabre?",
+    "correct_answer": "Fencing",
+    "incorrect_answers": [
+      "Archery",
+      "Kendo",
+      "Judo",
+      "Extreme butter-knife duelling"
+    ],
+    "explanation": "Fencing has been in every modern Olympic Games since 1896. Each weapon has its own target area and rules for scoring a hit.",
+    "source_url": "https://en.wikipedia.org/wiki/Fencing",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-0135",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "Which Olympic sport combines swimming, cycling and running in a single race?",
+    "correct_answer": "Triathlon",
+    "incorrect_answers": [
+      "Decathlon",
+      "Biathlon",
+      "Modern pentathlon",
+      "The wet, wobbly dash"
+    ],
+    "explanation": "Triathlon made its Olympic debut at the Sydney Games in 2000. The Olympic distance race is a 1.5 km swim, a 40 km bike ride and a 10 km run.",
+    "source_url": "https://en.wikipedia.org/wiki/Triathlon",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-0136",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Which two national teams contest the Ashes in cricket?",
+    "correct_answer": "England and Australia",
+    "incorrect_answers": [
+      "England and India",
+      "Australia and New Zealand",
+      "England and South Africa",
+      "Fire and Ice"
+    ],
+    "explanation": "The Ashes began in 1882, after a newspaper joked that English cricket had died and its ashes would be taken to Australia. The urn itself is a tiny terracotta trophy.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Ashes",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0106",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Which wind instrument is most associated with Scotland?",
+    "correct_answer": "Bagpipes",
+    "incorrect_answers": [
+      "Accordion",
+      "Tin whistle",
+      "Harmonica",
+      "A bag of angry cats"
+    ],
+    "explanation": "The Great Highland bagpipe uses a bag of air squeezed under the arm and several drone pipes. Pipe bands remain a fixture of Scottish ceremonies.",
+    "source_url": "https://en.wikipedia.org/wiki/Bagpipes",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0107",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Which guitarist famously played a distorted version of The Star-Spangled Banner at Woodstock in 1969?",
+    "correct_answer": "Jimi Hendrix",
+    "incorrect_answers": [
+      "Eric Clapton",
+      "Jimmy Page",
+      "Carlos Santana",
+      "A very loud eagle"
+    ],
+    "explanation": "Hendrix used feedback and whammy-bar effects to mimic bombs and sirens in the performance. It closed the festival and became one of rock's defining moments.",
+    "source_url": "https://en.wikipedia.org/wiki/Jimi_Hendrix",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-0105",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Which country does Gouda cheese originally come from?",
+    "correct_answer": "The Netherlands",
+    "incorrect_answers": [
+      "Belgium",
+      "Switzerland",
+      "Denmark",
+      "Moonland"
+    ],
+    "explanation": "The cheese is named after the Dutch city of Gouda, though it was traded there rather than made there. It is one of the most popular cheeses in the world.",
+    "source_url": "https://en.wikipedia.org/wiki/Gouda_cheese",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-0106",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "What is tahini, a key ingredient in hummus, made from?",
+    "correct_answer": "Ground sesame seeds",
+    "incorrect_answers": [
+      "Crushed chickpeas",
+      "Roasted sunflower seeds",
+      "Ground almonds",
+      "Mashed falafel dreams"
+    ],
+    "explanation": "Tahini is a smooth paste that is also used to make halva and many Middle Eastern sauces. The seeds are usually hulled and lightly toasted before grinding.",
+    "source_url": "https://en.wikipedia.org/wiki/Tahini",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0105",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Which pseudonym is used by the unknown creator of Bitcoin?",
+    "correct_answer": "Satoshi Nakamoto",
+    "incorrect_answers": [
+      "Hal Finney",
+      "Nick Szabo",
+      "Adam Back",
+      "Satoshi Nakamoto's cat"
+    ],
+    "explanation": "The Bitcoin white paper was published in October 2008 and the network launched in January 2009. Nakamoto's real identity has never been confirmed.",
+    "source_url": "https://en.wikipedia.org/wiki/Satoshi_Nakamoto",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0106",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which company bought Android Inc. in 2005, before the first Android phone appeared?",
+    "correct_answer": "Google",
+    "incorrect_answers": [
+      "Apple",
+      "Microsoft",
+      "Samsung",
+      "A very friendly robot"
+    ],
+    "explanation": "Android Inc. was founded in 2003 and first aimed to make software for digital cameras. The first Android phone, the HTC Dream, reached shoppers in 2008.",
+    "source_url": "https://en.wikipedia.org/wiki/Android_(operating_system)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
   }
 ]
