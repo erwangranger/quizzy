@@ -1,0 +1,192 @@
+[
+  {
+    "id": "news-20261216-01",
+    "lang": "en",
+    "category": "recent-news",
+    "difficulty": 3,
+    "question": "In December 2026, Nature reported phosphoester compounds in samples from the asteroid Bennu. Alongside methyl phosphoesters, which other alkyl phosphoester was detected?",
+    "correct_answer": "Ethyl",
+    "incorrect_answers": [
+      "Propyl",
+      "Butyl",
+      "Phenyl",
+      "Mothyl, which is just moths"
+    ],
+    "explanation": "Phosphoester bonds (C-O-P) are central to ATP and nucleic acids in all known life. The Bennu study suggests that evaporating phosphate-rich fluids on the asteroid's parent body could have formed these compounds without life.",
+    "source_url": "https://www.nature.com/articles/s41586-026-11329-2",
+    "as_of": "2026-12-02",
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "news-20261216-02",
+    "lang": "en",
+    "category": "recent-news",
+    "difficulty": 2,
+    "question": "In December 2026, NASA said Voyager 1 had resumed sending engineering data after it stopped on Nov. 14. During that outage, what did the spacecraft keep transmitting?",
+    "correct_answer": "A carrier signal",
+    "incorrect_answers": [
+      "Compressed science images",
+      "Backup data recordings",
+      "Encrypted command replies",
+      "Interstellar hold music, on repeat"
+    ],
+    "explanation": "This was the third time Voyager 1 stopped sending data while its carrier signal continued, after 1981 and 2023. NASA reset the flight data subsystem and corrected misconfigured state vectors. The probe is about one light-day from Earth.",
+    "source_url": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/",
+    "as_of": "2026-12-08",
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "news-20261216-03",
+    "lang": "en",
+    "category": "recent-news",
+    "difficulty": 2,
+    "question": "In December 2026, China's Tianwen-2 probe collected a sample from the asteroid 2016 HO3, which is a quasi-satellite of which planet?",
+    "correct_answer": "Earth",
+    "incorrect_answers": [
+      "Mars",
+      "Venus",
+      "Jupiter",
+      "The Moon's jealous younger sibling"
+    ],
+    "explanation": "A quasi-satellite orbits the Sun but appears to circle Earth too. CNSA called 2016 HO3 the smallest celestial body ever sampled internationally. The return capsule is expected to deliver the samples to Earth by the end of 2027.",
+    "source_url": "https://english.news.cn/20261205/b8251b9b5c9f4b3ea0830bd9cb4f60a5/c.html",
+    "as_of": "2026-12-05",
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "news-20261216-04",
+    "lang": "en",
+    "category": "recent-news",
+    "difficulty": 1,
+    "question": "In December 2026, NASA signed an agreement with which agency to design and develop the Multi-Purpose Habitation module for the Moon?",
+    "correct_answer": "The Italian Space Agency (ASI)",
+    "incorrect_answers": [
+      "The Canadian Space Agency",
+      "JAXA",
+      "CNES",
+      "Mission Control, but with more gelato"
+    ],
+    "explanation": "NASA will integrate, launch and deliver the habitat, which can host astronauts on the lunar surface for up to 30 days. In return, NASA intends to give Italy two astronaut flight opportunities.",
+    "source_url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+    "as_of": "2026-12-08",
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "news-20261216-05",
+    "lang": "en",
+    "category": "recent-news",
+    "difficulty": 3,
+    "question": "In December 2026, two Nature Physics papers reported an electron microscope experiment that entangled a free electron with which other particle?",
+    "correct_answer": "A photon",
+    "incorrect_answers": [
+      "A neutrino",
+      "A muon",
+      "A proton",
+      "A tiny Lamborghini"
+    ],
+    "explanation": "The electron's path and the photon's polarization together encode a two-qubit state, verified by violating the Peres-Horodecki criterion by more than seven standard deviations. The authors say the approach could support quantum-enhanced imaging.",
+    "source_url": "https://www.nature.com/articles/s41567-026-03508-9",
+    "as_of": "2026-12-09",
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "news-20261216-06",
+    "lang": "en",
+    "category": "recent-news",
+    "difficulty": 2,
+    "question": "In December 2026, Blue Origin announced its first outside funding round, a Series A of more than how much?",
+    "correct_answer": "$10 billion",
+    "incorrect_answers": [
+      "$1 billion",
+      "$500 million",
+      "$25 billion",
+      "One rocket-shaped pizza, extra cheese"
+    ],
+    "explanation": "The round was led by Coatue and Jeff Bezos and values the company at more than $140 billion. Blue Origin says the money will go to high-cadence New Glenn launches and its TeraWave and Project Sunrise constellations.",
+    "source_url": "https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a",
+    "as_of": "2026-12-07",
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "news-20261216-07",
+    "lang": "en",
+    "category": "recent-news",
+    "difficulty": 2,
+    "question": "In December 2026, Kazakhstan became which numbered signatory to the Artemis Accords?",
+    "correct_answer": "79th",
+    "incorrect_answers": [
+      "69th",
+      "74th",
+      "89th",
+      "Whichever one has the best cake"
+    ],
+    "explanation": "NASA says 20 countries joined the Artemis Accords in 2026, a record for a single year. Kazakhstan's deputy prime minister signed the accords on the sidelines of the G20 summit in Miami Beach.",
+    "source_url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+    "as_of": "2026-12-13",
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "news-20261216-08",
+    "lang": "en",
+    "category": "recent-news",
+    "difficulty": 2,
+    "question": "In December 2026, a PNAS study reported bubbles that stayed intact for at least how many hours under vertical vibration of the substrate?",
+    "correct_answer": "72 hours",
+    "incorrect_answers": [
+      "12 hours",
+      "36 hours",
+      "144 hours",
+      "Until someone says pop"
+    ],
+    "explanation": "Ordinary bubbles pop within seconds as gravity drains their thin film. Vibration drives liquid back up the film and balances the drainage, and objects can be pushed through the film and withdrawn without rupturing it.",
+    "source_url": "https://pnas.org/doi/10.1073/pnas.2615690123",
+    "as_of": "2026-12-01",
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "news-20261216-09",
+    "lang": "en",
+    "category": "recent-news",
+    "difficulty": 1,
+    "question": "In December 2026, which NASA orbiter ended its mission after more than 25 years at Mars?",
+    "correct_answer": "2001 Mars Odyssey",
+    "incorrect_answers": [
+      "Mars Global Surveyor",
+      "Mars Reconnaissance Orbiter",
+      "MAVEN",
+      "Odysseus's orbiter, heading home to Ithaca"
+    ],
+    "explanation": "Odyssey was the longest continually active mission in orbit around a planet other than Earth, completing more than 100,000 orbits. Engineers sent the end-of-mission command on Dec. 7 after its fuel ran low.",
+    "source_url": "https://science.nasa.gov/blogs/mars/2026/12/08/nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science/",
+    "as_of": "2026-12-07",
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "news-20261216-10",
+    "lang": "en",
+    "category": "recent-news",
+    "difficulty": 2,
+    "question": "In December 2026, Chandra and VLT/MUSE data confirmed a pair of supermassive black holes only about how many light-years apart?",
+    "correct_answer": "570 light-years",
+    "incorrect_answers": [
+      "57 light-years",
+      "5,700 light-years",
+      "57,000 light-years",
+      "Close enough to borrow each other's socks"
+    ],
+    "explanation": "The system, MG B2016+112, lies about 11.8 billion light-years away, so it is seen as the universe was about two billion years old. Gravitational lensing amplified its light and let Chandra resolve the pair.",
+    "source_url": "https://chandra.harvard.edu/photo/2026/doubleagn/",
+    "as_of": "2026-12-09",
+    "origin": "claude",
+    "reviewed": false
+  }
+]

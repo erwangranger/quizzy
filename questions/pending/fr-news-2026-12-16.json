@@ -1,0 +1,192 @@
+[
+  {
+    "id": "news-20261216-11",
+    "lang": "fr",
+    "category": "recent-news",
+    "difficulty": 3,
+    "question": "En décembre 2026, la collaboration ATLAS du CERN a publié la mesure la plus précise à ce jour de la désintégration du boson de Higgs en deux muons. Avec quelle signification statistique ?",
+    "correct_answer": "4,3 écarts-types",
+    "incorrect_answers": [
+      "2,1 écarts-types",
+      "3,7 écarts-types",
+      "6,2 écarts-types",
+      "Suffisant pour un pique-nique"
+    ],
+    "explanation": "Le résultat combine les données du LHC depuis 2015, y compris 2026, et renforce l'accord avec le Modèle standard. Une observation officielle exigerait un seuil de cinq écarts-types.",
+    "source_url": "https://home.cern/fr/atlas-strengthens-the-case-for-the-origin-of-mass/",
+    "as_of": "2026-12-08",
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "news-20261216-12",
+    "lang": "fr",
+    "category": "recent-news",
+    "difficulty": 3,
+    "question": "En décembre 2026, des chercheurs ont décrit une structure inattendue chez les cellules végétales, les phytopodias. Chez quelle plante modèle ont-ils chiffré leur présence ?",
+    "correct_answer": "L'arabette des dames",
+    "incorrect_answers": [
+      "Le riz",
+      "Le maïs",
+      "Le tournesol",
+      "Une plante qui fait du yoga"
+    ],
+    "explanation": "Les phytopodias sont de fines extensions de la membrane qui s'attachent aux surfaces. Selon les chercheurs, elles existent quelle que soit l'espèce végétale et pourraient percevoir des déformations mécaniques.",
+    "source_url": "https://www.inrae.fr/actualites/decouverte-dune-nouvelle-structure-cellules-vegetales",
+    "as_of": "2026-12-10",
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "news-20261216-13",
+    "lang": "fr",
+    "category": "recent-news",
+    "difficulty": 3,
+    "question": "En décembre 2026, des chercheurs du Genoscope ont décrit les egovirus. Ces virus sont désormais connus comme les plus proches parents de quelle famille de virus ?",
+    "correct_answer": "Les poxvirus",
+    "incorrect_answers": [
+      "Les adénovirus",
+      "Les herpèsvirus",
+      "Les rétrovirus",
+      "Les virus qui vivent dans les yaourts uniquement"
+    ],
+    "explanation": "Les egovirus ont été trouvés dans les microbiotes digestifs humains et animaux, et l'étude les place dans un nouvel ordre viral. Elle suggère que les ancêtres des poxvirus ont d'abord infecté des organismes unicellulaires.",
+    "source_url": "https://jacob.cea.fr/drf/ifrancoisjacob/Pages/Actualites/Actus-scientifiques/2026/Decouverte-des-egovirus-une-nouvelle-famille-de-virus-qui-eclaire-l-origine-de-la-variole.aspx",
+    "as_of": "2026-12-01",
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "news-20261216-14",
+    "lang": "fr",
+    "category": "recent-news",
+    "difficulty": 3,
+    "question": "En décembre 2026, une étude publiée dans Nature a montré qu'une femme inhumée il y a 23 000 ans dans le Quercy avait des ascendances reliant l'Europe de l'Ouest, l'Europe du Sud-Est et quelle autre région ?",
+    "correct_answer": "La Sibérie",
+    "incorrect_answers": [
+      "L'Afrique du Nord",
+      "La Scandinavie",
+      "L'Asie du Sud-Est",
+      "Un parking lyonnais"
+    ],
+    "explanation": "L'étude analyse six génomes de chasseurs-cueilleurs du sud-ouest de la France, comparés à 216 génomes publiés. Elle montre que les populations de l'ère glaciaire n'étaient ni isolées ni figées.",
+    "source_url": "https://www.inee.cnrs.fr/fr/cnrsinfo/ladn-ancien-eclaire-les-migrations-des-populations-europeennes-de-lere-glaciaire",
+    "as_of": "2026-12-02",
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "news-20261216-15",
+    "lang": "fr",
+    "category": "recent-news",
+    "difficulty": 3,
+    "question": "En décembre 2026, une étude publiée dans Nature a estimé qu'environ quelle part de la masse de la Terre pourrait provenir de matériaux carbonés venus des régions externes du Système solaire ?",
+    "correct_answer": "9 %",
+    "incorrect_answers": [
+      "3 %",
+      "25 %",
+      "40 %",
+      "Exactement une baleine bleue"
+    ],
+    "explanation": "Les chercheurs ont analysé l'isotopie du mercure dans des météorites et dans des échantillons rapportés de Ryugu et Bennu. Le mercure, très volatil, sert de traceur pour l'origine des éléments volatils de la Terre, dont l'eau.",
+    "source_url": "https://www.ipgp.fr/actus-et-agenda/actualites/les-asteroides-ryugu-et-bennu-revelent-une-nouvelle-piece-du-puzzle-de-lorigine-des-elements-volatils-de-la-terre/",
+    "as_of": "2026-12-09",
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "news-20261216-16",
+    "lang": "fr",
+    "category": "recent-news",
+    "difficulty": 2,
+    "question": "En décembre 2026, une étude a expliqué comment le parasite Plasmodium falciparum survit à un traitement à base de quel médicament ?",
+    "correct_answer": "L'artémisinine",
+    "incorrect_answers": [
+      "L'aspirine",
+      "L'amoxicilline",
+      "Le paracétamol",
+      "Le sirop de la grand-mère"
+    ],
+    "explanation": "Les parasites résistants conservent une plus grande déformabilité, ce qui leur permet d'échapper au filtre de la rate, organe clé du système immunitaire. L'étude a été publiée dans Nature Communications.",
+    "source_url": "https://www.cnrs.fr/fr/presse/paludisme-comment-les-parasites-resistants-echappent-ils-au-filtre-de-la-rate",
+    "as_of": "2026-12-10",
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "news-20261216-17",
+    "lang": "fr",
+    "category": "recent-news",
+    "difficulty": 2,
+    "question": "En décembre 2026, une étude publiée dans Environment International a analysé le sang de combien d'oiseaux pour mesurer leur contamination par les pesticides ?",
+    "correct_answer": "217",
+    "incorrect_answers": [
+      "127",
+      "271",
+      "172",
+      "Un canard qui a lu l'étude"
+    ],
+    "explanation": "L'étude porte sur 11 espèces. La contamination diminue avec la part d'agriculture biologique dans le paysage et avec la distance aux cultures conventionnelles, et les oiseaux de jardin sont aussi touchés que ceux des haies.",
+    "source_url": "https://www.cnrs.fr/fr/presse/pesticides-des-oiseaux-autant-contamines-dans-les-jardins-que-dans-les-champs",
+    "as_of": "2026-12-09",
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "news-20261216-18",
+    "lang": "fr",
+    "category": "recent-news",
+    "difficulty": 3,
+    "question": "En novembre 2026, une étude publiée dans Science Advances a identifié quelle adhésine de surface permet à la bactérie Flavobacterium johnsoniae de glisser ?",
+    "correct_answer": "SprB",
+    "incorrect_answers": [
+      "FtsZ",
+      "OmpA",
+      "PilA",
+      "Une baguette très sérieuse"
+    ],
+    "explanation": "Un filament situé dans l'enveloppe bactérienne se déplace d'un pôle à l'autre de la cellule, entraîné par des moteurs moléculaires. Il transporte la protéine qui s'accroche à la surface et fait avancer la bactérie.",
+    "source_url": "https://www.insb.cnrs.fr/fr/cnrsinfo/un-tgv-moleculaire-pour-faire-glisser-une-bacterie",
+    "as_of": "2026-11-20",
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "news-20261216-19",
+    "lang": "fr",
+    "category": "recent-news",
+    "difficulty": 3,
+    "question": "En décembre 2026, une étude publiée dans Nature Progress Oncology suggère que les mécanismes dits anticancer sont surtout quoi ?",
+    "correct_answer": "Des systèmes généraux de maintenance",
+    "incorrect_answers": [
+      "Des médicaments naturels inconnus",
+      "Des bactéries intestinales",
+      "Des anciens virus",
+      "Des chaussettes magiques, très bien rangées"
+    ],
+    "explanation": "Certaines espèces développent beaucoup moins de cancers que d'autres. L'article invite à renoncer à la recherche de défenses anticancer miraculeuses et à mieux comprendre comment l'évolution protège l'intégrité des tissus.",
+    "source_url": "https://www.inee.cnrs.fr/fr/cnrsinfo/defenses-anticancer-de-simples-mecanismes-de-maintenance-de-lorganisme",
+    "as_of": "2026-12-03",
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "news-20261216-20",
+    "lang": "fr",
+    "category": "recent-news",
+    "difficulty": 2,
+    "question": "En octobre 2026, une étude publiée dans Acta Acustica, présentée par le CNRS en décembre, propose une technique non invasive pour étudier les microatolls coralliens. Quel type d'ondes utilise-t-elle ?",
+    "correct_answer": "Les ultrasons",
+    "incorrect_answers": [
+      "Les infrasons",
+      "Les micro-ondes",
+      "Les rayons gamma",
+      "Un karaoké très poli"
+    ],
+    "explanation": "Les microatolls gardent la trace du niveau de la mer, mais il faut les trancher pour les étudier. L'imagerie ultrasonore pourrait à terme permettre des mesures in situ sans abîmer le corail.",
+    "source_url": "https://www.insis.cnrs.fr/fr/cnrsinfo/vers-une-etude-non-destructive-des-microatolls-coralliens-grace-aux-ultrasons",
+    "as_of": "2026-10-21",
+    "origin": "claude",
+    "reviewed": false
+  }
+]
