@@ -20993,5 +20993,480 @@
     "as_of": null,
     "origin": "claude",
     "reviewed": false
+  },
+  {
+    "id": "geo-fr-0136",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 1,
+    "question": "Dans quel pays se trouve la cité inca du Machu Picchu ?",
+    "correct_answer": "Le Pérou",
+    "incorrect_answers": [
+      "La Bolivie",
+      "L'Équateur",
+      "La Colombie",
+      "Chez les lamas, évidemment"
+    ],
+    "explanation": "Bâti au XVe siècle dans les Andes, à environ 2 430 m d'altitude, le Machu Picchu est inscrit au patrimoine mondial de l'UNESCO depuis 1983.",
+    "source_url": "https://fr.wikipedia.org/wiki/Machu_Picchu",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "geo-fr-0137",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 2,
+    "question": "Dans quel pays se trouve la cité nabatéenne de Petra, aux monuments taillés dans le grès rose ?",
+    "correct_answer": "La Jordanie",
+    "incorrect_answers": [
+      "L'Égypte",
+      "La Syrie",
+      "L'Arabie saoudite",
+      "Le pays des cailloux roses"
+    ],
+    "explanation": "Surnommée la « cité rose » à cause de la couleur de sa roche, Petra est classée au patrimoine mondial de l'UNESCO depuis 1985.",
+    "source_url": "https://en.wikipedia.org/wiki/Petra",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "geo-fr-0138",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 2,
+    "question": "Dans quel pays se trouve la ville historique de Tombouctou, ancien carrefour du commerce caravanier ?",
+    "correct_answer": "Le Mali",
+    "incorrect_answers": [
+      "Le Niger",
+      "La Mauritanie",
+      "Le Sénégal",
+      "Le Bout du Tom"
+    ],
+    "explanation": "Située aux portes du Sahara, près du fleuve Niger, Tombouctou est célèbre pour ses mosquées et ses manuscrits ; la ville est classée à l'UNESCO depuis 1988.",
+    "source_url": "https://fr.wikipedia.org/wiki/Tombouctou",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-fr-0135",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 2,
+    "question": "De quel royaume Alexandre le Grand a-t-il hérité à la mort de son père, Philippe II ?",
+    "correct_answer": "La Macédoine",
+    "incorrect_answers": [
+      "Sparte",
+      "L'Épire",
+      "Athènes",
+      "Le royaume des moutons"
+    ],
+    "explanation": "Monté sur le trône en 336 av. J.-C., Alexandre a conquis en une dizaine d'années l'Empire perse, jusqu'aux portes de l'Inde.",
+    "source_url": "https://fr.wikipedia.org/wiki/Alexandre_le_Grand",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-fr-0136",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 3,
+    "question": "En quelle année le Mayflower, qui transportait les Pères pèlerins, a-t-il atteint l'Amérique du Nord ?",
+    "correct_answer": "1620",
+    "incorrect_answers": [
+      "1607",
+      "1636",
+      "1664",
+      "Le 32 novembre, vers midi"
+    ],
+    "explanation": "Dévié par le mauvais temps, le Mayflower aborde le cap Cod, dans l'actuel Massachusetts, le 11 novembre 1620, et non à l'embouchure du fleuve Hudson comme prévu.",
+    "source_url": "https://fr.wikipedia.org/wiki/Mayflower",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-fr-0137",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 2,
+    "question": "Qui est devenu Premier ministre du Royaume-Uni en mai 1940, en pleine Seconde Guerre mondiale ?",
+    "correct_answer": "Winston Churchill",
+    "incorrect_answers": [
+      "Neville Chamberlain",
+      "Clement Attlee",
+      "Anthony Eden",
+      "Sir Biscuit de Londres"
+    ],
+    "explanation": "Winston Churchill a succédé à Neville Chamberlain le 10 mai 1940 et a dirigé un gouvernement d'union nationale pendant la guerre.",
+    "source_url": "https://fr.wikipedia.org/wiki/Winston_Churchill",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0141",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Quel mathématicien grec de l'Antiquité est l'auteur des Éléments, traité de référence de la géométrie ?",
+    "correct_answer": "Euclide",
+    "incorrect_answers": [
+      "Pythagore",
+      "Archimède",
+      "Thalès",
+      "Un compas très motivé"
+    ],
+    "explanation": "Rédigés à Alexandrie vers 300 av. J.-C., les Éléments d'Euclide organisent la géométrie en définitions, axiomes et démonstrations, et ont servi de manuel pendant des siècles.",
+    "source_url": "https://fr.wikipedia.org/wiki/Euclide",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0142",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 1,
+    "question": "Quel est le plus grand lézard actuel ?",
+    "correct_answer": "Le dragon de Komodo",
+    "incorrect_answers": [
+      "Le varan du Nil",
+      "L'iguane vert",
+      "Le gecko géant",
+      "Un dragon de salon"
+    ],
+    "explanation": "Originaire de quelques îles d'Indonésie, le dragon de Komodo peut atteindre 3 m de long et peser plus de 100 kg.",
+    "source_url": "https://en.wikipedia.org/wiki/Komodo_dragon",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0143",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 1,
+    "question": "Quel est le mammifère terrestre le plus rapide ?",
+    "correct_answer": "Le guépard",
+    "incorrect_answers": [
+      "Le lion",
+      "La gazelle",
+      "Le cheval",
+      "Un escargot en trottinette"
+    ],
+    "explanation": "Le guépard peut dépasser 100 km/h en pointe, mais seulement pendant quelques secondes.",
+    "source_url": "https://fr.wikipedia.org/wiki/Gu%C3%A9pard",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0144",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Quel amphibien mexicain, capable de régénérer ses membres, garde ses branchies externes toute sa vie ?",
+    "correct_answer": "L'axolotl",
+    "incorrect_answers": [
+      "Le triton crêté",
+      "La salamandre tachetée",
+      "Le crapaud commun",
+      "Un lézard en scaphandre"
+    ],
+    "explanation": "Natif des lacs de la vallée de Mexico, l'axolotl est classé en danger critique d'extinction par l'UICN.",
+    "source_url": "https://fr.wikipedia.org/wiki/Axolotl",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-fr-0142",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Quel poète français est l'auteur du poème « Le Bateau ivre », écrit en 1871 ?",
+    "correct_answer": "Arthur Rimbaud",
+    "incorrect_answers": [
+      "Paul Verlaine",
+      "Charles Baudelaire",
+      "Stéphane Mallarmé",
+      "Arthur Rambo"
+    ],
+    "explanation": "Rimbaud avait seize ans quand il a composé « Le Bateau ivre », et il a renoncé à la poésie avant d'avoir une vingtaine d'années.",
+    "source_url": "https://fr.wikipedia.org/wiki/Arthur_Rimbaud",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-fr-0143",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Dans quelle ville espagnole se dresse l'Alhambra, palais et forteresse de l'époque nasride ?",
+    "correct_answer": "Grenade",
+    "incorrect_answers": [
+      "Séville",
+      "Cordoue",
+      "Tolède",
+      "Grenadine-les-Bains"
+    ],
+    "explanation": "Bâtie sur la colline de la Sabika, l'Alhambra est inscrite au patrimoine mondial de l'UNESCO depuis 1984.",
+    "source_url": "https://en.wikipedia.org/wiki/Alhambra",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-fr-0144",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "Quel dessinateur belge a créé le personnage de Tintin ?",
+    "correct_answer": "Hergé",
+    "incorrect_answers": [
+      "André Franquin",
+      "Peyo",
+      "Morris",
+      "Tintin lui-même"
+    ],
+    "explanation": "Georges Remi, dit Hergé, a publié Tintin pour la première fois en 1929, dans le journal « Le Petit Vingtième ».",
+    "source_url": "https://fr.wikipedia.org/wiki/Herg%C3%A9",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-fr-0131",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Qui a réalisé le film de science-fiction « Inception », sorti en 2010 ?",
+    "correct_answer": "Christopher Nolan",
+    "incorrect_answers": [
+      "Denis Villeneuve",
+      "Ridley Scott",
+      "James Cameron",
+      "Un réalisateur qui dort beaucoup"
+    ],
+    "explanation": "Dans « Inception », Leonardo DiCaprio incarne un voleur d'idées qui s'introduit dans les rêves ; le film a remporté quatre Oscars.",
+    "source_url": "https://fr.wikipedia.org/wiki/Inception",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-fr-0132",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Quel acteur britannique incarne le magicien Gandalf dans la trilogie du « Seigneur des anneaux » de Peter Jackson ?",
+    "correct_answer": "Ian McKellen",
+    "incorrect_answers": [
+      "Patrick Stewart",
+      "Anthony Hopkins",
+      "Michael Gambon",
+      "Un hobbit en costume"
+    ],
+    "explanation": "Ian McKellen a joué Gandalf le Gris, puis Gandalf le Blanc, dans la trilogie sortie de 2001 à 2003, puis dans celle du Hobbit.",
+    "source_url": "https://fr.wikipedia.org/wiki/Ian_McKellen",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0133",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Contre quelle équipe la France a-t-elle remporté la finale de la Coupe du monde de football de 1998 ?",
+    "correct_answer": "Le Brésil",
+    "incorrect_answers": [
+      "L'Italie",
+      "L'Allemagne",
+      "Les Pays-Bas",
+      "L'équipe des licornes"
+    ],
+    "explanation": "Disputée au Stade de France, la finale du 12 juillet 1998 s'est terminée sur le score de 3 à 0 pour la France.",
+    "source_url": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_de_1998",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0134",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Quel numéro de maillot a été retiré dans toute la LNH en l'honneur de Wayne Gretzky ?",
+    "correct_answer": "Le 99",
+    "incorrect_answers": [
+      "Le 9",
+      "Le 19",
+      "Le 66",
+      "Le numéro de la glace"
+    ],
+    "explanation": "Le numéro 99 a été retiré pour toutes les équipes de la LNH lors du match des étoiles de 2000.",
+    "source_url": "https://en.wikipedia.org/wiki/Wayne_Gretzky",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0135",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "Dans quelle ville se sont déroulés les Jeux olympiques d'été de 1992 ?",
+    "correct_answer": "Barcelone",
+    "incorrect_answers": [
+      "Séoul",
+      "Atlanta",
+      "Sydney",
+      "Barcelone-sur-Seine"
+    ],
+    "explanation": "Ouverts par le roi Juan Carlos Ier le 25 juillet 1992, les Jeux de Barcelone ont réuni 169 nations jusqu'au 9 août.",
+    "source_url": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d%27%C3%A9t%C3%A9_de_1992",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-fr-0101",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Quel chanteur jamaïcain, figure du reggae, a enregistré « No Woman, No Cry » ?",
+    "correct_answer": "Bob Marley",
+    "incorrect_answers": [
+      "Jimmy Cliff",
+      "Shaggy",
+      "Sean Paul",
+      "Bob Marlou"
+    ],
+    "explanation": "La version de l'album « Live! », sortie en single en 1975, est la plus célèbre de cette chanson publiée d'abord sur « Natty Dread » en 1974.",
+    "source_url": "https://fr.wikipedia.org/wiki/No_Woman,_No_Cry",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-fr-0102",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Quel compositeur et pianiste polonais, installé à Paris en 1831, est surnommé « le poète du piano » ?",
+    "correct_answer": "Frédéric Chopin",
+    "incorrect_answers": [
+      "Franz Liszt",
+      "Robert Schumann",
+      "Johannes Brahms",
+      "Frédéric Chopine"
+    ],
+    "explanation": "Auteur de nocturnes, de mazurkas et de polonaises, Chopin est mort à Paris en 1849, à 39 ans.",
+    "source_url": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-fr-0103",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Quel guitariste américain a joué une version déformée de l'hymne national américain au festival de Woodstock, en 1969 ?",
+    "correct_answer": "Jimi Hendrix",
+    "incorrect_answers": [
+      "Eric Clapton",
+      "Jimmy Page",
+      "Chuck Berry",
+      "L'oncle Sam, à la guitare"
+    ],
+    "explanation": "Hendrix a clos le festival le lundi 18 août 1969 ; sa version de « The Star-Spangled Banner » est devenue un moment emblématique de l'époque.",
+    "source_url": "https://fr.wikipedia.org/wiki/Jimi_Hendrix",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0101",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "De quelle province canadienne la poutine, plat de frites, de fromage en grains et de sauce brune, est-elle originaire ?",
+    "correct_answer": "Le Québec",
+    "incorrect_answers": [
+      "L'Ontario",
+      "Le Manitoba",
+      "La Colombie-Britannique",
+      "La province de la sauce"
+    ],
+    "explanation": "Selon plusieurs versions, la poutine est apparue dans les années 1950 ou 1960, dans des restaurants du centre du Québec.",
+    "source_url": "https://fr.wikipedia.org/wiki/Poutine_(cuisine)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0102",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "De quelle ville italienne le pesto, condiment à base de basilic, de pignons et d'huile d'olive, est-il originaire ?",
+    "correct_answer": "Gênes",
+    "incorrect_answers": [
+      "Naples",
+      "Venise",
+      "Florence",
+      "Pestoville"
+    ],
+    "explanation": "Le nom du pesto vient du verbe « pestare » (piler), car les ingrédients se broient traditionnellement au mortier ; la recette est originaire de Ligurie.",
+    "source_url": "https://fr.wikipedia.org/wiki/Pesto",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0101",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Quel langage de programmation, créé en 1995 par Brendan Eich chez Netscape, s'exécute dans les navigateurs web ?",
+    "correct_answer": "JavaScript",
+    "incorrect_answers": [
+      "Java",
+      "Python",
+      "PHP",
+      "JavaPasScript"
+    ],
+    "explanation": "Brendan Eich en a écrit un premier prototype en quelques jours seulement ; malgré son nom, JavaScript est un langage distinct de Java.",
+    "source_url": "https://fr.wikipedia.org/wiki/JavaScript",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0102",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Quel pseudonyme signe le livre blanc du Bitcoin, publié en 2008 ?",
+    "correct_answer": "Satoshi Nakamoto",
+    "incorrect_answers": [
+      "Vitalik Buterin",
+      "Linus Torvalds",
+      "Alan Turing",
+      "Un chat sur le clavier"
+    ],
+    "explanation": "Le document décrivant le Bitcoin a été diffusé en octobre 2008 ; l'identité réelle de son auteur n'a jamais été établie de façon certaine.",
+    "source_url": "https://fr.wikipedia.org/wiki/Satoshi_Nakamoto",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
   }
 ]
