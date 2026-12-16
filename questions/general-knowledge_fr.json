@@ -20518,5 +20518,480 @@
     "as_of": null,
     "origin": "claude",
     "reviewed": false
+  },
+  {
+    "id": "musi-fr-0096",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Quel groupe britannique a chanté « Bohemian Rhapsody » ?",
+    "correct_answer": "Queen",
+    "incorrect_answers": [
+      "Les Beatles",
+      "Les Rolling Stones",
+      "Led Zeppelin",
+      "Les Rois du pétrole"
+    ],
+    "explanation": "Bohemian Rhapsody, composée par Freddie Mercury, est sortie en 1975 sur l'album A Night at the Opera de Queen.",
+    "source_url": "https://fr.wikipedia.org/wiki/Bohemian_Rhapsody",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-fr-0097",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Quel compositeur a écrit « Les Quatre Saisons » ?",
+    "correct_answer": "Antonio Vivaldi",
+    "incorrect_answers": [
+      "Jean-Sébastien Bach",
+      "Wolfgang Amadeus Mozart",
+      "Georg Friedrich Haendel",
+      "Monsieur Printemps"
+    ],
+    "explanation": "Les Quatre Saisons est un ensemble de quatre concertos pour violon composés par Antonio Vivaldi vers 1723.",
+    "source_url": "https://fr.wikipedia.org/wiki/Les_Quatre_Saisons_(Vivaldi)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-fr-0098",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Quel instrument est surnommé le « roi des instruments » ?",
+    "correct_answer": "L'orgue",
+    "incorrect_answers": [
+      "Le piano",
+      "Le violon",
+      "La harpe",
+      "Le triangle"
+    ],
+    "explanation": "L'orgue, par sa taille, sa puissance et l'étendue de sa tessiture, est traditionnellement appelé le roi des instruments.",
+    "source_url": "https://fr.wikipedia.org/wiki/Orgue_(instrument_de_musique)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-fr-0099",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Dans quelle ville est né Wolfgang Amadeus Mozart ?",
+    "correct_answer": "Salzbourg",
+    "incorrect_answers": [
+      "Vienne",
+      "Munich",
+      "Prague",
+      "Mozartville"
+    ],
+    "explanation": "Mozart est né à Salzbourg, en Autriche, le 27 janvier 1756.",
+    "source_url": "https://fr.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-fr-0100",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Quel compositeur russe a écrit « Le Sacre du printemps » ?",
+    "correct_answer": "Igor Stravinsky",
+    "incorrect_answers": [
+      "Sergueï Prokofiev",
+      "Sergueï Rachmaninov",
+      "Piotr Ilitch Tchaïkovski",
+      "Ivan Printemps"
+    ],
+    "explanation": "Le Sacre du printemps, ballet d'Igor Stravinsky, a été créé à Paris en 1913 et son audace a provoqué un scandale célèbre.",
+    "source_url": "https://fr.wikipedia.org/wiki/Le_Sacre_du_printemps_(Stravinsky)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0097",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "De quel pays la pizza est-elle originaire ?",
+    "correct_answer": "L'Italie",
+    "incorrect_answers": [
+      "La France",
+      "La Grèce",
+      "L'Espagne",
+      "Pizzaland"
+    ],
+    "explanation": "La pizza moderne est née à Naples, en Italie.",
+    "source_url": "https://fr.wikipedia.org/wiki/Pizza",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0098",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle céréale sert à fabriquer le saké japonais ?",
+    "correct_answer": "Le riz",
+    "incorrect_answers": [
+      "Le blé",
+      "Le maïs",
+      "L'orge",
+      "Le soda"
+    ],
+    "explanation": "Le saké est une boisson alcoolisée japonaise obtenue par fermentation du riz.",
+    "source_url": "https://fr.wikipedia.org/wiki/Sak%C3%A9",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0099",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "De quel pays la feta est-elle originaire ?",
+    "correct_answer": "La Grèce",
+    "incorrect_answers": [
+      "La Turquie",
+      "L'Italie",
+      "La Bulgarie",
+      "Fétaland"
+    ],
+    "explanation": "La feta est un fromage de brebis (parfois mêlé de chèvre) dont l'appellation protégée est grecque.",
+    "source_url": "https://fr.wikipedia.org/wiki/Feta",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0100",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "De quelle fleur tire-t-on le safran, l'une des épices les plus chères au monde ?",
+    "correct_answer": "Le crocus",
+    "incorrect_answers": [
+      "Le tournesol",
+      "La lavande",
+      "Le coquelicot",
+      "Le pissenlit doré"
+    ],
+    "explanation": "Le safran est obtenu à partir des stigmates séchés de la fleur du crocus sativus.",
+    "source_url": "https://fr.wikipedia.org/wiki/Crocus_sativus",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0097",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "Que signifie l'abréviation « USB » ?",
+    "correct_answer": "Universal Serial Bus",
+    "incorrect_answers": [
+      "Ultra Speed Broadband",
+      "United Storage Base",
+      "Universal Software Box",
+      "Un Super Bidule"
+    ],
+    "explanation": "USB signifie Universal Serial Bus, une norme de connexion série pour périphériques informatiques.",
+    "source_url": "https://fr.wikipedia.org/wiki/Bus_s%C3%A9rie_universel",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0098",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Quel langage de balisage sert à structurer le contenu des pages web ?",
+    "correct_answer": "HTML",
+    "incorrect_answers": [
+      "Python",
+      "SQL",
+      "Java",
+      "Le morse"
+    ],
+    "explanation": "HTML (HyperText Markup Language) est le langage de balisage qui structure le contenu des pages web.",
+    "source_url": "https://fr.wikipedia.org/wiki/Hypertext_Markup_Language",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0099",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Qui a fondé Microsoft avec Paul Allen en 1975 ?",
+    "correct_answer": "Bill Gates",
+    "incorrect_answers": [
+      "Steve Jobs",
+      "Mark Zuckerberg",
+      "Larry Page",
+      "Bill Portes"
+    ],
+    "explanation": "Microsoft a été fondée en 1975 par Bill Gates et Paul Allen.",
+    "source_url": "https://fr.wikipedia.org/wiki/Microsoft",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0100",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Comment s'appelait le premier navigateur web, créé par Tim Berners-Lee ?",
+    "correct_answer": "WorldWideWeb",
+    "incorrect_answers": [
+      "Mosaic",
+      "Netscape Navigator",
+      "Internet Explorer",
+      "Web Explorer Pro"
+    ],
+    "explanation": "Tim Berners-Lee a créé WorldWideWeb, plus tard renommé Nexus, au CERN en 1990.",
+    "source_url": "https://fr.wikipedia.org/wiki/WorldWideWeb",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0129",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "Combien de joueurs une équipe de football aligne-t-elle sur le terrain ?",
+    "correct_answer": "Onze",
+    "incorrect_answers": [
+      "Neuf",
+      "Dix",
+      "Douze",
+      "Quinze"
+    ],
+    "explanation": "Une équipe de football compte onze joueurs sur le terrain, gardien de but compris.",
+    "source_url": "https://fr.wikipedia.org/wiki/Football",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0130",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Dans quelle ville se sont déroulés les Jeux olympiques d'été de 2016 ?",
+    "correct_answer": "Rio de Janeiro",
+    "incorrect_answers": [
+      "Londres",
+      "Tokyo",
+      "Pékin",
+      "Rio de Janvier"
+    ],
+    "explanation": "Les Jeux olympiques d'été de 2016 ont eu lieu à Rio de Janeiro, au Brésil.",
+    "source_url": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d%27%C3%A9t%C3%A9_de_2016",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0131",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Combien de tournois composent le Grand Chelem au tennis ?",
+    "correct_answer": "Quatre",
+    "incorrect_answers": [
+      "Trois",
+      "Cinq",
+      "Six",
+      "Douze"
+    ],
+    "explanation": "Le Grand Chelem regroupe l'Open d'Australie, Roland-Garros, Wimbledon et l'US Open.",
+    "source_url": "https://fr.wikipedia.org/wiki/Grand_Chelem_(tennis)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0132",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "Quel pays a remporté la première Coupe du monde de football, en 1930 ?",
+    "correct_answer": "L'Uruguay",
+    "incorrect_answers": [
+      "Le Brésil",
+      "L'Argentine",
+      "L'Italie",
+      "L'Atlantide"
+    ],
+    "explanation": "L'Uruguay, pays organisateur, a battu l'Argentine 4 à 2 en finale en 1930.",
+    "source_url": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_de_1930",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-fr-0128",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Quel studio a produit le film d'animation « Le Roi lion » (1994) ?",
+    "correct_answer": "Walt Disney",
+    "incorrect_answers": [
+      "Pixar",
+      "DreamWorks",
+      "Warner Bros.",
+      "Le Studio du Lion"
+    ],
+    "explanation": "Le Roi lion est un film d'animation produit par les studios Walt Disney et sorti en 1994.",
+    "source_url": "https://fr.wikipedia.org/wiki/Le_Roi_lion_(film,_1994)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-fr-0129",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Qui a réalisé le film « Jurassic Park » sorti en 1993 ?",
+    "correct_answer": "Steven Spielberg",
+    "incorrect_answers": [
+      "James Cameron",
+      "George Lucas",
+      "Tim Burton",
+      "Le docteur Grant"
+    ],
+    "explanation": "Jurassic Park, adapté du roman de Michael Crichton, a été réalisé par Steven Spielberg.",
+    "source_url": "https://fr.wikipedia.org/wiki/Jurassic_Park_(film)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-fr-0130",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Quel acteur prête ses mouvements à Gollum dans « Le Seigneur des anneaux » ?",
+    "correct_answer": "Andy Serkis",
+    "incorrect_answers": [
+      "Elijah Wood",
+      "Ian McKellen",
+      "Viggo Mortensen",
+      "Mon précieux"
+    ],
+    "explanation": "Andy Serkis a interprété Gollum grâce à la capture de mouvement dans les films de Peter Jackson.",
+    "source_url": "https://fr.wikipedia.org/wiki/Gollum",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "geo-fr-0134",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 1,
+    "question": "Sur quel continent se trouve l'Égypte ?",
+    "correct_answer": "L'Afrique",
+    "incorrect_answers": [
+      "L'Asie",
+      "L'Europe",
+      "L'Amérique du Sud",
+      "L'Atlantide"
+    ],
+    "explanation": "L'Égypte est située dans le nord-est de l'Afrique, avec la péninsule du Sinaï en Asie.",
+    "source_url": "https://fr.wikipedia.org/wiki/%C3%89gypte",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "geo-fr-0135",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 3,
+    "question": "Quel détroit sépare l'Espagne du Maroc ?",
+    "correct_answer": "Le détroit de Gibraltar",
+    "incorrect_answers": [
+      "Le Bosphore",
+      "Le détroit de Magellan",
+      "Le détroit d'Ormuz",
+      "Le détroit de Bière"
+    ],
+    "explanation": "Le détroit de Gibraltar, large d'environ 14 km au plus étroit, relie la Méditerranée à l'Atlantique.",
+    "source_url": "https://fr.wikipedia.org/wiki/D%C3%A9troit_de_Gibraltar",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-fr-0134",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 1,
+    "question": "En quelle année la prise de la Bastille a-t-elle eu lieu ?",
+    "correct_answer": "1789",
+    "incorrect_answers": [
+      "1776",
+      "1792",
+      "1799",
+      "1815"
+    ],
+    "explanation": "La prise de la Bastille, le 14 juillet 1789, est un événement emblématique de la Révolution française.",
+    "source_url": "https://fr.wikipedia.org/wiki/Prise_de_la_Bastille",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0140",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Quel est le symbole chimique du sodium ?",
+    "correct_answer": "Na",
+    "incorrect_answers": [
+      "So",
+      "K",
+      "Sd",
+      "Sn"
+    ],
+    "explanation": "Le symbole du sodium, Na, vient de son nom latin natrium.",
+    "source_url": "https://fr.wikipedia.org/wiki/Sodium",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-fr-0141",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "Qui est l'auteur du roman « Voyage au bout de la nuit » ?",
+    "correct_answer": "Louis-Ferdinand Céline",
+    "incorrect_answers": [
+      "Marcel Proust",
+      "Louis Aragon",
+      "André Malraux",
+      "Louis-Ferdinand Matin"
+    ],
+    "explanation": "Voyage au bout de la nuit, premier roman de Louis-Ferdinand Céline, a été publié en 1932.",
+    "source_url": "https://fr.wikipedia.org/wiki/Voyage_au_bout_de_la_nuit",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
   }
 ]
