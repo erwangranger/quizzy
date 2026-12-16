@@ -1753,5 +1753,380 @@
     "as_of": "2026-12-15",
     "difficulty": 2,
     "id": "costa-rica-0117"
+  },
+  {
+    "question": "Which Monteverde amphibian, last seen in 1989, was declared extinct by the IUCN in 2004?",
+    "correct_answer": "The golden toad",
+    "incorrect_answers": [
+      "The red-eyed tree frog",
+      "The strawberry poison dart frog",
+      "The glass frog",
+      "The toad that left no forwarding address"
+    ],
+    "explanation": "Males were a brilliant orange and lived in a tiny patch of elfin cloud forest of about 4 square kilometres. The species is often called the poster child of the global amphibian decline.",
+    "source_url": "https://en.wikipedia.org/wiki/Golden_toad",
+    "as_of": "2026-12-16",
+    "difficulty": 2,
+    "id": "costa-rica-0118"
+  },
+  {
+    "question": "The common basilisk, found beside Costa Rican rivers, is nicknamed the Jesus Christ lizard for doing what?",
+    "correct_answer": "Running across the surface of water",
+    "incorrect_answers": [
+      "Healing other lizards",
+      "Changing colour in sunlight",
+      "Surviving without food for a year",
+      "Doing laps of the river in a tiny boat"
+    ],
+    "explanation": "Large feet with skin flaps along the toes trap air bubbles, so a fleeing basilisk can sprint on its hind legs across water. If it slows down it sinks, then swims away.",
+    "source_url": "https://en.wikipedia.org/wiki/Common_basilisk",
+    "as_of": "2026-12-16",
+    "difficulty": 1,
+    "id": "costa-rica-0119"
+  },
+  {
+    "question": "Baird's tapir, which lives in Costa Rica, is the largest native land mammal in which part of the world?",
+    "correct_answer": "Central and South America",
+    "incorrect_answers": [
+      "The Caribbean islands",
+      "North America only",
+      "Costa Rica only",
+      "The kitchen at 3 a.m."
+    ],
+    "explanation": "Adults weigh 150 to 300 kg and are mostly active at night, often resting in water on hot days. The IUCN lists the species as endangered.",
+    "source_url": "https://en.wikipedia.org/wiki/Baird%27s_tapir",
+    "as_of": "2026-12-16",
+    "difficulty": 2,
+    "id": "costa-rica-0120"
+  },
+  {
+    "question": "Poás Volcano's northern crater lake, Laguna Caliente, is among the world's most what?",
+    "correct_answer": "Acidic",
+    "incorrect_answers": [
+      "Salty",
+      "Alkaline",
+      "Radioactive",
+      "Crowded on weekends"
+    ],
+    "explanation": "Its acidity changes with rain and volcanic activity. The cold, clear Lake Botos fills a separate, inactive crater to the south, surrounded by cloud forest.",
+    "source_url": "https://en.wikipedia.org/wiki/Po%C3%A1s_Volcano",
+    "as_of": "2026-12-16",
+    "difficulty": 2,
+    "id": "costa-rica-0121"
+  },
+  {
+    "question": "Cocos Island, administered by Costa Rica, is the only emergent island of which tectonic plate?",
+    "correct_answer": "The Cocos Plate",
+    "incorrect_answers": [
+      "The Caribbean Plate",
+      "The Nazca Plate",
+      "The Pacific Plate",
+      "The Coconut Plate"
+    ],
+    "explanation": "The island sits about 550 km southwest of the mainland, on the summit of an old shield volcano along the Cocos Ridge. It has been a national park since 1978 and has no inhabitants besides rangers.",
+    "source_url": "https://en.wikipedia.org/wiki/Cocos_Island",
+    "as_of": "2026-12-16",
+    "difficulty": 3,
+    "id": "costa-rica-0122"
+  },
+  {
+    "question": "Which legendary hoard is said to be buried on Cocos Island?",
+    "correct_answer": "The Treasure of Lima",
+    "incorrect_answers": [
+      "El Dorado",
+      "The Amber Room",
+      "Montezuma's treasure",
+      "A pirate's unpaid parking tickets"
+    ],
+    "explanation": "Legend says that in 1820 a captain entrusted with the Lima viceroy's riches sailed to Cocos and buried them. Treasure hunters have searched the island for generations.",
+    "source_url": "https://en.wikipedia.org/wiki/Cocos_Island",
+    "as_of": "2026-12-16",
+    "difficulty": 3,
+    "id": "costa-rica-0123"
+  },
+  {
+    "question": "Guayabo National Monument, near Turrialba, preserves a pre-Columbian settlement abandoned around which year?",
+    "correct_answer": "1400 CE",
+    "incorrect_answers": [
+      "800 CE",
+      "1100 CE",
+      "1600 CE",
+      "Last Tuesday"
+    ],
+    "explanation": "Roughly 10,000 people may have lived there, and the site has aqueducts, stone tombs and a paved road. Why it was abandoned a century before the Spanish arrived is still a mystery.",
+    "source_url": "https://en.wikipedia.org/wiki/Guayabo_National_Monument",
+    "as_of": "2026-12-16",
+    "difficulty": 3,
+    "id": "costa-rica-0124"
+  },
+  {
+    "question": "How can visitors reach Tortuguero National Park on the Caribbean coast?",
+    "correct_answer": "Only by boat or small plane",
+    "incorrect_answers": [
+      "By Route 1 from Liberia",
+      "By a mountain cable car",
+      "By train from San José",
+      "By very patient swimming"
+    ],
+    "explanation": "Its eleven habitats include rainforest, mangroves, lagoons and beaches, and it can receive up to 6,400 mm of rain a year.",
+    "source_url": "https://en.wikipedia.org/wiki/Tortuguero_National_Park",
+    "as_of": "2026-12-16",
+    "difficulty": 1,
+    "id": "costa-rica-0125"
+  },
+  {
+    "question": "Which shark swims in the rivers and lagoons of Corcovado National Park?",
+    "correct_answer": "The bull shark",
+    "incorrect_answers": [
+      "The great white shark",
+      "The whale shark",
+      "The hammerhead shark",
+      "The shark from the inflatable pool"
+    ],
+    "explanation": "Bull sharks tolerate fresh water and can travel far up rivers. Corcovado's waterways also hold American crocodiles and spectacled caimans.",
+    "source_url": "https://en.wikipedia.org/wiki/Corcovado_National_Park",
+    "as_of": "2026-12-16",
+    "difficulty": 3,
+    "id": "costa-rica-0126"
+  },
+  {
+    "question": "Ostional Wildlife Refuge in Guanacaste protects nesting beaches of which sea turtle?",
+    "correct_answer": "The olive ridley",
+    "incorrect_answers": [
+      "The hawksbill",
+      "The loggerhead",
+      "The flatback",
+      "The turtle with the tiny backpack"
+    ],
+    "explanation": "The World Wildlife Fund calls it one of the two most important nesting areas for olive ridleys in the world. The refuge covers about 85 square kilometres of land and sea.",
+    "source_url": "https://en.wikipedia.org/wiki/Ostional_Wildlife_Refuge",
+    "as_of": "2026-12-16",
+    "difficulty": 3,
+    "id": "costa-rica-0127"
+  },
+  {
+    "question": "The 1639 basilica in Cartago, rebuilt in 1939, is dedicated to which Virgin?",
+    "correct_answer": "Our Lady of the Angels",
+    "incorrect_answers": [
+      "Our Lady of Guadalupe",
+      "Our Lady of Sorrows",
+      "Our Lady of Mercy",
+      "Whichever statue was nearest"
+    ],
+    "explanation": "The small statue honoured there is said to have been found by a peasant girl in Cartago. The building mixes colonial architecture with a 19th-century Byzantine style, and the 1639 church was partly destroyed by an earthquake.",
+    "source_url": "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_the_Angels,_Cartago",
+    "as_of": "2026-12-16",
+    "difficulty": 2,
+    "id": "costa-rica-0128"
+  },
+  {
+    "question": "Which tree is Costa Rica's national tree?",
+    "correct_answer": "The guanacaste",
+    "incorrect_answers": [
+      "The ceiba",
+      "The mahogany",
+      "The rubber tree",
+      "The Christmas tree"
+    ],
+    "explanation": "It grows up to 35 m tall with a huge spreading crown, and is prized for its shade in the Guanacaste lowlands. Its curled seedpods have earned it the name elephant-ear tree.",
+    "source_url": "https://en.wikipedia.org/wiki/Enterolobium_cyclocarpum",
+    "as_of": "2026-12-16",
+    "difficulty": 2,
+    "id": "costa-rica-0129"
+  },
+  {
+    "question": "After a plebiscite in 1824 and 1825, Costa Rica annexed which territory?",
+    "correct_answer": "Guanacaste",
+    "incorrect_answers": [
+      "Bocas del Toro",
+      "The Osa Peninsula",
+      "Cocos Island",
+      "The moon, briefly"
+    ],
+    "explanation": "Cattle farmers from Rivas, Nicaragua had settled the area in the 18th century, and the vote placed it under Costa Rica. Its main town was renamed Liberia in 1854.",
+    "source_url": "https://en.wikipedia.org/wiki/Guanacaste_Province",
+    "as_of": "2026-12-16",
+    "difficulty": 3,
+    "id": "costa-rica-0130"
+  },
+  {
+    "question": "Which Costa Rican river, running from the Talamanca mountains to the Caribbean, is famed for whitewater rafting?",
+    "correct_answer": "The Pacuare",
+    "incorrect_answers": [
+      "The Tárcoles",
+      "The Sarapiquí",
+      "The Térraba",
+      "The Lazy River"
+    ],
+    "explanation": "The Pacuare flows about 108 km through rainforest that shelters jaguars and monkeys. A hydroelectric dam proposed in 1986 was finally rejected in 2005.",
+    "source_url": "https://en.wikipedia.org/wiki/Pacuare_River",
+    "as_of": "2026-12-16",
+    "difficulty": 2,
+    "id": "costa-rica-0131"
+  },
+  {
+    "question": "What lets male mantled howler monkeys roar loudly enough to be heard several kilometres away?",
+    "correct_answer": "An enlarged hyoid bone",
+    "incorrect_answers": [
+      "An inflatable throat sac",
+      "Extra-large lungs",
+      "A hollow tail",
+      "A tiny built-in megaphone"
+    ],
+    "explanation": "The hollow hyoid near the vocal cords acts like a drum body and amplifies the roars. Males call mostly at dawn and dusk, which helps troops locate each other without a fight.",
+    "source_url": "https://en.wikipedia.org/wiki/Mantled_howler",
+    "as_of": "2026-12-16",
+    "difficulty": 2,
+    "id": "costa-rica-0132"
+  },
+  {
+    "question": "Which small town did Arenal Volcano destroy when it erupted unexpectedly in 1968?",
+    "correct_answer": "Tabacón",
+    "incorrect_answers": [
+      "La Fortuna",
+      "Nuevo Arenal",
+      "Monteverde",
+      "Pompeii"
+    ],
+    "explanation": "The volcano had been dormant for hundreds of years and was covered in forest. The eruption created three new craters on its western flank, and only one still exists.",
+    "source_url": "https://en.wikipedia.org/wiki/Arenal_Volcano",
+    "as_of": "2026-12-16",
+    "difficulty": 3,
+    "id": "costa-rica-0133"
+  },
+  {
+    "question": "The eruptive period of Arenal Volcano that began in 1968 ended in which year?",
+    "correct_answer": "2010",
+    "incorrect_answers": [
+      "1985",
+      "1999",
+      "2023",
+      "Whenever the snacks ran out"
+    ],
+    "explanation": "The 42-year eruption is the tenth longest on Earth since 1750. Arenal has been dormant since, though researchers expect it to erupt again.",
+    "source_url": "https://en.wikipedia.org/wiki/Arenal_Volcano",
+    "as_of": "2026-12-16",
+    "difficulty": 2,
+    "id": "costa-rica-0134"
+  },
+  {
+    "question": "On a rare clear day, the summit of Irazú Volcano offers a view of which two bodies of water?",
+    "correct_answer": "The Atlantic and Pacific oceans",
+    "incorrect_answers": [
+      "Lake Nicaragua and Lake Arenal",
+      "The Gulf of Mexico and the Pacific",
+      "The Gulf of Nicoya and Golfo Dulce",
+      "The Atlantic and the nearest swimming pool"
+    ],
+    "explanation": "The summit is usually cloaked in cloud. Irazú rises to 3,432 m and has a green crater lake called Diego de la Haya.",
+    "source_url": "https://en.wikipedia.org/wiki/Iraz%C3%BA_Volcano",
+    "as_of": "2026-12-16",
+    "difficulty": 1,
+    "id": "costa-rica-0135"
+  },
+  {
+    "question": "How long did the 1856 Battle of Santa Rosa against William Walker's filibusters last?",
+    "correct_answer": "14 minutes",
+    "incorrect_answers": [
+      "3 hours",
+      "2 days",
+      "40 minutes",
+      "One very long lunch"
+    ],
+    "explanation": "On 20 March 1856 Costa Rican militia ousted the invaders from La Casona, the old hacienda building. Santa Rosa National Park was created to protect the battle site.",
+    "source_url": "https://en.wikipedia.org/wiki/Santa_Rosa_National_Park",
+    "as_of": "2026-12-16",
+    "difficulty": 3,
+    "id": "costa-rica-0136"
+  },
+  {
+    "question": "In which year did Christopher Columbus first anchor off Costa Rica's Caribbean coast?",
+    "correct_answer": "1502",
+    "incorrect_answers": [
+      "1492",
+      "1519",
+      "1535",
+      "1066"
+    ],
+    "explanation": "On his fourth and last voyage he landed near a town called Cariay, close to modern Puerto Limón. Spanish settlers left the Caribbean coast largely unexplored until the 19th century.",
+    "source_url": "https://en.wikipedia.org/wiki/Lim%C3%B3n,_Costa_Rica",
+    "as_of": "2026-12-16",
+    "difficulty": 2,
+    "id": "costa-rica-0137"
+  },
+  {
+    "question": "In which month is Puerto Limón's famous yearly carnival held?",
+    "correct_answer": "October",
+    "incorrect_answers": [
+      "February",
+      "May",
+      "August",
+      "Every Tuesday"
+    ],
+    "explanation": "The carnival runs for about a week around 12 October, with parades, music and dancing. Local activist Alfred Josiah Henry Smith, known as Mister King, helped organise the first one in 1949.",
+    "source_url": "https://en.wikipedia.org/wiki/Lim%C3%B3n,_Costa_Rica",
+    "as_of": "2026-12-16",
+    "difficulty": 2,
+    "id": "costa-rica-0138"
+  },
+  {
+    "question": "The glasswing butterfly, found in many Costa Rican reserves, is known for which unusual feature?",
+    "correct_answer": "Transparent wings",
+    "incorrect_answers": [
+      "Glowing wings",
+      "Wings with eyespots",
+      "Metallic blue wings",
+      "Built-in sunglasses"
+    ],
+    "explanation": "Dark-brown borders frame the clear panels, which help it blend into its surroundings. Despite its delicate look, it can carry up to 40 times its own weight.",
+    "source_url": "https://en.wikipedia.org/wiki/Glasswing_butterfly",
+    "as_of": "2026-12-16",
+    "difficulty": 1,
+    "id": "costa-rica-0139"
+  },
+  {
+    "question": "Costa Rica's national flower, the guaria morada, is which kind of plant?",
+    "correct_answer": "An orchid",
+    "incorrect_answers": [
+      "A bromeliad",
+      "A hibiscus",
+      "A heliconia",
+      "A very proud cactus"
+    ],
+    "explanation": "Its scientific name is Guarianthe skinneri. The species grows from southern Mexico through every country of Central America.",
+    "source_url": "https://en.wikipedia.org/wiki/Guarianthe_skinneri",
+    "as_of": "2026-12-16",
+    "difficulty": 2,
+    "id": "costa-rica-0140"
+  },
+  {
+    "question": "Which Costa Rican president won the 1987 Nobel Peace Prize?",
+    "correct_answer": "Óscar Arias",
+    "incorrect_answers": [
+      "José Figueres Ferrer",
+      "Luis Alberto Monge",
+      "Rafael Ángel Calderón",
+      "Juan Santamaría"
+    ],
+    "explanation": "He was honoured for his plan for a negotiated peace in the Central American crisis. Arias served two terms as president, from 1986 to 1990 and from 2006 to 2010.",
+    "source_url": "https://en.wikipedia.org/wiki/%C3%93scar_Arias",
+    "as_of": "2026-12-16",
+    "difficulty": 2,
+    "id": "costa-rica-0141"
+  },
+  {
+    "question": "Palo Verde National Park, on the Tempisque River, protects one of the last big remnants of which forest type?",
+    "correct_answer": "Tropical dry forest",
+    "incorrect_answers": [
+      "Cloud forest",
+      "Boreal forest",
+      "Temperate rainforest",
+      "A forest with a roof"
+    ],
+    "explanation": "Tropical dry forest survives in under 0.1% of its original extent and is among the most endangered ecosystems in the tropics. The park is also a major Important Bird Area, with wetlands full of storks, ibis and spoonbills.",
+    "source_url": "https://en.wikipedia.org/wiki/Palo_Verde_National_Park",
+    "as_of": "2026-12-16",
+    "difficulty": 2,
+    "id": "costa-rica-0142"
   }
 ]
