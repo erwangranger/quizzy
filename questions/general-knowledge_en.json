@@ -20518,5 +20518,480 @@
     "as_of": null,
     "origin": "claude",
     "reviewed": false
+  },
+  {
+    "id": "musi-0100",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Which family of instruments includes the trumpet, trombone and tuba?",
+    "correct_answer": "Brass",
+    "incorrect_answers": [
+      "Woodwind",
+      "Percussion",
+      "Strings",
+      "Bronze Age"
+    ],
+    "explanation": "Trumpets, trombones and tubas are brass instruments, in which sound is produced by buzzing lips into a mouthpiece.",
+    "source_url": "https://en.wikipedia.org/wiki/Brass_instrument",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0101",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Which Austrian composer wrote the opera \"The Magic Flute\"?",
+    "correct_answer": "Wolfgang Amadeus Mozart",
+    "incorrect_answers": [
+      "Joseph Haydn",
+      "Franz Schubert",
+      "Johann Strauss II",
+      "Wolfgang Amadeus Mozzarella"
+    ],
+    "explanation": "The Magic Flute (Die Zauberflöte) is a 1791 opera by Mozart with a libretto by Emanuel Schikaneder.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Magic_Flute",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0102",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "In which US city did jazz originate in the late 19th and early 20th centuries?",
+    "correct_answer": "New Orleans",
+    "incorrect_answers": [
+      "Chicago",
+      "Memphis",
+      "Kansas City",
+      "Jazzville, Ohio"
+    ],
+    "explanation": "Jazz emerged in New Orleans, Louisiana, blending African American and European musical traditions.",
+    "source_url": "https://en.wikipedia.org/wiki/Jazz",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0103",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "What is the term for a musical passage played gradually louder?",
+    "correct_answer": "Crescendo",
+    "incorrect_answers": [
+      "Diminuendo",
+      "Staccato",
+      "Ritardando",
+      "Loudissimo"
+    ],
+    "explanation": "Crescendo is an Italian musical term meaning to gradually increase in volume.",
+    "source_url": "https://en.wikipedia.org/wiki/Crescendo",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0104",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 3,
+    "question": "Which Finnish composer wrote the symphonic poem \"Finlandia\" in 1899?",
+    "correct_answer": "Jean Sibelius",
+    "incorrect_answers": [
+      "Edvard Grieg",
+      "Carl Nielsen",
+      "Wilhelm Stenhammar",
+      "Jean-Luc Sibelius"
+    ],
+    "explanation": "Finlandia is a symphonic poem by Jean Sibelius, written in 1899 and revised in 1900.",
+    "source_url": "https://en.wikipedia.org/wiki/Finlandia",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-0099",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "In which country did the modern nigiri style of sushi develop?",
+    "correct_answer": "Japan",
+    "incorrect_answers": [
+      "China",
+      "Thailand",
+      "South Korea",
+      "Sushiland"
+    ],
+    "explanation": "Modern nigiri-style sushi developed in Edo-period Japan, evolving from older fermented-fish preservation methods.",
+    "source_url": "https://en.wikipedia.org/wiki/Sushi",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-0100",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "What is the main ingredient of traditional Italian pesto alla genovese?",
+    "correct_answer": "Basil",
+    "incorrect_answers": [
+      "Spinach",
+      "Parsley",
+      "Arugula",
+      "Mint chocolate chips"
+    ],
+    "explanation": "Pesto alla genovese is made with basil, pine nuts, Parmesan, garlic and olive oil.",
+    "source_url": "https://en.wikipedia.org/wiki/Pesto",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-0101",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which grain is used to make the Japanese alcoholic drink sake?",
+    "correct_answer": "Rice",
+    "incorrect_answers": [
+      "Barley",
+      "Wheat",
+      "Millet",
+      "Soybeans"
+    ],
+    "explanation": "Sake is brewed from fermented rice that has been polished to remove the outer layers.",
+    "source_url": "https://en.wikipedia.org/wiki/Sake",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-0102",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "What type of pasta shape is named after the Italian word for \"little worms\"?",
+    "correct_answer": "Vermicelli",
+    "incorrect_answers": [
+      "Farfalle",
+      "Penne",
+      "Orecchiette",
+      "Wormicotti"
+    ],
+    "explanation": "Vermicelli means \"little worms\" in Italian, referring to its thin, long strands.",
+    "source_url": "https://en.wikipedia.org/wiki/Vermicelli",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-0103",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 3,
+    "question": "Which Mexican city and state gives its name to a spirit made from blue agave?",
+    "correct_answer": "Tequila",
+    "incorrect_answers": [
+      "Mezcal",
+      "Oaxaca",
+      "Pulque",
+      "Sonora Gold"
+    ],
+    "explanation": "Tequila is named after the town of Tequila in Jalisco and is made from the blue Weber agave.",
+    "source_url": "https://en.wikipedia.org/wiki/Tequila",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0098",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "What does the acronym \"Wi-Fi\" commonly refer to?",
+    "correct_answer": "Wireless networking technology",
+    "incorrect_answers": [
+      "A type of fibre-optic cable",
+      "A satellite television standard",
+      "A mobile phone battery",
+      "Wireless Fidelity Fish"
+    ],
+    "explanation": "Wi-Fi is a family of wireless networking protocols based on the IEEE 802.11 standards.",
+    "source_url": "https://en.wikipedia.org/wiki/Wi-Fi",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0099",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "What does \"CPU\" stand for in computing?",
+    "correct_answer": "Central Processing Unit",
+    "incorrect_answers": [
+      "Computer Personal Unit",
+      "Central Program Utility",
+      "Core Power Unit",
+      "Cheese Pizza Utility"
+    ],
+    "explanation": "The CPU is the main component of a computer that executes program instructions.",
+    "source_url": "https://en.wikipedia.org/wiki/Central_processing_unit",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0100",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Which company unveiled the first iPhone in January 2007?",
+    "correct_answer": "Apple",
+    "incorrect_answers": [
+      "Nokia",
+      "Microsoft",
+      "Motorola",
+      "Appleby & Sons"
+    ],
+    "explanation": "Steve Jobs introduced the first iPhone at Macworld on 9 January 2007; it went on sale in June 2007.",
+    "source_url": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0101",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "What programming language, created by Guido van Rossum, is named after a British comedy group?",
+    "correct_answer": "Python",
+    "incorrect_answers": [
+      "Ruby",
+      "Perl",
+      "Java",
+      "Cobra"
+    ],
+    "explanation": "Python was named after Monty Python's Flying Circus and first released in 1991.",
+    "source_url": "https://en.wikipedia.org/wiki/Python_(programming_language)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0102",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 3,
+    "question": "Which British mathematician proposed in 1950 a test of machine intelligence now named after him?",
+    "correct_answer": "Alan Turing",
+    "incorrect_answers": [
+      "Charles Babbage",
+      "John von Neumann",
+      "Claude Shannon",
+      "Alan Turnip"
+    ],
+    "explanation": "Turing proposed the imitation game, now the Turing test, in his 1950 paper \"Computing Machinery and Intelligence\".",
+    "source_url": "https://en.wikipedia.org/wiki/Turing_test",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-0127",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "How many players are on the court for one team in basketball?",
+    "correct_answer": "Five",
+    "incorrect_answers": [
+      "Four",
+      "Six",
+      "Seven",
+      "Eleven, with the cheerleaders"
+    ],
+    "explanation": "Each basketball team has five players on the court at a time.",
+    "source_url": "https://en.wikipedia.org/wiki/Basketball",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-0128",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "In which sport would you perform a slam dunk?",
+    "correct_answer": "Basketball",
+    "incorrect_answers": [
+      "Volleyball",
+      "Handball",
+      "Water polo",
+      "Croquet"
+    ],
+    "explanation": "A slam dunk is a shot in which a player jumps and scores by putting the ball directly through the hoop.",
+    "source_url": "https://en.wikipedia.org/wiki/Slam_dunk",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-0129",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "How long is an Olympic marathon?",
+    "correct_answer": "42.195 kilometres",
+    "incorrect_answers": [
+      "40 kilometres",
+      "42 kilometres exactly",
+      "45 kilometres",
+      "Until you drop"
+    ],
+    "explanation": "The marathon distance is 42.195 km (26 miles 385 yards), standardised in 1921.",
+    "source_url": "https://en.wikipedia.org/wiki/Marathon",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-0130",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Which tennis tournament is played on grass courts in London each summer?",
+    "correct_answer": "Wimbledon",
+    "incorrect_answers": [
+      "Roland Garros",
+      "The US Open",
+      "The Australian Open",
+      "Hyde Park Smash"
+    ],
+    "explanation": "Wimbledon, held in the London suburb of Wimbledon, is the oldest tennis tournament in the world and is played on grass.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Championships,_Wimbledon",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0128",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "In the Disney film \"The Lion King\", what is the name of the young lion who becomes king?",
+    "correct_answer": "Simba",
+    "incorrect_answers": [
+      "Mufasa",
+      "Scar",
+      "Nala",
+      "Simbaroo"
+    ],
+    "explanation": "Simba is the lion cub protagonist and son of Mufasa in The Lion King (1994).",
+    "source_url": "https://en.wikipedia.org/wiki/The_Lion_King",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0129",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which director made the 1975 thriller \"Jaws\"?",
+    "correct_answer": "Steven Spielberg",
+    "incorrect_answers": [
+      "George Lucas",
+      "Francis Ford Coppola",
+      "Martin Scorsese",
+      "Steven Spielbird"
+    ],
+    "explanation": "Jaws, directed by Steven Spielberg, is often regarded as the first summer blockbuster.",
+    "source_url": "https://en.wikipedia.org/wiki/Jaws_(film)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0130",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 3,
+    "question": "Which 1941 film directed by and starring Orson Welles is frequently ranked among the greatest films ever made?",
+    "correct_answer": "Citizen Kane",
+    "incorrect_answers": [
+      "Casablanca",
+      "The Maltese Falcon",
+      "Gone with the Wind",
+      "Citizen Cane Toad"
+    ],
+    "explanation": "Citizen Kane, released in 1941, was co-written, directed by and starring Orson Welles.",
+    "source_url": "https://en.wikipedia.org/wiki/Citizen_Kane",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "geo-0132",
+    "lang": "en",
+    "category": "geography",
+    "difficulty": 1,
+    "question": "Which African country is home to Mount Kilimanjaro, the continent's highest peak?",
+    "correct_answer": "Tanzania",
+    "incorrect_answers": [
+      "Kenya",
+      "Uganda",
+      "Ethiopia",
+      "Kilimanjaristan"
+    ],
+    "explanation": "Mount Kilimanjaro, at 5,895 metres, is in northeastern Tanzania near the border with Kenya.",
+    "source_url": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-0133",
+    "lang": "en",
+    "category": "history",
+    "difficulty": 2,
+    "question": "Which Roman emperor ordered the construction of a wall across northern Britain beginning in AD 122?",
+    "correct_answer": "Hadrian",
+    "incorrect_answers": [
+      "Augustus",
+      "Nero",
+      "Trajan",
+      "Hadrian Wallace"
+    ],
+    "explanation": "Construction of Hadrian's Wall began in AD 122 under Emperor Hadrian to mark the northern limit of Roman Britain.",
+    "source_url": "https://en.wikipedia.org/wiki/Hadrian%27s_Wall",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-0140",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 2,
+    "question": "What is the chemical symbol for gold?",
+    "correct_answer": "Au",
+    "incorrect_answers": [
+      "Ag",
+      "Go",
+      "Gd",
+      "Gl, for glitter"
+    ],
+    "explanation": "The symbol Au comes from the Latin word aurum, meaning gold.",
+    "source_url": "https://en.wikipedia.org/wiki/Gold",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
   }
 ]
