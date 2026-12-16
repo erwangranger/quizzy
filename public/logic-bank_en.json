@@ -1123,5 +1123,380 @@
     "source_url": "https://en.wikipedia.org/wiki/Braess%27s_paradox",
     "lang": "en",
     "difficulty": 3
+  },
+  {
+    "id": "logic-0076",
+    "question": "A councilor argues that allowing one food truck on Elm Street will inevitably bring a whole street of trucks, then the end of restaurants, then a ruined city center, and offers no evidence for any step. Which fallacy is this?",
+    "correct_answer": "Slippery slope",
+    "incorrect_answers": [
+      "Red herring",
+      "Ad hominem",
+      "Sunk cost",
+      "A very greasy hill"
+    ],
+    "explanation": "The argument chains unsupported steps, each presented as inevitable, toward an extreme outcome. Even ten steps that are each 90 percent likely give a chain that holds only about 35 percent of the time.",
+    "source_url": "https://en.wikipedia.org/wiki/Slippery_slope",
+    "lang": "en",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-0077",
+    "question": "A television star with no medical training endorses a miracle cough syrup, and viewers conclude it must work. Which fallacy is at work?",
+    "correct_answer": "Appeal to authority",
+    "incorrect_answers": [
+      "Appeal to nature",
+      "Post hoc reasoning",
+      "Tu quoque",
+      "Appeal to a lucky hat"
+    ],
+    "explanation": "An authority's opinion counts as evidence only inside their own field of expertise. Fame, charm or a white coat in an advertisement says nothing about whether the syrup works.",
+    "source_url": "https://en.wikipedia.org/wiki/Argument_from_authority",
+    "lang": "en",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-0078",
+    "question": "A shop sign reads: Ten thousand people bought this blender last month, so it must be a great blender. Which fallacy is this?",
+    "correct_answer": "Appeal to popularity",
+    "incorrect_answers": [
+      "Appeal to tradition",
+      "Appeal to emotion",
+      "Appeal to ignorance",
+      "Peer pressure from the blender"
+    ],
+    "explanation": "Many people believing or buying something does not make it good or true. Advertising leans on this reasoning because popularity is easy to display and quality is not.",
+    "source_url": "https://en.wikipedia.org/wiki/Argumentum_ad_populum",
+    "lang": "en",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-0079",
+    "question": "Asked where the missing budget money went, a mayor spends ten minutes praising the city's new park. What is this tactic called?",
+    "correct_answer": "A red herring",
+    "incorrect_answers": [
+      "A straw man",
+      "A circular argument",
+      "A hasty generalization",
+      "A kipper in a trench coat"
+    ],
+    "explanation": "A red herring pulls attention from the real issue toward an irrelevant one. The idiom was popularized in 1807 by William Cobbett, who told of dragging a smoked herring to throw hounds off a scent.",
+    "source_url": "https://en.wikipedia.org/wiki/Red_herring",
+    "lang": "en",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-0080",
+    "question": "A doctor tells a patient to quit smoking, and the patient replies that the doctor smoked until last year, so the advice can be ignored. Which fallacy, whose Latin name means you too, is this?",
+    "correct_answer": "Tu quoque",
+    "incorrect_answers": [
+      "Post hoc ergo propter hoc",
+      "Argumentum ad ignorantiam",
+      "Non sequitur",
+      "Tu quiche"
+    ],
+    "explanation": "Tu quoque dismisses a claim by pointing to the speaker's own inconsistent behavior. Hypocrisy may say something about the speaker, but the advice is just as sound as before.",
+    "source_url": "https://en.wikipedia.org/wiki/Tu_quoque",
+    "lang": "en",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-0081",
+    "question": "A rule says: if a shape is a square, it has four sides. Someone points at a rectangle, says it is not a square, and concludes it does not have four sides. What is this error called?",
+    "correct_answer": "Denying the antecedent",
+    "incorrect_answers": [
+      "Affirming the consequent",
+      "Undistributed middle",
+      "Appeal to ignorance",
+      "Denying the pizza"
+    ],
+    "explanation": "Showing that the if part is false tells you nothing about the then part. The rectangle is a counterexample: it is not a square, yet it has four sides.",
+    "source_url": "https://en.wikipedia.org/wiki/Denying_the_antecedent",
+    "lang": "en",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-0082",
+    "question": "A pool rule, always obeyed, says that anyone in the pool has showered first. The lifeguard sees that Omar has not showered. What follows?",
+    "correct_answer": "Omar is not in the pool",
+    "incorrect_answers": [
+      "Omar is in the pool anyway",
+      "Nothing follows about where he is",
+      "Omar will shower soon",
+      "Omar is a very clean fish"
+    ],
+    "explanation": "This is modus tollens: if P then Q, and not Q, so not P. When the required condition is missing, the thing it was required for cannot be happening.",
+    "source_url": "https://en.wikipedia.org/wiki/Modus_tollens",
+    "lang": "en",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-0083",
+    "question": "Bertrand Russell imagined a tiny china teapot orbiting the Sun between Earth and Mars, too small for any telescope to see. What point did the teapot make about proof?",
+    "correct_answer": "Whoever makes a claim must support it",
+    "incorrect_answers": [
+      "Whatever cannot be disproved is probably true",
+      "Skeptics must disprove every claim put to them",
+      "Tiny objects cannot orbit the Sun",
+      "The tea is still hot"
+    ],
+    "explanation": "In an article written in 1952 and published only after his death, Russell used the teapot to argue that the burden of proof lies on the person making an unfalsifiable claim, not on those who doubt it.",
+    "source_url": "https://en.wikipedia.org/wiki/Russell%27s_teapot",
+    "lang": "en",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-0084",
+    "question": "Karl Popper said a scientific claim must be open to refutation. Which single observation would be enough to refute the claim that all swans are white?",
+    "correct_answer": "One black swan",
+    "incorrect_answers": [
+      "A thousand more white swans",
+      "A white goose",
+      "A swan not yet seen",
+      "A swan in a tuxedo"
+    ],
+    "explanation": "No number of white swans can prove the universal claim, but one counterexample can refute it. Dutch explorers led by Willem de Vlamingh saw the first black swans for Europeans in Western Australia in 1697.",
+    "source_url": "https://en.wikipedia.org/wiki/Falsifiability",
+    "lang": "en",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-0085",
+    "question": "A card reads only: This sentence is false. Why does it trouble logicians?",
+    "correct_answer": "If true it is false, and if false it is true",
+    "incorrect_answers": [
+      "It contradicts the sentence printed beside it",
+      "Nobody can tell who wrote it",
+      "It proves that all sentences are false",
+      "The card needs a better lawyer"
+    ],
+    "explanation": "This is the liar paradox. Assigning the sentence either truth value forces the opposite one, so it fits no simple true-or-false scheme.",
+    "source_url": "https://en.wikipedia.org/wiki/Liar_paradox",
+    "lang": "en",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-0086",
+    "question": "Remove one grain from a heap of sand and it is still a heap, yet repeating that step enough times leaves one grain, still called a heap. What is this puzzle of vague words called?",
+    "correct_answer": "The sorites paradox",
+    "incorrect_answers": [
+      "Zeno's dichotomy",
+      "The lottery paradox",
+      "Russell's paradox",
+      "The sandcastle conundrum"
+    ],
+    "explanation": "Sorites comes from the Greek word for heap, and the puzzle is attributed to Eubulides of Miletus. It shows that vague terms like heap or bald have no sharp boundary, even though each small step seems harmless.",
+    "source_url": "https://en.wikipedia.org/wiki/Sorites_paradox",
+    "lang": "en",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-0087",
+    "question": "A hotel with infinitely many rooms is completely full when one more guest arrives. What can the manager do to give the newcomer a room?",
+    "correct_answer": "Move each guest from room n to room n+1",
+    "incorrect_answers": [
+      "Turn the guest away, as a full hotel has no space",
+      "Put the guest in the last room",
+      "Build one extra room at the far end",
+      "Ask the guest to wait infinity minutes"
+    ],
+    "explanation": "The infinite hotel has no final room, so every guest has a room to move to, and room 1 becomes free. The thought experiment, from David Hilbert, shows a strange property of infinite sets.",
+    "source_url": "https://en.wikipedia.org/wiki/Hilbert%27s_paradox_of_the_Grand_Hotel",
+    "lang": "en",
+    "difficulty": 3
+  },
+  {
+    "id": "logic-0088",
+    "question": "In 1736 Leonhard Euler proved that no walk can cross each of the seven bridges of Königsberg exactly once. What was the key to his proof?",
+    "correct_answer": "All four land areas had an odd number of bridges",
+    "incorrect_answers": [
+      "The bridges were too far apart to cross in a day",
+      "One island had no bridge at all",
+      "There were too many bridges for anyone to track",
+      "Trolls demanded a toll on every bridge"
+    ],
+    "explanation": "A walk using every bridge once can have at most two areas with an odd number of bridges, as its start and end. Königsberg had four such areas, three with 3 bridges and one with 5. The proof is seen as the start of graph theory.",
+    "source_url": "https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg",
+    "lang": "en",
+    "difficulty": 3
+  },
+  {
+    "id": "logic-0089",
+    "question": "In the Tower of Hanoi puzzle, discs are moved one at a time between three pegs and a larger disc may never sit on a smaller one. What is the minimum number of moves needed for four discs?",
+    "correct_answer": "15",
+    "incorrect_answers": [
+      "7",
+      "16",
+      "31",
+      "Nine, if nobody is watching"
+    ],
+    "explanation": "The minimum for n discs is 2 to the power n, minus 1: 7 moves for three discs and 15 for four. A legend of monks moving 64 discs would need about 18 quintillion moves.",
+    "source_url": "https://en.wikipedia.org/wiki/Tower_of_Hanoi",
+    "lang": "en",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-0090",
+    "question": "Three voters rank candidates. Voter 1 prefers A over B over C, voter 2 prefers B over C over A, and voter 3 prefers C over A over B. What happens when the candidates are compared head to head?",
+    "correct_answer": "Each wins one matchup and loses one, in a cycle",
+    "incorrect_answers": [
+      "A beats both rivals and wins every matchup",
+      "Every pairing ends in a perfect three-way tie",
+      "B loses both of its head-to-head matchups",
+      "They hold a bake sale and call it even"
+    ],
+    "explanation": "A beats B, B beats C, and C beats A, each by 2 votes to 1. This is the Condorcet paradox: majority preferences can be cyclic even when every voter's own ranking is consistent.",
+    "source_url": "https://en.wikipedia.org/wiki/Condorcet_paradox",
+    "lang": "en",
+    "difficulty": 3
+  },
+  {
+    "id": "logic-0091",
+    "question": "In a typical social network, how does a person's number of friends compare with the average number of friends their friends have?",
+    "correct_answer": "Their friends have more friends, on average",
+    "incorrect_answers": [
+      "Their friends have fewer friends, on average",
+      "The two numbers are always equal",
+      "It depends only on how popular the person is",
+      "Everyone's best friend is a cat"
+    ],
+    "explanation": "Popular people appear on many friend lists, so a randomly chosen friend is more likely to be well connected. The sociologist Scott L. Feld described this friendship paradox in 1991.",
+    "source_url": "https://en.wikipedia.org/wiki/Friendship_paradox",
+    "lang": "en",
+    "difficulty": 3
+  },
+  {
+    "id": "logic-0092",
+    "question": "A casino flips a fair coin until the first tails. The prize starts at 2 coins and doubles for each head before it. The expected payout is infinite, yet people will pay only a few coins to play. What is this puzzle called?",
+    "correct_answer": "The St. Petersburg paradox",
+    "incorrect_answers": [
+      "The Allais paradox",
+      "Braess's paradox",
+      "Simpson's paradox",
+      "The Moscow mule paradox"
+    ],
+    "explanation": "Each possible round adds one coin to the expected value, and there is no limit to the number of rounds, so the sum never ends. Real players discount the tiny chance of a huge win, and no casino could pay it anyway.",
+    "source_url": "https://en.wikipedia.org/wiki/St._Petersburg_paradox",
+    "lang": "en",
+    "difficulty": 3
+  },
+  {
+    "id": "logic-0093",
+    "question": "A school is judged only on test scores, so teachers drill for the test and the scores stop reflecting real learning. Which law captures this?",
+    "correct_answer": "Goodhart's law",
+    "incorrect_answers": [
+      "Parkinson's law",
+      "Moore's law",
+      "Hofstadter's law",
+      "The law of the pop quiz"
+    ],
+    "explanation": "It is often put as: when a measure becomes a target, it ceases to be a good measure. The British economist Charles Goodhart expressed the core idea in a 1975 article on monetary policy.",
+    "source_url": "https://en.wikipedia.org/wiki/Goodhart%27s_law",
+    "lang": "en",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-0094",
+    "question": "A colonial government pays a bounty for every dead cobra to cut the number of snakes, but people start breeding cobras to collect the reward. What is this backfire called?",
+    "correct_answer": "The cobra effect",
+    "incorrect_answers": [
+      "The Hawthorne effect",
+      "The placebo effect",
+      "The Streisand effect",
+      "The snake oil effect"
+    ],
+    "explanation": "The term was coined by the economist Horst Siebert in 2001 from an anecdote about British-ruled Delhi. It names any incentive that rewards making a problem worse.",
+    "source_url": "https://en.wikipedia.org/wiki/Perverse_incentive",
+    "lang": "en",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-0095",
+    "question": "A man searches for his lost keys under a streetlamp, not where he dropped them, because the light is better there. Which bias does this old joke illustrate?",
+    "correct_answer": "The streetlight effect",
+    "incorrect_answers": [
+      "The spotlight effect",
+      "The anchoring effect",
+      "The bystander effect",
+      "The case of the shy keys"
+    ],
+    "explanation": "People tend to search where looking is easiest instead of where the answer is likely to be. It is also called the drunkard's search principle.",
+    "source_url": "https://en.wikipedia.org/wiki/Streetlight_effect",
+    "lang": "en",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-0096",
+    "question": "An interviewer is so impressed by a candidate's confident handshake that she rates the candidate's writing, teamwork and math skills highly without checking any of them. Which bias is this?",
+    "correct_answer": "The halo effect",
+    "incorrect_answers": [
+      "The Dunning-Kruger effect",
+      "The sunk-cost effect",
+      "Confirmation bias",
+      "The tin-foil hat effect"
+    ],
+    "explanation": "One good impression spreads to unrelated traits. The effect was recognized in 1920 through the research of psychologist Edward Thorndike.",
+    "source_url": "https://en.wikipedia.org/wiki/Halo_effect",
+    "lang": "en",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-0097",
+    "question": "Feathers are light, and whatever is light cannot be dark, so feathers cannot be dark. Which reasoning error is this?",
+    "correct_answer": "Equivocation",
+    "incorrect_answers": [
+      "Circular reasoning",
+      "False dilemma",
+      "Hasty generalization",
+      "Feathers do have a dark side"
+    ],
+    "explanation": "The word light means low in weight in the first claim and low in brightness in the second. One word doing two jobs makes the conclusion look valid when it is not.",
+    "source_url": "https://en.wikipedia.org/wiki/Equivocation",
+    "lang": "en",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-0098",
+    "question": "If one spectator stands up at a stadium she sees better, so the usher concludes that everyone standing up would let everyone see better. Which fallacy is this?",
+    "correct_answer": "Fallacy of composition",
+    "incorrect_answers": [
+      "Fallacy of division",
+      "Post hoc reasoning",
+      "Appeal to popularity",
+      "The standing ovation fallacy"
+    ],
+    "explanation": "What holds for one part need not hold for the whole. When everyone stands, nobody gains an advantage and everyone is just on their feet.",
+    "source_url": "https://en.wikipedia.org/wiki/Fallacy_of_composition",
+    "lang": "en",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-0099",
+    "question": "A reporter asks a politician: Have you stopped taking bribes? Which trick is this?",
+    "correct_answer": "A loaded question",
+    "incorrect_answers": [
+      "A straw man",
+      "A circular argument",
+      "A hasty generalization",
+      "A question needing a forklift"
+    ],
+    "explanation": "Both yes and no answers accept the hidden assumption that bribes were taken. The classic example asks whether someone has stopped beating their wife.",
+    "source_url": "https://en.wikipedia.org/wiki/Loaded_question",
+    "lang": "en",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-0100",
+    "question": "Cities where more residents own cars have higher average incomes. A researcher concludes that every car owner in those cities must be wealthy. Which error is this?",
+    "correct_answer": "Ecological fallacy",
+    "incorrect_answers": [
+      "Base rate neglect",
+      "Survivorship bias",
+      "Simpson's paradox",
+      "The fallacy of the parked car"
+    ],
+    "explanation": "Patterns in group averages need not hold for the individuals in the group. Many car owners in a rich city may earn modest incomes, and many wealthy people may not own cars.",
+    "source_url": "https://en.wikipedia.org/wiki/Ecological_fallacy",
+    "lang": "en",
+    "difficulty": 3
   }
 ]
