@@ -298,5 +298,215 @@
     ],
     "explanation": "Duncan (1976), puis O’Reilly et Tushman, ont fait de l’ambidextrie la réponse classique : des unités distinctes pour explorer et pour exploiter. Schreyögg et Sydow (2010) lui préfèrent un équilibrage réflexif des processus opposés, incluant même le « non-apprentissage » délibéré — un art que les labs d’IA d’aujourd’hui pratiquent à leurs dépens.",
     "source_url": "https://refubium.fu-berlin.de/bitstream/handle/fub188/21588/OrgSci_Schrey_Sydow_Organizing_for_Fluidity_Post-Print.pdf?sequence=1&isAllowed=y"
+  },
+  {
+    "id": "pluralisme-0021",
+    "lang": "fr",
+    "difficulty": 1,
+    "question": "Une coopérative de crédit comme Desjardins applique une règle de vote bien connue : chaque membre y a le même poids dans les décisions, quel que soit le montant de son épargne. Comment résume-t-on cette règle ?",
+    "correct_answer": "Un membre, un vote",
+    "incorrect_answers": [
+      "Une action, un vote",
+      "Un dollar, un vote",
+      "Un administrateur, un veto",
+      "Le plus gros compte gagne"
+    ],
+    "explanation": "Dans les coopératives de premier niveau, les membres ont des droits de vote égaux, ce qui répartit le pouvoir autrement que dans une société par actions. Cette règle démocratique fait partie des principes issus de la société de Rochdale, en 1844.",
+    "source_url": "https://en.wikipedia.org/wiki/Rochdale_Principles"
+  },
+  {
+    "id": "pluralisme-0022",
+    "lang": "fr",
+    "difficulty": 1,
+    "question": "Un nouveau comité étudiant copie la structure du comité voisin simplement parce qu’il croit que cette structure a fait ses preuves. Comment nomme-t-on ce type d’isomorphisme institutionnel ?",
+    "correct_answer": "Mimétique",
+    "incorrect_answers": [
+      "Coercitif",
+      "Normatif",
+      "Concurrentiel",
+      "Photocopieur"
+    ],
+    "explanation": "On distingue trois formes d’isomorphisme institutionnel : normative, coercitive et mimétique. La forme mimétique désigne la tendance d’une organisation à imiter la structure d’une autre, jugée avantageuse, notamment lorsque les objectifs de cette dernière sont flous.",
+    "source_url": "https://en.wikipedia.org/wiki/Isomorphism_(sociology)"
+  },
+  {
+    "id": "pluralisme-0023",
+    "lang": "fr",
+    "difficulty": 1,
+    "question": "Une entreprise veut à la fois affiner ses produits actuels et expérimenter de nouvelles idées. Quel couple d’activités l’ambidextrie organisationnelle cherche-t-elle à concilier ?",
+    "correct_answer": "L’exploration et l’exploitation",
+    "incorrect_answers": [
+      "La production et la distribution",
+      "La centralisation et la décentralisation",
+      "L’innovation et la réglementation",
+      "Le café et la sieste"
+    ],
+    "explanation": "L’exploration regroupe la recherche, la prise de risque, l’expérimentation et la découverte ; l’exploitation, le raffinement et l’efficacité des méthodes éprouvées. Les organisations ambidextres tentent de mener les deux de front plutôt que de choisir.",
+    "source_url": "https://en.wikipedia.org/wiki/Ambidextrous_organization"
+  },
+  {
+    "id": "pluralisme-0024",
+    "lang": "fr",
+    "difficulty": 1,
+    "question": "Le théoricien des organisations Henry Mintzberg, célèbre pour ses configurations de structures, enseigne depuis 1968 dans une université montréalaise. Laquelle ?",
+    "correct_answer": "McGill",
+    "incorrect_answers": [
+      "L’Université de Montréal",
+      "L’UQAM",
+      "Concordia",
+      "L’Université de la pluie"
+    ],
+    "explanation": "Mintzberg est titulaire de la chaire Cleghorn en études de gestion à la Faculté de gestion Desautels de McGill. C’est aussi à McGill qu’il a obtenu, en 1961, son baccalauréat en génie mécanique avant de se tourner vers la gestion.",
+    "source_url": "https://en.wikipedia.org/wiki/Henry_Mintzberg"
+  },
+  {
+    "id": "pluralisme-0025",
+    "lang": "fr",
+    "difficulty": 1,
+    "question": "En 2006, la Grameen Bank et son fondateur Muhammad Yunus, pionniers du microcrédit, ont reçu ensemble une prestigieuse distinction internationale. Laquelle ?",
+    "correct_answer": "Le prix Nobel de la paix",
+    "incorrect_answers": [
+      "Le prix Nobel d’économie",
+      "Le prix Nobel de la chimie",
+      "Le prix Pulitzer",
+      "Une médaille de bronze en natation"
+    ],
+    "explanation": "Banque et fondateur ont été honorés conjointement en 2006. La Grameen Bank, fondée au Bangladesh, est souvent citée comme exemple d’organisation hybride qui conjugue mission sociale et activité bancaire commerciale.",
+    "source_url": "https://en.wikipedia.org/wiki/Grameen_Bank"
+  },
+  {
+    "id": "pluralisme-0026",
+    "lang": "fr",
+    "difficulty": 2,
+    "question": "Selon la théorie institutionnelle présentée par W. Richard Scott, de quels trois types d’éléments les institutions sont-elles composées ?",
+    "correct_answer": "Culturels-cognitifs, normatifs et régulateurs",
+    "incorrect_answers": [
+      "Économiques, politiques et sociaux",
+      "Légaux, financiers et symboliques",
+      "Formels, informels et hybrides",
+      "Solides, liquides et gazeux"
+    ],
+    "explanation": "Pour Scott, les institutions sont des structures sociales très résistantes. Leurs éléments culturels-cognitifs, normatifs et régulateurs, associés à des activités et à des ressources, donnent stabilité et sens à la vie sociale.",
+    "source_url": "https://en.wikipedia.org/wiki/Institutional_theory"
+  },
+  {
+    "id": "pluralisme-0027",
+    "lang": "fr",
+    "difficulty": 2,
+    "question": "Le Centre mondial du pluralisme, créé en 2006 par le gouvernement du Canada et l’Aga Khan, a son siège dans quelle ville ?",
+    "correct_answer": "Ottawa",
+    "incorrect_answers": [
+      "Montréal",
+      "Genève",
+      "Toronto",
+      "Là où il y a du Wi-Fi"
+    ],
+    "explanation": "Le Centre est une initiative internationale de l’Aga Khan IV, établie conjointement avec le gouvernement du Canada. Il occupe l’ancien édifice du Musée canadien de la guerre, sur la promenade Sussex, et mène des activités de recherche et d’éducation sur les sociétés pluralistes.",
+    "source_url": "https://en.wikipedia.org/wiki/Global_Centre_for_Pluralism"
+  },
+  {
+    "id": "pluralisme-0028",
+    "lang": "fr",
+    "difficulty": 2,
+    "question": "Quel auteur est considéré comme le fondateur de la théorie des parties prenantes, avec son ouvrage Strategic Management: A Stakeholder Approach, paru en 1984 ?",
+    "correct_answer": "R. Edward Freeman",
+    "incorrect_answers": [
+      "Michael Porter",
+      "Henry Mintzberg",
+      "Milton Friedman",
+      "Edward Stakeholder"
+    ],
+    "explanation": "L’ouvrage de Freeman est largement cité comme le fondement de la théorie des parties prenantes, même si l’auteur s’appuie lui-même sur plusieurs courants antérieurs. L’idée : une organisation doit composer avec tous ceux qui l’influencent ou qu’elle influence.",
+    "source_url": "https://en.wikipedia.org/wiki/Stakeholder_theory"
+  },
+  {
+    "id": "pluralisme-0029",
+    "lang": "fr",
+    "difficulty": 2,
+    "question": "Les principes coopératifs ont été formulés en 1844 par la Société des équitables pionniers de Rochdale. Dans quel pays se trouve cette ville ?",
+    "correct_answer": "L’Angleterre",
+    "incorrect_answers": [
+      "L’Écosse",
+      "La France",
+      "L’Irlande",
+      "La Belgique, sûrement"
+    ],
+    "explanation": "Ces principes, énoncés pour la première fois à Rochdale, ont servi de base à ceux sur lesquels les coopératives du monde entier fondent aujourd’hui leurs pratiques. Ils illustrent un modèle d’organisation où le pouvoir est partagé entre les membres.",
+    "source_url": "https://en.wikipedia.org/wiki/Rochdale_Principles"
+  },
+  {
+    "id": "pluralisme-0030",
+    "lang": "fr",
+    "difficulty": 2,
+    "question": "Né d’une loi adoptée par l’Assemblée nationale sous le gouvernement de René Lévesque, le Fonds de solidarité FTQ a vu le jour en quelle année ?",
+    "correct_answer": "1983",
+    "incorrect_answers": [
+      "1968",
+      "1976",
+      "1995",
+      "L’an prochain, promis"
+    ],
+    "explanation": "La loi a été adoptée le 23 juin 1983, à l’initiative de la Fédération des travailleurs et travailleuses du Québec, dans le contexte de la récession du début des années 1980 qui avait durement frappé le Québec.",
+    "source_url": "https://fr.wikipedia.org/wiki/Fonds_de_solidarit%C3%A9_FTQ"
+  },
+  {
+    "id": "pluralisme-0031",
+    "lang": "fr",
+    "difficulty": 3,
+    "question": "Dans Who Governs? (1961), Robert Dahl étudie les structures de pouvoir d’une ville américaine pour défendre une lecture pluraliste de la démocratie. Laquelle ?",
+    "correct_answer": "New Haven",
+    "incorrect_answers": [
+      "Chicago",
+      "Boston",
+      "Pittsburgh",
+      "Springfield, chez les Simpson"
+    ],
+    "explanation": "Dahl y examine les structures de pouvoir formelles et informelles de New Haven, au Connecticut. Il en tire la théorie pluraliste de la démocratie, où les décisions résultent de la compétition, souvent inégale, entre groupes d’intérêt, et propose le concept de polyarchie.",
+    "source_url": "https://en.wikipedia.org/wiki/Robert_Dahl"
+  },
+  {
+    "id": "pluralisme-0032",
+    "lang": "fr",
+    "difficulty": 3,
+    "question": "Dans son livre A Behavioral Theory of the Firm (1963), le tandem Cyert et March remet en question deux hypothèses de la théorie classique de la firme. Lesquelles ?",
+    "correct_answer": "La maximisation du profit et la connaissance parfaite",
+    "incorrect_answers": [
+      "La séparation de la propriété et du contrôle, et la concurrence pure",
+      "La rationalité limitée et la hiérarchie des objectifs",
+      "L’innovation continue et l’équilibre des marchés",
+      "Le client a toujours raison"
+    ],
+    "explanation": "La théorie comportementale de la firme est née à Carnegie Mellon, où le politologue March et l’économiste Cyert ont commencé à collaborer en 1952. Elle décrit des firmes qui décident avec une information incomplète plutôt que comme des optimiseurs parfaits.",
+    "source_url": "https://en.wikipedia.org/wiki/A_Behavioral_Theory_of_the_Firm"
+  },
+  {
+    "id": "pluralisme-0033",
+    "lang": "fr",
+    "difficulty": 3,
+    "question": "Quel auteur est crédité d’avoir suscité un vaste intérêt pour l’ambidextrie organisationnelle avec son article de 1991, Exploration and Exploitation in Organizational Learning ?",
+    "correct_answer": "James G. March",
+    "incorrect_answers": [
+      "Herbert Simon",
+      "Michael Tushman",
+      "Richard Cyert",
+      "Dextre Ambidextre"
+    ],
+    "explanation": "Le concept était déjà présent chez Duncan en 1976, mais c’est l’article de March, paru dans Organization Science, qui l’a popularisé à la fin du XXe siècle. March y oppose la recherche de nouveauté et l’affinement des méthodes éprouvées.",
+    "source_url": "https://en.wikipedia.org/wiki/Ambidextrous_organization"
+  },
+  {
+    "id": "pluralisme-0034",
+    "lang": "fr",
+    "difficulty": 3,
+    "question": "Mintzberg distingue l’adhocratie opérationnelle de l’adhocratie administrative, où des équipes résolvent des problèmes pour l’organisation elle-même. Quel exemple d’adhocratie administrative donne-t-il ?",
+    "correct_answer": "La NASA durant le programme Apollo",
+    "incorrect_answers": [
+      "Une agence de publicité",
+      "Un cabinet comptable",
+      "Une chaîne de restauration rapide",
+      "Une équipe de bénévoles du dimanche"
+    ],
+    "explanation": "L’adhocratie opérationnelle règle des problèmes innovants pour ses clients, comme une agence de publicité. Dans l’adhocratie administrative, des équipes résolvent des problèmes internes : Mintzberg cite la NASA au temps du programme Apollo.",
+    "source_url": "https://en.wikipedia.org/wiki/Organizational_structure"
   }
 ]
