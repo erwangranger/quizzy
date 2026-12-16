@@ -1123,5 +1123,380 @@
     "source_url": "https://en.wikipedia.org/wiki/Braess%27s_paradox",
     "lang": "fr",
     "difficulty": 3
+  },
+  {
+    "id": "logic-fr-0076",
+    "question": "Un conseiller municipal soutient qu’autoriser un seul camion de cuisine de rue sur la rue des Ormes amènera toute une file de camions, puis la fin des restaurants, puis un centre-ville ruiné, sans preuve pour aucune étape. De quel sophisme s’agit-il ?",
+    "correct_answer": "La pente glissante",
+    "incorrect_answers": [
+      "Le hareng rouge",
+      "L’attaque personnelle",
+      "Le coût irrécupérable",
+      "Une colline très graisseuse"
+    ],
+    "explanation": "L’argument enchaîne des étapes non démontrées, toutes présentées comme inévitables, jusqu’à une issue extrême. Dix étapes probables à 90 pour cent chacune ne donnent un enchaînement valable qu’environ 35 pour cent du temps.",
+    "source_url": "https://en.wikipedia.org/wiki/Slippery_slope",
+    "lang": "fr",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-fr-0077",
+    "question": "Une vedette de télévision sans aucune formation médicale recommande un sirop miracle contre la toux, et les spectateurs en concluent qu’il doit fonctionner. Quel sophisme est à l’œuvre ?",
+    "correct_answer": "L’appel à l’autorité",
+    "incorrect_answers": [
+      "L’appel à la nature",
+      "Le post hoc",
+      "Le tu quoque",
+      "L’appel au chapeau porte-bonheur"
+    ],
+    "explanation": "L’avis d’une autorité ne vaut comme preuve que dans son propre domaine de compétence. La célébrité, le charme ou une blouse blanche dans une publicité ne disent rien de l’efficacité du sirop.",
+    "source_url": "https://en.wikipedia.org/wiki/Argument_from_authority",
+    "lang": "fr",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-fr-0078",
+    "question": "Une affiche en magasin proclame : dix mille personnes ont acheté ce mixeur le mois dernier, c’est donc un excellent mixeur. De quel sophisme s’agit-il ?",
+    "correct_answer": "L’appel à la popularité",
+    "incorrect_answers": [
+      "L’appel à la tradition",
+      "L’appel à l’émotion",
+      "L’appel à l’ignorance",
+      "La pression des pairs du mixeur"
+    ],
+    "explanation": "Le fait que beaucoup de gens croient ou achètent une chose ne la rend ni bonne ni vraie. La publicité adore ce raisonnement, car la popularité s’affiche facilement alors que la qualité se montre mal.",
+    "source_url": "https://en.wikipedia.org/wiki/Argumentum_ad_populum",
+    "lang": "fr",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-fr-0079",
+    "question": "Interrogé sur la disparition d’une partie du budget, un maire consacre dix minutes à vanter le nouveau parc de la ville. Comment nomme-t-on cette tactique ?",
+    "correct_answer": "Un hareng rouge",
+    "incorrect_answers": [
+      "Un homme de paille",
+      "Un raisonnement circulaire",
+      "Une généralisation hâtive",
+      "Un kipper en imperméable"
+    ],
+    "explanation": "Un hareng rouge détourne l’attention de la vraie question vers un sujet sans rapport. L’expression a été popularisée en 1807 par William Cobbett, qui racontait avoir traîné un hareng fumé pour dérouter des chiens de chasse.",
+    "source_url": "https://en.wikipedia.org/wiki/Red_herring",
+    "lang": "fr",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-fr-0080",
+    "question": "Un médecin conseille à un patient d’arrêter de fumer, et le patient réplique que le médecin fumait encore l’an dernier, donc que son conseil ne compte pas. Comment nomme-t-on ce sophisme, dont le nom latin signifie toi aussi ?",
+    "correct_answer": "Le tu quoque",
+    "incorrect_answers": [
+      "Le post hoc ergo propter hoc",
+      "L’argumentum ad ignorantiam",
+      "Le non sequitur",
+      "Le tu quiche"
+    ],
+    "explanation": "Le tu quoque écarte une affirmation en pointant l’incohérence de celui qui la formule. L’hypocrisie en dit peut-être long sur la personne, mais le conseil reste aussi valable qu’avant.",
+    "source_url": "https://en.wikipedia.org/wiki/Tu_quoque",
+    "lang": "fr",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-fr-0081",
+    "question": "Une règle dit : si une figure est un carré, elle a quatre côtés. Quelqu’un désigne un rectangle, constate que ce n’est pas un carré et conclut qu’il n’a pas quatre côtés. Comment s’appelle cette erreur ?",
+    "correct_answer": "La négation de l’antécédent",
+    "incorrect_answers": [
+      "L’affirmation du conséquent",
+      "Le moyen terme non distribué",
+      "L’appel à l’ignorance",
+      "La négation de la pizza"
+    ],
+    "explanation": "Montrer que la partie si est fausse ne dit rien de la partie alors. Le rectangle est un contre-exemple : ce n’est pas un carré, et pourtant il a quatre côtés.",
+    "source_url": "https://en.wikipedia.org/wiki/Denying_the_antecedent",
+    "lang": "fr",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-fr-0082",
+    "question": "Un règlement de piscine, toujours respecté, dit que toute personne dans le bassin s’est d’abord douchée. Le maître-nageur constate qu’Omar ne s’est pas douché. Qu’en découle-t-il ?",
+    "correct_answer": "Omar n’est pas dans le bassin",
+    "incorrect_answers": [
+      "Omar est tout de même dans le bassin",
+      "Rien ne dit où il se trouve",
+      "Omar va bientôt se doucher",
+      "Omar est un poisson très propre"
+    ],
+    "explanation": "C’est le modus tollens : si P alors Q, or non Q, donc non P. Quand la condition exigée manque, ce qu’elle conditionnait ne peut pas avoir lieu.",
+    "source_url": "https://en.wikipedia.org/wiki/Modus_tollens",
+    "lang": "fr",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-fr-0083",
+    "question": "Bertrand Russell a imaginé une minuscule théière en porcelaine en orbite autour du Soleil entre la Terre et Mars, trop petite pour qu’un télescope la voie. Que voulait-il montrer à propos de la preuve ?",
+    "correct_answer": "À celui qui avance une affirmation de la prouver",
+    "incorrect_answers": [
+      "Ce qu’on ne peut réfuter est probablement vrai",
+      "Les sceptiques doivent réfuter chaque affirmation",
+      "Un si petit objet ne peut pas orbiter autour du Soleil",
+      "Le thé est encore chaud"
+    ],
+    "explanation": "Dans un article rédigé en 1952 et publié seulement après sa mort, Russell se sert de la théière pour soutenir que la charge de la preuve revient à qui avance une affirmation infalsifiable, pas à ceux qui en doutent.",
+    "source_url": "https://en.wikipedia.org/wiki/Russell%27s_teapot",
+    "lang": "fr",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-fr-0084",
+    "question": "Karl Popper estimait qu’une affirmation scientifique doit pouvoir être réfutée. Quelle observation unique suffirait à réfuter l’affirmation selon laquelle tous les cygnes sont blancs ?",
+    "correct_answer": "Un seul cygne noir",
+    "incorrect_answers": [
+      "Mille cygnes blancs de plus",
+      "Une oie blanche",
+      "Un cygne encore jamais vu",
+      "Un cygne en smoking"
+    ],
+    "explanation": "Aucun nombre de cygnes blancs ne prouve l’affirmation universelle, mais un seul contre-exemple la réfute. Les premiers cygnes noirs vus par des Européens l’ont été en Australie-Occidentale en 1697, lors de l’expédition de Willem de Vlamingh.",
+    "source_url": "https://en.wikipedia.org/wiki/Falsifiability",
+    "lang": "fr",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-fr-0085",
+    "question": "Une carte porte uniquement ces mots : cette phrase est fausse. Pourquoi cela tracasse-t-il les logiciens ?",
+    "correct_answer": "Vraie, elle est fausse ; fausse, elle est vraie",
+    "incorrect_answers": [
+      "Elle contredit la phrase imprimée juste à côté",
+      "Personne ne sait qui a bien pu l’écrire",
+      "Elle prouve que toutes les phrases sont fausses",
+      "La carte aurait besoin d’un meilleur avocat"
+    ],
+    "explanation": "C’est le paradoxe du menteur. Attribuer à la phrase l’une ou l’autre valeur de vérité impose la valeur opposée : elle n’entre dans aucun schéma simple de vrai ou faux.",
+    "source_url": "https://en.wikipedia.org/wiki/Liar_paradox",
+    "lang": "fr",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-fr-0086",
+    "question": "Retirez un grain d’un tas de sable : c’est toujours un tas, et pourtant, en répétant l’opération assez de fois, il reste un grain, qu’on appelle encore un tas. Comment nomme-t-on ce casse-tête sur les mots vagues ?",
+    "correct_answer": "Le paradoxe sorite",
+    "incorrect_answers": [
+      "La dichotomie de Zénon",
+      "Le paradoxe de la loterie",
+      "Le paradoxe de Russell",
+      "L’énigme du château de sable"
+    ],
+    "explanation": "Sorite vient du grec pour tas, et le paradoxe est attribué à Eubulide de Milet. Il montre que des termes vagues comme tas ou chauve n’ont pas de frontière nette, bien que chaque petit pas semble anodin.",
+    "source_url": "https://en.wikipedia.org/wiki/Sorites_paradox",
+    "lang": "fr",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-fr-0087",
+    "question": "Un hôtel aux chambres en nombre infini est complètement plein quand un client de plus se présente. Que peut faire le gérant pour lui offrir une chambre ?",
+    "correct_answer": "Déplacer chaque client de la chambre n à la chambre n+1",
+    "incorrect_answers": [
+      "Refuser le client, car un hôtel plein n’a plus de place",
+      "Mettre le client dans la dernière chambre",
+      "Construire une chambre de plus tout au bout",
+      "Demander au client d’attendre un temps infini"
+    ],
+    "explanation": "L’hôtel infini n’a pas de dernière chambre : chaque client a donc une chambre où aller, et la chambre 1 se libère. Cette expérience de pensée, due à David Hilbert, illustre une propriété étrange des ensembles infinis.",
+    "source_url": "https://en.wikipedia.org/wiki/Hilbert%27s_paradox_of_the_Grand_Hotel",
+    "lang": "fr",
+    "difficulty": 3
+  },
+  {
+    "id": "logic-fr-0088",
+    "question": "En 1736, Leonhard Euler a démontré qu’aucune promenade ne peut franchir une seule fois chacun des sept ponts de Königsberg. Quelle était la clé de sa preuve ?",
+    "correct_answer": "Les quatre zones de terre avaient toutes un nombre impair de ponts",
+    "incorrect_answers": [
+      "Les ponts étaient trop éloignés pour être traversés en un jour",
+      "Une des îles n’avait aucun pont",
+      "Il y avait trop de ponts pour les suivre",
+      "Des trolls réclamaient un péage à chaque pont"
+    ],
+    "explanation": "Un parcours empruntant chaque pont une seule fois admet au plus deux zones à nombre impair de ponts, son départ et son arrivée. Königsberg en comptait quatre : trois avec 3 ponts et une avec 5. Cette preuve marque la naissance de la théorie des graphes.",
+    "source_url": "https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg",
+    "lang": "fr",
+    "difficulty": 3
+  },
+  {
+    "id": "logic-fr-0089",
+    "question": "Dans le jeu des tours de Hanoï, on déplace des disques un à un entre trois piquets, sans jamais poser un grand disque sur un plus petit. Quel est le nombre minimal de déplacements pour quatre disques ?",
+    "correct_answer": "15",
+    "incorrect_answers": [
+      "7",
+      "16",
+      "31",
+      "Neuf, si personne ne regarde"
+    ],
+    "explanation": "Le minimum pour n disques est 2 puissance n moins 1 : 7 déplacements pour trois disques et 15 pour quatre. Dans la légende, des moines déplaçant 64 disques auraient besoin d’environ 18 trillions de déplacements.",
+    "source_url": "https://en.wikipedia.org/wiki/Tower_of_Hanoi",
+    "lang": "fr",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-fr-0090",
+    "question": "Trois électeurs classent des candidats. L’électeur 1 préfère A à B puis C, l’électeur 2 préfère B à C puis A, et l’électeur 3 préfère C à A puis B. Que donnent les duels entre candidats pris deux à deux ?",
+    "correct_answer": "Chacun gagne un duel et en perd un, en cycle",
+    "incorrect_answers": [
+      "A bat les deux autres et gagne tous les duels",
+      "Chaque duel se termine par une égalité parfaite",
+      "B perd ses deux duels",
+      "Ils organisent une vente de gâteaux et partagent"
+    ],
+    "explanation": "A bat B, B bat C et C bat A, chaque fois par 2 voix contre 1. C’est le paradoxe de Condorcet : les préférences de la majorité peuvent être cycliques même si le classement de chaque électeur est cohérent.",
+    "source_url": "https://en.wikipedia.org/wiki/Condorcet_paradox",
+    "lang": "fr",
+    "difficulty": 3
+  },
+  {
+    "id": "logic-fr-0091",
+    "question": "Dans un réseau social typique, comment le nombre d’amis d’une personne se compare-t-il au nombre moyen d’amis de ses amis ?",
+    "correct_answer": "Ses amis ont en moyenne plus d’amis qu’elle",
+    "incorrect_answers": [
+      "Ses amis ont en moyenne moins d’amis qu’elle",
+      "Les deux nombres sont toujours égaux",
+      "Cela dépend uniquement de la popularité de la personne",
+      "Le meilleur ami de chacun est un chat"
+    ],
+    "explanation": "Les gens très populaires figurent sur de nombreuses listes d’amis : un ami tiré au hasard a donc plus de chances d’être très connecté. Le sociologue Scott L. Feld a décrit ce paradoxe de l’amitié en 1991.",
+    "source_url": "https://en.wikipedia.org/wiki/Friendship_paradox",
+    "lang": "fr",
+    "difficulty": 3
+  },
+  {
+    "id": "logic-fr-0092",
+    "question": "Un casino lance une pièce équilibrée jusqu’au premier pile. Le gain démarre à 2 pièces et double pour chaque face qui précède. L’espérance de gain est infinie, mais les gens n’acceptent de payer que quelques pièces pour jouer. Comment nomme-t-on ce casse-tête ?",
+    "correct_answer": "Le paradoxe de Saint-Pétersbourg",
+    "incorrect_answers": [
+      "Le paradoxe d’Allais",
+      "Le paradoxe de Braess",
+      "Le paradoxe de Simpson",
+      "Le paradoxe du cocktail moscovite"
+    ],
+    "explanation": "Chaque tour possible ajoute une pièce à l’espérance, et le nombre de tours n’a pas de limite : la somme ne s’arrête jamais. Les vrais joueurs minimisent la minuscule chance d’un énorme gain, et aucun casino ne pourrait de toute façon le payer.",
+    "source_url": "https://en.wikipedia.org/wiki/St._Petersburg_paradox",
+    "lang": "fr",
+    "difficulty": 3
+  },
+  {
+    "id": "logic-fr-0093",
+    "question": "Une école n’est jugée que sur les résultats aux examens : les enseignants bachotent pour l’épreuve, et les notes cessent de refléter les vrais apprentissages. Quelle loi décrit ce phénomène ?",
+    "correct_answer": "La loi de Goodhart",
+    "incorrect_answers": [
+      "La loi de Parkinson",
+      "La loi de Moore",
+      "La loi de Hofstadter",
+      "La loi de l’interro surprise"
+    ],
+    "explanation": "On la résume souvent ainsi : quand une mesure devient un objectif, elle cesse d’être une bonne mesure. L’économiste britannique Charles Goodhart en a formulé l’idée centrale dans un article de 1975 sur la politique monétaire.",
+    "source_url": "https://en.wikipedia.org/wiki/Goodhart%27s_law",
+    "lang": "fr",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-fr-0094",
+    "question": "Un gouvernement colonial verse une prime pour chaque cobra mort afin de réduire le nombre de serpents, mais des habitants se mettent à élever des cobras pour toucher la récompense. Comment nomme-t-on ce retour de bâton ?",
+    "correct_answer": "L’effet cobra",
+    "incorrect_answers": [
+      "L’effet Hawthorne",
+      "L’effet placebo",
+      "L’effet Streisand",
+      "L’effet huile de serpent"
+    ],
+    "explanation": "Le terme a été forgé par l’économiste Horst Siebert en 2001 d’après une anecdote située dans le Delhi britannique. Il désigne toute incitation qui récompense l’aggravation du problème.",
+    "source_url": "https://en.wikipedia.org/wiki/Perverse_incentive",
+    "lang": "fr",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-fr-0095",
+    "question": "Un homme cherche ses clés perdues sous un réverbère, et non là où il les a laissées tomber, parce qu’on y voit mieux. Quel biais cette vieille blague illustre-t-elle ?",
+    "correct_answer": "L’effet du réverbère",
+    "incorrect_answers": [
+      "L’effet de projecteur",
+      "L’effet d’ancrage",
+      "L’effet du témoin",
+      "L’affaire des clés timides"
+    ],
+    "explanation": "On a tendance à chercher là où il est le plus facile de regarder plutôt que là où se trouve probablement la réponse. On parle aussi du principe de la recherche de l’ivrogne.",
+    "source_url": "https://en.wikipedia.org/wiki/Streetlight_effect",
+    "lang": "fr",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-fr-0096",
+    "question": "Une recruteuse est si impressionnée par la poignée de main assurée d’un candidat qu’elle lui attribue d’excellentes notes en rédaction, en travail d’équipe et en maths sans rien vérifier. De quel biais s’agit-il ?",
+    "correct_answer": "L’effet de halo",
+    "incorrect_answers": [
+      "L’effet Dunning-Kruger",
+      "L’effet de coût irrécupérable",
+      "Le biais de confirmation",
+      "L’effet casque en papier d’aluminium"
+    ],
+    "explanation": "Une bonne impression se propage à des qualités sans rapport. Cet effet a été mis en évidence en 1920 grâce aux recherches du psychologue Edward Thorndike.",
+    "source_url": "https://en.wikipedia.org/wiki/Halo_effect",
+    "lang": "fr",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-fr-0097",
+    "question": "Les plumes sont légères, ce qui est léger ne peut pas être sombre, donc les plumes ne peuvent pas être sombres. De quelle erreur de raisonnement s’agit-il ?",
+    "correct_answer": "L’équivoque",
+    "incorrect_answers": [
+      "Le raisonnement circulaire",
+      "Le faux dilemme",
+      "La généralisation hâtive",
+      "Les plumes ont aussi un côté obscur"
+    ],
+    "explanation": "Le mot léger signifie de faible poids dans la première affirmation, et de faible luminosité dans la seconde. Un même mot qui joue deux rôles donne à la conclusion une fausse allure de validité.",
+    "source_url": "https://en.wikipedia.org/wiki/Equivocation",
+    "lang": "fr",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-fr-0098",
+    "question": "Si un spectateur se lève dans un stade, il voit mieux ; l’ouvreur en conclut que si tout le monde se levait, tout le monde verrait mieux. De quel sophisme s’agit-il ?",
+    "correct_answer": "Le sophisme de composition",
+    "incorrect_answers": [
+      "Le sophisme de division",
+      "Le post hoc",
+      "L’appel à la popularité",
+      "Le sophisme de l’ovation debout"
+    ],
+    "explanation": "Ce qui vaut pour une partie ne vaut pas forcément pour le tout. Quand tout le monde se lève, personne n’y gagne : chacun est simplement debout.",
+    "source_url": "https://en.wikipedia.org/wiki/Fallacy_of_composition",
+    "lang": "fr",
+    "difficulty": 2
+  },
+  {
+    "id": "logic-fr-0099",
+    "question": "Un journaliste demande à un homme politique : avez-vous cessé de toucher des pots-de-vin ? De quel procédé s’agit-il ?",
+    "correct_answer": "Une question piège",
+    "incorrect_answers": [
+      "Un homme de paille",
+      "Un raisonnement circulaire",
+      "Une généralisation hâtive",
+      "Une question qui exige un chariot élévateur"
+    ],
+    "explanation": "Répondre oui comme non revient à accepter l’hypothèse cachée selon laquelle des pots-de-vin ont été reçus. L’exemple classique demande à quelqu’un s’il a cessé de battre sa femme.",
+    "source_url": "https://en.wikipedia.org/wiki/Loaded_question",
+    "lang": "fr",
+    "difficulty": 1
+  },
+  {
+    "id": "logic-fr-0100",
+    "question": "Les villes où davantage d’habitants possèdent une voiture ont un revenu moyen plus élevé. Un chercheur en conclut que chaque propriétaire de voiture de ces villes est forcément riche. De quelle erreur s’agit-il ?",
+    "correct_answer": "Le sophisme écologique",
+    "incorrect_answers": [
+      "La négligence du taux de base",
+      "Le biais du survivant",
+      "Le paradoxe de Simpson",
+      "Le sophisme de la voiture au garage"
+    ],
+    "explanation": "Une tendance observée sur des moyennes de groupes ne vaut pas forcément pour les individus du groupe. Bien des propriétaires de voiture d’une ville riche gagnent peu, et bien des gens aisés n’ont pas de voiture.",
+    "source_url": "https://en.wikipedia.org/wiki/Ecological_fallacy",
+    "lang": "fr",
+    "difficulty": 3
   }
 ]
