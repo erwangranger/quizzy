@@ -12,6 +12,7 @@ import './styles/themes.css'
 import './analytics' // side effects only; the binding was unused
 import App from './App.vue'
 import { bankGate, gateForBank, loadCustomBankParam, setCustomBank, presetSetup } from './customBank'
+import { parseUrlSetup } from './urlSetup'
 import { activeLocale, restoreLang, syncDocumentLocale } from './locales'
 import { useGameStore } from './store/store'
 import { revealIconsWhenReady } from './fontGate'
@@ -30,10 +31,12 @@ const pinia = createPinia()
 // Language persistence (UX review F13): put the saved choice back before any
 // store state is built, so localized defaults (player names) and the first
 // render come up in the restored locale, and mirror it into setup.lang so the
-// Starter reflects it. A ?bank= preset below may still override the session
-// language with the deck's own, as before.
-const lang = restoreLang()
-if (lang !== 'en') useGameStore(pinia).setSetup({ lang })
+// Starter reflects it. A ?lang= in the URL wins over the saved choice; a ?bank=
+// preset below may still override the session language with the deck's own.
+const urlSetup = parseUrlSetup()
+const restoredLang = restoreLang()
+const lang = urlSetup.lang ?? restoredLang
+if (lang !== 'en' || restoredLang !== 'en') useGameStore(pinia).setSetup({ lang })
 
 const bankResult = await loadCustomBankParam()
 // A remote deck is gated before anything plays (BankGate in App.vue): the
@@ -46,6 +49,9 @@ if (bankResult && bankResult.questions.length > 0) {
 } else if (bankResult && bankResult.errors.length > 0) {
   console.warn(`Custom bank failed to load (${bankResult.source}): ${bankResult.errors.join('; ')}`)
 }
+// ?players= is applied after the bank preset (which sets language, category
+// and count only). Two or more players default to pass-and-play in setSetup.
+if (urlSetup.players !== undefined) useGameStore(pinia).setSetup({ players: urlSetup.players })
 
 // Mount only once the selected language's question bank is in memory: the
 // first Starter render must already see its pool. A failed fetch does not

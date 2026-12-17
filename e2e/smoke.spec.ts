@@ -11,9 +11,10 @@
 // Update the pins in the same PR that changes the UI.
 import { expect, test, type Locator, type Page } from '@playwright/test'
 
-// shippedBanks.ts customQuizzes length (Canada sample first, Costa Rica last).
-// Issue #86 measured 8; Costa Rica landed since, so the pin is 9 as of #163.
-const SHIPPED_BANK_COUNT = 9
+// shippedBanks.ts customQuizzes length (Canada sample first, Pour les neveux
+// last). Issue #86 measured 8; Costa Rica landed since (9 as of #163), and
+// Pour les neveux makes 10.
+const SHIPPED_BANK_COUNT = 10
 const MIN_TAP_TARGET_PX = 44
 
 test.beforeEach(async ({ page }) => {
@@ -109,7 +110,7 @@ test('About click-through and the shipped-banks list', async ({ page }) => {
   const chips = page.locator('#custom-deck-panel .chips.shipped-banks button')
   await expect(chips).toHaveCount(SHIPPED_BANK_COUNT)
   await expect(chips.first()).toContainText('Canada sample')
-  await expect(chips.last()).toContainText('Costa Rica')
+  await expect(chips.last()).toContainText('Pour les neveux')
 
   const about = page.locator('button.about-button')
   await expect(about).toHaveAttribute('aria-expanded', 'false')
@@ -169,6 +170,27 @@ test('?bank= loads in place: no navigation, custom chip selected', async ({ page
   // Still the same document the bank loaded into: no redirect, no reload.
   const docIdAfter = await page.evaluate(() => (window as unknown as Record<string, unknown>).__smokeDocId)
   expect(docIdAfter, 'same document across the ?bank= load').toBe(docId)
+
+  errors.fatal()
+})
+
+// (c2) One pre-filled link: ?lang=fr sets the French interface, ?players=2 the
+// roster (pass-and-play by default), ?bank= preselects the Pour les neveux
+// deck. Starts in the same document, no redirect.
+test('pre-filled link: French, 2 players, Pour les neveux preselected', async ({ page }) => {
+  const errors = trackErrors(page)
+  await page.goto('/?bank=pour-les-neveux.json&lang=fr&players=2')
+  await bustServiceWorker(page)
+
+  await expect(page.locator('html')).toHaveAttribute('lang', 'fr')
+  // French UI: the category reads "Personnalisé: pour-les-neveux" (locales.test.ts).
+  const chip = page.locator('.chips[role="group"] button', { hasText: 'pour-les-neveux' })
+  await expect(chip).toHaveAttribute('aria-pressed', 'true')
+  await expect(page.locator('.seg-players button[aria-pressed="true"]')).toHaveText('2')
+
+  await page.locator('button.start').click()
+  await expect(page.locator('h2').first()).toBeVisible()
+  await expect(page.locator('h2').first()).not.toBeEmpty()
 
   errors.fatal()
 })

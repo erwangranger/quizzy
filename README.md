@@ -99,6 +99,15 @@ Play Quizzy with your own questions by sharing a `?bank=` URL. Three forms of th
 A worked example ships with the app: the 50-question bilingual [logic and reasoning bank](public/logic-bank_en.json) ([French](public/logic-bank_fr.json)), demoable at `/?bank=logic-bank_en.json` and `/?bank=logic-bank_fr.json`.
 A second worked example ships with the app: the 40-question [MCP Gateway bank](public/mcp-gateway-bank.json) — what the Model Context Protocol is, what the MCP Gateway does and does not do, and the patterns and anti-patterns of governing agent traffic. Every question links back to its source (the [MCP Gateway on OpenShift guide](https://rh-aiservices-bu.github.io/mcp-gateway-guide/modules/main/index.html) or the [MCP specification](https://modelcontextprotocol.io/specification/2025-06-18)) via the Source link on the reveal screen. Demoable at `/?bank=mcp-gateway-bank.json`.
 A third worked example ships with the app: the 20-question French [organizational pluralism bank](public/pluralisme.json) — pluralisme institutionnel, contextes pluralistes, organisations hybrides et fluidité, built from university course readings. Demoable at `/?bank=pluralisme.json`.
+A fourth worked example ships with the app: the 25-question French bank [Pour les neveux](public/pour-les-neveux.json) — Pokémon, fancy cars and general knowledge for kids aged 9 and 12, with a source link per question. Demoable at `/?bank=pour-les-neveux.json` (the Starter's Custom section lists it as "Pour les neveux").
+
+**Pre-filled link**: the setup can also be set in the URL, so one link opens the Starter ready to play:
+
+- `?lang=fr` (or `en`) sets the interface and question language. An unknown value is ignored.
+- `?players=N` (1 to 8) sets the number of players; two or more default to pass-and-play. An invalid value is ignored.
+- Both combine with `?bank=`. When a bank is loaded, its own language wins over `?lang=`, because its questions must match the language. The bank preset also sets the Custom category and a default of 10 questions. In French the chip reads `Personnalisé: {bank}` instead of `Custom: {bank}`.
+
+Example, the Pour les neveux bank in French for two players: `https://erwangranger.github.io/quizzy/?bank=pour-les-neveux.json&lang=fr&players=2`
 
 **Authoring a bank**: an array of question objects. Required: `question`, `correct_answer`, `incorrect_answers` (exactly 4 — 3 plausible + 1 joke answer). Optional and defaulted when missing: `id` (`bank-NNNN`), `lang` (`en`), `difficulty` (2), `explanation`, `source_url`, `as_of`. Invalid items are dropped and logged, never half-shipped.
 

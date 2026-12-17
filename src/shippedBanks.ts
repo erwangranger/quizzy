@@ -15,4 +15,5 @@ export const customQuizzes = [
   { name: 'Logique et raisonnement (fr)', file: 'logic-bank_fr.json' },
   { name: 'Red Hat AI 3.6', file: 'redhat-ai-36-bank_en.json' },
   { name: 'Costa Rica', file: 'costa-rica-bank_en.json' },
+  { name: 'Pour les neveux', file: 'pour-les-neveux.json' },
 ]
