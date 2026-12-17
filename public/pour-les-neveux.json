@@ -1,0 +1,427 @@
+[
+  {
+    "id": "neveux-0001",
+    "lang": "fr",
+    "difficulty": 1,
+    "question": "Quel est le numéro du Pokédex national de Pikachu, le Pokémon le plus célèbre ?",
+    "correct_answer": "25",
+    "incorrect_answers": [
+      "4",
+      "9",
+      "39",
+      "12"
+    ],
+    "explanation": "Pikachu est le Pokémon n°25 du Pokédex national. C'est un Pokémon de type Électrik, reconnaissable à ses joues jaunes et à sa queue en forme d'éclair.",
+    "source_url": "https://fr.wikipedia.org/wiki/Pikachu",
+    "as_of": "2026-12-17",
+    "origin": "claude"
+  },
+  {
+    "id": "neveux-0002",
+    "lang": "fr",
+    "difficulty": 2,
+    "question": "Lequel de ces Pokémon est le starter de type Eau de la première génération (Rouge, Bleu, Jaune) ?",
+    "correct_answer": "Carapuce",
+    "incorrect_answers": [
+      "Salamèche",
+      "Bulbizarre",
+      "Tortipouss",
+      "Ronflex"
+    ],
+    "explanation": "Carapuce, de type Eau, évolue en Carabaffe puis en Tortank. Salamèche (Feu) et Bulbizarre (Plante) sont les deux autres starters de Kanto.",
+    "source_url": "https://fr.wikipedia.org/wiki/Carapuce",
+    "as_of": "2026-12-17",
+    "origin": "claude"
+  },
+  {
+    "id": "neveux-0003",
+    "lang": "fr",
+    "difficulty": 2,
+    "question": "De quels types est le Pokémon Dracaufeu, l'évolution finale de Salamèche ?",
+    "correct_answer": "Feu et Vol",
+    "incorrect_answers": [
+      "Feu uniquement",
+      "Dragon et Feu",
+      "Vol uniquement",
+      "Eau et Glace"
+    ],
+    "explanation": "Dracaufeu est de type Feu et Vol. Il est donc vulnérable aux attaques de type Roche, Eau et Électrik.",
+    "source_url": "https://fr.wikipedia.org/wiki/Dracaufeu",
+    "as_of": "2026-12-17",
+    "origin": "claude"
+  },
+  {
+    "id": "neveux-0004",
+    "lang": "fr",
+    "difficulty": 1,
+    "question": "Quel est le Pokémon bébé qui évolue en Pikachu ?",
+    "correct_answer": "Pichu",
+    "incorrect_answers": [
+      "Raichu",
+      "Évoli",
+      "Pitrouille",
+      "Salamèche"
+    ],
+    "explanation": "Pichu est le bébé de Pikachu : il évolue en Pikachu quand il gagne de l'amitié avec son dresseur. Pikachu peut ensuite évoluer en Raichu avec une pierre Foudre.",
+    "source_url": "https://fr.wikipedia.org/wiki/Pichu",
+    "as_of": "2026-12-17",
+    "origin": "claude"
+  },
+  {
+    "id": "neveux-0005",
+    "lang": "fr",
+    "difficulty": 2,
+    "question": "De quels types est le Pokémon Bulbizarre ?",
+    "correct_answer": "Plante et Poison",
+    "incorrect_answers": [
+      "Plante uniquement",
+      "Eau et Poison",
+      "Feu et Vol",
+      "Normal"
+    ],
+    "explanation": "Bulbizarre est de type Plante et Poison. Il évolue en Herbizarre, puis en Florizarre, qui porte une grande fleur sur le dos.",
+    "source_url": "https://fr.wikipedia.org/wiki/Bulbizarre",
+    "as_of": "2026-12-17",
+    "origin": "claude"
+  },
+  {
+    "id": "neveux-0006",
+    "lang": "fr",
+    "difficulty": 3,
+    "question": "Jusqu'à la génération 9 (Écarlate et Violet), combien d'évolutions différentes possède Évoli ?",
+    "correct_answer": "8",
+    "incorrect_answers": [
+      "3",
+      "5",
+      "12",
+      "6"
+    ],
+    "explanation": "Évoli a huit évolutions : Aquali, Voltali, Pyroli, Mentali, Noctali, Phyllali, Givrali et Nymphali. Chacune correspond à un type différent.",
+    "source_url": "https://fr.wikipedia.org/wiki/%C3%89voli",
+    "as_of": "2026-12-17",
+    "origin": "claude"
+  },
+  {
+    "id": "neveux-0007",
+    "lang": "fr",
+    "difficulty": 2,
+    "question": "Quel est le numéro du Pokédex national de Dracaufeu ?",
+    "correct_answer": "6",
+    "incorrect_answers": [
+      "4",
+      "16",
+      "26",
+      "9"
+    ],
+    "explanation": "Dracaufeu est le Pokémon n°6 du Pokédex national. Il est le stade final de Salamèche, qui est le n°4.",
+    "source_url": "https://fr.wikipedia.org/wiki/Dracaufeu",
+    "as_of": "2026-12-17",
+    "origin": "claude"
+  },
+  {
+    "id": "neveux-0008",
+    "lang": "fr",
+    "difficulty": 1,
+    "question": "Quel cheval cabré orne le logo de la marque italienne de voitures de sport Ferrari ?",
+    "correct_answer": "Un cheval noir cabré",
+    "incorrect_answers": [
+      "Un taureau noir sur fond rouge",
+      "Un serpent qui avale un enfant",
+      "Un trident bleu",
+      "Un lion ailé sur fond vert"
+    ],
+    "explanation": "Le cheval cabré était l'emblème d'un as de l'aviation italienne, Francesco Baracca, et Enzo Ferrari l'a repris pour sa marque.",
+    "source_url": "https://fr.wikipedia.org/wiki/Ferrari",
+    "as_of": "2026-12-17",
+    "origin": "claude"
+  },
+  {
+    "id": "neveux-0009",
+    "lang": "fr",
+    "difficulty": 1,
+    "question": "Quel animal est représenté sur le logo de la marque de voitures Lamborghini ?",
+    "correct_answer": "Un taureau",
+    "incorrect_answers": [
+      "Un cheval",
+      "Un lion",
+      "Un aigle",
+      "Un ours"
+    ],
+    "explanation": "Le fondateur Ferruccio Lamborghini était né sous le signe du Taureau, et il a choisi cet animal pour son logo. Les combats de taureaux sont aussi une tradition en Espagne.",
+    "source_url": "https://fr.wikipedia.org/wiki/Lamborghini",
+    "as_of": "2026-12-17",
+    "origin": "claude"
+  },
+  {
+    "id": "neveux-0010",
+    "lang": "fr",
+    "difficulty": 1,
+    "question": "De quel pays est originaire la marque de voitures de sport Porsche ?",
+    "correct_answer": "L'Allemagne",
+    "incorrect_answers": [
+      "L'Italie",
+      "Le Japon",
+      "Le Royaume-Uni",
+      "La Suède"
+    ],
+    "explanation": "Porsche a été fondée en 1931 à Stuttgart, dans le sud de l'Allemagne. Elle est célèbre pour sa 911, une voiture de sport lancée en 1963.",
+    "source_url": "https://fr.wikipedia.org/wiki/Porsche",
+    "as_of": "2026-12-17",
+    "origin": "claude"
+  },
+  {
+    "id": "neveux-0011",
+    "lang": "fr",
+    "difficulty": 3,
+    "question": "Quelle voiture de la marque Bugatti a été la première voiture de série à dépasser les 400 km/h ?",
+    "correct_answer": "La Veyron 16.4",
+    "incorrect_answers": [
+      "La EB110",
+      "La Type 57",
+      "La Type 35",
+      "La Chiron"
+    ],
+    "explanation": "La Veyron 16.4, lancée en 2005, est devenue la première voiture de série à dépasser les 400 km/h. La Type 35 et la Type 57 sont d'anciennes voitures de course et de tourisme des années 1920 et 1930.",
+    "source_url": "https://fr.wikipedia.org/wiki/Bugatti_Veyron",
+    "as_of": "2026-12-17",
+    "origin": "claude"
+  },
+  {
+    "id": "neveux-0012",
+    "lang": "fr",
+    "difficulty": 2,
+    "question": "Quel pilote néo-zélandais a fondé l'écurie qui deviendra la marque McLaren en 1963 ?",
+    "correct_answer": "Bruce McLaren",
+    "incorrect_answers": [
+      "Ayrton Senna",
+      "Jack Brabham",
+      "Un kiwi très rapide sur circuit",
+      "Michael Schumacher"
+    ],
+    "explanation": "Bruce McLaren a créé l'écurie en Angleterre en 1963, avant de devenir une marque de voitures de sport. Ayrton Senna a couru pour McLaren, mais il n'en était pas le fondateur.",
+    "source_url": "https://fr.wikipedia.org/wiki/Bruce_McLaren",
+    "as_of": "2026-12-17",
+    "origin": "claude"
+  },
+  {
+    "id": "neveux-0013",
+    "lang": "fr",
+    "difficulty": 2,
+    "question": "Quel est le nom de la statuette ailée qui décore le capot des Rolls-Royce ?",
+    "correct_answer": "L'Esprit de l'extase",
+    "incorrect_answers": [
+      "La Victoire ailée de Paris",
+      "Le Cygne d'argent",
+      "La Déesse du vent",
+      "Un petit lapin en argent"
+    ],
+    "explanation": "L'Esprit de l'extase (Spirit of Ecstasy) est la statuette ailée qui orne le capot des Rolls-Royce, devant la calandre. C'est l'emblème historique de la marque britannique.",
+    "source_url": "https://fr.wikipedia.org/wiki/Rolls-Royce_Motor_Cars",
+    "as_of": "2026-12-17",
+    "origin": "claude"
+  },
+  {
+    "id": "neveux-0014",
+    "lang": "fr",
+    "difficulty": 2,
+    "question": "Dans quelle ville italienne se trouve le siège historique et l'usine principale de Ferrari ?",
+    "correct_answer": "Maranello",
+    "incorrect_answers": [
+      "Milan",
+      "Turin",
+      "Florence",
+      "Bologne"
+    ],
+    "explanation": "Enzo Ferrari a installé son entreprise à Maranello, près de Modène, où se trouve toujours l'usine principale. Milan, Turin et Florence sont aussi de grandes villes italiennes, mais pas celle-ci.",
+    "source_url": "https://fr.wikipedia.org/wiki/Maranello",
+    "as_of": "2026-12-17",
+    "origin": "claude"
+  },
+  {
+    "id": "neveux-0015",
+    "lang": "fr",
+    "difficulty": 1,
+    "question": "Quel est le plus haut sommet des Alpes ?",
+    "correct_answer": "Le mont Blanc",
+    "incorrect_answers": [
+      "Le mont Ventoux",
+      "Le Cervin",
+      "Le puy de Dôme",
+      "Le Vignemale"
+    ],
+    "explanation": "Le mont Blanc culmine à environ 4 800 mètres, à la frontière entre la France et l'Italie. Le Cervin, en Suisse, culmine à 4 478 mètres, et le mont Ventoux, en Provence, est bien plus bas (1 912 mètres).",
+    "source_url": "https://fr.wikipedia.org/wiki/Mont_Blanc",
+    "as_of": "2026-12-17",
+    "origin": "claude"
+  },
+  {
+    "id": "neveux-0016",
+    "lang": "fr",
+    "difficulty": 1,
+    "question": "Quelle mer baigne la Côte d'Azur, de Nice à Menton ?",
+    "correct_answer": "La mer Méditerranée",
+    "incorrect_answers": [
+      "La mer du Nord",
+      "La mer Baltique",
+      "La mer Noire",
+      "L'océan Atlantique"
+    ],
+    "explanation": "La Côte d'Azur est sur la Méditerranée, au sud-est de la France. La mer du Nord baigne plutôt les côtes du nord de la France.",
+    "source_url": "https://fr.wikipedia.org/wiki/Mer_M%C3%A9diterran%C3%A9e",
+    "as_of": "2026-12-17",
+    "origin": "claude"
+  },
+  {
+    "id": "neveux-0017",
+    "lang": "fr",
+    "difficulty": 1,
+    "question": "Quel peuple a construit les grandes pyramides de Gizeh ?",
+    "correct_answer": "Les Égyptiens",
+    "incorrect_answers": [
+      "Les Romains",
+      "Les Vikings",
+      "Les Aztèques",
+      "Les Mayas"
+    ],
+    "explanation": "La grande pyramide de Khéops a été construite vers 2560 avant J.-C., pendant l'Ancien Empire égyptien. Les Romains, les Vikings et les Aztèques vivaient à d'autres époques ou ailleurs.",
+    "source_url": "https://fr.wikipedia.org/wiki/Pyramide_de_Kh%C3%A9ops",
+    "as_of": "2026-12-17",
+    "origin": "claude"
+  },
+  {
+    "id": "neveux-0018",
+    "lang": "fr",
+    "difficulty": 1,
+    "question": "Quel monument parisien a été achevé en 1889 pour l'Exposition universelle ?",
+    "correct_answer": "La tour Eiffel",
+    "incorrect_answers": [
+      "L'Arc de triomphe",
+      "Le Sacré-Cœur",
+      "La pyramide du Louvre",
+      "Une grosse horloge qui ne marche pas"
+    ],
+    "explanation": "La tour Eiffel, conçue par l'ingénieur Gustave Eiffel, a été inaugurée en 1889 pour l'Exposition universelle. Elle mesurait alors environ 300 mètres de haut.",
+    "source_url": "https://fr.wikipedia.org/wiki/Tour_Eiffel",
+    "as_of": "2026-12-17",
+    "origin": "claude"
+  },
+  {
+    "id": "neveux-0019",
+    "lang": "fr",
+    "difficulty": 1,
+    "question": "Quel est le plus grand animal terrestre actuel ?",
+    "correct_answer": "L'éléphant d'Afrique",
+    "incorrect_answers": [
+      "La girafe",
+      "L'hippopotame",
+      "Le rhinocéros blanc",
+      "Le gorille de montagne"
+    ],
+    "explanation": "Un mâle d'éléphant d'Afrique peut peser jusqu'à cinq tonnes. La girafe est la plus haute, mais l'éléphant d'Afrique est le plus lourd des animaux terrestres actuels.",
+    "source_url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant_d%27Afrique",
+    "as_of": "2026-12-17",
+    "origin": "claude"
+  },
+  {
+    "id": "neveux-0020",
+    "lang": "fr",
+    "difficulty": 2,
+    "question": "Combien de pattes possède un insecte adulte ?",
+    "correct_answer": "6",
+    "incorrect_answers": [
+      "4",
+      "8",
+      "10",
+      "12"
+    ],
+    "explanation": "Les insectes ont six pattes, fixées sur le thorax. Les araignées, elles, en ont huit, et ce ne sont donc pas des insectes.",
+    "source_url": "https://fr.wikipedia.org/wiki/Insecte",
+    "as_of": "2026-12-17",
+    "origin": "claude"
+  },
+  {
+    "id": "neveux-0021",
+    "lang": "fr",
+    "difficulty": 2,
+    "question": "Quel oiseau est capable de voler en arrière ?",
+    "correct_answer": "Le colibri",
+    "incorrect_answers": [
+      "Le hibou",
+      "L'autruche",
+      "Le pivert",
+      "Le manchot"
+    ],
+    "explanation": "Le colibri bat des ailes jusqu'à plusieurs dizaines de fois par seconde, ce qui lui permet de rester immobile dans les airs ou de reculer.",
+    "source_url": "https://fr.wikipedia.org/wiki/Colibri",
+    "as_of": "2026-12-17",
+    "origin": "claude"
+  },
+  {
+    "id": "neveux-0022",
+    "lang": "fr",
+    "difficulty": 1,
+    "question": "Quelle est la plus grande planète du système solaire ?",
+    "correct_answer": "Jupiter",
+    "incorrect_answers": [
+      "Vénus",
+      "Mars",
+      "Neptune",
+      "Saturne"
+    ],
+    "explanation": "Jupiter est environ 11 fois plus large que la Terre et contient plus de matière que toutes les autres planètes réunies. Saturne, avec ses anneaux, est la deuxième plus grande planète.",
+    "source_url": "https://fr.wikipedia.org/wiki/Jupiter_(plan%C3%A8te)",
+    "as_of": "2026-12-17",
+    "origin": "claude"
+  },
+  {
+    "id": "neveux-0023",
+    "lang": "fr",
+    "difficulty": 2,
+    "question": "Quel est le symbole chimique de l'or ?",
+    "correct_answer": "Au",
+    "incorrect_answers": [
+      "Ag",
+      "Fe",
+      "Go",
+      "Ar"
+    ],
+    "explanation": "Le symbole Au vient du latin aurum, qui signifie or. Ag désigne l'argent et Fe le fer.",
+    "source_url": "https://fr.wikipedia.org/wiki/Or",
+    "as_of": "2026-12-17",
+    "origin": "claude"
+  },
+  {
+    "id": "neveux-0024",
+    "lang": "fr",
+    "difficulty": 1,
+    "question": "Combien font 7 × 8 ?",
+    "correct_answer": "56",
+    "incorrect_answers": [
+      "54",
+      "58",
+      "48",
+      "64"
+    ],
+    "explanation": "Sept fois huit donne 56. C'est une multiplication de la table de 7 et de la table de 8, qu'il est bon de connaître par cœur.",
+    "source_url": "https://fr.wikipedia.org/wiki/Multiplication",
+    "as_of": "2026-12-17",
+    "origin": "claude"
+  },
+  {
+    "id": "neveux-0025",
+    "lang": "fr",
+    "difficulty": 2,
+    "question": "Quel nombre vient ensuite dans la suite : 2, 4, 8, 16, … ?",
+    "correct_answer": "32",
+    "incorrect_answers": [
+      "18",
+      "24",
+      "20",
+      "30"
+    ],
+    "explanation": "Chaque nombre est le double du précédent : 16 × 2 = 32. La suite continue ensuite avec 64, puis 128.",
+    "source_url": "https://fr.wikipedia.org/wiki/Suite_g%C3%A9om%C3%A9trique",
+    "as_of": "2026-12-17",
+    "origin": "claude"
+  }
+]
