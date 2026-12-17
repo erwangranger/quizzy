@@ -21905,5 +21905,480 @@
     "as_of": null,
     "origin": "claude",
     "reviewed": false
+  },
+  {
+    "id": "geo-fr-0142",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 2,
+    "question": "Quel pays est le plus étendu d'Afrique en superficie ?",
+    "correct_answer": "L'Algérie",
+    "incorrect_answers": [
+      "La République démocratique du Congo",
+      "Le Soudan",
+      "La Libye",
+      "Le pays des sables sans fin"
+    ],
+    "explanation": "Depuis la partition du Soudan en 2011, l'Algérie occupe la première place, loin devant la RDC, dont une grande partie est couverte de forêt équatoriale.",
+    "source_url": "https://fr.wikipedia.org/wiki/Alg%C3%A9rie",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-fr-0144",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 1,
+    "question": "Quel pasteur américain a prononcé le discours « I have a dream » à Washington en 1963 ?",
+    "correct_answer": "Martin Luther King",
+    "incorrect_answers": [
+      "Malcolm X",
+      "Rosa Parks",
+      "Nelson Mandela",
+      "Un rêveur en pyjama"
+    ],
+    "explanation": "Ce discours a été prononcé devant le Lincoln Memorial, lors de la Marche sur Washington pour l'emploi et la liberté, devant plus de 200 000 personnes.",
+    "source_url": "https://fr.wikipedia.org/wiki/I_Have_a_Dream",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-fr-0145",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 2,
+    "question": "Quel navigateur portugais a atteint l'Inde par la voie maritime en 1498 ?",
+    "correct_answer": "Vasco de Gama",
+    "incorrect_answers": [
+      "Bartolomeu Dias",
+      "Christophe Colomb",
+      "Ferdinand Magellan",
+      "Vasco de Gamelle"
+    ],
+    "explanation": "Parti de Lisbonne en 1497 et passé par le cap de Bonne-Espérance, il a jeté l'ancre près de Calicut, ouvrant la route maritime des épices.",
+    "source_url": "https://fr.wikipedia.org/wiki/Vasco_de_Gama",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-fr-0146",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 2,
+    "question": "Quelle reine britannique a régné de 1837 à 1901, soit plus de 63 ans ?",
+    "correct_answer": "Victoria",
+    "incorrect_answers": [
+      "Elizabeth Ire",
+      "Anne",
+      "Marie Ire",
+      "La reine du carnaval"
+    ],
+    "explanation": "Son règne a donné son nom à toute une époque, l'ère victorienne, marquée par l'essor industriel et l'extension de l'Empire britannique.",
+    "source_url": "https://fr.wikipedia.org/wiki/Victoria_(reine_du_Royaume-Uni)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0148",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 1,
+    "question": "Combien de planètes compte le système solaire depuis 2006 ?",
+    "correct_answer": "8",
+    "incorrect_answers": [
+      "7",
+      "9",
+      "10",
+      "Une de plus que prévu"
+    ],
+    "explanation": "Pluton a été reclassée comme planète naine en 2006 par l'Union astronomique internationale, ce qui a ramené le nombre de planètes de neuf à huit.",
+    "source_url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_solaire",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0149",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Quel est l'os le plus long du corps humain ?",
+    "correct_answer": "Le fémur",
+    "incorrect_answers": [
+      "Le tibia",
+      "L'humérus",
+      "Le péroné",
+      "L'os de la cuisse de poulet"
+    ],
+    "explanation": "Situé dans la cuisse, il représente environ le quart de la taille d'une personne et supporte l'essentiel du poids du corps.",
+    "source_url": "https://fr.wikipedia.org/wiki/F%C3%A9mur",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0150",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 1,
+    "question": "Quel est le symbole chimique du fer ?",
+    "correct_answer": "Fe",
+    "incorrect_answers": [
+      "F",
+      "Fr",
+      "Ir",
+      "Fer-Blanc"
+    ],
+    "explanation": "Ce symbole vient du latin ferrum. Le fer est, avec l'oxygène, le silicium et le magnésium, l'un des principaux constituants de la Terre.",
+    "source_url": "https://fr.wikipedia.org/wiki/Fer",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-fr-0148",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Quel roman d'Alexandre Dumas, paru en feuilleton de 1844 à 1846, raconte la vengeance d'Edmond Dantès ?",
+    "correct_answer": "Le Comte de Monte-Cristo",
+    "incorrect_answers": [
+      "Les Trois Mousquetaires",
+      "Vingt Ans après",
+      "La Reine Margot",
+      "Le Comte de Monte-Crispy"
+    ],
+    "explanation": "Dantès, emprisonné au château d'If après une dénonciation, s'évade et revient sous l'identité d'un riche comte pour se venger de ses ennemis.",
+    "source_url": "https://fr.wikipedia.org/wiki/Le_Comte_de_Monte-Cristo",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-fr-0149",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "Dans quel musée parisien la Joconde est-elle exposée ?",
+    "correct_answer": "Le Louvre",
+    "incorrect_answers": [
+      "Le musée d'Orsay",
+      "Le centre Pompidou",
+      "Le Petit Palais",
+      "Le placard de Léonard"
+    ],
+    "explanation": "Ancien palais royal, le Louvre est devenu un musée en 1793, et il figure parmi les plus visités au monde.",
+    "source_url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_Louvre",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-fr-0134",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Quel réalisateur américain a créé la saga Star Wars, dont le premier film est sorti en 1977 ?",
+    "correct_answer": "George Lucas",
+    "incorrect_answers": [
+      "Steven Spielberg",
+      "James Cameron",
+      "Francis Ford Coppola",
+      "Luke Skywalker"
+    ],
+    "explanation": "Il a fondé la société Lucasfilm, et le film de 1977 a été tourné en partie dans le désert de Tunisie pour les scènes de Tatooine.",
+    "source_url": "https://fr.wikipedia.org/wiki/George_Lucas",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-fr-0135",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Quel acteur incarne Jack Dawson dans le film Titanic, sorti en 1997 ?",
+    "correct_answer": "Leonardo DiCaprio",
+    "incorrect_answers": [
+      "Brad Pitt",
+      "Matt Damon",
+      "Johnny Depp",
+      "Un iceberg très charmeur"
+    ],
+    "explanation": "Le film, réalisé par James Cameron, a reçu onze Oscars en 1998, dont celui du meilleur film.",
+    "source_url": "https://fr.wikipedia.org/wiki/Titanic_(film,_1997)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0139",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Quel pays a accueilli la Coupe du monde de football de 2010, la première organisée en Afrique ?",
+    "correct_answer": "L'Afrique du Sud",
+    "incorrect_answers": [
+      "Le Nigeria",
+      "L'Égypte",
+      "Le Maroc",
+      "Le pays des vuvuzelas"
+    ],
+    "explanation": "L'Espagne l'a emporté en finale contre les Pays-Bas, et c'est à cette occasion que les vuvuzelas sont devenues célèbres dans le monde entier.",
+    "source_url": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_de_2010",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-fr-0105",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Quel compositeur autrichien a écrit l'opéra « La Flûte enchantée », créé en 1791 ?",
+    "correct_answer": "Wolfgang Amadeus Mozart",
+    "incorrect_answers": [
+      "Joseph Haydn",
+      "Ludwig van Beethoven",
+      "Franz Schubert",
+      "Un flûtiste enchanté"
+    ],
+    "explanation": "L'œuvre a été créée à Vienne quelques semaines avant la mort de son auteur, et elle contient le célèbre air de la Reine de la nuit.",
+    "source_url": "https://fr.wikipedia.org/wiki/La_Fl%C3%BBte_enchant%C3%A9e",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-fr-0106",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Quelle chanteuse québécoise a remporté le Concours Eurovision de la chanson 1988 sous les couleurs de la Suisse ?",
+    "correct_answer": "Céline Dion",
+    "incorrect_answers": [
+      "Diane Dufresne",
+      "Ginette Reno",
+      "Marie-Mai",
+      "Une chanteuse de fondue"
+    ],
+    "explanation": "Elle a gagné d'un seul point avec « Ne partez pas sans moi », à Dublin, ce qui a lancé sa carrière en Europe.",
+    "source_url": "https://fr.wikipedia.org/wiki/Concours_Eurovision_de_la_chanson_1988",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0105",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "À partir de quelle plante le tofu est-il fabriqué ?",
+    "correct_answer": "Le soja",
+    "incorrect_answers": [
+      "Le riz",
+      "Le blé",
+      "Le pois chiche",
+      "Le nuage de fromage"
+    ],
+    "explanation": "Ce produit d'origine chinoise s'obtient en faisant cailler du lait de soja, un peu comme un fromage, puis en le pressant en blocs.",
+    "source_url": "https://fr.wikipedia.org/wiki/Tofu",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0106",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle ville de Bourgogne est célèbre pour sa moutarde ?",
+    "correct_answer": "Dijon",
+    "incorrect_answers": [
+      "Beaune",
+      "Auxerre",
+      "Mâcon",
+      "Moutardeville"
+    ],
+    "explanation": "Elle est traditionnellement préparée avec des graines de moutarde brune et du verjus ou du vin blanc, d'où son goût piquant.",
+    "source_url": "https://fr.wikipedia.org/wiki/Moutarde_de_Dijon",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0104",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Quel ingénieur américain a conçu l'ordinateur Apple I, lancé en 1976 ?",
+    "correct_answer": "Steve Wozniak",
+    "incorrect_answers": [
+      "Steve Jobs",
+      "Bill Gates",
+      "Gordon Moore",
+      "Steve le bricoleur du garage"
+    ],
+    "explanation": "Il l'a conçu seul, puis s'est associé à Steve Jobs pour fonder Apple, le 1er avril 1976, dans un garage de Californie.",
+    "source_url": "https://fr.wikipedia.org/wiki/Steve_Wozniak",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "geo-fr-0143",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 2,
+    "question": "Quelle chaîne de montagnes longe toute la côte ouest de l'Amérique du Sud ?",
+    "correct_answer": "Les Andes",
+    "incorrect_answers": [
+      "Les Rocheuses",
+      "Les Alpes",
+      "L'Himalaya",
+      "Le grand escalier terrestre"
+    ],
+    "explanation": "Longue d'environ 7 000 km, c'est la plus longue chaîne de montagnes continentale du monde, et l'Aconcagua, en Argentine, en est le point culminant.",
+    "source_url": "https://fr.wikipedia.org/wiki/Cordill%C3%A8re_des_Andes",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "geo-fr-0144",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 1,
+    "question": "Quel pays d'Europe a la forme d'une botte ?",
+    "correct_answer": "L'Italie",
+    "incorrect_answers": [
+      "L'Espagne",
+      "La Grèce",
+      "Le Portugal",
+      "Le pays du soulier géant"
+    ],
+    "explanation": "La péninsule italienne s'étend dans la mer Méditerranée, et la Sicile ressemble à un ballon que la botte semble sur le point de frapper.",
+    "source_url": "https://fr.wikipedia.org/wiki/Italie",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-fr-0147",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 2,
+    "question": "Quelle civilisation a bâti la cité de Machu Picchu, au Pérou, au XVe siècle ?",
+    "correct_answer": "Les Incas",
+    "incorrect_answers": [
+      "Les Aztèques",
+      "Les Mayas",
+      "Les Olmèques",
+      "Les Incas du dimanche"
+    ],
+    "explanation": "Perchée à environ 2 430 mètres d'altitude, la cité a été redécouverte pour le monde extérieur en 1911 par l'explorateur Hiram Bingham.",
+    "source_url": "https://fr.wikipedia.org/wiki/Machu_Picchu",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0151",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 1,
+    "question": "Quel est le plus lourd des animaux terrestres actuels ?",
+    "correct_answer": "L'éléphant d'Afrique",
+    "incorrect_answers": [
+      "Le rhinocéros blanc",
+      "L'hippopotame",
+      "La girafe",
+      "Un frigo sur quatre pattes"
+    ],
+    "explanation": "Un mâle adulte peut dépasser six tonnes, et ses énormes oreilles l'aident à se rafraîchir par temps chaud.",
+    "source_url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant_de_savane_d%27Afrique",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-fr-0150",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Quel conteur français a publié en 1697 « Cendrillon » et « La Belle au bois dormant » dans ses Contes de ma mère l'Oye ?",
+    "correct_answer": "Charles Perrault",
+    "incorrect_answers": [
+      "Jean de La Fontaine",
+      "Jacob Grimm",
+      "Hans Christian Andersen",
+      "Charles Perroquet"
+    ],
+    "explanation": "Écrit sous le règne de Louis XIV, ce recueil a fixé la forme moderne de plusieurs contes populaires, dont « Le Petit Chaperon rouge » et « Le Chat botté ».",
+    "source_url": "https://fr.wikipedia.org/wiki/Charles_Perrault",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-fr-0136",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Quelle chanteuse américaine est surnommée la reine de la pop ?",
+    "correct_answer": "Madonna",
+    "incorrect_answers": [
+      "Cher",
+      "Tina Turner",
+      "Whitney Houston",
+      "La reine du carnaval"
+    ],
+    "explanation": "Son premier grand succès, « Like a Virgin », date de 1984, et elle est l'une des artistes féminines ayant vendu le plus de disques de l'histoire.",
+    "source_url": "https://fr.wikipedia.org/wiki/Madonna_(chanteuse)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0140",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Combien de sets faut-il gagner pour remporter un match masculin de tennis en Grand Chelem ?",
+    "correct_answer": "3",
+    "incorrect_answers": [
+      "2",
+      "4",
+      "5",
+      "Un seul, mais très long"
+    ],
+    "explanation": "Les matchs se jouent au meilleur des cinq sets, ce qui peut les rendre très longs, comme celui d'Isner et Mahut à Wimbledon en 2010.",
+    "source_url": "https://fr.wikipedia.org/wiki/Grand_Chelem_(tennis)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0107",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Quel légume fermenté est l'ingrédient principal de la choucroute ?",
+    "correct_answer": "Le chou",
+    "incorrect_answers": [
+      "Le navet",
+      "La betterave",
+      "Le poireau",
+      "Le chou-fleur en vacances"
+    ],
+    "explanation": "Ce plat alsacien accompagne traditionnellement la charcuterie, et le chou est finement coupé puis fermenté dans la saumure.",
+    "source_url": "https://fr.wikipedia.org/wiki/Choucroute",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
   }
 ]
