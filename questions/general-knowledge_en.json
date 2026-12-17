@@ -21943,5 +21943,480 @@
     "as_of": null,
     "origin": "claude",
     "reviewed": false
+  },
+  {
+    "id": "geo-0141",
+    "lang": "en",
+    "category": "geography",
+    "difficulty": 1,
+    "question": "Which South American country takes its name from the Spanish word for the equator?",
+    "correct_answer": "Ecuador",
+    "incorrect_answers": [
+      "Colombia",
+      "Peru",
+      "Paraguay",
+      "The Republic of Latitude Zero"
+    ],
+    "explanation": "The country straddles the equator, and its capital Quito sits just south of the line. Its Galapagos Islands also lie across the equator.",
+    "source_url": "https://en.wikipedia.org/wiki/Ecuador",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "geo-0142",
+    "lang": "en",
+    "category": "geography",
+    "difficulty": 1,
+    "question": "Which is the largest US state by area?",
+    "correct_answer": "Alaska",
+    "incorrect_answers": [
+      "Texas",
+      "California",
+      "Montana",
+      "A really big igloo"
+    ],
+    "explanation": "Alaska is more than twice as large as Texas, the runner-up, yet it has fewer than a million residents. It was bought from Russia in 1867.",
+    "source_url": "https://en.wikipedia.org/wiki/Alaska",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "geo-0143",
+    "lang": "en",
+    "category": "geography",
+    "difficulty": 3,
+    "question": "Which country has more ancient pyramids than Egypt?",
+    "correct_answer": "Sudan",
+    "incorrect_answers": [
+      "Mexico",
+      "Peru",
+      "Libya",
+      "Whichever one has the best gift shop"
+    ],
+    "explanation": "Sudan has well over 200 Nubian pyramids, many at Meroe, built for the rulers of the Kingdom of Kush. They are smaller and steeper than Egypt's.",
+    "source_url": "https://en.wikipedia.org/wiki/Nubian_pyramids",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "geo-0144",
+    "lang": "en",
+    "category": "geography",
+    "difficulty": 2,
+    "question": "On which Greek island are the ruins of the Minoan palace of Knossos?",
+    "correct_answer": "Crete",
+    "incorrect_answers": [
+      "Rhodes",
+      "Corfu",
+      "Santorini",
+      "Atlantis Junior"
+    ],
+    "explanation": "Knossos was the grandest centre of the Bronze Age Minoan civilisation. Crete is also the largest Greek island.",
+    "source_url": "https://en.wikipedia.org/wiki/Knossos",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-0141",
+    "lang": "en",
+    "category": "history",
+    "difficulty": 2,
+    "question": "Which Mesopotamian civilisation is credited with inventing cuneiform writing?",
+    "correct_answer": "The Sumerians",
+    "incorrect_answers": [
+      "The Egyptians",
+      "The Phoenicians",
+      "The Minoans",
+      "Very organised sheep farmers"
+    ],
+    "explanation": "Scribes pressed wedge-shaped marks into wet clay with a reed stylus, starting around 3400 to 3000 BC. Cuneiform was later adapted for many languages, including Akkadian.",
+    "source_url": "https://en.wikipedia.org/wiki/Cuneiform",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-0142",
+    "lang": "en",
+    "category": "history",
+    "difficulty": 3,
+    "question": "Which 1494 treaty split newly found lands outside Europe between Spain and Portugal along a north-south line?",
+    "correct_answer": "The Treaty of Tordesillas",
+    "incorrect_answers": [
+      "The Treaty of Utrecht",
+      "The Treaty of Paris",
+      "The Treaty of Ghent",
+      "The Treaty of Two Sandwiches"
+    ],
+    "explanation": "The line was set 370 leagues west of the Cape Verde islands, which is why Brazil later became Portuguese while most of the rest of South America became Spanish.",
+    "source_url": "https://en.wikipedia.org/wiki/Treaty_of_Tordesillas",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-0143",
+    "lang": "en",
+    "category": "history",
+    "difficulty": 2,
+    "question": "Which Italian city's republic was led by a Doge for over a thousand years, until Napoleon ended it in 1797?",
+    "correct_answer": "Venice",
+    "incorrect_answers": [
+      "Florence",
+      "Pisa",
+      "Naples",
+      "Lower Atlantis"
+    ],
+    "explanation": "Venice elected its first Doge around 697, and the office lasted until 1797. Doges were chosen by a complex system of drawn lots and votes to limit family power.",
+    "source_url": "https://en.wikipedia.org/wiki/Doge_of_Venice",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-0144",
+    "lang": "en",
+    "category": "history",
+    "difficulty": 1,
+    "question": "Who became the first female Prime Minister of the United Kingdom, in 1979?",
+    "correct_answer": "Margaret Thatcher",
+    "incorrect_answers": [
+      "Theresa May",
+      "Liz Truss",
+      "Nancy Astor",
+      "Baroness Crumpet of the Tea Trolley"
+    ],
+    "explanation": "Thatcher led the Conservative Party and served until 1990, the longest continuous stretch of any British prime minister in the 20th century.",
+    "source_url": "https://en.wikipedia.org/wiki/Margaret_Thatcher",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-0145",
+    "lang": "en",
+    "category": "history",
+    "difficulty": 2,
+    "question": "Which seafaring people founded the ancient city of Carthage in modern Tunisia?",
+    "correct_answer": "The Phoenicians",
+    "incorrect_answers": [
+      "The Romans",
+      "The Greeks",
+      "The Etruscans",
+      "Time-travelling pirates"
+    ],
+    "explanation": "Settlers from the Phoenician city of Tyre founded Carthage, traditionally in 814 BC. It grew into a major rival of Rome until its destruction in 146 BC.",
+    "source_url": "https://en.wikipedia.org/wiki/Carthage",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-0150",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 1,
+    "question": "The Komodo dragon is the largest living species of which type of animal?",
+    "correct_answer": "Lizard",
+    "incorrect_answers": [
+      "Snake",
+      "Crocodilian",
+      "Amphibian",
+      "A small dragon, officially"
+    ],
+    "explanation": "Komodo dragons can grow to about 3 metres and weigh over 70 kilograms. They live on a handful of Indonesian islands, including Komodo.",
+    "source_url": "https://en.wikipedia.org/wiki/Komodo_dragon",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-0151",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Mycology is the scientific study of which group of organisms?",
+    "correct_answer": "Fungi",
+    "incorrect_answers": [
+      "Mosses",
+      "Bacteria",
+      "Algae",
+      "Mice, mostly"
+    ],
+    "explanation": "Fungi form their own kingdom, separate from plants and animals. Mycologists study everything from baker's yeast to mushrooms and moulds.",
+    "source_url": "https://en.wikipedia.org/wiki/Mycology",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-0152",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 1,
+    "question": "What is the chemical formula of common table salt?",
+    "correct_answer": "NaCl",
+    "incorrect_answers": [
+      "KCl",
+      "NaOH",
+      "CaCO3",
+      "Salt, but with extra salt"
+    ],
+    "explanation": "Table salt is sodium chloride, a compound of sodium and chlorine in a 1 to 1 ratio. Sodium is a reactive metal and chlorine a toxic gas, yet together they are safe to eat.",
+    "source_url": "https://en.wikipedia.org/wiki/Sodium_chloride",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-0153",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Which organ filters waste from the blood to produce urine?",
+    "correct_answer": "The kidney",
+    "incorrect_answers": [
+      "The liver",
+      "The bladder",
+      "The spleen",
+      "The left sock"
+    ],
+    "explanation": "Each kidney holds about a million tiny filtering units called nephrons. The bladder only stores the urine that the kidneys make.",
+    "source_url": "https://en.wikipedia.org/wiki/Kidney",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-0154",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 2,
+    "question": "What is the pH of pure water at 25 degrees Celsius?",
+    "correct_answer": "7",
+    "incorrect_answers": [
+      "6",
+      "8",
+      "14",
+      "Exactly one Monday"
+    ],
+    "explanation": "A pH of 7 is neutral, with lower values acidic and higher values basic. The pH of pure water shifts with temperature, dropping to about 6.1 at 100 degrees Celsius.",
+    "source_url": "https://en.wikipedia.org/wiki/PH",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0144",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Which American writer published the poem The Raven in 1845?",
+    "correct_answer": "Edgar Allan Poe",
+    "incorrect_answers": [
+      "Henry Wadsworth Longfellow",
+      "Emily Dickinson",
+      "Herman Melville",
+      "A talking bird, probably"
+    ],
+    "explanation": "The poem follows a grieving narrator visited by a raven that repeats the word Nevermore. It made Poe famous almost overnight, though it earned him very little money.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Raven",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0145",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "The tragedy Oedipus Rex is the best-known work of which ancient Greek dramatist?",
+    "correct_answer": "Sophocles",
+    "incorrect_answers": [
+      "Euripides",
+      "Aeschylus",
+      "Aristophanes",
+      "The other Sophocles"
+    ],
+    "explanation": "Sophocles wrote over 120 plays, of which only seven survive in full. Aristotle held Oedipus Rex up as a model of tragic plot in his Poetics.",
+    "source_url": "https://en.wikipedia.org/wiki/Oedipus_Rex",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0146",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "In Roman mythology, which god is the counterpart of the Greek god Zeus?",
+    "correct_answer": "Jupiter",
+    "incorrect_answers": [
+      "Mars",
+      "Neptune",
+      "Saturn",
+      "Zeus, but with a tan"
+    ],
+    "explanation": "Jupiter was king of the Roman gods and god of the sky and thunder. The planet Jupiter, the largest in the Solar System, is named after him.",
+    "source_url": "https://en.wikipedia.org/wiki/Jupiter_(mythology)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0136",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "Which actor played the Joker in the 2008 film The Dark Knight, winning a posthumous Oscar for the role?",
+    "correct_answer": "Heath Ledger",
+    "incorrect_answers": [
+      "Joaquin Phoenix",
+      "Jack Nicholson",
+      "Jared Leto",
+      "A very serious clown"
+    ],
+    "explanation": "Ledger won the Academy Award for Best Supporting Actor in 2009, a year after his death in January 2008. Christopher Nolan directed the film.",
+    "source_url": "https://en.wikipedia.org/wiki/Heath_Ledger",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-0137",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "Which French town hosted the first Winter Olympics in 1924?",
+    "correct_answer": "Chamonix",
+    "incorrect_answers": [
+      "Grenoble",
+      "Albertville",
+      "Annecy",
+      "Mont Blanc itself"
+    ],
+    "explanation": "The 1924 event was staged as International Winter Sports Week and was only later named the first Winter Olympics. Chamonix lies at the foot of Mont Blanc.",
+    "source_url": "https://en.wikipedia.org/wiki/1924_Winter_Olympics",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0108",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 1,
+    "question": "Which instrument is the cellist Yo-Yo Ma famous for playing?",
+    "correct_answer": "The cello",
+    "incorrect_answers": [
+      "The violin",
+      "The viola",
+      "The double bass",
+      "The yo-yo, obviously"
+    ],
+    "explanation": "Yo-Yo Ma was born in Paris in 1955 and has won many Grammy Awards. He often plays a cello made in 1733 by Domenico Montagnana.",
+    "source_url": "https://en.wikipedia.org/wiki/Yo-Yo_Ma",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0109",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Which composer wrote the serenade Eine kleine Nachtmusik in 1787?",
+    "correct_answer": "Wolfgang Amadeus Mozart",
+    "incorrect_answers": [
+      "Joseph Haydn",
+      "Ludwig van Beethoven",
+      "Franz Schubert",
+      "A very sleepy cuckoo clock"
+    ],
+    "explanation": "The title means a little night music in German. Mozart finished it in Vienna in August 1787, around the time he was working on Don Giovanni.",
+    "source_url": "https://en.wikipedia.org/wiki/Eine_kleine_Nachtmusik",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-0107",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which vitamin, plentiful in citrus fruits, prevents the disease scurvy?",
+    "correct_answer": "Vitamin C",
+    "incorrect_answers": [
+      "Vitamin A",
+      "Vitamin B12",
+      "Vitamin K",
+      "Vitamin Sea"
+    ],
+    "explanation": "Sailors suffered terribly from scurvy on long voyages until James Lind showed in 1747 that oranges and lemons cured it. Humans cannot make vitamin C themselves.",
+    "source_url": "https://en.wikipedia.org/wiki/Scurvy",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-0108",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which northern Italian rice dish is cooked by slowly adding hot broth while stirring?",
+    "correct_answer": "Risotto",
+    "incorrect_answers": [
+      "Polenta",
+      "Paella",
+      "Gnocchi",
+      "Sushi, but Italian"
+    ],
+    "explanation": "Risotto is made with short-grain rice such as arborio or carnaroli, whose starch gives it a creamy texture. The rice is often toasted in butter or oil first.",
+    "source_url": "https://en.wikipedia.org/wiki/Risotto",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-0109",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Which fruit is dried to make raisins?",
+    "correct_answer": "Grapes",
+    "incorrect_answers": [
+      "Plums",
+      "Cherries",
+      "Apricots",
+      "Tiny wrinkled wizards"
+    ],
+    "explanation": "Raisins have been made since ancient times by drying grapes in the sun or in dehydrators. Dried plums are called prunes.",
+    "source_url": "https://en.wikipedia.org/wiki/Raisin",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0107",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "What is the name of Apple's voice assistant, first introduced on the iPhone 4S in 2011?",
+    "correct_answer": "Siri",
+    "incorrect_answers": [
+      "Alexa",
+      "Cortana",
+      "Bixby",
+      "Cousin Sheri"
+    ],
+    "explanation": "Siri began as a separate app before Apple bought the company behind it in 2010. Alexa belongs to Amazon, Cortana to Microsoft and Bixby to Samsung.",
+    "source_url": "https://en.wikipedia.org/wiki/Siri",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
   }
 ]
