@@ -22418,5 +22418,480 @@
     "as_of": null,
     "origin": "claude",
     "reviewed": false
+  },
+  {
+    "id": "geo-0145",
+    "lang": "en",
+    "category": "geography",
+    "difficulty": 1,
+    "question": "Which is the smallest US state by area?",
+    "correct_answer": "Rhode Island",
+    "incorrect_answers": [
+      "Delaware",
+      "Connecticut",
+      "Vermont",
+      "Texas, after a haircut"
+    ],
+    "explanation": "Rhode Island is about 3,100 square kilometres including its bays, and its official name is the State of Rhode Island and Providence Plantations. Delaware is the second smallest.",
+    "source_url": "https://en.wikipedia.org/wiki/Rhode_Island",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "geo-0146",
+    "lang": "en",
+    "category": "geography",
+    "difficulty": 1,
+    "question": "Nairobi is the capital city of which country?",
+    "correct_answer": "Kenya",
+    "incorrect_answers": [
+      "Tanzania",
+      "Uganda",
+      "Ethiopia",
+      "Nairobiland"
+    ],
+    "explanation": "Nairobi was founded in 1899 as a railway depot on the line to Uganda. Its name comes from a Maasai phrase meaning cool water.",
+    "source_url": "https://en.wikipedia.org/wiki/Nairobi",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "geo-0147",
+    "lang": "en",
+    "category": "geography",
+    "difficulty": 3,
+    "question": "Which two countries share the Patagonia region at the southern tip of South America?",
+    "correct_answer": "Argentina and Chile",
+    "incorrect_answers": [
+      "Argentina and Uruguay",
+      "Chile and Peru",
+      "Brazil and Argentina",
+      "Patagonia and Penguinia"
+    ],
+    "explanation": "The Andes split Patagonia, with the larger part in Argentina and the narrower, fjord-cut western part in Chile.",
+    "source_url": "https://en.wikipedia.org/wiki/Patagonia",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "geo-0148",
+    "lang": "en",
+    "category": "geography",
+    "difficulty": 2,
+    "question": "In which English county does the prehistoric monument Stonehenge stand?",
+    "correct_answer": "Wiltshire",
+    "incorrect_answers": [
+      "Somerset",
+      "Dorset",
+      "Devon",
+      "Stonehengeshire"
+    ],
+    "explanation": "Stonehenge stands on Salisbury Plain. Its main stones were raised around 2500 BCE, and the monument is a UNESCO World Heritage Site.",
+    "source_url": "https://en.wikipedia.org/wiki/Stonehenge",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-0146",
+    "lang": "en",
+    "category": "history",
+    "difficulty": 2,
+    "question": "What kind of vessel did Thor Heyerdahl's six-man Kon-Tiki expedition sail across the Pacific in 1947?",
+    "correct_answer": "A balsa wood raft",
+    "incorrect_answers": [
+      "A reed boat",
+      "A bamboo catamaran",
+      "A hollowed-out canoe",
+      "A very large pool float"
+    ],
+    "explanation": "Heyerdahl wanted to show that South Americans could have reached Polynesia by sea. The raft drifted about 6,900 km from Peru to the Tuamotu islands.",
+    "source_url": "https://en.wikipedia.org/wiki/Kon-Tiki_expedition",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-0147",
+    "lang": "en",
+    "category": "history",
+    "difficulty": 3,
+    "question": "In which year did Abraham Lincoln issue the Emancipation Proclamation?",
+    "correct_answer": "1863",
+    "incorrect_answers": [
+      "1861",
+      "1865",
+      "1858",
+      "Sometime in the 1800s, probably"
+    ],
+    "explanation": "Lincoln issued it on 1 January 1863, declaring enslaved people in Confederate-held states to be free. The 13th Amendment abolished slavery nationwide in 1865.",
+    "source_url": "https://en.wikipedia.org/wiki/Emancipation_Proclamation",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-0148",
+    "lang": "en",
+    "category": "history",
+    "difficulty": 2,
+    "question": "Which of the Seven Wonders of the Ancient World was a lighthouse in Egypt?",
+    "correct_answer": "Lighthouse of Alexandria",
+    "incorrect_answers": [
+      "Colossus of Rhodes",
+      "Hanging Gardens of Babylon",
+      "Temple of Artemis",
+      "A very tall flashlight"
+    ],
+    "explanation": "Built in the 3rd century BCE on the island of Pharos, it stood well over 100 metres tall. Earthquakes destroyed it by the 14th century.",
+    "source_url": "https://en.wikipedia.org/wiki/Lighthouse_of_Alexandria",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-0155",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 1,
+    "question": "Which type of rock forms when molten magma or lava cools and hardens?",
+    "correct_answer": "Igneous",
+    "incorrect_answers": [
+      "Sedimentary",
+      "Metamorphic",
+      "Fossiliferous",
+      "Rocky road"
+    ],
+    "explanation": "Granite cools slowly underground, while basalt forms from lava at the surface. Together with sedimentary and metamorphic rock, igneous rock is one of the three main rock types.",
+    "source_url": "https://en.wikipedia.org/wiki/Igneous_rock",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-0156",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 1,
+    "question": "What number comes next in the Fibonacci sequence: 1, 1, 2, 3, 5, 8?",
+    "correct_answer": "13",
+    "incorrect_answers": [
+      "11",
+      "12",
+      "15",
+      "Pi, probably"
+    ],
+    "explanation": "Each Fibonacci number is the sum of the two before it, so 5 plus 8 gives 13. The sequence appears in patterns such as sunflower seed spirals.",
+    "source_url": "https://en.wikipedia.org/wiki/Fibonacci_sequence",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-0157",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Which Mexican salamander can regrow lost limbs and keeps its larval features for life?",
+    "correct_answer": "Axolotl",
+    "incorrect_answers": [
+      "Hellbender",
+      "Olm",
+      "Fire salamander",
+      "A fish in a costume"
+    ],
+    "explanation": "The axolotl lives in the lakes around Mexico City and is a major study subject in regeneration research.",
+    "source_url": "https://en.wikipedia.org/wiki/Axolotl",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-0158",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 2,
+    "question": "What is the long spiral tusk of a narwhal?",
+    "correct_answer": "An elongated tooth",
+    "incorrect_answers": [
+      "A horn",
+      "A bony spike",
+      "A hardened whisker",
+      "A very pointy opinion"
+    ],
+    "explanation": "The tusk is an overgrown canine tooth that grows through the upper lip, usually on males. It can reach about 3 metres in length.",
+    "source_url": "https://en.wikipedia.org/wiki/Narwhal",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-0159",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Which flightless, nocturnal parrot is native to New Zealand?",
+    "correct_answer": "Kakapo",
+    "incorrect_answers": [
+      "Kiwi",
+      "Takahe",
+      "Weka",
+      "Parrot Ox"
+    ],
+    "explanation": "The kakapo is the heaviest parrot in the world. Only a few hundred survive, all under intensive conservation management.",
+    "source_url": "https://en.wikipedia.org/wiki/K%C4%81k%C4%81p%C5%8D",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-0160",
+    "lang": "en",
+    "category": "science",
+    "difficulty": 3,
+    "question": "Which African mammal is the closest living relative of the giraffe?",
+    "correct_answer": "Okapi",
+    "incorrect_answers": [
+      "Bongo",
+      "Eland",
+      "Zebra",
+      "A giraffe in pajamas"
+    ],
+    "explanation": "The okapi lives in the rainforests of the Democratic Republic of the Congo. Its striped legs resemble a zebra's, but it belongs to the giraffe family.",
+    "source_url": "https://en.wikipedia.org/wiki/Okapi",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0147",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Which Shakespeare play features the exiled sorcerer Prospero?",
+    "correct_answer": "The Tempest",
+    "incorrect_answers": [
+      "Macbeth",
+      "Twelfth Night",
+      "A Midsummer Night's Dream",
+      "Prospero's Pizza"
+    ],
+    "explanation": "The Tempest is set on a remote island and is often considered one of Shakespeare's last plays. Prospero's daughter is Miranda and his servant is the spirit Ariel.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Tempest",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-0148",
+    "lang": "en",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "Who developed the tactile reading and writing system for blind people that is named after him?",
+    "correct_answer": "Louis Braille",
+    "incorrect_answers": [
+      "Alexander Graham Bell",
+      "Helen Keller",
+      "Louis Pasteur",
+      "Louis Bumpy"
+    ],
+    "explanation": "Braille, a Frenchman who lost his sight as a child, devised the six-dot system at 15 and published it in 1829.",
+    "source_url": "https://en.wikipedia.org/wiki/Louis_Braille",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0137",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Which author wrote the A Song of Ice and Fire novels that inspired the TV series Game of Thrones?",
+    "correct_answer": "George R. R. Martin",
+    "incorrect_answers": [
+      "J. R. R. Tolkien",
+      "Brandon Sanderson",
+      "Patrick Rothfuss",
+      "George R. R. Marvin"
+    ],
+    "explanation": "The first book, A Game of Thrones, was published in 1996. The HBO series premiered in 2011 and ran for eight seasons.",
+    "source_url": "https://en.wikipedia.org/wiki/A_Song_of_Ice_and_Fire",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-0138",
+    "lang": "en",
+    "category": "entertainment",
+    "difficulty": 1,
+    "question": "What is the name of Dorothy's dog in The Wizard of Oz?",
+    "correct_answer": "Toto",
+    "incorrect_answers": [
+      "Fido",
+      "Rex",
+      "Benji",
+      "Totally Not a Wolf"
+    ],
+    "explanation": "Toto was played by a Cairn terrier named Terry in the 1939 film. The dog is a character in L. Frank Baum's original book as well.",
+    "source_url": "https://en.wikipedia.org/wiki/Toto_(Oz)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-0138",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "How many points is a try worth in rugby union?",
+    "correct_answer": "5",
+    "incorrect_answers": [
+      "3",
+      "4",
+      "7",
+      "Whatever the referee feels"
+    ],
+    "explanation": "A try is scored by grounding the ball in the opposition in-goal area. The scoring team then gets a conversion kick worth 2 more points, and tries were worth just 3 points before 1992.",
+    "source_url": "https://en.wikipedia.org/wiki/Rugby_union",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-0139",
+    "lang": "en",
+    "category": "sports-leisure",
+    "difficulty": 1,
+    "question": "In tennis scoring, what word is used for a score of zero?",
+    "correct_answer": "Love",
+    "incorrect_answers": [
+      "Nil",
+      "Blank",
+      "Zilch",
+      "Romance"
+    ],
+    "explanation": "The term is often said to come from the French l'oeuf, meaning egg, because a zero looks like one, though the origin is debated.",
+    "source_url": "https://en.wikipedia.org/wiki/Tennis_scoring_system",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0110",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "To which instrument family does the French horn belong?",
+    "correct_answer": "Brass",
+    "incorrect_answers": [
+      "Woodwind",
+      "Percussion",
+      "Strings",
+      "The honking family"
+    ],
+    "explanation": "Brass instruments make sound when the player buzzes the lips into a cup-shaped mouthpiece. The horn's coiled tube would be about 3.7 metres long if unwound.",
+    "source_url": "https://en.wikipedia.org/wiki/French_horn",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-0111",
+    "lang": "en",
+    "category": "music",
+    "difficulty": 2,
+    "question": "In which Austrian city was Wolfgang Amadeus Mozart born?",
+    "correct_answer": "Salzburg",
+    "incorrect_answers": [
+      "Vienna",
+      "Graz",
+      "Innsbruck",
+      "Mozartville"
+    ],
+    "explanation": "Mozart was born in Salzburg in 1756 and spent much of his adult career in Vienna, where he died in 1791.",
+    "source_url": "https://en.wikipedia.org/wiki/Salzburg",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-0110",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 1,
+    "question": "Gelato is the Italian word for what?",
+    "correct_answer": "Ice cream",
+    "incorrect_answers": [
+      "Sherbet",
+      "Custard",
+      "Jelly",
+      "A very cold hug"
+    ],
+    "explanation": "Italian gelato is churned more slowly than most ice cream, so it contains less air, and it is usually served slightly warmer.",
+    "source_url": "https://en.wikipedia.org/wiki/Gelato",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-0111",
+    "lang": "en",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Which food is traditional Indian ghee?",
+    "correct_answer": "Clarified butter",
+    "incorrect_answers": [
+      "Coconut oil",
+      "Mustard oil",
+      "Sesame paste",
+      "Buttered air"
+    ],
+    "explanation": "Ghee is made by simmering butter and removing the milk solids. This gives it a high smoke point and a nutty flavour.",
+    "source_url": "https://en.wikipedia.org/wiki/Ghee",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0108",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 1,
+    "question": "What does the abbreviation PDF stand for?",
+    "correct_answer": "Portable Document Format",
+    "incorrect_answers": [
+      "Printable Document File",
+      "Personal Data Folder",
+      "Public Domain Format",
+      "Pretty Darn Fancy"
+    ],
+    "explanation": "Adobe created the format in the early 1990s so documents would look the same on any device. It became an open ISO standard in 2008.",
+    "source_url": "https://en.wikipedia.org/wiki/Portable_Document_Format",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-0109",
+    "lang": "en",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "In web design, what does CSS stand for?",
+    "correct_answer": "Cascading Style Sheets",
+    "incorrect_answers": [
+      "Computer Style Syntax",
+      "Creative Site Scripts",
+      "Coded Style Systems",
+      "Cats Selling Sandwiches"
+    ],
+    "explanation": "CSS controls how HTML elements look, including colours, fonts and layout. It was first proposed in 1994 by Håkon Wium Lie.",
+    "source_url": "https://en.wikipedia.org/wiki/Cascading_Style_Sheets",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
   }
 ]
