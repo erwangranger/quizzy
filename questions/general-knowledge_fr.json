@@ -21468,5 +21468,442 @@
     "as_of": null,
     "origin": "claude",
     "reviewed": false
+  },
+  {
+    "id": "geo-fr-0139",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 2,
+    "question": "Quel territoire canadien, à majorité inuite, a été créé en 1999 à partir des Territoires du Nord-Ouest ?",
+    "correct_answer": "Le Nunavut",
+    "incorrect_answers": [
+      "Le Yukon",
+      "Le Nunavik",
+      "Le Labrador",
+      "Le Pôle Nord-Est"
+    ],
+    "explanation": "Son nom signifie « notre terre » en inuktitut, et sa capitale est Iqaluit.",
+    "source_url": "https://fr.wikipedia.org/wiki/Nunavut",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "geo-fr-0140",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 2,
+    "question": "Quel volcan de 3 776 mètres est le point culminant du Japon ?",
+    "correct_answer": "Le mont Fuji",
+    "incorrect_answers": [
+      "Le mont Aso",
+      "Le mont Ontake",
+      "Le mont Kita",
+      "Un tas de riz géant"
+    ],
+    "explanation": "Vénéré comme un lieu sacré, il est l'un des symboles du pays et attire des foules de randonneurs chaque été.",
+    "source_url": "https://fr.wikipedia.org/wiki/Mont_Fuji",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "geo-fr-0141",
+    "lang": "fr",
+    "category": "geography",
+    "difficulty": 1,
+    "question": "Quel est le seul pays d'Amérique du Sud dont la langue officielle est le portugais ?",
+    "correct_answer": "Le Brésil",
+    "incorrect_answers": [
+      "L'Argentine",
+      "Le Chili",
+      "Le Paraguay",
+      "Le pays du carnaval perpétuel"
+    ],
+    "explanation": "Il est aussi le plus grand pays d'Amérique du Sud par la superficie, et occupe près de la moitié du continent.",
+    "source_url": "https://fr.wikipedia.org/wiki/Brésil",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-fr-0138",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 2,
+    "question": "En quelle année Jeanne d'Arc a-t-elle été brûlée vive à Rouen ?",
+    "correct_answer": "1431",
+    "incorrect_answers": [
+      "1415",
+      "1453",
+      "1492",
+      "Le 30 février 1431"
+    ],
+    "explanation": "Capturée par les Bourguignons, puis livrée aux Anglais, elle a été réhabilitée par un second procès en 1456.",
+    "source_url": "https://fr.wikipedia.org/wiki/Jeanne_d'Arc",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-fr-0139",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 2,
+    "question": "Quelle bataille de 1066 a vu Guillaume le Conquérant vaincre le roi anglais Harold ?",
+    "correct_answer": "La bataille d'Hastings",
+    "incorrect_answers": [
+      "La bataille de Waterloo",
+      "La bataille d'Azincourt",
+      "La bataille de Crécy",
+      "La bataille de l'oreiller"
+    ],
+    "explanation": "Cet épisode est raconté dans la tapisserie de Bayeux, longue d'environ 70 mètres.",
+    "source_url": "https://fr.wikipedia.org/wiki/Bataille_d'Hastings",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-fr-0140",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 2,
+    "question": "Quel orfèvre allemand a mis au point l'imprimerie à caractères mobiles en Europe au milieu du XVe siècle ?",
+    "correct_answer": "Johannes Gutenberg",
+    "incorrect_answers": [
+      "Martin Luther",
+      "Albrecht Dürer",
+      "Johannes Kepler",
+      "Un moine très rapide"
+    ],
+    "explanation": "Sa Bible, imprimée vers 1455 à Mayence, est l'un des premiers grands livres imprimés en Europe.",
+    "source_url": "https://fr.wikipedia.org/wiki/Johannes_Gutenberg",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-fr-0141",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 2,
+    "question": "En quelle année la Confédération canadienne a-t-elle été créée ?",
+    "correct_answer": "1867",
+    "incorrect_answers": [
+      "1776",
+      "1837",
+      "1905",
+      "Le jour de la première poutine"
+    ],
+    "explanation": "Elle ne comptait d'abord que quatre provinces : l'Ontario, le Québec, la Nouvelle-Écosse et le Nouveau-Brunswick.",
+    "source_url": "https://fr.wikipedia.org/wiki/Confédération_canadienne",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-fr-0142",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 2,
+    "question": "Quelle reine d'Égypte s'est alliée à Marc Antoine face à Octavien ?",
+    "correct_answer": "Cléopâtre VII",
+    "incorrect_answers": [
+      "Néfertiti",
+      "Hatchepsout",
+      "Nitocris",
+      "Cléopâtre, reine du bal masqué"
+    ],
+    "explanation": "Leur flotte a été vaincue à la bataille d'Actium, en 31 av. J.-C. ; l'Égypte est ensuite devenue une province romaine.",
+    "source_url": "https://fr.wikipedia.org/wiki/Cléopâtre_VII",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "hist-fr-0143",
+    "lang": "fr",
+    "category": "history",
+    "difficulty": 2,
+    "question": "Quel explorateur a fondé la ville de Québec en 1608 ?",
+    "correct_answer": "Samuel de Champlain",
+    "incorrect_answers": [
+      "Jacques Cartier",
+      "Robert Cavelier de La Salle",
+      "Paul de Chomedey de Maisonneuve",
+      "Un castor en tenue d'explorateur"
+    ],
+    "explanation": "Surnommé le Père de la Nouvelle-France, il y établit l'Habitation, un poste de traite sur les bords du Saint-Laurent.",
+    "source_url": "https://fr.wikipedia.org/wiki/Samuel_de_Champlain",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0145",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Quelle unité de température du Système international prend le zéro absolu comme origine ?",
+    "correct_answer": "Le kelvin",
+    "incorrect_answers": [
+      "Le degré Celsius",
+      "Le degré Fahrenheit",
+      "Le joule",
+      "Le degré Tropical"
+    ],
+    "explanation": "Un kelvin a la même ampleur qu'un degré Celsius ; le zéro absolu équivaut à environ moins 273,15 degrés Celsius.",
+    "source_url": "https://fr.wikipedia.org/wiki/Kelvin",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0146",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 2,
+    "question": "Quelle substance donne à la planète Mars sa couleur rouge ?",
+    "correct_answer": "L'oxyde de fer",
+    "incorrect_answers": [
+      "Le soufre",
+      "Le cuivre",
+      "Le magnésium",
+      "De la sauce tomate"
+    ],
+    "explanation": "Sa poussière de surface contient de la rouille, d'où son surnom de planète rouge.",
+    "source_url": "https://fr.wikipedia.org/wiki/Mars_(planète)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "scie-fr-0147",
+    "lang": "fr",
+    "category": "science",
+    "difficulty": 1,
+    "question": "Quel organe du corps humain filtre le sang et produit l'urine ?",
+    "correct_answer": "Les reins",
+    "incorrect_answers": [
+      "Le foie",
+      "La rate",
+      "Le pancréas",
+      "Un filtre à café"
+    ],
+    "explanation": "Chaque rein contient environ un million de petites unités filtrantes appelées néphrons.",
+    "source_url": "https://fr.wikipedia.org/wiki/Rein",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-fr-0145",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 2,
+    "question": "Quel poète français est l'auteur du recueil « Les Fleurs du mal », publié en 1857 ?",
+    "correct_answer": "Charles Baudelaire",
+    "incorrect_answers": [
+      "Paul Verlaine",
+      "Alfred de Musset",
+      "Stéphane Mallarmé",
+      "Un fleuriste mal luné"
+    ],
+    "explanation": "Le recueil a valu à son auteur et à son éditeur un procès pour outrage à la morale publique.",
+    "source_url": "https://fr.wikipedia.org/wiki/Les_Fleurs_du_mal",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-fr-0146",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 1,
+    "question": "Quel aviateur et écrivain français est l'auteur du « Petit Prince » ?",
+    "correct_answer": "Antoine de Saint-Exupéry",
+    "incorrect_answers": [
+      "Jean-Jacques Rousseau",
+      "Marguerite Yourcenar",
+      "Alphonse de Lamartine",
+      "Un renard apprivoisé"
+    ],
+    "explanation": "Publié en 1943 à New York, le livre est l'un des ouvrages les plus traduits au monde.",
+    "source_url": "https://fr.wikipedia.org/wiki/Le_Petit_Prince",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "arts-fr-0147",
+    "lang": "fr",
+    "category": "arts-literature",
+    "difficulty": 3,
+    "question": "Quel romancier colombien est l'auteur de « Cent ans de solitude » ?",
+    "correct_answer": "Gabriel García Márquez",
+    "incorrect_answers": [
+      "Mario Vargas Llosa",
+      "Jorge Luis Borges",
+      "Pablo Neruda",
+      "Un perroquet bavard"
+    ],
+    "explanation": "Publié en 1967, ce roman est une œuvre majeure du réalisme magique ; l'auteur a reçu le prix Nobel de littérature en 1982.",
+    "source_url": "https://fr.wikipedia.org/wiki/Gabriel_García_Márquez",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "ente-fr-0133",
+    "lang": "fr",
+    "category": "entertainment",
+    "difficulty": 2,
+    "question": "Quels auteurs ont créé la bande dessinée « Astérix » en 1959 ?",
+    "correct_answer": "René Goscinny et Albert Uderzo",
+    "incorrect_answers": [
+      "Hergé et Edgar P. Jacobs",
+      "André Franquin et Peyo",
+      "Morris et Goscinny",
+      "Un druide et un sanglier"
+    ],
+    "explanation": "La série a d'abord paru dans le magazine Pilote, avant de connaître le succès en albums.",
+    "source_url": "https://fr.wikipedia.org/wiki/Astérix",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0136",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Sur quelle surface se joue le tournoi de tennis de Wimbledon ?",
+    "correct_answer": "Le gazon",
+    "incorrect_answers": [
+      "La terre battue",
+      "Le béton",
+      "Le tapis synthétique",
+      "Une pelouse de golf"
+    ],
+    "explanation": "Le tournoi se joue depuis 1877 sur les courts d'un club de Londres, et les joueurs y portent traditionnellement du blanc.",
+    "source_url": "https://fr.wikipedia.org/wiki/Tournoi_de_Wimbledon",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0137",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 3,
+    "question": "Quelle équipe de la NBA a remporté six titres de champion dans les années 1990 avec Michael Jordan ?",
+    "correct_answer": "Les Bulls de Chicago",
+    "incorrect_answers": [
+      "Les Lakers de Los Angeles",
+      "Les Celtics de Boston",
+      "Les Knicks de New York",
+      "Les Bulls de la ferme"
+    ],
+    "explanation": "Ils ont réalisé deux séries de trois titres consécutifs, en 1991-1993 puis en 1996-1998.",
+    "source_url": "https://fr.wikipedia.org/wiki/Bulls_de_Chicago",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "spor-fr-0138",
+    "lang": "fr",
+    "category": "sports-leisure",
+    "difficulty": 2,
+    "question": "Quel joueur de tennis a remporté 14 fois le tournoi de Roland-Garros en simple ?",
+    "correct_answer": "Rafael Nadal",
+    "incorrect_answers": [
+      "Roger Federer",
+      "Novak Djokovic",
+      "Björn Borg",
+      "Le ramasseur de balles du central"
+    ],
+    "explanation": "Surnommé le roi de la terre battue, il a remporté son premier titre en 2005, dès sa première participation.",
+    "source_url": "https://fr.wikipedia.org/wiki/Rafael_Nadal",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "musi-fr-0104",
+    "lang": "fr",
+    "category": "music",
+    "difficulty": 2,
+    "question": "Quel instrument Louis Armstrong, figure du jazz né à La Nouvelle-Orléans, jouait-il ?",
+    "correct_answer": "La trompette",
+    "incorrect_answers": [
+      "Le saxophone",
+      "Le trombone",
+      "La clarinette",
+      "Une trompette de poche en chocolat"
+    ],
+    "explanation": "Surnommé Satchmo, il est aussi connu pour sa voix rauque et pour la chanson « What a Wonderful World ».",
+    "source_url": "https://fr.wikipedia.org/wiki/Louis_Armstrong",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0103",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "De quel village du sud de la France provient le fromage persillé Roquefort ?",
+    "correct_answer": "Roquefort-sur-Soulzon",
+    "incorrect_answers": [
+      "Saint-Nectaire",
+      "Rocamadour",
+      "Camembert",
+      "Un village sans fenêtre ouverte"
+    ],
+    "explanation": "Il est affiné dans des caves naturelles, grâce au Penicillium roqueforti.",
+    "source_url": "https://fr.wikipedia.org/wiki/Roquefort_(fromage)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "food-fr-0104",
+    "lang": "fr",
+    "category": "food-drink",
+    "difficulty": 2,
+    "question": "Quelle région d'Espagne est le berceau de la paella ?",
+    "correct_answer": "La région de Valence",
+    "incorrect_answers": [
+      "La Catalogne",
+      "L'Andalousie",
+      "La Galice",
+      "Un bol de riz géant"
+    ],
+    "explanation": "À l'origine, ce plat de riz se préparait sur le feu, dans une grande poêle appelée paellera.",
+    "source_url": "https://fr.wikipedia.org/wiki/Paella",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
+  },
+  {
+    "id": "tech-fr-0103",
+    "lang": "fr",
+    "category": "technology",
+    "difficulty": 2,
+    "question": "Quelle entreprise Jeff Bezos a-t-il fondée en 1994, d'abord pour vendre des livres en ligne ?",
+    "correct_answer": "Amazon",
+    "incorrect_answers": [
+      "eBay",
+      "Alibaba",
+      "Netflix",
+      "Une jungle en ligne"
+    ],
+    "explanation": "Son siège se trouve à Seattle, et la société s'est ensuite diversifiée dans l'informatique en nuage.",
+    "source_url": "https://fr.wikipedia.org/wiki/Amazon_(entreprise)",
+    "as_of": null,
+    "origin": "claude",
+    "reviewed": false
   }
 ]
