@@ -213,6 +213,31 @@
           {{ bankCountLabel(quiz.name, quiz.file) }}
         </button>
       </div>
+      <p class="links-title">{{ t('starter.linksTitle') }}</p>
+      <ul class="deck-links">
+        <li v-for="quiz in customQuizzes" :key="quiz.file">
+          <span class="deck-link-name">{{ quiz.name }}</span>
+          <template v-if="shippedDeckLink(quiz.file)">
+            <a class="deck-link" :href="shippedDeckLink(quiz.file)!.url">{{ shippedDeckLink(quiz.file)!.url }}</a>
+            <button type="button" class="deck-link-copy" @click="copyLink(quiz.file, shippedDeckLink(quiz.file)!.url)">
+              {{ copiedKey === quiz.file ? t('starter.linkCopied') : t('starter.linkCopy') }}
+            </button>
+            <small v-if="shippedDeckLink(quiz.file)!.long" class="deck-link-warn">
+              {{ t('starter.linkLong', { n: shippedDeckLink(quiz.file)!.length }) }}
+            </small>
+          </template>
+          <small v-else class="deck-link-pending">{{ t('starter.linkPreparing') }}</small>
+        </li>
+        <li v-if="ownLink" class="own-link">
+          <span class="deck-link-name">{{ t('starter.linkOwn') }}</span>
+          <a class="deck-link" :href="ownLink.url">{{ ownLink.url }}</a>
+          <button type="button" class="deck-link-copy" @click="copyLink('own', ownLink.url)">
+            {{ copiedKey === 'own' ? t('starter.linkCopied') : t('starter.linkCopy') }}
+          </button>
+          <small v-if="ownLink.long" class="deck-link-warn">{{ t('starter.linkLong', { n: ownLink.length }) }}</small>
+        </li>
+      </ul>
+      <p v-if="copyStatus" class="custom-status" role="status">{{ copyStatus }}</p>
       <p class="custom-lead">{{ t('starter.customOwn') }}</p>
       <label class="custom-file">
         <input type="file" accept=".json,application/json" @change="onFile" />
@@ -254,6 +279,7 @@ import {
 import { categoryCounts } from '../questions/questionBank'
 import { bankCountLabel, loadBankCounts } from '../bankCounts'
 import { customQuizzes } from '../shippedBanks'
+import { buildDeckLink, copyText, loadShippedDeckLinks, shippedDeckLink, type DeckLink } from '../deckLink'
 import type { Category, Difficulty, Lang } from '../questions/schema'
 
 const store = useGameStore()
@@ -297,7 +323,45 @@ const customOpen = ref(false)
 // shared with the About list, so whichever opens first pays once).
 function toggleCustomFold() {
   customOpen.value = !customOpen.value
-  if (customOpen.value) void loadBankCounts()
+  if (customOpen.value) {
+    void loadBankCounts()
+    void loadShippedDeckLinks()
+  }
+}
+
+// Share links: each shipped quiz has one (built lazily above); a deck the
+// player pastes or uploads gets its own once it loads. Copy feedback is both
+// on the button ("Link copied!", 2 s) and in a status line for screen readers.
+const ownLink = ref<DeckLink | null>(null)
+const copiedKey = ref<string | null>(null)
+const copyStatus = ref('')
+let copiedTimer: ReturnType<typeof setTimeout> | undefined
+
+async function copyLink(key: string, url: string) {
+  clearTimeout(copiedTimer)
+  if (await copyText(url)) {
+    copiedKey.value = key
+    copyStatus.value = t('starter.linkCopied')
+    copiedTimer = setTimeout(() => {
+      copiedKey.value = null
+      copyStatus.value = ''
+    }, 2000)
+  } else {
+    copiedKey.value = null
+    copyStatus.value = t('starter.linkCopyFailed')
+  }
+}
+
+// Link for the deck text the player just supplied; any failure (the deck
+// itself already reported its own errors) simply leaves no link.
+async function setOwnLink(text: string, ok: boolean) {
+  ownLink.value = null
+  if (!ok) return
+  try {
+    ownLink.value = await buildDeckLink(text)
+  } catch {
+    // not JSON: no link
+  }
 }
 
 // Custom deck loader state (paste box + file picker share one outcome line).
@@ -392,7 +456,9 @@ async function onFile(event: Event) {
     if (file.size > BANK_MAX_BYTES) {
       failed(`file is too large (${file.size} bytes; limit ${BANK_MAX_BYTES})`)
     } else {
-      applyDeck(await loadCustomBankText(await file.text(), file.name))
+      const text = await file.text()
+      applyDeck(await loadCustomBankText(text, file.name))
+      await setOwnLink(text, deckOk.value)
     }
   } catch (e) {
     failed((e as Error).message)
@@ -405,6 +471,7 @@ async function loadPasted() {
   const text = deckText.value.trim()
   if (!text) return
   applyDeck(await loadCustomBankText(text))
+  await setOwnLink(text, deckOk.value)
 }
 
 // Category multi-select chips carry their live supply count ("Geography (12)"),
@@ -864,7 +931,8 @@ function closeAbout() {
   margin-top: 0.4em;
 
   // Sub-block leads mirror About's small accent lead styling
-  .custom-lead {
+  .custom-lead,
+  .links-title {
     color: var(--c-accent);
     font-size: 0.85em;
     margin: 0.25em 0 0;
@@ -934,6 +1002,51 @@ function closeAbout() {
     }
   }
 
+  // Share links: one row per quiz, name above a wrapping URL and a copy button
+  .deck-links {
+    font-size: 0.85em;
+    list-style: none;
+    margin: 0.25em 0;
+    padding: 0;
+    text-align: left;
+
+    li {
+      margin: 0 0 0.7em;
+    }
+
+    .deck-link-name {
+      display: block;
+      font-weight: bold;
+    }
+
+    .deck-link {
+      color: var(--c-ink);
+      display: block;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .deck-link-copy {
+      background: rgba(0, 0, 0, 0.2);
+      border: 2px solid transparent;
+      border-radius: 9px;
+      color: var(--c-ink);
+      font-size: 1em;
+      margin: 0.2em 0 0;
+      max-width: none;
+      min-height: 44px;
+      padding: 0.3em 1em;
+      width: auto;
+    }
+
+    .deck-link-warn,
+    .deck-link-pending {
+      display: block;
+      opacity: 0.85;
+    }
+  }
+
   .custom-status {
     margin: 0.25em 0 0;
     font-weight: bold;
@@ -959,7 +1072,8 @@ function closeAbout() {
 @media (hover: hover) {
   .custom-fold:hover,
   .custom-deck .custom-file span:hover,
-  .custom-deck .custom-load:not(:disabled):hover {
+  .custom-deck .custom-load:not(:disabled):hover,
+  .custom-deck .deck-link-copy:hover {
     background: var(--c-glass);
     color: var(--c-ink);
   }

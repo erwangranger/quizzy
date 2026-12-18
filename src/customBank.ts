@@ -2,6 +2,7 @@
 //   ?bank=https://host/bank.json  remote bank (host must send CORS headers)
 //   ?bank=sample-bank.json        relative path (GitHub Pages subpath, Capacitor)
 //   ?bank=<base64url JSON>        inline bank (works from any host)
+//   ?bank=z.<base64url deflate>   inline bank, deflate-compressed (share links)
 // A custom bank is forced to category "custom" on load, so bank authors never
 // set categories. Metadata is lenient (see normalizeCustomQuestion): missing
 // lang, difficulty, source_url and as_of are filled with defaults. Everything
@@ -16,6 +17,7 @@ import { validateQuestion, type ValidationIssue } from './questions/schema'
 import { bundledPoolIndexLoaded, poolCollision, type PoolIndex } from './questions/bundled'
 
 export const BANK_PARAM = 'bank'
+const INLINE_SOURCE = 'inline bank'
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/
 const BANK_URL = /^https?:\/\//i
 // The ?bank= value is player-supplied, so any shared link can point at a
@@ -84,7 +86,18 @@ export function acknowledgeBankGate(): void {
 // questions gets an error gate even when no error line was recorded, so a
 // failure is never silent.
 export function gateForBank(result: CustomBankResult | null): BankGate | null {
-  if (!result || !result.remote) return null
+  if (!result) return null
+  // A broken inline link (damaged, truncated, nothing playable) must say so
+  // instead of silently opening a normal game; a good inline deck needs no gate.
+  if (!result.remote) {
+    return result.source === INLINE_SOURCE && result.questions.length === 0
+      ? {
+          kind: 'error',
+          source: result.source,
+          errors: result.errors.length > 0 ? result.errors : ['deck has no playable questions'],
+        }
+      : null
+  }
   if (result.questions.length > 0) {
     const host = hostOf(result.source)
     return host ? { kind: 'ack', host } : { kind: 'error', source: result.source, errors: ['not a valid bank URL'] }
@@ -119,12 +132,71 @@ export function readBankParam(href: string = window.location.href): string | nul
   }
 }
 
-// base64url → UTF-8 text. Throws when the value is not valid base64 or JSON.
-function decodeInlineBank(value: string): string {
+// Prefix of a deflate-compressed inline bank. "." is not a base64url character,
+// so it can never collide with a plain inline value (old links keep working).
+export const COMPRESSED_PREFIX = 'z.'
+
+function base64urlToBytes(value: string): Uint8Array {
   const b64 = value.replace(/-/g, '+').replace(/_/g, '/')
   const padded = b64 + '='.repeat((4 - (b64.length % 4)) % 4)
-  const bytes = Uint8Array.from(atob(padded), (c) => c.charCodeAt(0))
-  return new TextDecoder().decode(bytes)
+  return Uint8Array.from(atob(padded), (c) => c.charCodeAt(0))
+}
+
+function bytesToBase64url(bytes: Uint8Array): string {
+  let bin = ''
+  for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000))
+  return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')
+}
+
+// Runs bytes through a (De)CompressionStream. The output is capped at maxBytes
+// while streaming, so a tiny hostile link cannot inflate into memory.
+async function pipeThrough(bytes: Uint8Array, stream: CompressionStream | DecompressionStream, maxBytes: number) {
+  const writer = stream.writable.getWriter()
+  writer.write(bytes as Uint8Array<ArrayBuffer>).catch(() => {})
+  writer.close().catch(() => {})
+  const reader = stream.readable.getReader()
+  const chunks: Uint8Array[] = []
+  let total = 0
+  for (;;) {
+    const { done, value } = await reader.read()
+    if (done) break
+    total += value.byteLength
+    if (total > maxBytes) {
+      reader.cancel().catch(() => {})
+      throw new Error(`payload exceeds the ${maxBytes}-byte limit`)
+    }
+    chunks.push(value)
+  }
+  const out = new Uint8Array(total)
+  let at = 0
+  for (const c of chunks) {
+    out.set(c, at)
+    at += c.byteLength
+  }
+  return out
+}
+
+// Encodes deck JSON text as a ?bank= value: deflate-compressed ("z." prefix)
+// when the runtime has CompressionStream, plain base64url otherwise. Both
+// decode through decodeInlineBank.
+export async function encodeInlineBank(json: string): Promise<string> {
+  const raw = new TextEncoder().encode(json)
+  if (typeof CompressionStream === 'undefined') return bytesToBase64url(raw)
+  const packed = await pipeThrough(raw, new CompressionStream('deflate-raw'), BANK_MAX_BYTES)
+  return COMPRESSED_PREFIX + bytesToBase64url(packed)
+}
+
+// ?bank= inline value → UTF-8 text. Throws when the value is not valid base64,
+// not valid compressed data, or inflates past the byte cap.
+export async function decodeInlineBank(value: string): Promise<string> {
+  if (value.startsWith(COMPRESSED_PREFIX)) {
+    if (typeof DecompressionStream === 'undefined') throw new Error('this browser cannot read compressed links')
+    const bytes = base64urlToBytes(value.slice(COMPRESSED_PREFIX.length))
+    return new TextDecoder('utf-8', { fatal: true }).decode(
+      await pipeThrough(bytes, new DecompressionStream('deflate-raw'), BANK_MAX_BYTES),
+    )
+  }
+  return new TextDecoder().decode(base64urlToBytes(value))
 }
 
 // Normalizes one custom-bank question. Missing or invalid metadata falls back
@@ -320,11 +392,11 @@ export async function loadCustomBankParam(href: string = window.location.href): 
       return fail([`bank fetch failed: ${(e as Error).message}`])
     }
   } else {
-    source = 'inline bank'
+    source = INLINE_SOURCE
     try {
-      data = JSON.parse(decodeInlineBank(value))
+      data = JSON.parse(await decodeInlineBank(value))
     } catch {
-      return fail(['inline bank is not valid base64url JSON'])
+      return fail(['inline bank is not valid base64url JSON (the link is damaged or incomplete)'])
     }
   }
   const normalized = normalizeCustomBank(data, await bundledPoolIndexLoaded())
