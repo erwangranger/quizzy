@@ -10,10 +10,11 @@ import {
   decodeInlineBank,
   encodeInlineBank,
   gateForBank,
+  isSafeRelativeBankPath,
   loadCustomBankParam,
   setCustomBank,
 } from './customBank'
-import { LINK_WARN_LENGTH, buildDeckLink, copyText, deckLinkBase, resetDeckLinks } from './deckLink'
+import { LINK_WARN_LENGTH, buildDeckLink, copyText, deckLinkBase, shippedDeckLink } from './deckLink'
 import { resetBankCounts } from './bankCounts'
 import { setLocale } from './locales'
 
@@ -49,7 +50,6 @@ beforeEach(() => {
   setLocale('en')
   setCustomBank([])
   resetBankCounts()
-  resetDeckLinks()
   setActivePinia(createPinia())
 })
 
@@ -99,6 +99,49 @@ describe('buildDeckLink', () => {
 
   it('rejects non-JSON text', async () => {
     await expect(buildDeckLink('nope', loc)).rejects.toThrow()
+  })
+})
+
+describe('shipped quiz links', () => {
+  it('are short, relative-file links on the app base, with no compression', () => {
+    const link = shippedDeckLink('costa-rica-bank_en.json', loc)!
+    expect(link.url).toBe('https://example.test/quizzy/?bank=costa-rica-bank_en.json')
+    expect(link.long).toBe(false)
+    expect(shippedDeckLink('not-shipped.json', loc)).toBeNull()
+  })
+  it('uses the public app URL off https (Capacitor/localhost)', () => {
+    const l = shippedDeckLink('demo-bank.json', { protocol: 'http:', origin: 'http://localhost', pathname: '/' })!
+    expect(l.url).toBe('https://erwangranger.github.io/quizzy/?bank=demo-bank.json')
+  })
+})
+
+describe('relative ?bank= path safety', () => {
+  it('accepts plain file names and subpaths', () => {
+    for (const ok of ['a.json', 'logic-bank_en.json', 'sub/dir/a.json', 'demo-bank.json?v=2']) {
+      expect(isSafeRelativeBankPath(ok)).toBe(true)
+    }
+  })
+  it('refuses traversal, absolute, protocol-relative and odd paths without fetching', async () => {
+    const bad = [
+      '../a.json',
+      'a/../../b.json',
+      '/etc/a.json',
+      '//evil.example/a.json',
+      'a\\b.json',
+      '%2e%2e/a.json',
+      'javascript:x.json',
+      './a.json',
+      'a..json/../b.json',
+    ]
+    const fetchSpy = vi.fn()
+    Object.defineProperty(window, 'fetch', { configurable: true, value: fetchSpy })
+    for (const v of bad) {
+      expect(isSafeRelativeBankPath(v)).toBe(false)
+      const r = await loadCustomBankParam(`https://example.test/quizzy/?bank=${encodeURIComponent(v)}`)
+      expect(r!.questions).toEqual([])
+      expect(r!.errors[0]).toContain('not allowed')
+    }
+    expect(fetchSpy).not.toHaveBeenCalled()
   })
 })
 
@@ -160,11 +203,11 @@ describe('Starter share links', () => {
     Object.defineProperty(window.navigator, 'clipboard', { configurable: true, value: { writeText } })
     const wrapper = mount(Starter)
     await wrapper.find('button.custom-fold').trigger('click')
-    await vi.waitFor(() => expect(wrapper.findAll('a.deck-link').length).toBeGreaterThan(0))
     await flushPromises()
     const anchors = wrapper.findAll('a.deck-link')
     const href = anchors[0].attributes('href')!
-    expect(href).toMatch(/^https?:\/\/.+\?bank=z\./)
+    expect(href).toMatch(/^https?:\/\/[^?]+\?bank=[A-Za-z0-9_-]+\.json$/)
+    expect(href.length).toBeLessThan(120)
     await wrapper.find('button.deck-link-copy').trigger('click')
     await flushPromises()
     expect(writeText).toHaveBeenCalledWith(href)
@@ -180,7 +223,6 @@ describe('Starter share links', () => {
     })
     const wrapper = mount(Starter)
     await wrapper.find('button.custom-fold').trigger('click')
-    await vi.waitFor(() => expect(wrapper.findAll('a.deck-link').length).toBeGreaterThan(0))
     await wrapper.find('button.deck-link-copy').trigger('click')
     await flushPromises()
     expect(wrapper.text()).toContain('Could not copy')

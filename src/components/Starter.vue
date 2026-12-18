@@ -279,7 +279,7 @@ import {
 import { categoryCounts } from '../questions/questionBank'
 import { bankCountLabel, loadBankCounts } from '../bankCounts'
 import { customQuizzes } from '../shippedBanks'
-import { buildDeckLink, copyText, loadShippedDeckLinks, shippedDeckLink, type DeckLink } from '../deckLink'
+import { buildDeckLink, copyText, shippedDeckLink, type DeckLink } from '../deckLink'
 import type { Category, Difficulty, Lang } from '../questions/schema'
 
 const store = useGameStore()
@@ -325,11 +325,10 @@ function toggleCustomFold() {
   customOpen.value = !customOpen.value
   if (customOpen.value) {
     void loadBankCounts()
-    void loadShippedDeckLinks()
   }
 }
 
-// Share links: each shipped quiz has one (built lazily above); a deck the
+// Share links: each shipped quiz has a short file-name link; a deck the
 // player pastes or uploads gets its own once it loads. Copy feedback is both
 // on the button ("Link copied!", 2 s) and in a status line for screen readers.
 const ownLink = ref<DeckLink | null>(null)

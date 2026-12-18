@@ -1,10 +1,10 @@
-// Shareable deck links: a custom deck travels inside the URL itself
-// (?bank=z.<deflate+base64url>), so a recipient opens it from any device with
-// no backend and no hosted file. The link is absolute and points at the app's
+// Shareable deck links. A shipped quiz is a file in the public folder, so its
+// link is short: ?bank=<file name>. A pasted or uploaded deck has no file, so
+// it travels inside the URL itself (?bank=z.<deflate+base64url>) and opens from
+// any device with no backend. The link is absolute and points at the app's
 // own deployed URL (same base rule as the post-game share: origin + pathname
 // on https, the public app URL inside Capacitor/localhost), never at whatever
 // ?bank= the sender happens to be sitting on.
-import { ref } from 'vue'
 import { BANK_PARAM, encodeInlineBank } from './customBank'
 import { customQuizzes } from './shippedBanks'
 
@@ -43,36 +43,13 @@ export async function buildDeckLink(jsonText: string, loc?: DeckLinkLocation): P
   return { url, length: url.length, long: url.length > LINK_WARN_LENGTH }
 }
 
-// file -> link for the shipped quizzes; null while pending or failed.
-const links = ref<Record<string, DeckLink | null>>({})
-let requested = false
-
-export function shippedDeckLink(file: string): DeckLink | null {
-  return links.value[file] ?? null
-}
-
-// Fetches each shipped bank once per page load and builds its link (lazily:
-// the Starter calls this when its custom fold opens).
-export async function loadShippedDeckLinks(): Promise<void> {
-  if (requested) return
-  requested = true
-  await Promise.all(
-    customQuizzes.map(async (quiz) => {
-      links.value[quiz.file] = null
-      try {
-        const res = await fetch(quiz.file)
-        if (!res.ok) throw new Error(`HTTP ${res.status}`)
-        links.value[quiz.file] = await buildDeckLink(await res.text())
-      } catch {
-        // No link for this quiz; the row says so instead of showing a wrong one.
-      }
-    }),
-  )
-}
-
-export function resetDeckLinks(): void {
-  links.value = {}
-  requested = false
+// Link for a shipped quiz: just the file name, resolved against the app's own
+// public folder, so it stays short (no compression, no fetch). Null when the
+// file is not a shipped quiz.
+export function shippedDeckLink(file: string, loc?: DeckLinkLocation): DeckLink | null {
+  if (!customQuizzes.some((quiz) => quiz.file === file)) return null
+  const url = `${deckLinkBase(loc)}?${BANK_PARAM}=${encodeURIComponent(file)}`
+  return { url, length: url.length, long: url.length > LINK_WARN_LENGTH }
 }
 
 // Copies text to the clipboard. Resolves false when the browser refuses

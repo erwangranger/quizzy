@@ -63,7 +63,7 @@ export const en = {
   'starter.customLoaded': 'Loaded {n} questions',
   'starter.customLoadedOne': 'Loaded 1 question',
   'starter.customFailed': 'No questions loaded',
-  'starter.linksTitle': 'Share links (the whole deck is inside the link)',
+  'starter.linksTitle': 'Share links (shipped quizzes open by file name; your own deck travels inside its link)',
   'starter.linkPreparing': 'Preparing link…',
   'starter.linkUnavailable': 'Link unavailable',
   'starter.linkCopy': 'Copy link',
@@ -227,7 +227,8 @@ export const fr: Record<keyof typeof en, string> = {
   'starter.customLoaded': '{n} questions chargées',
   'starter.customLoadedOne': '1 question chargée',
   'starter.customFailed': 'Aucune question chargée',
-  'starter.linksTitle': 'Liens de partage (le quiz complet est dans le lien)',
+  'starter.linksTitle':
+    'Liens de partage (les quiz fournis s’ouvrent par nom de fichier ; votre propre quiz voyage dans son lien)',
   'starter.linkPreparing': 'Préparation du lien…',
   'starter.linkUnavailable': 'Lien indisponible',
   'starter.linkCopy': 'Copier le lien',

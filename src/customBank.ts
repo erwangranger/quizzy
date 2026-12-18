@@ -1,6 +1,7 @@
 // Custom question banks arrive via the ?bank= URL parameter, in three forms:
 //   ?bank=https://host/bank.json  remote bank (host must send CORS headers)
-//   ?bank=sample-bank.json        relative path (GitHub Pages subpath, Capacitor)
+//   ?bank=sample-bank.json        relative path (GitHub Pages subpath, Capacitor);
+//                                 also what share links of shipped quizzes use
 //   ?bank=<base64url JSON>        inline bank (works from any host)
 //   ?bank=z.<base64url deflate>   inline bank, deflate-compressed (share links)
 // A custom bank is forced to category "custom" on load, so bank authors never
@@ -20,6 +21,14 @@ export const BANK_PARAM = 'bank'
 const INLINE_SOURCE = 'inline bank'
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/
 const BANK_URL = /^https?:\/\//i
+// A relative ?bank= value may only name a .json file inside the app's own
+// public folder: plain path segments, no leading slash (that would be absolute
+// or protocol-relative: //host/x.json), no "." or ".." segments, no scheme,
+// no backslash. Anything else is refused before any fetch happens.
+const SAFE_RELATIVE_BANK = /^[A-Za-z0-9_-][A-Za-z0-9._-]*(\/[A-Za-z0-9_-][A-Za-z0-9._-]*)*\.json$/i
+export function isSafeRelativeBankPath(value: string): boolean {
+  return SAFE_RELATIVE_BANK.test(stripQueryAndHash(value)) && !stripQueryAndHash(value).includes('..')
+}
 // The ?bank= value is player-supplied, so any shared link can point at a
 // broken or hostile host: the fetch gives up after a short timeout (a stalled
 // connection must surface through the existing "bank fetch failed" path, not
@@ -386,6 +395,9 @@ export async function loadCustomBankParam(href: string = window.location.href): 
     }
   } else if (/\.json$/i.test(stripQueryAndHash(value))) {
     source = value
+    if (!isSafeRelativeBankPath(value)) {
+      return fail(["bank path not allowed: use a file name from the app's public folder, or a full https:// URL"])
+    }
     try {
       data = await fetchBankJson(value)
     } catch (e) {
