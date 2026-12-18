@@ -375,6 +375,8 @@ describe('Starter shipped-bank section', () => {
     expect(kids).toEqual([
       'custom-lead',
       'chips shipped-banks',
+      'links-title',
+      'deck-links',
       'custom-lead',
       'custom-file',
       'textarea',
