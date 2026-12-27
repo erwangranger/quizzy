@@ -558,5 +558,215 @@
     "source_url": "https://rh-aiservices-bu.github.io/mcp-gateway-guide/modules/main/index.html",
     "as_of": "2026-11-07",
     "difficulty": 2
+  },
+  {
+    "question": "Which Gateway listener does the guide use to enforce authentication?",
+    "correct_answer": "The public mcp listener for external clients",
+    "incorrect_answers": [
+      "The internal mcps listener for the broker",
+      "A dedicated listener on port 443 only",
+      "Each backend server's own listener",
+      "The one with the nicest hostname"
+    ],
+    "explanation": "Authentication is applied where every client request enters. The internal mcps listener, used by the broker to reach backends, is where tool authorization happens instead.",
+    "source_url": "https://rh-aiservices-bu.github.io/mcp-gateway-guide/modules/main/07-authentication.html",
+    "as_of": "2026-12-17",
+    "difficulty": 2
+  },
+  {
+    "question": "Which Gateway listener does the guide use to enforce tool-level authorization?",
+    "correct_answer": "The internal mcps listener for *.mcp.local",
+    "incorrect_answers": [
+      "The public mcp listener for external clients",
+      "A separate listener per registered server",
+      "The OpenShift Route in front of the Gateway",
+      "The listener nobody talks to"
+    ],
+    "explanation": "The broker forwards each tool call through the internal listener with tool and server headers. A policy there checks them against the caller's roles.",
+    "source_url": "https://rh-aiservices-bu.github.io/mcp-gateway-guide/modules/main/08-authorization.html",
+    "as_of": "2026-12-17",
+    "difficulty": 2
+  },
+  {
+    "question": "How many AuthPolicy resources does the guide use for tool-level authorization on Keycloak?",
+    "correct_answer": "Two: one for JWT validation, one for tool access",
+    "incorrect_answers": [
+      "One policy that handles both jobs",
+      "One per registered MCP server",
+      "Three: authentication, authorization and audit",
+      "None; it runs on good vibes"
+    ],
+    "explanation": "mcp-auth-policy validates JWTs on the public listener and mcp-authz-policy checks tool roles on the internal one. Both must coexist, so the first is never deleted.",
+    "source_url": "https://rh-aiservices-bu.github.io/mcp-gateway-guide/modules/main/08-authorization.html",
+    "as_of": "2026-12-17",
+    "difficulty": 2
+  },
+  {
+    "question": "Which HTTP header selects a virtual server on the gateway?",
+    "correct_answer": "X-Mcp-Virtualserver",
+    "incorrect_answers": [
+      "X-Mcp-Servername",
+      "X-Mcp-Toolset",
+      "Mcp-Session-Id",
+      "X-Please-Show-Fewer-Tools"
+    ],
+    "explanation": "Clients send the header with a tools/list request to see only that virtual server's curated tools. Without it, all tools from all registered servers are returned.",
+    "source_url": "https://rh-aiservices-bu.github.io/mcp-gateway-guide/modules/main/09-virtual-servers.html",
+    "as_of": "2026-12-17",
+    "difficulty": 2
+  },
+  {
+    "question": "What value format must the X-Mcp-Virtualserver header use?",
+    "correct_answer": "namespace/name, as in mcp-gateway/risk-analysis",
+    "incorrect_answers": [
+      "Just the name, as in risk-analysis",
+      "The full URL of the virtual server resource",
+      "A numeric ID assigned by the broker at startup",
+      "A sealed envelope with a wax stamp"
+    ],
+    "explanation": "The guide warns that using only the name does not work. The header must carry the MCPVirtualServer's namespace and name separated by a slash.",
+    "source_url": "https://rh-aiservices-bu.github.io/mcp-gateway-guide/modules/main/09-virtual-servers.html",
+    "as_of": "2026-12-17",
+    "difficulty": 3
+  },
+  {
+    "question": "In the guide's Keycloak setup, how is a tool role named for a user?",
+    "correct_answer": "With a tool: prefix, such as tool:greet",
+    "incorrect_answers": [
+      "With a mcp: prefix, such as mcp:greet",
+      "As the bare tool name, such as greet",
+      "With an allow- prefix, such as allow-greet",
+      "A sticky note on the monitor"
+    ],
+    "explanation": "Roles sit in the resource_access claim under each server's entry. The CEL rule prepends tool: to the x-mcp-toolname header, then looks for that role.",
+    "source_url": "https://rh-aiservices-bu.github.io/mcp-gateway-guide/modules/main/08-authorization.html",
+    "as_of": "2026-12-17",
+    "difficulty": 3
+  },
+  {
+    "question": "Which custom resource tells the gateway about an MCP server and assigns it a tool prefix?",
+    "correct_answer": "MCPServerRegistration",
+    "incorrect_answers": [
+      "MCPGatewayExtension",
+      "MCPVirtualServer",
+      "MCPToolCatalog",
+      "MCPSignUpSheet"
+    ],
+    "explanation": "It points at an HTTPRoute and sets the prefix, such as risk_, for that server's tools. MCPGatewayExtension connects the gateway to a listener, and MCPVirtualServer builds curated collections.",
+    "source_url": "https://rh-aiservices-bu.github.io/mcp-gateway-guide/modules/main/index.html",
+    "as_of": "2026-12-17",
+    "difficulty": 2
+  },
+  {
+    "question": "Why does an ExternalName Service fail for a TLS-protected external MCP server in the guide?",
+    "correct_answer": "The controller builds a plaintext http URL on the TLS port",
+    "incorrect_answers": [
+      "ExternalName Services cannot resolve public hostnames",
+      "The broker rejects every server outside the cluster",
+      "Gateway API forbids Services as backends",
+      "The server is shy outside its cluster"
+    ],
+    "explanation": "The hostname resolves correctly, but the broker is handed an http URL pointing at port 443. The registration never becomes ready and logs a transport error.",
+    "source_url": "https://rh-aiservices-bu.github.io/mcp-gateway-guide/modules/main/04-register-mcp-servers.html",
+    "as_of": "2026-12-17",
+    "difficulty": 3
+  },
+  {
+    "question": "Which pattern does the guide use to register an off-cluster MCP server?",
+    "correct_answer": "An in-cluster reverse proxy that originates TLS",
+    "incorrect_answers": [
+      "A direct absolute URL in targetRef",
+      "A second gateway in the remote region",
+      "A VPN tunnel from the broker to the vendor",
+      "Carrier pigeon with a certificate"
+    ],
+    "explanation": "The broker speaks plain HTTP to an nginx proxy over *.mcp.local, and the proxy opens HTTPS to the remote server. To the gateway, it looks like any in-cluster service.",
+    "source_url": "https://rh-aiservices-bu.github.io/mcp-gateway-guide/modules/main/04-register-mcp-servers.html",
+    "as_of": "2026-12-17",
+    "difficulty": 2
+  },
+  {
+    "question": "What should you do for a backend MCP server that needs no credential?",
+    "correct_answer": "Omit credentialRef from its registration",
+    "incorrect_answers": [
+      "Create an empty placeholder Secret",
+      "Reference the Keycloak admin Secret",
+      "Disable the registration's prefix",
+      "Whisper the password anyway"
+    ],
+    "explanation": "credentialRef is optional. One that points to a missing Secret, or one without the mcp.kuadrant.io/secret=true label, keeps the registration from becoming Ready.",
+    "source_url": "https://rh-aiservices-bu.github.io/mcp-gateway-guide/modules/main/04-register-mcp-servers.html",
+    "as_of": "2026-12-17",
+    "difficulty": 2
+  },
+  {
+    "question": "What causes the controller to create the MCP Gateway broker?",
+    "correct_answer": "An MCPGatewayExtension in a namespace",
+    "incorrect_answers": [
+      "Installing the operator in Phase 1",
+      "Registering the first MCP server",
+      "Creating the Gateway object",
+      "A strongly worded email"
+    ],
+    "explanation": "After the operators install there is no broker pod, and nothing is wrong. The broker, which shares a process with the router, appears once an extension exists.",
+    "source_url": "https://rh-aiservices-bu.github.io/mcp-gateway-guide/modules/main/index.html",
+    "as_of": "2026-12-17",
+    "difficulty": 3
+  },
+  {
+    "question": "How does the MCP authorization spec say a stdio server should get credentials?",
+    "correct_answer": "From the environment, not by following the HTTP flow",
+    "incorrect_answers": [
+      "Through an OAuth 2.1 browser redirect",
+      "By requesting a token from the host over HTTP",
+      "From a well-known URL on the local machine",
+      "By asking the process nicely"
+    ],
+    "explanation": "Authorization is optional. HTTP-based transports should follow the spec, but stdio implementations should not and instead retrieve credentials from the environment.",
+    "source_url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization/index",
+    "as_of": "2026-12-17",
+    "difficulty": 2
+  },
+  {
+    "question": "What must MCP servers implement so clients can discover their authorization server?",
+    "correct_answer": "OAuth 2.0 Protected Resource Metadata",
+    "incorrect_answers": [
+      "OpenID Connect Dynamic Discovery",
+      "A custom initialize capability",
+      "SAML federation metadata",
+      "A treasure map with an X"
+    ],
+    "explanation": "Servers advertise their authorization servers through RFC 9728 metadata, and clients must use it for discovery. The gateway serves this at a well-known path.",
+    "source_url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization/index",
+    "as_of": "2026-12-17",
+    "difficulty": 3
+  },
+  {
+    "question": "Which client registration mechanism is deprecated in the 2026-07-28 MCP spec?",
+    "correct_answer": "Dynamic Client Registration",
+    "incorrect_answers": [
+      "Client ID Metadata Documents",
+      "Pre-registration",
+      "Authorization code with PKCE",
+      "Registering by carrier pigeon"
+    ],
+    "explanation": "It is kept for backwards compatibility with authorization servers lacking Client ID Metadata Documents, which clients should support.",
+    "source_url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization/index",
+    "as_of": "2026-12-17",
+    "difficulty": 3
+  },
+  {
+    "question": "Which two standard transports does the 2026-07-28 MCP spec define?",
+    "correct_answer": "stdio and Streamable HTTP",
+    "incorrect_answers": [
+      "WebSocket and gRPC",
+      "stdio and raw TCP sockets",
+      "Streamable HTTP and MQTT",
+      "Telegraph and fax"
+    ],
+    "explanation": "Stdio carries newline-delimited messages over a launched subprocess. Streamable HTTP uses a POST per message to one endpoint. Custom transports are also allowed.",
+    "source_url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports",
+    "as_of": "2026-12-17",
+    "difficulty": 1
   }
 ]
